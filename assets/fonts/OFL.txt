@@ -1,0 +1,7 @@
+Fredoka font files in this folder are Copyright 2016 The Fredoka Project Authors
+(https://github.com/hafontia-zz/Fredoka-One) and are licensed under the
+SIL Open Font License, Version 1.1. Full text: https://openfontlicense.org/open-font-license-official-text/
+
+Redistribution bundled with software is permitted under the OFL; the fonts
+may not be sold by themselves.
+
