@@ -1,0 +1,372 @@
+{
+  "id": "gk_technology_communication",
+  "name": "Technology & Communication",
+  "icon": "📻",
+  "color": "#4169E1",
+  "questions": [
+    {
+      "id": "gk_tech_001",
+      "question": "Who invented the radio?",
+      "options": [
+        "Alexander Popov",
+        "Guglielmo Marconi",
+        "Heinrich Hertz",
+        "Nikola Tesla"
+      ],
+      "answer": 1,
+      "explanation": "Guglielmo Marconi is credited with developing the first practical radio communication system.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_002",
+      "question": "Who invented the television?",
+      "options": [
+        "Philo Farnsworth",
+        "Vladimir Zworykin",
+        "John Logie Baird",
+        "All contributed"
+      ],
+      "answer": 3,
+      "explanation": "Television was developed by multiple inventors, with Baird, Farnsworth, and Zworykin making key contributions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_003",
+      "question": "Who invented the printing press?",
+      "options": [
+        "William Caxton",
+        "Bi Sheng",
+        "Johannes Gutenberg",
+        "Laurens Coster"
+      ],
+      "answer": 2,
+      "explanation": "Johannes Gutenberg invented the movable-type printing press around 1440 in Europe.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_004",
+      "question": "Who invented the transistor?",
+      "options": [
+        "William Shockley",
+        "Walter Brattain",
+        "John Bardeen",
+        "All three"
+      ],
+      "answer": 3,
+      "explanation": "Bardeen, Brattain, and Shockley jointly invented the transistor at Bell Labs in 1947.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_tech_005",
+      "question": "Who invented the World Wide Web?",
+      "options": [
+        "Marc Andreessen",
+        "Vint Cerf",
+        "Tim Berners-Lee",
+        "Robert Kahn"
+      ],
+      "answer": 2,
+      "explanation": "Tim Berners-Lee invented the World Wide Web while working at CERN in 1989.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_007",
+      "question": "Who invented the computer mouse?",
+      "options": [
+        "Bill Gates",
+        "Steve Jobs",
+        "Douglas Engelbart",
+        "Alan Kay"
+      ],
+      "answer": 2,
+      "explanation": "Douglas Engelbart invented the computer mouse in 1964 at Stanford Research Institute.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_008",
+      "question": "Who invented the fax machine?",
+      "options": [
+        "Arthur Korn",
+        "Giovanni Caselli",
+        "All contributed",
+        "Alexander Bain"
+      ],
+      "answer": 2,
+      "explanation": "The fax machine evolved through contributions from Bain (1843), Caselli, and others.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_tech_009",
+      "question": "Who invented the phonograph?",
+      "options": [
+        "Emile Berliner",
+        "Leon Scott",
+        "Thomas Edison",
+        "Alexander Graham Bell"
+      ],
+      "answer": 2,
+      "explanation": "Thomas Edison invented the phonograph in 1877, the first device to record and reproduce sound.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "communication_009",
+      "question": "Who is credited with inventing the first practical telephone?",
+      "options": [
+        "Guglielmo Marconi",
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Nikola Tesla"
+      ],
+      "answer": 2,
+      "explanation": "Alexander Graham Bell is widely credited with patenting the first practical telephone in 1876. He made the first successful phone call on March 10, 1876, to his assistant, Thomas Watson.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "communication_010",
+      "question": "What invention by Johannes Gutenberg in the 15th century revolutionized the spread of information?",
+      "options": [
+        "The typewriter",
+        "The telegraph",
+        "The printing press",
+        "The papyrus scroll"
+      ],
+      "answer": 2,
+      "explanation": "Johannes Gutenberg's invention of the printing press with movable type around 1440 dramatically increased the speed at which books could be produced, making knowledge more accessible and fueling the Renaissance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "communication_011",
+      "question": "Guglielmo Marconi is a pioneer known for his work in which field?",
+      "options": [
+        "Television",
+        "Radio",
+        "Photography",
+        "Computers"
+      ],
+      "answer": 1,
+      "explanation": "Guglielmo Marconi was an Italian inventor and electrical engineer known for his pioneering work on long-distance radio transmission. He is often credited as the inventor of radio.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "communication_012",
+      "question": "What was the first message sent over the telegraph by Samuel Morse?",
+      "options": [
+        "'What hath God wrought'",
+        "'Hello, world'",
+        "'One small step for man'",
+        "'Mr. Watson, come here'"
+      ],
+      "answer": 0,
+      "explanation": "On May 24, 1844, Samuel Morse sent the first public telegraph message from Washington, D.C., to Baltimore, Maryland. The message was 'What hath God wrought'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "communication_013",
+      "question": "The World Wide Web was invented by which computer scientist at CERN?",
+      "options": [
+        "Steve Jobs",
+        "Bill Gates",
+        "Vint Cerf",
+        "Tim Berners-Lee"
+      ],
+      "answer": 3,
+      "explanation": "Tim Berners-Lee, a British computer scientist, invented the World Wide Web in 1989 while working at CERN. He developed the first web browser, web server, and HTML.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "communication_014",
+      "question": "What was ARPANET?",
+      "options": [
+        "The first commercial internet service provider",
+        "The first satellite communication system",
+        "A type of analog computer",
+        "An early packet-switching network and predecessor to the Internet"
+      ],
+      "answer": 3,
+      "explanation": "ARPANET (Advanced Research Projects Agency Network) was an early packet-switching network funded by the U.S. Department of Defense and the first to implement the TCP/IP protocol suite, forming the foundation of the modern Internet.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "communication_015",
+      "question": "The first SMS (text message) was sent in which year?",
+      "options": [
+        "2001",
+        "1998",
+        "1985",
+        "1992"
+      ],
+      "answer": 3,
+      "explanation": "The first SMS text message, 'Merry Christmas', was sent by engineer Neil Papworth from a computer to a mobile phone on the Vodafone network in the UK on December 3, 1992.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "communication_016",
+      "question": "Which company released the first commercially successful portable cell phone, the DynaTAC 8000X?",
+      "options": [
+        "Samsung",
+        "Apple",
+        "Nokia",
+        "Motorola"
+      ],
+      "answer": 3,
+      "explanation": "Motorola launched the DynaTAC 8000X in 1983. Nicknamed 'the brick,' it was the first handheld cellular phone to be commercially available to the public.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "communication_017",
+      "question": "What is ENIAC, developed in 1946, considered to be?",
+      "options": [
+        "The first laptop",
+        "The first general-purpose electronic digital computer",
+        "The first personal computer",
+        "The first search engine"
+      ],
+      "answer": 1,
+      "explanation": "ENIAC (Electronic Numerical Integrator and Computer) was the first programmable, electronic, general-purpose digital computer, completed in 1945 at the University of Pennsylvania.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "communication_018",
+      "question": "The invention of the transistor at Bell Labs in 1947 was significant because it replaced what bulky and inefficient technology?",
+      "options": [
+        "Vacuum tubes",
+        "Slide rules",
+        "Punch cards",
+        "Electromechanical relays"
+      ],
+      "answer": 0,
+      "explanation": "The transistor, invented by John Bardeen, Walter Brattain, and William Shockley, replaced large, power-hungry, and unreliable vacuum tubes, enabling the development of smaller, cheaper, and more reliable electronics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "communication_019",
+      "question": "Who is considered the 'father of information theory' for his 1948 paper 'A Mathematical Theory of Communication'?",
+      "options": [
+        "Claude Shannon",
+        "Norbert Wiener",
+        "Alan Turing",
+        "John von Neumann"
+      ],
+      "answer": 0,
+      "explanation": "Claude Shannon's landmark paper laid the groundwork for information theory, which provided a mathematical basis for data compression and transmission, fundamentally shaping the digital age.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "communication_020",
+      "question": "What was the first social networking site, launched in 1997, that allowed users to create profiles and list friends?",
+      "options": [
+        "Friendster",
+        "MySpace",
+        "SixDegrees.com",
+        "Classmates.com"
+      ],
+      "answer": 2,
+      "explanation": "SixDegrees.com, launched in 1997, is considered the first true social networking site as it was the first to combine user profiles with the ability to create lists of friends and browse those friends' lists.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "communication_021",
+      "question": "The first consumer email was sent on which network in 1971?",
+      "options": [
+        "CompuServe",
+        "AOL",
+        "The Internet",
+        "ARPANET"
+      ],
+      "answer": 3,
+      "explanation": "Ray Tomlinson sent the first email between two computers on the ARPANET network in 1971. He is also credited with choosing the '@' symbol to separate the user name from the host name.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "communication_022",
+      "question": "Which invention allowed for the practical transmission of signals over long distances using light pulses?",
+      "options": [
+        "The optical fiber",
+        "The laser",
+        "The semaphore",
+        "The photophone"
+      ],
+      "answer": 0,
+      "explanation": "The development of low-loss optical fiber in the 1970s by Corning Glass Works was a critical breakthrough that made long-distance fiber-optic communication feasible, forming the backbone of the modern internet.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "communication_023",
+      "question": "What was the purpose of the 'Jacquard Loom,' an early 19th-century invention?",
+      "options": [
+        "To record sound",
+        "To transmit Morse code",
+        "To automate the weaving of complex patterns",
+        "To perform mathematical calculations"
+      ],
+      "answer": 2,
+      "explanation": "The Jacquard Loom used a series of punched cards to control the weaving of intricate patterns in fabric. It is considered a significant step in the history of computing because it used a programmable, binary system.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "communication_024",
+      "question": "The development of GPS (Global Positioning System) was initially funded and developed by which organization?",
+      "options": [
+        "The U.S. Department of Defense",
+        "Google",
+        "The European Space Agency",
+        "NASA"
+      ],
+      "answer": 0,
+      "explanation": "The GPS project was launched by the U.S. Department of Defense in 1973 for military use. The first prototype satellite was launched in 1978, and the system became fully operational in 1995 before being opened for civilian use.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "communication_025",
+      "question": "What is the Nyquist-Shannon sampling theorem fundamental to?",
+      "options": [
+        "Data encryption",
+        "Converting analog signals to digital form",
+        "Network routing protocols",
+        "Error correction codes"
+      ],
+      "answer": 1,
+      "explanation": "The Nyquist-Shannon sampling theorem provides the basis for digital audio, image, and video processing by defining the minimum rate at which an analog signal must be sampled to be perfectly reconstructed in digital form without losing information.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "communication_026",
+      "question": "What breakthrough by Hedy Lamarr and George Antheil during WWII is a foundational concept for modern spread-spectrum communication, including Wi-Fi and Bluetooth?",
+      "options": [
+        "Frequency-hopping spread spectrum",
+        "Radar",
+        "Packet switching",
+        "Sonar"
+      ],
+      "answer": 0,
+      "explanation": "Actress Hedy Lamarr and composer George Antheil invented a 'Secret Communication System' that used a player-piano mechanism to rapidly change radio frequencies, making it difficult for enemies to jam torpedo guidance signals.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "communication_027",
+      "question": "The concept of a 'memex,' a hypothetical proto-hypertext system described in a 1945 essay, was conceived by which American engineer?",
+      "options": [
+        "J.C.R. Licklider",
+        "Douglas Engelbart",
+        "Vannevar Bush",
+        "Ted Nelson"
+      ],
+      "answer": 2,
+      "explanation": "In his essay 'As We May Think,' Vannevar Bush described the 'memex,' a device in which an individual stores all their books, records, and communications, and which is mechanized so that it may be consulted with exceeding speed and flexibility. It heavily influenced later pioneers of hypertext and the internet.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "communication_028",
+      "question": "Which of these was NOT demonstrated in Douglas Engelbart's 1968 'Mother of All Demos'?",
+      "options": [
+        "The graphical user interface (GUI) with windows",
+        "The TCP/IP networking protocol",
+        "Hypertext and collaborative real-time editing",
+        "The computer mouse"
+      ],
+      "answer": 1,
+      "explanation": "The 'Mother of All Demos' was a groundbreaking presentation of the NLS (oN-Line System) that showcased the mouse, hypertext, video conferencing, and windowed interfaces. However, TCP/IP was developed later and was not part of this demonstration.",
+      "difficulty": "hard"
+    }
+  ]
+}

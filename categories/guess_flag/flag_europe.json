@@ -1,0 +1,580 @@
+{
+  "id": "flag_europe",
+  "name": "Europe",
+  "icon": "🌍",
+  "color": "#3F51B5",
+  "questions": [
+    {
+      "id": "flag_europe_001",
+      "question": "🇫🇷",
+      "options": [
+        "Netherlands",
+        "Belgium",
+        "France",
+        "Italy"
+      ],
+      "answer": 2,
+      "explanation": "Blue, white, red vertical stripes — France.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_002",
+      "question": "🇩🇪",
+      "options": [
+        "Denmark",
+        "Austria",
+        "Belgium",
+        "Germany"
+      ],
+      "answer": 3,
+      "explanation": "Black, red, yellow horizontal stripes — Germany.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_003",
+      "question": "🇮🇹",
+      "options": [
+        "Italy",
+        "Ireland",
+        "Portugal",
+        "Mexico"
+      ],
+      "answer": 0,
+      "explanation": "Green, white, red vertical stripes — Italy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_004",
+      "question": "🇬🇧",
+      "options": [
+        "Australia",
+        "United Kingdom",
+        "Canada",
+        "New Zealand"
+      ],
+      "answer": 1,
+      "explanation": "Union Jack — United Kingdom.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_005",
+      "question": "🇪🇸",
+      "options": [
+        "Italy",
+        "Romania",
+        "Portugal",
+        "Spain"
+      ],
+      "answer": 3,
+      "explanation": "Red, yellow, red with coat of arms — Spain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_006",
+      "question": "🇷🇺",
+      "options": [
+        "Serbia",
+        "Netherlands",
+        "Slovakia",
+        "Russia"
+      ],
+      "answer": 3,
+      "explanation": "White, blue, red horizontal stripes — Russia.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_007",
+      "question": "🇺🇦",
+      "options": [
+        "Kazakhstan",
+        "Romania",
+        "Sweden",
+        "Ukraine"
+      ],
+      "answer": 3,
+      "explanation": "Blue over yellow — Ukraine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_008",
+      "question": "🇵🇱",
+      "options": [
+        "Austria",
+        "Poland",
+        "Monaco",
+        "Indonesia"
+      ],
+      "answer": 1,
+      "explanation": "White over red — Poland.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_009",
+      "question": "🇳🇴",
+      "options": [
+        "Denmark",
+        "Iceland",
+        "Sweden",
+        "Norway"
+      ],
+      "answer": 3,
+      "explanation": "Red with blue cross outlined in white — Norway.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_010",
+      "question": "🇬🇷",
+      "options": [
+        "Greece",
+        "Argentina",
+        "Uruguay",
+        "Finland"
+      ],
+      "answer": 0,
+      "explanation": "Blue and white stripes with cross — Greece.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_011",
+      "question": "🇵🇹",
+      "options": [
+        "Brazil",
+        "Spain",
+        "Italy",
+        "Portugal"
+      ],
+      "answer": 3,
+      "explanation": "Green and red with coat of arms — Portugal.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_012",
+      "question": "🇨🇭",
+      "options": [
+        "Austria",
+        "Malta",
+        "Denmark",
+        "Switzerland"
+      ],
+      "answer": 3,
+      "explanation": "Red with white cross — Switzerland.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_013",
+      "question": "🇸🇪",
+      "options": [
+        "Finland",
+        "Denmark",
+        "Sweden",
+        "Norway"
+      ],
+      "answer": 2,
+      "explanation": "Blue with a yellow Nordic cross — Sweden.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_014",
+      "question": "🇮🇪",
+      "options": [
+        "Mexico",
+        "Ivory Coast",
+        "Ireland",
+        "Italy"
+      ],
+      "answer": 2,
+      "explanation": "Green, white, and orange vertical stripes — Ireland.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_015",
+      "question": "🇳🇱",
+      "options": [
+        "Russia",
+        "France",
+        "Netherlands",
+        "Luxembourg"
+      ],
+      "answer": 2,
+      "explanation": "Red, white, and blue horizontal stripes — Netherlands.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_016",
+      "question": "🇧🇪",
+      "options": [
+        "Germany",
+        "Austria",
+        "Belgium",
+        "Romania"
+      ],
+      "answer": 2,
+      "explanation": "Black, yellow, and red vertical stripes — Belgium.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_017",
+      "question": "🇦🇹",
+      "options": [
+        "Poland",
+        "Peru",
+        "Latvia",
+        "Austria"
+      ],
+      "answer": 3,
+      "explanation": "Red, white, and red horizontal stripes — Austria.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_018",
+      "question": "🇩🇰",
+      "options": [
+        "Switzerland",
+        "England",
+        "Denmark",
+        "Norway"
+      ],
+      "answer": 2,
+      "explanation": "Red with a white Nordic cross — Denmark.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_019",
+      "question": "🇫🇮",
+      "options": [
+        "Greece",
+        "Sweden",
+        "Finland",
+        "Iceland"
+      ],
+      "answer": 2,
+      "explanation": "White with a blue Nordic cross — Finland.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_020",
+      "question": "🇭🇺",
+      "options": [
+        "Tajikistan",
+        "Bulgaria",
+        "Hungary",
+        "Italy"
+      ],
+      "answer": 2,
+      "explanation": "Red, white, and green horizontal stripes — Hungary.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_021",
+      "question": "🇷🇴",
+      "options": [
+        "Chad",
+        "Belgium",
+        "Romania",
+        "Andorra"
+      ],
+      "answer": 2,
+      "explanation": "Blue, yellow, and red vertical stripes — Romania.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_022",
+      "question": "🇨🇿",
+      "options": [
+        "Czech Republic",
+        "Slovakia",
+        "Poland",
+        "Philippines"
+      ],
+      "answer": 0,
+      "explanation": "White over red with a blue triangle at the hoist — Czech Republic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_023",
+      "question": "🇭🇷",
+      "options": [
+        "Slovakia",
+        "Croatia",
+        "Serbia",
+        "Paraguay"
+      ],
+      "answer": 1,
+      "explanation": "Red, white, and blue stripes with the coat of arms — Croatia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_024",
+      "question": "🇧🇬",
+      "options": [
+        "Russia",
+        "Hungary",
+        "Lithuania",
+        "Bulgaria"
+      ],
+      "answer": 3,
+      "explanation": "White, green, and red horizontal stripes — Bulgaria.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_025",
+      "question": "🇱🇹",
+      "options": [
+        "Lithuania",
+        "Bolivia",
+        "Ethiopia",
+        "Ghana"
+      ],
+      "answer": 0,
+      "explanation": "Yellow, green, and red horizontal stripes — Lithuania.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_026",
+      "question": "🇸🇮",
+      "options": [
+        "Russia",
+        "Slovenia",
+        "Serbia",
+        "Slovakia"
+      ],
+      "answer": 1,
+      "explanation": "White, blue, and red stripes with the coat of arms — Slovenia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_europe_027",
+      "question": "🇱🇺",
+      "options": [
+        "France",
+        "Luxembourg",
+        "Paraguay",
+        "Netherlands"
+      ],
+      "answer": 1,
+      "explanation": "Red, white, and light blue horizontal stripes — Luxembourg.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_028",
+      "question": "🇧🇾",
+      "options": [
+        "Madagascar",
+        "Oman",
+        "Portugal",
+        "Belarus"
+      ],
+      "answer": 3,
+      "explanation": "Red and green with a white and red ornament pattern — Belarus.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_europe_029",
+      "question": "🇨🇾",
+      "options": [
+        "Cyprus",
+        "Malta",
+        "Kosovo",
+        "Greece"
+      ],
+      "answer": 0,
+      "explanation": "White with a map of the island and two olive branches — Cyprus.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_030",
+      "question": "🇦🇩",
+      "options": [
+        "Andorra",
+        "Romania",
+        "Chad",
+        "Moldova"
+      ],
+      "answer": 0,
+      "explanation": "Blue, yellow, and red vertical stripes with the coat of arms of Andorra — Andorra.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_europe_031",
+      "question": "🇦🇱",
+      "options": [
+        "Albania",
+        "Montenegro",
+        "Switzerland",
+        "Serbia"
+      ],
+      "answer": 0,
+      "explanation": "Red field with a black double-headed eagle — Albania.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_032",
+      "question": "🇧🇦",
+      "options": [
+        "Kosovo",
+        "Croatia",
+        "European Union",
+        "Bosnia and Herzegovina"
+      ],
+      "answer": 3,
+      "explanation": "Blue field with a yellow triangle and a line of white stars — Bosnia and Herzegovina.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_europe_033",
+      "question": "🇪🇪",
+      "options": [
+        "Estonia",
+        "Finland",
+        "Botswana",
+        "Germany"
+      ],
+      "answer": 0,
+      "explanation": "Blue, black, and white horizontal stripes — Estonia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_034",
+      "question": "🇮🇸",
+      "options": [
+        "Faroe Islands",
+        "Finland",
+        "Norway",
+        "Iceland"
+      ],
+      "answer": 3,
+      "explanation": "Blue with a red Nordic cross outlined in white — Iceland.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_035",
+      "question": "🇱🇻",
+      "options": [
+        "Austria",
+        "Latvia",
+        "Canada",
+        "Lebanon"
+      ],
+      "answer": 1,
+      "explanation": "Red with a white horizontal stripe — Latvia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_036",
+      "question": "🇱🇮",
+      "options": [
+        "Liechtenstein",
+        "San Marino",
+        "Haiti",
+        "Monaco"
+      ],
+      "answer": 0,
+      "explanation": "Blue and red with a gold crown in the canton — Liechtenstein.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_europe_037",
+      "question": "🇲🇹",
+      "options": [
+        "Poland",
+        "Vatican City",
+        "United Kingdom",
+        "Malta"
+      ],
+      "answer": 3,
+      "explanation": "White and red vertical halves with the George Cross in the canton — Malta.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_europe_038",
+      "question": "🇲🇩",
+      "options": [
+        "Andorra",
+        "Moldova",
+        "Paraguay",
+        "Romania"
+      ],
+      "answer": 1,
+      "explanation": "Blue, yellow, and red vertical stripes with the coat of arms — Moldova.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_europe_039",
+      "question": "🇲🇨",
+      "options": [
+        "Indonesia",
+        "Poland",
+        "Monaco",
+        "Singapore"
+      ],
+      "answer": 2,
+      "explanation": "Red over white horizontal bands — Monaco.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_europe_040",
+      "question": "🇲🇪",
+      "options": [
+        "Montenegro",
+        "Spain",
+        "Serbia",
+        "Albania"
+      ],
+      "answer": 0,
+      "explanation": "Red field bordered by gold with the coat of arms in the center — Montenegro.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_europe_041",
+      "question": "🇲🇰",
+      "options": [
+        "North Macedonia",
+        "Japan",
+        "Kiribati",
+        "Arizona"
+      ],
+      "answer": 0,
+      "explanation": "Red field with a yellow sun emitting eight broadening rays — North Macedonia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_042",
+      "question": "🇸🇲",
+      "options": [
+        "Serbia",
+        "Paraguay",
+        "Slovenia",
+        "San Marino"
+      ],
+      "answer": 3,
+      "explanation": "White over light blue with the national coat of arms — San Marino.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_europe_043",
+      "question": "🇷🇸",
+      "options": [
+        "Russia",
+        "Serbia",
+        "Slovakia",
+        "Croatia"
+      ],
+      "answer": 1,
+      "explanation": "Red, blue, and white horizontal stripes with the coat of arms — Serbia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_europe_044",
+      "question": "🇻🇦",
+      "options": [
+        "Malta",
+        "San Marino",
+        "Switzerland",
+        "Vatican City"
+      ],
+      "answer": 3,
+      "explanation": "Yellow and white vertical bands with the coat of arms in the white band — Vatican City.",
+      "difficulty": "medium"
+    }
+  ]
+}

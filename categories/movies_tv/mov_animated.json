@@ -1,0 +1,2361 @@
+{
+  "id": "mov_animated",
+  "name": "Animated Movies",
+  "icon": "🧸",
+  "color": "#FF7043",
+  "questions": [
+    {
+      "id": "mov_animated_101",
+      "question": "What was Disney's first full-length animated feature film?",
+      "options": [
+        "Fantasia",
+        "Snow White and the Seven Dwarfs",
+        "Cinderella",
+        "Pinocchio"
+      ],
+      "answer": 1,
+      "explanation": "It was released in 1937.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_102",
+      "question": "What was the first fully computer-animated feature film?",
+      "options": [
+        "Antz",
+        "Toy Story",
+        "Shrek",
+        "A Bug's Life"
+      ],
+      "answer": 1,
+      "explanation": "Pixar released it in 1995.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_103",
+      "question": "Who voiced Woody in 'Toy Story'?",
+      "options": [
+        "Tom Hanks",
+        "Robin Williams",
+        "Tim Allen",
+        "Billy Crystal"
+      ],
+      "answer": 0,
+      "explanation": "Tim Allen voiced Buzz.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_104",
+      "question": "What is Buzz Lightyear's catchphrase?",
+      "options": [
+        "Hakuna Matata!",
+        "Just keep swimming!",
+        "To infinity and beyond!",
+        "You've got a friend in me!"
+      ],
+      "answer": 2,
+      "explanation": "Buzz is a space ranger toy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_105",
+      "question": "Which 'Frozen' character sings 'Let It Go'?",
+      "options": [
+        "Elsa",
+        "Anna",
+        "Kristoff",
+        "Olaf"
+      ],
+      "answer": 0,
+      "explanation": "Idina Menzel voiced Elsa.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_106",
+      "question": "Who is Simba's father in 'The Lion King'?",
+      "options": [
+        "Mufasa",
+        "Scar",
+        "Zazu",
+        "Rafiki"
+      ],
+      "answer": 0,
+      "explanation": "Mufasa is killed by Scar.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_107",
+      "question": "What is the name of the villain in 'The Lion King'?",
+      "options": [
+        "Jafar",
+        "Hades",
+        "Shere Khan",
+        "Scar"
+      ],
+      "answer": 3,
+      "explanation": "Scar is Simba's uncle.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_108",
+      "question": "What is the name of Nemo's father in 'Finding Nemo'?",
+      "options": [
+        "Marlin",
+        "Gill",
+        "Crush",
+        "Bruce"
+      ],
+      "answer": 0,
+      "explanation": "Marlin crosses the ocean to find Nemo.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_109",
+      "question": "What type of fish is Dory?",
+      "options": [
+        "Angelfish",
+        "Pufferfish",
+        "Blue tang",
+        "Clownfish"
+      ],
+      "answer": 2,
+      "explanation": "Dory has short-term memory loss.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_110",
+      "question": "Which studio made 'Shrek'?",
+      "options": [
+        "Pixar",
+        "Illumination",
+        "DreamWorks Animation",
+        "Disney"
+      ],
+      "answer": 2,
+      "explanation": "Shrek won the first Oscar for Best Animated Feature.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_111",
+      "question": "Who voiced Donkey in 'Shrek'?",
+      "options": [
+        "Chris Rock",
+        "Will Smith",
+        "Eddie Murphy",
+        "Mike Myers"
+      ],
+      "answer": 2,
+      "explanation": "Mike Myers voiced Shrek.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_112",
+      "question": "Which studio made 'Spirited Away'?",
+      "options": [
+        "Studio Ghibli",
+        "Toei Animation",
+        "Madhouse",
+        "Pixar"
+      ],
+      "answer": 0,
+      "explanation": "It won the Oscar for Best Animated Feature.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_113",
+      "question": "Who directed 'Spirited Away' and 'My Neighbor Totoro'?",
+      "options": [
+        "Makoto Shinkai",
+        "Mamoru Hosoda",
+        "Hayao Miyazaki",
+        "Isao Takahata"
+      ],
+      "answer": 2,
+      "explanation": "He co-founded Studio Ghibli.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_114",
+      "question": "In 'Up', what lifts Carl's house into the sky?",
+      "options": [
+        "Balloons",
+        "A tornado",
+        "An airship",
+        "A rocket"
+      ],
+      "answer": 0,
+      "explanation": "He ties thousands of balloons to it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_115",
+      "question": "Pixar's 'Coco' is set during which festival?",
+      "options": [
+        "Christmas",
+        "Halloween",
+        "Day of the Dead",
+        "Carnival"
+      ],
+      "answer": 2,
+      "explanation": "It celebrates Mexican culture.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_116",
+      "question": "In 'Inside Out', which emotion is blue?",
+      "options": [
+        "Disgust",
+        "Anger",
+        "Sadness",
+        "Fear"
+      ],
+      "answer": 2,
+      "explanation": "Joy is yellow and Anger is red.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_117",
+      "question": "Which demigod helps Moana on her voyage?",
+      "options": [
+        "Kamapua'a",
+        "Maui",
+        "Tamatoa",
+        "Hercules"
+      ],
+      "answer": 1,
+      "explanation": "Dwayne Johnson voiced Maui.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_118",
+      "question": "What is the name of the rat chef in 'Ratatouille'?",
+      "options": [
+        "Emile",
+        "Gusteau",
+        "Linguini",
+        "Remy"
+      ],
+      "answer": 3,
+      "explanation": "Remy dreams of cooking in Paris.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_119",
+      "question": "What is the panda's name in 'Kung Fu Panda'?",
+      "options": [
+        "Tai Lung",
+        "Oogway",
+        "Shifu",
+        "Po"
+      ],
+      "answer": 3,
+      "explanation": "Jack Black voiced Po.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_120",
+      "question": "Who is the rabbit police officer in 'Zootopia'?",
+      "options": [
+        "Nick Wilde",
+        "Bellwether",
+        "Clawhauser",
+        "Judy Hopps"
+      ],
+      "answer": 3,
+      "explanation": "Nick Wilde is a fox.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_121",
+      "question": "What is the name of the acorn-obsessed squirrel in 'Ice Age'?",
+      "options": [
+        "Scrat",
+        "Manny",
+        "Sid",
+        "Diego"
+      ],
+      "answer": 0,
+      "explanation": "Sid is the sloth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_122",
+      "question": "What is the family surname in 'The Incredibles'?",
+      "options": [
+        "Smith",
+        "Parr",
+        "Incredible",
+        "Frost"
+      ],
+      "answer": 1,
+      "explanation": "Mr. Incredible's real name is Bob Parr.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_123",
+      "question": "In 'Monsters, Inc.', what powers Monstropolis at first?",
+      "options": [
+        "Laughter",
+        "Children's screams",
+        "Sunlight",
+        "Electricity from lightning"
+      ],
+      "answer": 1,
+      "explanation": "They switch to laughter at the end.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_124",
+      "question": "Who is the main Spider-Man in 'Into the Spider-Verse'?",
+      "options": [
+        "Miles Morales",
+        "Miguel O'Hara",
+        "Peter Parker",
+        "Gwen Stacy"
+      ],
+      "answer": 0,
+      "explanation": "It won the 2019 Best Animated Feature Oscar.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_125",
+      "question": "What is the race car's name in Pixar's 'Cars'?",
+      "options": [
+        "Mater",
+        "Doc Hudson",
+        "Sally",
+        "Lightning McQueen"
+      ],
+      "answer": 3,
+      "explanation": "His number is 95.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_126",
+      "question": "Which 1928 cartoon was Mickey Mouse's first released with synchronised sound?",
+      "options": [
+        "The Band Concert",
+        "Plane Crazy",
+        "Steamboat Willie",
+        "Fantasia"
+      ],
+      "answer": 2,
+      "explanation": "It is considered Mickey's debut.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_127",
+      "question": "Who voiced the Genie in Disney's 'Aladdin' (1992)?",
+      "options": [
+        "Eddie Murphy",
+        "Will Smith",
+        "Jim Carrey",
+        "Robin Williams"
+      ],
+      "answer": 3,
+      "explanation": "Will Smith played him in the 2019 remake.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_128",
+      "question": "In 'Beauty and the Beast', what object counts down the Beast's curse?",
+      "options": [
+        "A candle",
+        "An enchanted rose",
+        "An hourglass",
+        "A magic mirror"
+      ],
+      "answer": 1,
+      "explanation": "The last petal must not fall.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_129",
+      "question": "In 'WALL-E', what is WALL-E's job?",
+      "options": [
+        "Guarding a spaceship",
+        "Compacting trash",
+        "Exploring space",
+        "Building cities"
+      ],
+      "answer": 1,
+      "explanation": "He cleans up an abandoned Earth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_130",
+      "question": "Which Disney princess has a pet tiger named Rajah?",
+      "options": [
+        "Pocahontas",
+        "Ariel",
+        "Mulan",
+        "Jasmine"
+      ],
+      "answer": 3,
+      "explanation": "Rajah appears in Aladdin.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_131",
+      "question": "In 'The Little Mermaid', what is Ariel's crab friend called?",
+      "options": [
+        "Sebastian",
+        "Flounder",
+        "Scuttle",
+        "Flotsam"
+      ],
+      "answer": 0,
+      "explanation": "Sebastian sings 'Under the Sea'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_132",
+      "question": "Which Disney film features the song 'Hakuna Matata'?",
+      "options": [
+        "Tarzan",
+        "The Lion King",
+        "The Jungle Book",
+        "Aladdin"
+      ],
+      "answer": 1,
+      "explanation": "Timon and Pumbaa sing it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_133",
+      "question": "What is the name of the snowman in 'Frozen'?",
+      "options": [
+        "Hans",
+        "Sven",
+        "Marshmallow",
+        "Olaf"
+      ],
+      "answer": 3,
+      "explanation": "Olaf loves warm hugs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_134",
+      "question": "In 'Encanto', which family member 'we don't talk about'?",
+      "options": [
+        "Mirabel",
+        "Bruno",
+        "Luisa",
+        "Isabela"
+      ],
+      "answer": 1,
+      "explanation": "The song became a global hit.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_135",
+      "question": "Which animated film features a girl named Riley?",
+      "options": [
+        "Coco",
+        "Inside Out",
+        "Luca",
+        "Turning Red"
+      ],
+      "answer": 1,
+      "explanation": "Her emotions are the main characters.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_136",
+      "question": "Who is the main villain in '101 Dalmatians'?",
+      "options": [
+        "Cruella de Vil",
+        "Lady Tremaine",
+        "Maleficent",
+        "Ursula"
+      ],
+      "answer": 0,
+      "explanation": "She wants a coat of dalmatian fur.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_137",
+      "question": "Which Disney villain says 'Mirror, mirror on the wall'?",
+      "options": [
+        "Cruella de Vil",
+        "Maleficent",
+        "Mother Gothel",
+        "The Evil Queen"
+      ],
+      "answer": 3,
+      "explanation": "She appears in Snow White.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_138",
+      "question": "In 'Toy Story', what is the name of the boy who owns Woody and Buzz?",
+      "options": [
+        "Andy",
+        "Bobby",
+        "Sid",
+        "Max"
+      ],
+      "answer": 0,
+      "explanation": "Andy Davis is the owner of Woody, Buzz and the other toys in the 'Toy Story' films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_139",
+      "question": "Which toy in 'Toy Story' is a pink piggy bank?",
+      "options": [
+        "Rex",
+        "Hamm",
+        "Wheezy",
+        "Slinky"
+      ],
+      "answer": 1,
+      "explanation": "Hamm is the wisecracking piggy bank among Andy's toys.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_140",
+      "question": "Which yodelling cowgirl doll joins the cast in 'Toy Story 2'?",
+      "options": [
+        "Dolly",
+        "Gabby Gabby",
+        "Jessie",
+        "Bo Peep"
+      ],
+      "answer": 2,
+      "explanation": "Jessie is introduced in 'Toy Story 2' as part of Woody's Roundup collection.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_141",
+      "question": "Which toy turns out to be the villain of 'Toy Story 2'?",
+      "options": [
+        "Bullseye",
+        "Stinky Pete the Prospector",
+        "Zurg",
+        "Wheezy"
+      ],
+      "answer": 1,
+      "explanation": "Stinky Pete schemes to keep the Roundup gang together and sold to a museum in Japan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_142",
+      "question": "What is the name of the strawberry-scented bear who rules Sunnyside Daycare in 'Toy Story 3'?",
+      "options": [
+        "Chunk",
+        "Lotso",
+        "Ken",
+        "Big Baby"
+      ],
+      "answer": 1,
+      "explanation": "Lots-o'-Huggin' Bear, known as Lotso, runs Sunnyside Daycare with an iron paw.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_143",
+      "question": "Who provided the voice of Buzz Lightyear in the original 'Toy Story'?",
+      "options": [
+        "Tom Hanks",
+        "Tim Allen",
+        "Steve Martin",
+        "Billy Crystal"
+      ],
+      "answer": 1,
+      "explanation": "Comedian Tim Allen voiced Buzz in the original 'Toy Story' films.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_144",
+      "question": "In 'Toy Story', the three-eyed aliens at Pizza Planet revere what object?",
+      "options": [
+        "The Lightyear",
+        "The Rocket",
+        "The Claw",
+        "The Moon"
+      ],
+      "answer": 2,
+      "explanation": "The squeaky aliens worship the crane-game claw that chooses who will go.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_145",
+      "question": "Which songwriter wrote 'You've Got a Friend in Me' for 'Toy Story'?",
+      "options": [
+        "Randy Newman",
+        "Phil Collins",
+        "Alan Menken",
+        "Elton John"
+      ],
+      "answer": 0,
+      "explanation": "Randy Newman wrote and performed the 'Toy Story' theme song.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_146",
+      "question": "What is the name of the little girl who wanders into Monstropolis in 'Monsters, Inc.'?",
+      "options": [
+        "Riley",
+        "Boo",
+        "Mei",
+        "Agnes"
+      ],
+      "answer": 1,
+      "explanation": "Mike and Sulley nickname the human toddler Boo.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_147",
+      "question": "Who voiced Mike Wazowski in 'Monsters, Inc.'?",
+      "options": [
+        "Steve Buscemi",
+        "Robin Williams",
+        "Billy Crystal",
+        "John Goodman"
+      ],
+      "answer": 2,
+      "explanation": "Billy Crystal voiced the one-eyed Mike Wazowski.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_148",
+      "question": "Which chameleon-like monster is Sulley's scheming rival in 'Monsters, Inc.'?",
+      "options": [
+        "Fungus",
+        "Henry J. Waternoose",
+        "Randall Boggs",
+        "George Sanderson"
+      ],
+      "answer": 2,
+      "explanation": "Randall Boggs can blend into his surroundings and plots to kidnap children.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_149",
+      "question": "What kind of sea creature is Crush in 'Finding Nemo'?",
+      "options": [
+        "Shark",
+        "Sea turtle",
+        "Octopus",
+        "Whale"
+      ],
+      "answer": 1,
+      "explanation": "Crush is the laid-back surfer-dude sea turtle riding the East Australian Current.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_150",
+      "question": "Who voiced Dory in 'Finding Nemo'?",
+      "options": [
+        "Joan Cusack",
+        "Amy Poehler",
+        "Julia Louis-Dreyfus",
+        "Ellen DeGeneres"
+      ],
+      "answer": 3,
+      "explanation": "Ellen DeGeneres voiced the forgetful blue tang Dory.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_151",
+      "question": "Who voiced Marlin, Nemo's father, in 'Finding Nemo'?",
+      "options": [
+        "Willem Dafoe",
+        "Geoffrey Rush",
+        "Albert Brooks",
+        "Brad Garrett"
+      ],
+      "answer": 2,
+      "explanation": "Albert Brooks voiced the anxious clownfish dad Marlin.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_152",
+      "question": "What is the name of the ant hero of Pixar's 'A Bug's Life'?",
+      "options": [
+        "Z",
+        "Hopper",
+        "Dot",
+        "Flik"
+      ],
+      "answer": 3,
+      "explanation": "Flik is the inventive ant who recruits circus bugs to fight the grasshoppers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_153",
+      "question": "Which superpower does Dash have in 'The Incredibles'?",
+      "options": [
+        "Super speed",
+        "Force fields",
+        "Super strength",
+        "Flight"
+      ],
+      "answer": 0,
+      "explanation": "Dash Parr can run at incredible speed.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_154",
+      "question": "What is the name of the villain in 'The Incredibles' who was once Mr. Incredible's fan Buddy?",
+      "options": [
+        "Screenslaver",
+        "Syndrome",
+        "Bomb Voyage",
+        "The Underminer"
+      ],
+      "answer": 1,
+      "explanation": "Buddy Pine becomes Syndrome after being rejected by his hero.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_155",
+      "question": "Which fashion designer in 'The Incredibles' insists on 'no capes'?",
+      "options": [
+        "Honey Best",
+        "Edna Mode",
+        "Mirage",
+        "Evelyn Deavor"
+      ],
+      "answer": 1,
+      "explanation": "Edna Mode designs supersuits and refuses to include capes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_156",
+      "question": "Who voiced Frozone in 'The Incredibles'?",
+      "options": [
+        "Jamie Foxx",
+        "Laurence Fishburne",
+        "Will Smith",
+        "Samuel L. Jackson"
+      ],
+      "answer": 3,
+      "explanation": "Samuel L. Jackson voiced Lucius Best, better known as Frozone.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_157",
+      "question": "Which legendary actor voiced Doc Hudson in 'Cars'?",
+      "options": [
+        "Paul Newman",
+        "Gene Hackman",
+        "Clint Eastwood",
+        "Robert Redford"
+      ],
+      "answer": 0,
+      "explanation": "Paul Newman voiced the former racing champion Doc Hudson.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_158",
+      "question": "Who voiced Lightning McQueen in 'Cars'?",
+      "options": [
+        "Matthew McConaughey",
+        "Luke Wilson",
+        "Owen Wilson",
+        "Ben Stiller"
+      ],
+      "answer": 2,
+      "explanation": "Owen Wilson provided the voice of Lightning McQueen.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_159",
+      "question": "Who voiced Remy the rat in 'Ratatouille'?",
+      "options": [
+        "Ian Holm",
+        "Brad Garrett",
+        "Lou Romano",
+        "Patton Oswalt"
+      ],
+      "answer": 3,
+      "explanation": "Comedian Patton Oswalt voiced Remy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_160",
+      "question": "What is the name of the young garbage boy whom Remy secretly helps cook in 'Ratatouille'?",
+      "options": [
+        "Emile",
+        "Linguini",
+        "Colette",
+        "Skinner"
+      ],
+      "answer": 1,
+      "explanation": "Alfredo Linguini becomes a chef with Remy hiding under his hat.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_161",
+      "question": "What is the name of the stern food critic in 'Ratatouille'?",
+      "options": [
+        "Auguste Gusteau",
+        "Skinner",
+        "Horst",
+        "Anton Ego"
+      ],
+      "answer": 3,
+      "explanation": "Anton Ego is won over by Remy's ratatouille.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_162",
+      "question": "What is chef Gusteau's famous motto in 'Ratatouille'?",
+      "options": [
+        "Anyone can cook",
+        "Taste everything",
+        "Cook with love",
+        "Never give up"
+      ],
+      "answer": 0,
+      "explanation": "Gusteau's cookbook is titled 'Anyone Can Cook'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_163",
+      "question": "What is the name of the sleek robot that WALL-E falls in love with?",
+      "options": [
+        "M-O-L",
+        "AUTO",
+        "EVE",
+        "MO"
+      ],
+      "answer": 2,
+      "explanation": "EVE is the probe robot sent to Earth to look for plant life.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_164",
+      "question": "What is the name of the young Wilderness Explorer who stows away on Carl's house in 'Up'?",
+      "options": [
+        "Russell",
+        "Charles",
+        "Kevin",
+        "Dug"
+      ],
+      "answer": 0,
+      "explanation": "Russell is trying to earn his Assisting the Elderly badge.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_165",
+      "question": "What is the name of the talking dog in 'Up' who loves squirrels?",
+      "options": [
+        "Dug",
+        "Max",
+        "Beta",
+        "Alpha"
+      ],
+      "answer": 0,
+      "explanation": "Dug speaks through a special collar and is easily distracted by squirrels.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_166",
+      "question": "What is the name of Carl's late wife in 'Up'?",
+      "options": [
+        "Emily",
+        "Ellie",
+        "Edna",
+        "Ellen"
+      ],
+      "answer": 1,
+      "explanation": "Ellie shared Carl's dream of adventure and is shown in the opening montage.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_167",
+      "question": "What is the name of the colourful giant bird Russell names in 'Up'?",
+      "options": [
+        "Kevin",
+        "Polly",
+        "Charlie",
+        "Kevin Jr."
+      ],
+      "answer": 0,
+      "explanation": "Russell names the rare bird Kevin, only to learn she is a mother.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_168",
+      "question": "Which explorer is the villain of 'Up'?",
+      "options": [
+        "Carl Fredricksen",
+        "Russell Nagai",
+        "Alpha",
+        "Charles Muntz"
+      ],
+      "answer": 3,
+      "explanation": "Charles Muntz is Carl's childhood hero turned obsessive villain.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_169",
+      "question": "In 'Brave', what does Merida's mother turn into after eating an enchanted cake?",
+      "options": [
+        "A raven",
+        "A bear",
+        "A horse",
+        "A wolf"
+      ],
+      "answer": 1,
+      "explanation": "Queen Elinor transforms into a bear due to a witch's spell.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_170",
+      "question": "In which country is Pixar's 'Brave' set?",
+      "options": [
+        "Wales",
+        "Norway",
+        "Scotland",
+        "Ireland"
+      ],
+      "answer": 2,
+      "explanation": "'Brave' takes place in the Scottish Highlands.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_171",
+      "question": "Which emotion in 'Inside Out' has fiery red skin?",
+      "options": [
+        "Disgust",
+        "Fear",
+        "Joy",
+        "Anger"
+      ],
+      "answer": 3,
+      "explanation": "Anger is red and literally bursts into flames when furious.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_172",
+      "question": "What is the name of the boy who dreams of becoming a musician in 'Coco'?",
+      "options": [
+        "Hector",
+        "Ernesto",
+        "Julio",
+        "Miguel"
+      ],
+      "answer": 3,
+      "explanation": "Miguel Rivera wants to be a musician despite his family's ban on music.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_173",
+      "question": "What is the name of Miguel's hairless dog companion in 'Coco'?",
+      "options": [
+        "Chicharron",
+        "Dante",
+        "Pepita",
+        "Diego"
+      ],
+      "answer": 1,
+      "explanation": "Dante is a Xoloitzcuintli who turns out to be a spirit guide.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_174",
+      "question": "Which song is central to the emotional climax of 'Coco'?",
+      "options": [
+        "The World Es Mi Familia",
+        "Un Poco Loco",
+        "Remember Me",
+        "La Llorona"
+      ],
+      "answer": 2,
+      "explanation": "Miguel sings 'Remember Me' to his great-grandmother Coco.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_175",
+      "question": "What are brothers Ian and Barley in Pixar's 'Onward'?",
+      "options": [
+        "Dwarves",
+        "Gnomes",
+        "Elves",
+        "Trolls"
+      ],
+      "answer": 2,
+      "explanation": "The brothers are elves on a quest to spend one day with their late father.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_176",
+      "question": "Which element is Ember in Pixar's 'Elemental'?",
+      "options": [
+        "Fire",
+        "Air",
+        "Earth",
+        "Water"
+      ],
+      "answer": 0,
+      "explanation": "Ember Lumen is a fire element living in Element City.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_177",
+      "question": "Which short-statured lord is the villain of the first 'Shrek'?",
+      "options": [
+        "Lord Cumberbatch",
+        "Lord Farquaad",
+        "Rumpelstiltskin",
+        "Prince Charming"
+      ],
+      "answer": 1,
+      "explanation": "Lord Farquaad rules Duloc and wants to marry Fiona to become king.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_178",
+      "question": "Who voiced Shrek?",
+      "options": [
+        "Adam Sandler",
+        "Jim Carrey",
+        "Mike Myers",
+        "Eddie Murphy"
+      ],
+      "answer": 2,
+      "explanation": "Mike Myers voiced Shrek, using a Scottish accent.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_179",
+      "question": "Who voiced Puss in Boots in the 'Shrek' films?",
+      "options": [
+        "Benicio del Toro",
+        "Antonio Banderas",
+        "Andy Garcia",
+        "Javier Bardem"
+      ],
+      "answer": 1,
+      "explanation": "Antonio Banderas voiced the swashbuckling cat.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_180",
+      "question": "Which Smash Mouth song plays over the opening of 'Shrek'?",
+      "options": [
+        "All Star",
+        "Then the Morning Comes",
+        "Walkin' on the Sun",
+        "I'm a Believer"
+      ],
+      "answer": 0,
+      "explanation": "'All Star' accompanies Shrek's opening morning routine.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_181",
+      "question": "What is the name of the Gingerbread Man in 'Shrek'?",
+      "options": [
+        "Gingy",
+        "Crumbs",
+        "Muffin",
+        "Cookie"
+      ],
+      "answer": 0,
+      "explanation": "Gingy is tortured by Lord Farquaad before joining Shrek's friends.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_182",
+      "question": "Which fairy tale character is Shrek's chief villain in 'Shrek 2', alongside her son Prince Charming?",
+      "options": [
+        "Wicked Witch",
+        "Evil Queen",
+        "Snow Queen",
+        "Fairy Godmother"
+      ],
+      "answer": 3,
+      "explanation": "The Fairy Godmother schemes to marry her son Prince Charming to Fiona.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_183",
+      "question": "What animal is Alex in 'Madagascar'?",
+      "options": [
+        "Zebra",
+        "Hippo",
+        "Tiger",
+        "Lion"
+      ],
+      "answer": 3,
+      "explanation": "Alex the lion is the star attraction of the Central Park Zoo.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_184",
+      "question": "In which zoo do the animals of 'Madagascar' live at the start of the film?",
+      "options": [
+        "Bronx Zoo",
+        "San Diego Zoo",
+        "Central Park Zoo",
+        "London Zoo"
+      ],
+      "answer": 2,
+      "explanation": "Alex, Marty, Melman and Gloria live at New York's Central Park Zoo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_185",
+      "question": "Who voiced Po in 'Kung Fu Panda'?",
+      "options": [
+        "Jack Black",
+        "Ben Stiller",
+        "Jackie Chan",
+        "Seth Rogen"
+      ],
+      "answer": 0,
+      "explanation": "Jack Black provided the voice of Po.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_186",
+      "question": "What species is Tai Lung, the villain of the first 'Kung Fu Panda'?",
+      "options": [
+        "Snow leopard",
+        "Peacock",
+        "Tiger",
+        "Wolf"
+      ],
+      "answer": 0,
+      "explanation": "Tai Lung is a snow leopard and Shifu's former student.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_187",
+      "question": "What kind of animal is Master Oogway in 'Kung Fu Panda'?",
+      "options": [
+        "Crane",
+        "Monkey",
+        "Snake",
+        "Tortoise"
+      ],
+      "answer": 3,
+      "explanation": "Oogway is a wise old tortoise who chooses Po as the Dragon Warrior.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_188",
+      "question": "What is Toothless's dragon species in 'How to Train Your Dragon'?",
+      "options": [
+        "Gronckle",
+        "Deadly Nadder",
+        "Monstrous Nightmare",
+        "Night Fury"
+      ],
+      "answer": 3,
+      "explanation": "Toothless is believed to be the last Night Fury.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_189",
+      "question": "On which island does Hiccup live in 'How to Train Your Dragon'?",
+      "options": [
+        "Berk",
+        "Skye",
+        "Hordaland",
+        "Thule"
+      ],
+      "answer": 0,
+      "explanation": "Hiccup lives in the Viking village on the Isle of Berk.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_190",
+      "question": "Which Biblical figure is the focus of DreamWorks' 'The Prince of Egypt'?",
+      "options": [
+        "Joseph",
+        "Noah",
+        "David",
+        "Moses"
+      ],
+      "answer": 3,
+      "explanation": "'The Prince of Egypt' retells the story of Moses and the Exodus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_191",
+      "question": "What was DreamWorks Animation's first animated feature, released in 1998?",
+      "options": [
+        "The Prince of Egypt",
+        "Antz",
+        "Chicken Run",
+        "Shrek"
+      ],
+      "answer": 1,
+      "explanation": "'Antz' arrived in October 1998, before 'The Prince of Egypt'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_192",
+      "question": "What is the name of the blue-skinned alien supervillain in DreamWorks' 'Megamind'?",
+      "options": [
+        "Titan",
+        "Metro Man",
+        "Minion",
+        "Megamind"
+      ],
+      "answer": 3,
+      "explanation": "Megamind is the film's blue, big-headed would-be villain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_193",
+      "question": "What kind of animal is RJ in DreamWorks' 'Over the Hedge'?",
+      "options": [
+        "Raccoon",
+        "Squirrel",
+        "Turtle",
+        "Skunk"
+      ],
+      "answer": 0,
+      "explanation": "RJ is a con-artist raccoon voiced by Bruce Willis.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_194",
+      "question": "In 'Despicable Me', what does Gru plan to steal?",
+      "options": [
+        "The Great Pyramid",
+        "The Statue of Liberty",
+        "The Moon",
+        "The Eiffel Tower"
+      ],
+      "answer": 2,
+      "explanation": "Gru plans to shrink and steal the Moon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_195",
+      "question": "Who voices Gru in the 'Despicable Me' films?",
+      "options": [
+        "Steve Carell",
+        "Russell Brand",
+        "Jason Segel",
+        "Will Ferrell"
+      ],
+      "answer": 0,
+      "explanation": "Steve Carell voices Gru with an Eastern European accent.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_196",
+      "question": "Which three Minions set out to find a new master in 'Minions' (2015)?",
+      "options": [
+        "Kevin, Stuart and Bob",
+        "Dave, Jerry and Phil",
+        "Kevin, Carl and Tim",
+        "Bob, Mark and Otto"
+      ],
+      "answer": 0,
+      "explanation": "Kevin leads Stuart and Bob on the quest that leads them to Scarlet Overkill.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_197",
+      "question": "Who voices Mario in 'The Super Mario Bros. Movie' (2023)?",
+      "options": [
+        "Seth Rogen",
+        "Chris Pratt",
+        "Charlie Day",
+        "Jack Black"
+      ],
+      "answer": 1,
+      "explanation": "Chris Pratt voices Mario, while Charlie Day voices Luigi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_198",
+      "question": "Which Sony Animation film features a weather machine that makes food fall from the sky?",
+      "options": [
+        "Open Season",
+        "Surf's Up",
+        "Cloudy with a Chance of Meatballs",
+        "Hotel Transylvania"
+      ],
+      "answer": 2,
+      "explanation": "Flint Lockwood's invention turns water into food in 'Cloudy with a Chance of Meatballs'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_199",
+      "question": "What is the name of Dracula's daughter in 'Hotel Transylvania'?",
+      "options": [
+        "Ericka",
+        "Lydia",
+        "Mavis",
+        "Wanda"
+      ],
+      "answer": 2,
+      "explanation": "Mavis falls in love with the human backpacker Johnny.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_200",
+      "question": "In 'Spider-Man: Into the Spider-Verse', which villain is revealed to be Miles Morales' uncle Aaron?",
+      "options": [
+        "Doctor Octopus",
+        "Scorpion",
+        "Kingpin",
+        "The Prowler"
+      ],
+      "answer": 3,
+      "explanation": "Uncle Aaron is secretly the Prowler working for Kingpin.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_201",
+      "question": "Who voices Spider-Man Noir in 'Spider-Man: Into the Spider-Verse'?",
+      "options": [
+        "John Mulaney",
+        "Nicolas Cage",
+        "Liev Schreiber",
+        "Jake Johnson"
+      ],
+      "answer": 1,
+      "explanation": "Nicolas Cage voices the black-and-white Spider-Man Noir.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_202",
+      "question": "What kind of animal is Diego in 'Ice Age'?",
+      "options": [
+        "Sabre-toothed cat",
+        "Ground sloth",
+        "Woolly mammoth",
+        "Dire wolf"
+      ],
+      "answer": 0,
+      "explanation": "Diego is a sabre-toothed cat who joins Manny and Sid.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_203",
+      "question": "In 'Ice Age: The Meltdown', which animal does Ellie the mammoth believe she is?",
+      "options": [
+        "Squirrel",
+        "Beaver",
+        "Rabbit",
+        "Possum"
+      ],
+      "answer": 3,
+      "explanation": "Ellie was raised by possums and thinks she is one of them.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_204",
+      "question": "What does the Other Mother have instead of eyes in Laika's 'Coraline'?",
+      "options": [
+        "Buttons",
+        "Coins",
+        "Pearls",
+        "Marbles"
+      ],
+      "answer": 0,
+      "explanation": "The Other Mother has black buttons for eyes and wants to sew them on Coraline.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_205",
+      "question": "Which author wrote the novella on which 'Coraline' is based?",
+      "options": [
+        "Terry Pratchett",
+        "Lemony Snicket",
+        "Roald Dahl",
+        "Neil Gaiman"
+      ],
+      "answer": 3,
+      "explanation": "Neil Gaiman published 'Coraline' in 2002.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_206",
+      "question": "In which country is Laika's 'Kubo and the Two Strings' set?",
+      "options": [
+        "Korea",
+        "China",
+        "Mongolia",
+        "Japan"
+      ],
+      "answer": 3,
+      "explanation": "Kubo's quest takes place in a mythical version of ancient Japan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_207",
+      "question": "What is the name of the cheese-obsessed town in Laika's 'The Boxtrolls'?",
+      "options": [
+        "Goudaville",
+        "Cheesebridge",
+        "Brietown",
+        "Cheddarford"
+      ],
+      "answer": 1,
+      "explanation": "The Boxtrolls live beneath the streets of Cheesebridge.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_208",
+      "question": "What kind of animal is Gromit, Wallace's companion?",
+      "options": [
+        "Rabbit",
+        "Cat",
+        "Sheep",
+        "Dog"
+      ],
+      "answer": 3,
+      "explanation": "Gromit is Wallace's silent but clever beagle.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_209",
+      "question": "Which cheese is Wallace famously fond of?",
+      "options": [
+        "Cheddar",
+        "Brie",
+        "Stilton",
+        "Wensleydale"
+      ],
+      "answer": 3,
+      "explanation": "Wallace's love of Wensleydale gave the real cheese a sales boost.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_210",
+      "question": "In 'Wallace and Gromit: The Curse of the Were-Rabbit', what kind of competition is threatened?",
+      "options": [
+        "Baking contest",
+        "Dog show",
+        "Flower show",
+        "Giant vegetable competition"
+      ],
+      "answer": 3,
+      "explanation": "Wallace and Gromit protect gardens ahead of the Giant Vegetable Competition.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_211",
+      "question": "Which Aardman film features chickens trying to escape from Tweedy's farm?",
+      "options": [
+        "Arthur Christmas",
+        "Early Man",
+        "Chicken Run",
+        "Flushed Away"
+      ],
+      "answer": 2,
+      "explanation": "In 'Chicken Run' the hens plot to escape before being turned into pies.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_212",
+      "question": "Who voiced Rocky the rooster in the original 'Chicken Run'?",
+      "options": [
+        "Hugh Grant",
+        "Mel Gibson",
+        "Kevin Kline",
+        "Russell Crowe"
+      ],
+      "answer": 1,
+      "explanation": "Mel Gibson voiced the American rooster Rocky.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_213",
+      "question": "In 'Spirited Away', what happens to Chihiro's parents after they eat the spirits' food?",
+      "options": [
+        "They fall asleep forever",
+        "They turn to stone",
+        "They turn into pigs",
+        "They turn into frogs"
+      ],
+      "answer": 2,
+      "explanation": "Chihiro's parents greedily eat and are transformed into pigs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_214",
+      "question": "What is the name of the witch who runs the bathhouse in 'Spirited Away'?",
+      "options": [
+        "Yubaba",
+        "Lin",
+        "Zeniba",
+        "Kamaji"
+      ],
+      "answer": 0,
+      "explanation": "Yubaba runs the bathhouse, while her twin sister Zeniba lives elsewhere.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_215",
+      "question": "Which masked, silent spirit follows Chihiro in 'Spirited Away'?",
+      "options": [
+        "Boh",
+        "Haku",
+        "Kamaji",
+        "No-Face"
+      ],
+      "answer": 3,
+      "explanation": "No-Face, or Kaonashi, offers gold and later goes on a rampage.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_216",
+      "question": "In 'My Neighbor Totoro', what magical vehicle do the girls ride?",
+      "options": [
+        "A Catbus",
+        "A dragon",
+        "A paper boat",
+        "A flying broom"
+      ],
+      "answer": 0,
+      "explanation": "The grinning Catbus carries Satsuki to find her sister Mei.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_217",
+      "question": "What is the name of the fire demon who powers the castle in 'Howl's Moving Castle'?",
+      "options": [
+        "Markl",
+        "Heen",
+        "Calcifer",
+        "Turnip Head"
+      ],
+      "answer": 2,
+      "explanation": "Calcifer is bound to Howl by a contract and moves the castle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_218",
+      "question": "In Studio Ghibli's 'Porco Rosso', what is unusual about the pilot hero?",
+      "options": [
+        "He is a cat",
+        "He is a pig",
+        "He is a robot",
+        "He is a ghost"
+      ],
+      "answer": 1,
+      "explanation": "Porco Rosso is a World War I ace cursed to look like a pig.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_219",
+      "question": "What is the name of the young prince who rides the red elk Yakul in 'Princess Mononoke'?",
+      "options": [
+        "Haku",
+        "Jiro",
+        "Ashitaka",
+        "Pazu"
+      ],
+      "answer": 2,
+      "explanation": "Ashitaka is cursed by a boar demon and travels west.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_220",
+      "question": "Who directed the Studio Ghibli film 'Grave of the Fireflies'?",
+      "options": [
+        "Hayao Miyazaki",
+        "Isao Takahata",
+        "Goro Miyazaki",
+        "Hiromasa Yonebayashi"
+      ],
+      "answer": 1,
+      "explanation": "Isao Takahata, Ghibli's co-founder, directed 'Grave of the Fireflies'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_221",
+      "question": "Which real aircraft designer is the subject of Ghibli's 'The Wind Rises'?",
+      "options": [
+        "Jiro Horikoshi",
+        "Takeo Doi",
+        "Soichiro Honda",
+        "Kiichiro Toyoda"
+      ],
+      "answer": 0,
+      "explanation": "The film fictionalises the life of Zero fighter designer Jiro Horikoshi.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_222",
+      "question": "Which character is known as the Pumpkin King in 'The Nightmare Before Christmas'?",
+      "options": [
+        "Oogie Boogie",
+        "Jack Skellington",
+        "Dr. Finkelstein",
+        "Lock"
+      ],
+      "answer": 1,
+      "explanation": "Jack Skellington is the Pumpkin King of Halloween Town.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_223",
+      "question": "What is the name of Jack Skellington's ghost dog?",
+      "options": [
+        "Shadow",
+        "Scraps",
+        "Bones",
+        "Zero"
+      ],
+      "answer": 3,
+      "explanation": "Zero has a glowing jack-o'-lantern nose.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_224",
+      "question": "Which bag-like villain gambles with Santa's life in 'The Nightmare Before Christmas'?",
+      "options": [
+        "Oogie Boogie",
+        "Barrel",
+        "The Mayor",
+        "Shock"
+      ],
+      "answer": 0,
+      "explanation": "Oogie Boogie is a burlap sack filled with bugs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_225",
+      "question": "Who directed the stop-motion film 'Fantastic Mr. Fox' (2009)?",
+      "options": [
+        "Wes Anderson",
+        "Travis Knight",
+        "Henry Selick",
+        "Nick Park"
+      ],
+      "answer": 0,
+      "explanation": "Wes Anderson adapted Roald Dahl's book in stop motion.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_226",
+      "question": "What is the name of the boy who befriends a metal-eating robot in 'The Iron Giant'?",
+      "options": [
+        "Dean McCoppin",
+        "Andy Davis",
+        "Kent Mansley",
+        "Hogarth Hughes"
+      ],
+      "answer": 3,
+      "explanation": "Hogarth Hughes hides the giant robot from government agent Kent Mansley.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_227",
+      "question": "What is the name of the young dinosaur hero in 'The Land Before Time'?",
+      "options": [
+        "Petrie",
+        "Spike",
+        "Littlefoot",
+        "Cera"
+      ],
+      "answer": 2,
+      "explanation": "Littlefoot leads his friends on a journey to the Great Valley.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_228",
+      "question": "In 'An American Tail', what kind of animal is Fievel?",
+      "options": [
+        "Hamster",
+        "Squirrel",
+        "Mouse",
+        "Rat"
+      ],
+      "answer": 2,
+      "explanation": "Fievel Mousekewitz is a young Russian mouse who emigrates to America.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_229",
+      "question": "In 'The Secret of NIMH', what is the name of the widowed field mouse heroine?",
+      "options": [
+        "Mrs. Frisby",
+        "Mrs. Brisby",
+        "Mrs. Jonathan",
+        "Mrs. Ages"
+      ],
+      "answer": 1,
+      "explanation": "The film renamed the book's Mrs. Frisby to Mrs. Brisby.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_230",
+      "question": "In which country is the animated film 'Persepolis' largely set?",
+      "options": [
+        "Iran",
+        "Turkey",
+        "Iraq",
+        "Afghanistan"
+      ],
+      "answer": 0,
+      "explanation": "Marjane Satrapi's story follows her childhood in Iran.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_231",
+      "question": "In 'Song of the Sea', what mythical creature is Saoirse?",
+      "options": [
+        "Mermaid",
+        "Selkie",
+        "Banshee",
+        "Leprechaun"
+      ],
+      "answer": 1,
+      "explanation": "Saoirse is a selkie who can transform into a seal.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_232",
+      "question": "What kind of animal is the main character of the 2024 wordless animated film 'Flow'?",
+      "options": [
+        "Dog",
+        "Cat",
+        "Lemur",
+        "Capybara"
+      ],
+      "answer": 1,
+      "explanation": "'Flow' follows a dark grey cat surviving a great flood.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_233",
+      "question": "What is the name of the construction worker hero of 'The Lego Movie'?",
+      "options": [
+        "Emmet",
+        "Vitruvius",
+        "Finn",
+        "Benny"
+      ],
+      "answer": 0,
+      "explanation": "Emmet Brickowski is mistaken for the prophesied Special.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_234",
+      "question": "Which of the Seven Dwarfs never speaks in 'Snow White and the Seven Dwarfs'?",
+      "options": [
+        "Dopey",
+        "Sneezy",
+        "Bashful",
+        "Sleepy"
+      ],
+      "answer": 0,
+      "explanation": "Dopey is the youngest dwarf and never speaks.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_235",
+      "question": "What happens to Pinocchio's nose when he lies?",
+      "options": [
+        "It turns into a branch",
+        "It grows longer",
+        "It falls off",
+        "It turns red"
+      ],
+      "answer": 1,
+      "explanation": "Pinocchio's nose grows each time he tells a lie.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_236",
+      "question": "What is the name of the giant whale that swallows Geppetto in 'Pinocchio'?",
+      "options": [
+        "Gargantua",
+        "Monstro",
+        "Moby",
+        "Leviathan"
+      ],
+      "answer": 1,
+      "explanation": "Monstro swallows Geppetto, Figaro and Cleo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_237",
+      "question": "What kind of animal is Flower in 'Bambi'?",
+      "options": [
+        "Rabbit",
+        "Squirrel",
+        "Owl",
+        "Skunk"
+      ],
+      "answer": 3,
+      "explanation": "Flower is a shy skunk who is happy to be called by that name.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_238",
+      "question": "In 'Fantasia', which segment features Mickey Mouse enchanting a broom?",
+      "options": [
+        "Dance of the Hours",
+        "Night on Bald Mountain",
+        "The Nutcracker Suite",
+        "The Sorcerer's Apprentice"
+      ],
+      "answer": 3,
+      "explanation": "Mickey plays the apprentice who loses control of the magic brooms.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_239",
+      "question": "What is the name of the sorcerer in Fantasia's 'The Sorcerer's Apprentice'?",
+      "options": [
+        "Merlin",
+        "Zurg",
+        "Chernabog",
+        "Yen Sid"
+      ],
+      "answer": 3,
+      "explanation": "Yen Sid is Disney spelled backwards.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_240",
+      "question": "Which name does Princess Aurora go by while hidden in the forest in 'Sleeping Beauty'?",
+      "options": [
+        "Little Rose",
+        "Wild Thorn",
+        "Briar Rose",
+        "Rosalind"
+      ],
+      "answer": 2,
+      "explanation": "The three good fairies raise Aurora as Briar Rose.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_241",
+      "question": "What are the names of the three good fairies in 'Sleeping Beauty'?",
+      "options": [
+        "Flora, Dawn and Merryweather",
+        "Flora, Fern and Sunshine",
+        "Fauna, Ivy and Willow",
+        "Flora, Fauna and Merryweather"
+      ],
+      "answer": 3,
+      "explanation": "Flora, Fauna and Merryweather protect Aurora from Maleficent.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_242",
+      "question": "What do Lady and Tramp famously share at Tony's restaurant?",
+      "options": [
+        "A pizza",
+        "A steak",
+        "A bowl of soup",
+        "A plate of spaghetti"
+      ],
+      "answer": 3,
+      "explanation": "Their shared spaghetti strand leads to an accidental kiss.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_243",
+      "question": "What are the names of the scheming Siamese cats in 'Lady and the Tramp' (1955)?",
+      "options": [
+        "Lucifer and Figaro",
+        "Tom and Jerry",
+        "Si and Am",
+        "Ping and Pong"
+      ],
+      "answer": 2,
+      "explanation": "Si and Am wreck the house while Lady takes the blame.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_244",
+      "question": "What kind of creature is Kaa in Disney's 'The Jungle Book'?",
+      "options": [
+        "Crocodile",
+        "Panther",
+        "Cobra",
+        "Python"
+      ],
+      "answer": 3,
+      "explanation": "Kaa is a hypnotising python who tries to eat Mowgli.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_245",
+      "question": "Which bear sings 'The Bare Necessities' in 'The Jungle Book'?",
+      "options": [
+        "Koda",
+        "Little John",
+        "Winnie the Pooh",
+        "Baloo"
+      ],
+      "answer": 3,
+      "explanation": "Baloo teaches Mowgli to enjoy the simple bare necessities of life.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_246",
+      "question": "In Disney's 'Robin Hood' (1973), what kind of animal is Robin Hood?",
+      "options": [
+        "Fox",
+        "Badger",
+        "Wolf",
+        "Lion"
+      ],
+      "answer": 0,
+      "explanation": "The film portrays Robin Hood as a clever fox.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_247",
+      "question": "What kind of animal is Thomas O'Malley in 'The Aristocats'?",
+      "options": [
+        "Basset hound",
+        "Alley cat",
+        "Mouse",
+        "Goose"
+      ],
+      "answer": 1,
+      "explanation": "Thomas O'Malley is a streetwise alley cat who helps Duchess.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_248",
+      "question": "Who is the rat villain of 'The Great Mouse Detective'?",
+      "options": [
+        "Professor Ratigan",
+        "Fidget",
+        "Basil",
+        "Dawson"
+      ],
+      "answer": 0,
+      "explanation": "Professor Ratigan is Basil of Baker Street's arch-enemy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_249",
+      "question": "What does Ariel give to Ursula in exchange for becoming human?",
+      "options": [
+        "Her memory",
+        "Her voice",
+        "Her tail",
+        "Her hair"
+      ],
+      "answer": 1,
+      "explanation": "Ursula takes Ariel's voice in a magical shell.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_250",
+      "question": "What are the names of Ursula's two pet eels?",
+      "options": [
+        "Scuttle and Flounder",
+        "Snip and Snap",
+        "Flotsam and Jetsam",
+        "Wreck and Ruin"
+      ],
+      "answer": 2,
+      "explanation": "Flotsam and Jetsam act as Ursula's spies.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_251",
+      "question": "What is the name of Belle's inventor father in 'Beauty and the Beast'?",
+      "options": [
+        "Gaston",
+        "LeFou",
+        "Maurice",
+        "Philippe"
+      ],
+      "answer": 2,
+      "explanation": "Maurice is imprisoned by the Beast, prompting Belle to take his place.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_252",
+      "question": "Which enchanted object leads the song 'Be Our Guest'?",
+      "options": [
+        "Chip",
+        "Lumiere",
+        "Cogsworth",
+        "Mrs. Potts"
+      ],
+      "answer": 1,
+      "explanation": "Lumiere the candelabra performs 'Be Our Guest' for Belle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_253",
+      "question": "Who voiced Mrs. Potts in 'Beauty and the Beast' (1991)?",
+      "options": [
+        "Maggie Smith",
+        "Angela Lansbury",
+        "Julie Andrews",
+        "Glenn Close"
+      ],
+      "answer": 1,
+      "explanation": "Angela Lansbury voiced Mrs. Potts and sang the title song.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_254",
+      "question": "Which duet do Aladdin and Jasmine sing on the magic carpet ride?",
+      "options": [
+        "A Whole New World",
+        "Arabian Nights",
+        "Friend Like Me",
+        "One Jump Ahead"
+      ],
+      "answer": 0,
+      "explanation": "'A Whole New World' accompanies their carpet flight.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_255",
+      "question": "Who voiced Mufasa in 'The Lion King' (1994)?",
+      "options": [
+        "Laurence Fishburne",
+        "Jeremy Irons",
+        "James Earl Jones",
+        "Morgan Freeman"
+      ],
+      "answer": 2,
+      "explanation": "James Earl Jones voiced Mufasa.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_256",
+      "question": "Who voiced Scar in 'The Lion King' (1994)?",
+      "options": [
+        "Tim Curry",
+        "Ian McKellen",
+        "Alan Rickman",
+        "Jeremy Irons"
+      ],
+      "answer": 3,
+      "explanation": "Jeremy Irons voiced the scheming Scar.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_257",
+      "question": "What are the names of Scar's three hyena henchmen?",
+      "options": [
+        "Ed, Rafiki and Vitani",
+        "Shenzi, Kovu and Ed",
+        "Shenzi, Banzai and Ed",
+        "Banzai, Nuka and Zira"
+      ],
+      "answer": 2,
+      "explanation": "Shenzi, Banzai and Ed serve Scar in 'The Lion King'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_258",
+      "question": "Which song does Scar sing as he plots to seize the throne?",
+      "options": [
+        "Circle of Life",
+        "Can You Feel the Love Tonight",
+        "I Just Can't Wait to Be King",
+        "Be Prepared"
+      ],
+      "answer": 3,
+      "explanation": "Scar rallies the hyenas with 'Be Prepared'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_259",
+      "question": "Which baboon presents baby Simba to the animals of the Pride Lands?",
+      "options": [
+        "Zazu",
+        "Mufasa",
+        "Rafiki",
+        "Timon"
+      ],
+      "answer": 2,
+      "explanation": "Rafiki lifts Simba atop Pride Rock in the opening scene.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_260",
+      "question": "Who sings the song 'Colors of the Wind'?",
+      "options": [
+        "Megara",
+        "Pocahontas",
+        "Esmeralda",
+        "Mulan"
+      ],
+      "answer": 1,
+      "explanation": "Pocahontas sings it to John Smith about respecting nature.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_261",
+      "question": "What is the name of the greedy governor who is the villain of 'Pocahontas'?",
+      "options": [
+        "Hook",
+        "Frollo",
+        "Ratcliffe",
+        "Clayton"
+      ],
+      "answer": 2,
+      "explanation": "Governor Ratcliffe leads the settlers in search of gold.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_262",
+      "question": "What is the name of the bell-ringer in 'The Hunchback of Notre Dame'?",
+      "options": [
+        "Frollo",
+        "Clopin",
+        "Phoebus",
+        "Quasimodo"
+      ],
+      "answer": 3,
+      "explanation": "Quasimodo rings the bells of Notre Dame Cathedral.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_263",
+      "question": "What are the names of Quasimodo's three gargoyle friends?",
+      "options": [
+        "Victor, Pierre and Lucille",
+        "Laverne, Louis and Henri",
+        "Victor, Hugo and Laverne",
+        "Hugo, Jacques and Marie"
+      ],
+      "answer": 2,
+      "explanation": "The gargoyles are named after author Victor Hugo, plus Laverne.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_264",
+      "question": "Which satyr trains Hercules in Disney's 'Hercules'?",
+      "options": [
+        "Phil",
+        "Pan",
+        "Panic",
+        "Pegasus"
+      ],
+      "answer": 0,
+      "explanation": "Philoctetes, known as Phil, trains heroes and was voiced by Danny DeVito.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_265",
+      "question": "Who is the villainous god of the Underworld in Disney's 'Hercules'?",
+      "options": [
+        "Zeus",
+        "Cronus",
+        "Hades",
+        "Ares"
+      ],
+      "answer": 2,
+      "explanation": "Hades schemes to overthrow Zeus and take over Olympus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_266",
+      "question": "What male name does Mulan use while disguised in the army?",
+      "options": [
+        "Yao",
+        "Ling",
+        "Shang",
+        "Ping"
+      ],
+      "answer": 3,
+      "explanation": "Mulan calls herself Ping, son of Fa Zhou.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_267",
+      "question": "In 'The Emperor's New Groove', what animal is Kuzco turned into?",
+      "options": [
+        "Alpaca",
+        "Goat",
+        "Llama",
+        "Camel"
+      ],
+      "answer": 2,
+      "explanation": "Yzma's potion mix-up turns Emperor Kuzco into a llama.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_268",
+      "question": "What is Stitch's original experiment number in 'Lilo and Stitch'?",
+      "options": [
+        "625",
+        "221",
+        "626",
+        "007"
+      ],
+      "answer": 2,
+      "explanation": "Stitch was created by Jumba as Experiment 626.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_269",
+      "question": "In which city is 'The Princess and the Frog' set?",
+      "options": [
+        "Charleston",
+        "Memphis",
+        "Atlanta",
+        "New Orleans"
+      ],
+      "answer": 3,
+      "explanation": "Tiana lives in 1920s New Orleans.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_270",
+      "question": "What is the name of the voodoo villain in 'The Princess and the Frog'?",
+      "options": [
+        "Dr. Facilier",
+        "Mama Odie",
+        "Ray",
+        "Louis"
+      ],
+      "answer": 0,
+      "explanation": "Dr. Facilier, the Shadow Man, turns Prince Naveen into a frog.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_271",
+      "question": "What is Flynn Rider's real name in 'Tangled'?",
+      "options": [
+        "Eugene Fitzherbert",
+        "Edward Fitzgerald",
+        "Eric Flannery",
+        "Ethan Fairweather"
+      ],
+      "answer": 0,
+      "explanation": "Flynn Rider is an alias for Eugene Fitzherbert.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_272",
+      "question": "Who keeps Rapunzel locked in a tower in 'Tangled'?",
+      "options": [
+        "Maleficent",
+        "Lady Tremaine",
+        "Yzma",
+        "Mother Gothel"
+      ],
+      "answer": 3,
+      "explanation": "Mother Gothel uses Rapunzel's magic hair to stay young.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_273",
+      "question": "What is the name of the kingdom ruled by Elsa in 'Frozen'?",
+      "options": [
+        "Corona",
+        "Southern Isles",
+        "Arendelle",
+        "Weselton"
+      ],
+      "answer": 2,
+      "explanation": "Elsa is crowned queen of Arendelle.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_274",
+      "question": "Which songwriting duo wrote the songs for 'Frozen'?",
+      "options": [
+        "Benj Pasek and Justin Paul",
+        "Tim Rice and Elton John",
+        "Alan Menken and Howard Ashman",
+        "Kristen Anderson-Lopez and Robert Lopez"
+      ],
+      "answer": 3,
+      "explanation": "The married couple wrote 'Let It Go' and the film's other songs.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_275",
+      "question": "Which giant crab sings 'Shiny' in 'Moana'?",
+      "options": [
+        "Kakamora",
+        "Te Ka",
+        "Heihei",
+        "Tamatoa"
+      ],
+      "answer": 3,
+      "explanation": "Tamatoa hoards treasure in the Realm of Monsters.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_276",
+      "question": "What is the name of Moana's dim-witted rooster?",
+      "options": [
+        "Heihei",
+        "Mahi",
+        "Pua",
+        "Kipo"
+      ],
+      "answer": 0,
+      "explanation": "Heihei accidentally stows away on Moana's canoe.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_277",
+      "question": "Who voiced Maui in 'Moana'?",
+      "options": [
+        "Vin Diesel",
+        "Jason Momoa",
+        "Dwayne Johnson",
+        "Taika Waititi"
+      ],
+      "answer": 2,
+      "explanation": "Dwayne Johnson voiced Maui and sang 'You're Welcome'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_278",
+      "question": "Who wrote the original songs for Disney's 'Encanto'?",
+      "options": [
+        "Pharrell Williams",
+        "Alan Menken",
+        "Kristen Anderson-Lopez",
+        "Lin-Manuel Miranda"
+      ],
+      "answer": 3,
+      "explanation": "Lin-Manuel Miranda wrote songs including 'We Don't Talk About Bruno'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_279",
+      "question": "What is the name of the inflatable healthcare robot in 'Big Hero 6'?",
+      "options": [
+        "Baymax",
+        "Fred",
+        "Yokai",
+        "Wasabi"
+      ],
+      "answer": 0,
+      "explanation": "Baymax was built by Hiro's brother Tadashi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_280",
+      "question": "What is the name of the candy-themed racing game in 'Wreck-It Ralph'?",
+      "options": [
+        "Sugar Rush",
+        "Hero's Duty",
+        "Candy Kart",
+        "Sweet Speedway"
+      ],
+      "answer": 0,
+      "explanation": "Vanellope von Schweetz is a racer in Sugar Rush.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_281",
+      "question": "What kind of creature is Sisu in 'Raya and the Last Dragon'?",
+      "options": [
+        "Water dragon",
+        "Sea serpent",
+        "Fire bird",
+        "Giant cat"
+      ],
+      "answer": 0,
+      "explanation": "Sisu is the last dragon, able to control water.",
+      "difficulty": "medium"
+    }
+  ]
+}

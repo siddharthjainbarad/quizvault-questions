@@ -1,0 +1,13 @@
+{
+  "id": "gk_world",
+  "name": "World GK",
+  "description": "Test your knowledge about the world",
+  "icon": "🌍",
+  "color": "#8BC34A",
+  "requiredLevel": 16,
+  "questionTimerSeconds": 10,
+  "pointsPerQuestion": 10,
+  "order": 5,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

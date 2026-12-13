@@ -1,0 +1,307 @@
+{
+  "id": "gk_poets_poetry",
+  "name": "Poets & Poetry",
+  "icon": "🎭",
+  "color": "#9370DB",
+  "questions": [
+    {
+      "id": "gk_poet_001",
+      "question": "Who is known as the 'Nightingale of India' for poetry?",
+      "options": [
+        "Subhadra Kumari Chauhan",
+        "Amrita Pritam",
+        "Sarojini Naidu",
+        "Mahadevi Verma"
+      ],
+      "answer": 2,
+      "explanation": "Sarojini Naidu was called the 'Nightingale of India' for her beautiful poetry.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poet_002",
+      "question": "The poem 'Madhushala' was written by?",
+      "options": [
+        "Ramdhari Singh Dinkar",
+        "Harivansh Rai Bachchan",
+        "Maithili Sharan Gupt",
+        "Sumitranandan Pant"
+      ],
+      "answer": 1,
+      "explanation": "Harivansh Rai Bachchan wrote the famous poem 'Madhushala'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poet_003",
+      "question": "Who wrote the poem 'Rashmirathi'?",
+      "options": [
+        "Sumitranandan Pant",
+        "Harivansh Rai Bachchan",
+        "Ramdhari Singh Dinkar",
+        "Maithili Sharan Gupt"
+      ],
+      "answer": 2,
+      "explanation": "Ramdhari Singh Dinkar wrote 'Rashmirathi', an epic poem about Karna from Mahabharata.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poet_004",
+      "question": "The national song 'Vande Mataram' appears in which novel?",
+      "options": [
+        "Durgeshnandini",
+        "Anandmath",
+        "Devi Chaudhurani",
+        "Rajsingha"
+      ],
+      "answer": 1,
+      "explanation": "'Vande Mataram' first appeared in Bankim Chandra Chatterjee's novel 'Anandmath'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poet_005",
+      "question": "Who wrote 'Jhoola Jhool Rahe Hain'?",
+      "options": [
+        "Sumitranandan Pant",
+        "Subhadra Kumari Chauhan",
+        "Nirala",
+        "Mahadevi Verma"
+      ],
+      "answer": 1,
+      "explanation": "Subhadra Kumari Chauhan wrote this famous patriotic poem.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_poets_poetry_101",
+      "question": "Who wrote 'Saare Jahan Se Achha'?",
+      "options": [
+        "Muhammad Iqbal",
+        "Sahir Ludhianvi",
+        "Faiz Ahmed Faiz",
+        "Mirza Ghalib"
+      ],
+      "answer": 0,
+      "explanation": "Iqbal wrote it in 1904.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poets_poetry_102",
+      "question": "Who wrote the poem 'Jhansi Ki Rani' ('Khoob ladi mardani')?",
+      "options": [
+        "Sarojini Naidu",
+        "Mahadevi Varma",
+        "Maithili Sharan Gupt",
+        "Subhadra Kumari Chauhan"
+      ],
+      "answer": 3,
+      "explanation": "It celebrates Rani Lakshmibai.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poets_poetry_103",
+      "question": "Which 'Rashtrakavi' wrote 'Bharat Bharati'?",
+      "options": [
+        "Suryakant Tripathi 'Nirala'",
+        "Ramdhari Singh Dinkar",
+        "Maithili Sharan Gupt",
+        "Jaishankar Prasad"
+      ],
+      "answer": 2,
+      "explanation": "Gupt's Bharat Bharati inspired the freedom movement.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_104",
+      "question": "Mahadevi Varma is a pillar of which Hindi literary movement?",
+      "options": [
+        "Prayogvad",
+        "Pragativad",
+        "Ritikal",
+        "Chhayavad"
+      ],
+      "answer": 3,
+      "explanation": "She is one of the four pillars of Chhayavad.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_105",
+      "question": "Saint-poet Kabir was associated with which movement?",
+      "options": [
+        "Bhakti movement",
+        "Bengal Renaissance",
+        "Chhayavad",
+        "Progressive Writers' Movement"
+      ],
+      "answer": 0,
+      "explanation": "Kabir was a 15th-century Bhakti poet.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poets_poetry_106",
+      "question": "Who wrote 'Sur Sagar'?",
+      "options": [
+        "Tulsidas",
+        "Kabir",
+        "Mirabai",
+        "Surdas"
+      ],
+      "answer": 3,
+      "explanation": "Sur Sagar is a collection of songs about Krishna.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poets_poetry_107",
+      "question": "Mirabai's devotional poems are dedicated to which deity?",
+      "options": [
+        "Lord Krishna",
+        "Lord Shiva",
+        "Lord Rama",
+        "Goddess Durga"
+      ],
+      "answer": 0,
+      "explanation": "Mirabai was a devotee of Krishna.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poets_poetry_108",
+      "question": "Who wrote the poem 'Where the Mind is Without Fear'?",
+      "options": [
+        "Sri Aurobindo",
+        "Sarojini Naidu",
+        "Rabindranath Tagore",
+        "Toru Dutt"
+      ],
+      "answer": 2,
+      "explanation": "It is part of Tagore's Gitanjali.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poets_poetry_109",
+      "question": "Who wrote the epic poem 'Savitri: A Legend and a Symbol'?",
+      "options": [
+        "Sri Aurobindo",
+        "Swami Vivekananda",
+        "Rabindranath Tagore",
+        "Toru Dutt"
+      ],
+      "answer": 0,
+      "explanation": "Savitri is Sri Aurobindo's spiritual epic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_110",
+      "question": "Who wrote the poetry collection 'The Golden Threshold'?",
+      "options": [
+        "Nissim Ezekiel",
+        "Toru Dutt",
+        "Kamala Das",
+        "Sarojini Naidu"
+      ],
+      "answer": 3,
+      "explanation": "It was published in 1905.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_111",
+      "question": "Mirza Ghalib wrote mainly in which languages?",
+      "options": [
+        "Hindi and Sanskrit",
+        "Bengali and Assamese",
+        "Urdu and Persian",
+        "Punjabi and Sindhi"
+      ],
+      "answer": 2,
+      "explanation": "Ghalib was a master of Urdu and Persian poetry.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poets_poetry_112",
+      "question": "Who wrote the epic poem 'Saket'?",
+      "options": [
+        "Maithili Sharan Gupt",
+        "Sumitranandan Pant",
+        "Ramdhari Singh Dinkar",
+        "Jaishankar Prasad"
+      ],
+      "answer": 0,
+      "explanation": "Saket retells the Ramayana from Urmila's view.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_113",
+      "question": "Who wrote the poem 'Pushp Ki Abhilasha'?",
+      "options": [
+        "Makhanlal Chaturvedi",
+        "Maithili Sharan Gupt",
+        "Harivansh Rai Bachchan",
+        "Ramdhari Singh Dinkar"
+      ],
+      "answer": 0,
+      "explanation": "Chaturvedi was known as 'Ek Bharatiya Atma'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_114",
+      "question": "Who wrote 'Ram Ki Shakti Puja'?",
+      "options": [
+        "Mahadevi Varma",
+        "Sumitranandan Pant",
+        "Jaishankar Prasad",
+        "Suryakant Tripathi 'Nirala'"
+      ],
+      "answer": 3,
+      "explanation": "It is among Nirala's greatest long poems.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_poets_poetry_115",
+      "question": "Who wrote the epic poem 'Kurukshetra' (1946)?",
+      "options": [
+        "Harivansh Rai Bachchan",
+        "Maithili Sharan Gupt",
+        "Suryakant Tripathi 'Nirala'",
+        "Ramdhari Singh Dinkar"
+      ],
+      "answer": 3,
+      "explanation": "Dinkar's Kurukshetra reflects on war and peace.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_116",
+      "question": "Who wrote the English poem 'Night of the Scorpion'?",
+      "options": [
+        "A.K. Ramanujan",
+        "Nissim Ezekiel",
+        "Jayanta Mahapatra",
+        "Kamala Das"
+      ],
+      "answer": 1,
+      "explanation": "Ezekiel is a pioneer of Indian English poetry.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_117",
+      "question": "Who wrote the Punjabi poem 'Ajj Aakhan Waris Shah Nu'?",
+      "options": [
+        "Bulleh Shah",
+        "Shiv Kumar Batalvi",
+        "Surjit Patar",
+        "Amrita Pritam"
+      ],
+      "answer": 3,
+      "explanation": "Amrita Pritam wrote it on the Partition's horrors.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_118",
+      "question": "Who composed the 'Hanuman Chalisa'?",
+      "options": [
+        "Valmiki",
+        "Kabir",
+        "Surdas",
+        "Tulsidas"
+      ],
+      "answer": 3,
+      "explanation": "Tulsidas composed it in Awadhi.",
+      "difficulty": "easy"
+    }
+  ]
+}

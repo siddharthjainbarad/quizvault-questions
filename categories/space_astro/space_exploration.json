@@ -1,0 +1,606 @@
+{
+  "id": "space_exploration",
+  "name": "Space Exploration",
+  "icon": "🛰️",
+  "color": "#1A237E",
+  "questions": [
+    {
+      "id": "space_exploration_101",
+      "question": "What was the first artificial satellite?",
+      "options": [
+        "Telstar",
+        "Vanguard 1",
+        "Explorer 1",
+        "Sputnik 1"
+      ],
+      "answer": 3,
+      "explanation": "The USSR launched it in 1957.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_102",
+      "question": "What was the name of the first animal to orbit Earth?",
+      "options": [
+        "Belka",
+        "Albert",
+        "Laika",
+        "Ham"
+      ],
+      "answer": 2,
+      "explanation": "She flew on Sputnik 2 in 1957.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_103",
+      "question": "Who was the first woman in space?",
+      "options": [
+        "Svetlana Savitskaya",
+        "Sally Ride",
+        "Valentina Tereshkova",
+        "Mae Jemison"
+      ],
+      "answer": 2,
+      "explanation": "She flew on Vostok 6 in 1963.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_104",
+      "question": "In which year did Apollo 11 land on the Moon?",
+      "options": [
+        "1969",
+        "1965",
+        "1972",
+        "1961"
+      ],
+      "answer": 0,
+      "explanation": "It landed on 20 July 1969.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_105",
+      "question": "Which was the last crewed Apollo mission to the Moon?",
+      "options": [
+        "Apollo 20",
+        "Apollo 13",
+        "Apollo 17",
+        "Apollo 15"
+      ],
+      "answer": 2,
+      "explanation": "It flew in December 1972.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_106",
+      "question": "In which year was the Hubble Space Telescope launched?",
+      "options": [
+        "1995",
+        "1990",
+        "2000",
+        "1985"
+      ],
+      "answer": 1,
+      "explanation": "It was launched by Space Shuttle Discovery.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_107",
+      "question": "In which year was the James Webb Space Telescope launched?",
+      "options": [
+        "2018",
+        "2019",
+        "2021",
+        "2023"
+      ],
+      "answer": 2,
+      "explanation": "It launched on 25 December 2021.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_108",
+      "question": "Which NASA rover landed on Mars in February 2021?",
+      "options": [
+        "Spirit",
+        "Perseverance",
+        "Opportunity",
+        "Curiosity"
+      ],
+      "answer": 1,
+      "explanation": "It landed in Jezero Crater.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_109",
+      "question": "What was the name of the helicopter that flew on Mars?",
+      "options": [
+        "Skyhawk",
+        "Phoenix",
+        "Ingenuity",
+        "Dragonfly"
+      ],
+      "answer": 2,
+      "explanation": "It was the first powered flight on another planet.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_110",
+      "question": "Which spacecraft was the first to enter interstellar space?",
+      "options": [
+        "New Horizons",
+        "Voyager 2",
+        "Voyager 1",
+        "Pioneer 10"
+      ],
+      "answer": 2,
+      "explanation": "It crossed the heliopause in 2012.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_111",
+      "question": "In which year were the Voyager probes launched?",
+      "options": [
+        "1969",
+        "1985",
+        "1977",
+        "1990"
+      ],
+      "answer": 2,
+      "explanation": "Both launched in 1977.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_112",
+      "question": "Who founded SpaceX?",
+      "options": [
+        "Elon Musk",
+        "Richard Branson",
+        "Bill Gates",
+        "Jeff Bezos"
+      ],
+      "answer": 0,
+      "explanation": "SpaceX was founded in 2002.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_113",
+      "question": "In which year did the Space Shuttle first fly?",
+      "options": [
+        "1975",
+        "1981",
+        "1990",
+        "1986"
+      ],
+      "answer": 1,
+      "explanation": "Columbia launched on 12 April 1981.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_114",
+      "question": "Which Space Shuttle broke apart after launch in 1986?",
+      "options": [
+        "Columbia",
+        "Atlantis",
+        "Discovery",
+        "Challenger"
+      ],
+      "answer": 3,
+      "explanation": "Columbia was lost in 2003.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_115",
+      "question": "What is the name of China's space station?",
+      "options": [
+        "Salyut",
+        "Tiangong",
+        "Skylab",
+        "Mir"
+      ],
+      "answer": 1,
+      "explanation": "Tiangong means 'Heavenly Palace'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_116",
+      "question": "Which country made the first landing on the far side of the Moon?",
+      "options": [
+        "Russia",
+        "USA",
+        "China",
+        "Japan"
+      ],
+      "answer": 2,
+      "explanation": "Chang'e 4 landed in January 2019.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_117",
+      "question": "What is NASA's programme to return humans to the Moon?",
+      "options": [
+        "Orion",
+        "Artemis",
+        "Apollo",
+        "Gemini"
+      ],
+      "answer": 1,
+      "explanation": "Artemis was Apollo's twin sister.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_118",
+      "question": "Which company first flew astronauts to the ISS on a commercial spacecraft in 2020?",
+      "options": [
+        "Boeing",
+        "Blue Origin",
+        "SpaceX",
+        "Virgin Galactic"
+      ],
+      "answer": 2,
+      "explanation": "Crew Dragon flew the Demo-2 mission.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_119",
+      "question": "What was the name of Yuri Gagarin's spacecraft?",
+      "options": [
+        "Voskhod 1",
+        "Soyuz 1",
+        "Sputnik 2",
+        "Vostok 1"
+      ],
+      "answer": 3,
+      "explanation": "He orbited Earth on 12 April 1961.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_120",
+      "question": "Who performed the first spacewalk in 1965?",
+      "options": [
+        "Ed White",
+        "Alexei Leonov",
+        "Yuri Gagarin",
+        "Neil Armstrong"
+      ],
+      "answer": 1,
+      "explanation": "He spent about 12 minutes outside.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_121",
+      "question": "Which spacecraft flew past Pluto in 2015?",
+      "options": [
+        "New Horizons",
+        "Voyager 2",
+        "Juno",
+        "Cassini"
+      ],
+      "answer": 0,
+      "explanation": "It revealed a heart-shaped plain.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_122",
+      "question": "The Cassini mission studied which planet?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Mars"
+      ],
+      "answer": 1,
+      "explanation": "It ended by diving into Saturn in 2017.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_123",
+      "question": "NASA's Juno spacecraft orbits which planet?",
+      "options": [
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Venus"
+      ],
+      "answer": 1,
+      "explanation": "It arrived in 2016.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_124",
+      "question": "The Rosetta mission landed a probe on what?",
+      "options": [
+        "An asteroid",
+        "Titan",
+        "Mars",
+        "A comet"
+      ],
+      "answer": 3,
+      "explanation": "Philae landed on comet 67P in 2014.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_125",
+      "question": "The first image of a black hole (2019) showed the one in which galaxy?",
+      "options": [
+        "Triangulum",
+        "Andromeda",
+        "Milky Way",
+        "M87"
+      ],
+      "answer": 3,
+      "explanation": "It was taken by the Event Horizon Telescope.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_126",
+      "question": "In which year did the first crew arrive at the International Space Station?",
+      "options": [
+        "2005",
+        "1995",
+        "2000",
+        "1998"
+      ],
+      "answer": 2,
+      "explanation": "Expedition 1 arrived in November 2000.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_127",
+      "question": "Who was the first American in space?",
+      "options": [
+        "Gus Grissom",
+        "Alan Shepard",
+        "John Glenn",
+        "Neil Armstrong"
+      ],
+      "answer": 1,
+      "explanation": "He flew Freedom 7 in 1961.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_128",
+      "question": "Who was the first American to orbit Earth?",
+      "options": [
+        "Alan Shepard",
+        "John Glenn",
+        "Scott Carpenter",
+        "Buzz Aldrin"
+      ],
+      "answer": 1,
+      "explanation": "He orbited in 1962.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_129",
+      "question": "Which space agency operates the Ariane rockets?",
+      "options": [
+        "European Space Agency",
+        "NASA",
+        "Roscosmos",
+        "JAXA"
+      ],
+      "answer": 0,
+      "explanation": "Arianespace launches from French Guiana.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_130",
+      "question": "Which Apollo mission had to abort its Moon landing after an oxygen tank exploded?",
+      "options": [
+        "Apollo 12",
+        "Apollo 11",
+        "Apollo 8",
+        "Apollo 13"
+      ],
+      "answer": 3,
+      "explanation": "The crew returned safely.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_131",
+      "question": "Which spacecraft became the first to reach interstellar space, in 2012?",
+      "options": [
+        "Voyager 1",
+        "Pioneer 10",
+        "New Horizons",
+        "Voyager 2"
+      ],
+      "answer": 0,
+      "explanation": "Voyager 1 was launched in 1977 and is still sending data home.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_132",
+      "question": "Who was the first woman to travel into space, in 1963?",
+      "options": [
+        "Sally Ride",
+        "Svetlana Savitskaya",
+        "Kalpana Chawla",
+        "Valentina Tereshkova"
+      ],
+      "answer": 3,
+      "explanation": "Tereshkova orbited Earth 48 times aboard Vostok 6.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_133",
+      "question": "Which Japanese probe brought back the first samples from an asteroid?",
+      "options": [
+        "Hayabusa",
+        "OSIRIS-REx",
+        "Rosetta",
+        "Dawn"
+      ],
+      "answer": 0,
+      "explanation": "Hayabusa returned grains from asteroid Itokawa in 2010.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_134",
+      "question": "Which probe landed on Saturn's moon Titan in 2005?",
+      "options": [
+        "Cassini",
+        "Galileo",
+        "Juno",
+        "Huygens"
+      ],
+      "answer": 3,
+      "explanation": "Carried there by Cassini, it is still the farthest landing ever made.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_135",
+      "question": "Who was the Apollo 11 command module pilot who stayed in lunar orbit?",
+      "options": [
+        "Michael Collins",
+        "Buzz Aldrin",
+        "Jim Lovell",
+        "Pete Conrad"
+      ],
+      "answer": 0,
+      "explanation": "Michael Collins orbited the Moon in Columbia while Armstrong and Aldrin landed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_136",
+      "question": "What was the name of the Apollo 11 lunar module?",
+      "options": [
+        "Columbia",
+        "Eagle",
+        "Snoopy",
+        "Intrepid"
+      ],
+      "answer": 1,
+      "explanation": "The lunar module Eagle landed in the Sea of Tranquility in July 1969.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_137",
+      "question": "Which Soviet and later Russian space station orbited Earth from 1986 to 2001?",
+      "options": [
+        "Salyut 7",
+        "Skylab",
+        "Mir",
+        "Tiangong-1"
+      ],
+      "answer": 2,
+      "explanation": "Mir was deorbited in March 2001 after 15 years in space.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_138",
+      "question": "Which mission made the first landing near the Moon's south pole in 2023?",
+      "options": [
+        "Chandrayaan-2",
+        "Chang'e 3",
+        "Luna 25",
+        "Chandrayaan-3"
+      ],
+      "answer": 3,
+      "explanation": "India's Chandrayaan-3 touched down near the lunar south pole in August 2023.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_139",
+      "question": "Which spacecraft made the first soft landing on the Moon, in 1966?",
+      "options": [
+        "Luna 9",
+        "Luna 2",
+        "Surveyor 1",
+        "Ranger 7"
+      ],
+      "answer": 0,
+      "explanation": "The Soviet Luna 9 landed softly in February 1966 and sent back photos.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_140",
+      "question": "Which spacecraft became the first to orbit another planet, reaching Mars in 1971?",
+      "options": [
+        "Mariner 4",
+        "Mariner 9",
+        "Viking 1",
+        "Mars 3"
+      ],
+      "answer": 1,
+      "explanation": "Mariner 9 entered Mars orbit in November 1971.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_141",
+      "question": "Which probe made the first transmission from the surface of another planet, from Venus in 1970?",
+      "options": [
+        "Venera 4",
+        "Mariner 2",
+        "Venera 7",
+        "Vega 1"
+      ],
+      "answer": 2,
+      "explanation": "Venera 7 sent data from the surface of Venus in December 1970.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_142",
+      "question": "Which NASA spacecraft orbited both the asteroid Vesta and the dwarf planet Ceres?",
+      "options": [
+        "NEAR Shoemaker",
+        "Lucy",
+        "Psyche",
+        "Dawn"
+      ],
+      "answer": 3,
+      "explanation": "Dawn orbited Vesta in 2011 and 2012, then Ceres from 2015.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_143",
+      "question": "Which spacecraft was the first to fly past Jupiter, in 1973?",
+      "options": [
+        "Pioneer 10",
+        "Pioneer 11",
+        "Voyager 1",
+        "Galileo"
+      ],
+      "answer": 0,
+      "explanation": "Pioneer 10 made the first Jupiter flyby in December 1973.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_144",
+      "question": "Which spacecraft was the first to orbit Mercury?",
+      "options": [
+        "Mariner 10",
+        "MESSENGER",
+        "BepiColombo",
+        "Magellan"
+      ],
+      "answer": 1,
+      "explanation": "MESSENGER entered orbit around Mercury in March 2011.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_145",
+      "question": "Who was the last Apollo astronaut to walk on the Moon?",
+      "options": [
+        "Harrison Schmitt",
+        "Charles Duke",
+        "Gene Cernan",
+        "John Young"
+      ],
+      "answer": 2,
+      "explanation": "Gene Cernan was the last to re-enter the lunar module on Apollo 17 in 1972.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_146",
+      "question": "Which NASA mission returned samples from the asteroid Bennu in 2023?",
+      "options": [
+        "Hayabusa2",
+        "Stardust",
+        "Lucy",
+        "OSIRIS-REx"
+      ],
+      "answer": 3,
+      "explanation": "OSIRIS-REx dropped its Bennu sample capsule in Utah in September 2023.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "id": "tech_concepts",
+  "name": "Computing Basics",
+  "icon": "🖥️",
+  "color": "#37474F",
+  "questions": [
+    {
+      "id": "tech_concepts_101",
+      "question": "What does HTTP stand for?",
+      "options": [
+        "HyperText Transfer Protocol",
+        "Hyperlink Text Transfer Program",
+        "High Transfer Text Protocol",
+        "Host Transfer Text Protocol"
+      ],
+      "answer": 0,
+      "explanation": "It is the protocol of the web.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_102",
+      "question": "What does URL stand for?",
+      "options": [
+        "Uniform Resource Locator",
+        "User Routing Locator",
+        "Unified Resource Link",
+        "Universal Reference Link"
+      ],
+      "answer": 0,
+      "explanation": "It is a web address.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_103",
+      "question": "What does CPU stand for?",
+      "options": [
+        "Central Processing Unit",
+        "Core Processing Utility",
+        "Computer Power Unit",
+        "Central Program Unit"
+      ],
+      "answer": 0,
+      "explanation": "It is the brain of a computer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_104",
+      "question": "What does RAM stand for?",
+      "options": [
+        "Random Access Memory",
+        "Run Application Memory",
+        "Rapid Access Module",
+        "Read Access Memory"
+      ],
+      "answer": 0,
+      "explanation": "RAM is temporary working memory.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_105",
+      "question": "How many bits are in one byte?",
+      "options": [
+        "8",
+        "10",
+        "16",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "A bit is a 0 or 1.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_106",
+      "question": "What is HTML mainly used for?",
+      "options": [
+        "Styling web pages",
+        "Server security",
+        "Structuring web pages",
+        "Database queries"
+      ],
+      "answer": 2,
+      "explanation": "HTML stands for HyperText Markup Language.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_107",
+      "question": "What is CSS mainly used for?",
+      "options": [
+        "Running servers",
+        "Styling web pages",
+        "Compiling code",
+        "Structuring data"
+      ],
+      "answer": 1,
+      "explanation": "CSS = Cascading Style Sheets.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_108",
+      "question": "Wi-Fi is based on which IEEE standard family?",
+      "options": [
+        "802.11",
+        "802.3",
+        "1394",
+        "802.15"
+      ],
+      "answer": 0,
+      "explanation": "802.3 is Ethernet.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_109",
+      "question": "How many bits long is an IPv4 address?",
+      "options": [
+        "32",
+        "128",
+        "64",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "IPv6 addresses are 128 bits.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_110",
+      "question": "What is the binary representation of the number 5?",
+      "options": [
+        "100",
+        "101",
+        "111",
+        "110"
+      ],
+      "answer": 1,
+      "explanation": "4 + 0 + 1 = 5.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_111",
+      "question": "What is phishing?",
+      "options": [
+        "A type of computer cooling",
+        "Tricking people into revealing sensitive information",
+        "Fast internet",
+        "A coding language"
+      ],
+      "answer": 1,
+      "explanation": "It often uses fake emails.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_112",
+      "question": "Malware that locks your files and demands payment is called?",
+      "options": [
+        "Adware",
+        "Spyware",
+        "Firmware",
+        "Ransomware"
+      ],
+      "answer": 3,
+      "explanation": "WannaCry was a famous attack.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_113",
+      "question": "What does VPN stand for?",
+      "options": [
+        "Visual Private Network",
+        "Virtual Private Network",
+        "Verified Public Network",
+        "Virtual Protected Node"
+      ],
+      "answer": 1,
+      "explanation": "It encrypts your connection.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_114",
+      "question": "What does GPU stand for?",
+      "options": [
+        "Graphics Processing Unit",
+        "General Processing Unit",
+        "Game Processing Unit",
+        "Graphical Power Utility"
+      ],
+      "answer": 0,
+      "explanation": "GPUs also power AI.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_115",
+      "question": "What does QR stand for in 'QR code'?",
+      "options": [
+        "Query Reference",
+        "Quality Read",
+        "Quick Response",
+        "Quick Read"
+      ],
+      "answer": 2,
+      "explanation": "It was invented by Denso Wave in Japan.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_116",
+      "question": "What does PDF stand for?",
+      "options": [
+        "Portable Document Format",
+        "Printed Document File",
+        "Public Data Format",
+        "Portable Data File"
+      ],
+      "answer": 0,
+      "explanation": "Adobe created it in 1993.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_117",
+      "question": "What does SSD stand for?",
+      "options": [
+        "Solid State Drive",
+        "Secure Storage Drive",
+        "System Storage Device",
+        "Super Speed Disk"
+      ],
+      "answer": 0,
+      "explanation": "SSDs have no moving parts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_118",
+      "question": "What is the main purpose of a CAPTCHA?",
+      "options": [
+        "Telling humans and bots apart",
+        "Speeding up websites",
+        "Compressing images",
+        "Storing passwords"
+      ],
+      "answer": 0,
+      "explanation": "It means Completely Automated Public Turing test.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_119",
+      "question": "In web browsing, what is a 'cookie'?",
+      "options": [
+        "Small data stored by a website in your browser",
+        "A browser extension",
+        "A computer virus",
+        "A type of image file"
+      ],
+      "answer": 0,
+      "explanation": "It remembers logins and preferences.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_120",
+      "question": "What does LLM stand for in AI?",
+      "options": [
+        "Logical Language Module",
+        "Large Language Model",
+        "Long Learning Memory",
+        "Linear Learning Machine"
+      ],
+      "answer": 1,
+      "explanation": "ChatGPT is based on an LLM.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_121",
+      "question": "What was the first major application of blockchain technology?",
+      "options": [
+        "Email",
+        "Online maps",
+        "Social media",
+        "Bitcoin"
+      ],
+      "answer": 3,
+      "explanation": "Bitcoin launched in 2009.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_122",
+      "question": "What does 'www' stand for?",
+      "options": [
+        "World Web Wide",
+        "Wide World Web",
+        "World Wide Web",
+        "Web World Wide"
+      ],
+      "answer": 2,
+      "explanation": "It was created by Tim Berners-Lee.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_123",
+      "question": "Emojis were first created in which country?",
+      "options": [
+        "USA",
+        "China",
+        "Japan",
+        "South Korea"
+      ],
+      "answer": 2,
+      "explanation": "Shigetaka Kurita designed early sets in 1999.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_124",
+      "question": "What does '5G' refer to?",
+      "options": [
+        "5 gigabytes of data",
+        "Fifth-generation mobile networks",
+        "Five global satellites",
+        "5 GHz Wi-Fi only"
+      ],
+      "answer": 1,
+      "explanation": "It offers faster speeds and lower latency.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_125",
+      "question": "What does USB stand for?",
+      "options": [
+        "Universal Storage Bank",
+        "United System Board",
+        "Unified Serial Bridge",
+        "Universal Serial Bus"
+      ],
+      "answer": 3,
+      "explanation": "USB-C is the latest connector.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_126",
+      "question": "Which programming language is mainly used to add interactivity to web pages?",
+      "options": [
+        "JavaScript",
+        "C",
+        "SQL",
+        "Python"
+      ],
+      "answer": 0,
+      "explanation": "It runs in all major browsers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_127",
+      "question": "What is SQL used for?",
+      "options": [
+        "Designing graphics",
+        "Editing videos",
+        "Managing databases",
+        "Browsing the web"
+      ],
+      "answer": 2,
+      "explanation": "SQL = Structured Query Language.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_128",
+      "question": "Which number system is base 16?",
+      "options": [
+        "Decimal",
+        "Octal",
+        "Binary",
+        "Hexadecimal"
+      ],
+      "answer": 3,
+      "explanation": "It uses 0-9 and A-F.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_129",
+      "question": "What does 'AI' stand for?",
+      "options": [
+        "Applied Information",
+        "Advanced Interface",
+        "Automated Internet",
+        "Artificial Intelligence"
+      ],
+      "answer": 3,
+      "explanation": "AI lets machines learn and reason.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_130",
+      "question": "What is two-factor authentication?",
+      "options": [
+        "Two passwords on two sites",
+        "Using two kinds of proof to log in",
+        "Logging in twice",
+        "Encrypting data twice"
+      ],
+      "answer": 1,
+      "explanation": "For example, a password plus a code.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_131",
+      "question": "What is an operating system?",
+      "options": [
+        "A type of CPU",
+        "Software that manages a computer's hardware and programs",
+        "A web browser",
+        "A computer virus"
+      ],
+      "answer": 1,
+      "explanation": "Examples are Windows, macOS and Linux.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_132",
+      "question": "How many bits long is an IPv6 address?",
+      "options": [
+        "64",
+        "32",
+        "256",
+        "128"
+      ],
+      "answer": 3,
+      "explanation": "IPv4 addresses are only 32 bits, which is why they ran out.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_133",
+      "question": "Which kind of encryption uses a public key and a private key?",
+      "options": [
+        "Hashing",
+        "Steganography",
+        "Asymmetric encryption",
+        "Symmetric encryption"
+      ],
+      "answer": 2,
+      "explanation": "Anyone can lock with the public key; only the private key unlocks.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_134",
+      "question": "Which data structure works on a 'last in, first out' basis?",
+      "options": [
+        "Linked list",
+        "Binary tree",
+        "Stack",
+        "Queue"
+      ],
+      "answer": 2,
+      "explanation": "A queue is the opposite: first in, first out.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_135",
+      "question": "What does the 'A' stand for in the database term ACID?",
+      "options": [
+        "Accuracy",
+        "Authentication",
+        "Atomicity",
+        "Availability"
+      ],
+      "answer": 2,
+      "explanation": "Atomicity means a transaction happens completely or not at all.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_136",
+      "question": "Who created the Linux kernel in 1991?",
+      "options": [
+        "Linus Torvalds",
+        "Richard Stallman",
+        "Dennis Ritchie",
+        "Ken Thompson"
+      ],
+      "answer": 0,
+      "explanation": "Linus Torvalds started Linux as a student in Helsinki in 1991.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_137",
+      "question": "Who is credited with inventing the World Wide Web?",
+      "options": [
+        "Vint Cerf",
+        "Tim Berners-Lee",
+        "Marc Andreessen",
+        "Bill Gates"
+      ],
+      "answer": 1,
+      "explanation": "Tim Berners-Lee proposed the Web in 1989 while working at CERN.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_138",
+      "question": "What does DNS stand for?",
+      "options": [
+        "Digital Network Service",
+        "Data Node Server",
+        "Domain Name System",
+        "Domain Network Switch"
+      ],
+      "answer": 2,
+      "explanation": "DNS turns website names into the IP addresses computers use.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_139",
+      "question": "Which port does HTTPS use by default?",
+      "options": [
+        "80",
+        "21",
+        "8080",
+        "443"
+      ],
+      "answer": 3,
+      "explanation": "HTTPS uses port 443, while plain HTTP uses port 80.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_140",
+      "question": "The Python programming language is named after what?",
+      "options": [
+        "Monty Python's Flying Circus",
+        "A species of snake",
+        "Its creator's pet",
+        "A Greek myth"
+      ],
+      "answer": 0,
+      "explanation": "Guido van Rossum named Python after the British comedy group Monty Python.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_141",
+      "question": "ARPANET, the forerunner of the internet, was funded by which country's defense department?",
+      "options": [
+        "United Kingdom",
+        "United States",
+        "France",
+        "Soviet Union"
+      ],
+      "answer": 1,
+      "explanation": "ARPANET was funded by the US Department of Defense's ARPA.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_142",
+      "question": "Which kind of computer storage loses its data when the power is turned off?",
+      "options": [
+        "ROM",
+        "SSD",
+        "RAM",
+        "Hard disk drive"
+      ],
+      "answer": 2,
+      "explanation": "RAM is volatile memory, so it is cleared when power is lost.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_143",
+      "question": "How many layers does the OSI networking model have?",
+      "options": [
+        "4",
+        "5",
+        "9",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "The OSI model has seven layers, from Physical up to Application.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_144",
+      "question": "What were the first letters ever sent over ARPANET in 1969?",
+      "options": [
+        "LO",
+        "HI",
+        "OK",
+        "GO"
+      ],
+      "answer": 0,
+      "explanation": "The system crashed after LO while trying to send the word LOGIN.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_145",
+      "question": "Which sorting algorithm was invented by Tony Hoare?",
+      "options": [
+        "Merge sort",
+        "Quicksort",
+        "Bubble sort",
+        "Heapsort"
+      ],
+      "answer": 1,
+      "explanation": "Tony Hoare developed Quicksort around 1959.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_146",
+      "question": "Which layer of the OSI model is mainly responsible for routing packets?",
+      "options": [
+        "Data link layer",
+        "Transport layer",
+        "Network layer",
+        "Session layer"
+      ],
+      "answer": 2,
+      "explanation": "Routing happens at layer 3, the Network layer, where IP works.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_147",
+      "question": "Which port does SSH use by default?",
+      "options": [
+        "23",
+        "25",
+        "443",
+        "22"
+      ],
+      "answer": 3,
+      "explanation": "SSH listens on port 22 by default, while Telnet uses port 23.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_148",
+      "question": "Who created the C programming language at Bell Labs?",
+      "options": [
+        "Dennis Ritchie",
+        "Bjarne Stroustrup",
+        "James Gosling",
+        "Niklaus Wirth"
+      ],
+      "answer": 0,
+      "explanation": "Dennis Ritchie developed C at Bell Labs in the early 1970s.",
+      "difficulty": "hard"
+    }
+  ]
+}

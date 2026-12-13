@@ -1,0 +1,13 @@
+{
+  "id": "video_games",
+  "name": "Video Games",
+  "description": "Classic and modern games, consoles and characters",
+  "icon": "🎮",
+  "color": "#00ACC1",
+  "requiredLevel": 6,
+  "questionTimerSeconds": 10,
+  "pointsPerQuestion": 10,
+  "order": 11,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

@@ -1,0 +1,13 @@
+{
+  "id": "animals_nature",
+  "name": "Animals & Nature",
+  "description": "Amazing animals and natural wonders of our planet",
+  "icon": "🦁",
+  "color": "#558B2F",
+  "requiredLevel": 7,
+  "questionTimerSeconds": 10,
+  "pointsPerQuestion": 10,
+  "order": 12,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

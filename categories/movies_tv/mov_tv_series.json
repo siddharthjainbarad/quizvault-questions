@@ -1,0 +1,2309 @@
+{
+  "id": "mov_tv_series",
+  "name": "TV Series",
+  "icon": "📺",
+  "color": "#8D6E63",
+  "questions": [
+    {
+      "id": "mov_tv_series_101",
+      "question": "What is the name of the coffee shop in 'Friends'?",
+      "options": [
+        "MacLaren's",
+        "Monk's Cafe",
+        "Luke's Diner",
+        "Central Perk"
+      ],
+      "answer": 3,
+      "explanation": "The friends meet there often.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_102",
+      "question": "What was Walter White's job at the start of 'Breaking Bad'?",
+      "options": [
+        "Doctor",
+        "Pharmacist",
+        "Chemistry teacher",
+        "Police officer"
+      ],
+      "answer": 2,
+      "explanation": "He becomes a drug manufacturer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_103",
+      "question": "'Game of Thrones' is based on books by whom?",
+      "options": [
+        "Robert Jordan",
+        "Patrick Rothfuss",
+        "George R.R. Martin",
+        "J.R.R. Tolkien"
+      ],
+      "answer": 2,
+      "explanation": "The series is A Song of Ice and Fire.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_104",
+      "question": "What is the main continent in 'Game of Thrones'?",
+      "options": [
+        "Essos",
+        "Narnia",
+        "Middle-earth",
+        "Westeros"
+      ],
+      "answer": 3,
+      "explanation": "The Iron Throne is in King's Landing.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_105",
+      "question": "In which fictional town is 'Stranger Things' set?",
+      "options": [
+        "Derry",
+        "Riverdale",
+        "Hawkins",
+        "Sunnydale"
+      ],
+      "answer": 2,
+      "explanation": "Hawkins is in Indiana.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_106",
+      "question": "What is the paper company in the US version of 'The Office'?",
+      "options": [
+        "Sabre",
+        "Vance Refrigeration",
+        "Dunder Mifflin",
+        "Wernham Hogg"
+      ],
+      "answer": 2,
+      "explanation": "Its Scranton branch is the focus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_107",
+      "question": "'Squid Game' comes from which country?",
+      "options": [
+        "China",
+        "Japan",
+        "South Korea",
+        "Thailand"
+      ],
+      "answer": 2,
+      "explanation": "It became Netflix's most-watched series.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_108",
+      "question": "'Money Heist' (La Casa de Papel) is from which country?",
+      "options": [
+        "Mexico",
+        "Italy",
+        "Spain",
+        "Argentina"
+      ],
+      "answer": 2,
+      "explanation": "The robbers wear Dali masks.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_109",
+      "question": "In which town do 'The Simpsons' live?",
+      "options": [
+        "Shelbyville",
+        "Quahog",
+        "Springfield",
+        "South Park"
+      ],
+      "answer": 2,
+      "explanation": "Its state is never revealed.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_110",
+      "question": "Who played Sherlock Holmes in the BBC series 'Sherlock'?",
+      "options": [
+        "Martin Freeman",
+        "Benedict Cumberbatch",
+        "Robert Downey Jr.",
+        "Jonny Lee Miller"
+      ],
+      "answer": 1,
+      "explanation": "Martin Freeman played Watson.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_111",
+      "question": "What is the Doctor's time machine called in 'Doctor Who'?",
+      "options": [
+        "Stargate",
+        "DeLorean",
+        "Time Turner",
+        "TARDIS"
+      ],
+      "answer": 3,
+      "explanation": "It looks like a police box.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_112",
+      "question": "'The Crown' is about which royal?",
+      "options": [
+        "Queen Elizabeth II",
+        "King Henry VIII",
+        "Princess Diana",
+        "Queen Victoria"
+      ],
+      "answer": 0,
+      "explanation": "It covers her reign.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_113",
+      "question": "What is Sheldon's surname in 'The Big Bang Theory'?",
+      "options": [
+        "Hofstadter",
+        "Cooper",
+        "Koothrappali",
+        "Wolowitz"
+      ],
+      "answer": 1,
+      "explanation": "Jim Parsons played Sheldon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_114",
+      "question": "Netflix's 'Wednesday' features a character from which family?",
+      "options": [
+        "The Addams Family",
+        "The Bluths",
+        "The Munsters",
+        "The Simpsons"
+      ],
+      "answer": 0,
+      "explanation": "Jenna Ortega plays Wednesday.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_115",
+      "question": "The time-travel series 'Dark' comes from which country?",
+      "options": [
+        "Sweden",
+        "Germany",
+        "Denmark",
+        "Norway"
+      ],
+      "answer": 1,
+      "explanation": "It was Netflix's first German series.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_116",
+      "question": "What is the real name of 'Baby Yoda' in 'The Mandalorian'?",
+      "options": [
+        "Din Djarin",
+        "Jarvis",
+        "Grogu",
+        "Yaddle"
+      ],
+      "answer": 2,
+      "explanation": "Din Djarin is the Mandalorian.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_117",
+      "question": "'Peaky Blinders' is set mainly in which city?",
+      "options": [
+        "London",
+        "Liverpool",
+        "Manchester",
+        "Birmingham"
+      ],
+      "answer": 3,
+      "explanation": "It follows the Shelby family.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_118",
+      "question": "Who is the narrator in 'How I Met Your Mother'?",
+      "options": [
+        "Marshall Eriksen",
+        "Robin Scherbatsky",
+        "Barney Stinson",
+        "Ted Mosby"
+      ],
+      "answer": 3,
+      "explanation": "Future Ted tells the story to his kids.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_119",
+      "question": "'Narcos' first focuses on which drug lord?",
+      "options": [
+        "Carlos Lehder",
+        "Pablo Escobar",
+        "Griselda Blanco",
+        "El Chapo"
+      ],
+      "answer": 1,
+      "explanation": "Wagner Moura played Escobar.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_120",
+      "question": "What is the real name of Saul Goodman?",
+      "options": [
+        "Howard Hamlin",
+        "Mike Ehrmantraut",
+        "Chuck McGill",
+        "Jimmy McGill"
+      ],
+      "answer": 3,
+      "explanation": "Better Call Saul tells his story.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_121",
+      "question": "Who is the monster hunter in 'The Witcher'?",
+      "options": [
+        "Aragorn",
+        "Dandelion",
+        "Geralt of Rivia",
+        "Jon Snow"
+      ],
+      "answer": 2,
+      "explanation": "Henry Cavill played him first.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_122",
+      "question": "In 'Lost', which flight crashes on the island?",
+      "options": [
+        "Flight 29",
+        "Pan Am 103",
+        "Oceanic Flight 815",
+        "Ajira 316"
+      ],
+      "answer": 2,
+      "explanation": "The plane was going from Sydney to Los Angeles.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_123",
+      "question": "Which sitcom was famously called 'a show about nothing'?",
+      "options": [
+        "Friends",
+        "Cheers",
+        "Frasier",
+        "Seinfeld"
+      ],
+      "answer": 3,
+      "explanation": "It ran from 1989 to 1998.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_124",
+      "question": "Which is the longest-running American scripted primetime series?",
+      "options": [
+        "Family Guy",
+        "Law & Order",
+        "The Simpsons",
+        "Grey's Anatomy"
+      ],
+      "answer": 2,
+      "explanation": "It began in 1989.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_125",
+      "question": "In 'Friends', what is Ross's profession?",
+      "options": [
+        "Masseuse",
+        "Palaeontologist",
+        "Actor",
+        "Chef"
+      ],
+      "answer": 1,
+      "explanation": "He works with dinosaurs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_126",
+      "question": "What is the name of Joey's stuffed penguin in 'Friends'?",
+      "options": [
+        "Waddles",
+        "Snowy",
+        "Pingu",
+        "Hugsy"
+      ],
+      "answer": 3,
+      "explanation": "Joey shares Hugsy with no one.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_127",
+      "question": "In 'Breaking Bad', what is Walter White's alias?",
+      "options": [
+        "The Professor",
+        "Heisenberg",
+        "Mr. Blue",
+        "Cap'n Cook"
+      ],
+      "answer": 1,
+      "explanation": "He took the name of a physicist.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_128",
+      "question": "Which house sigil is a direwolf in 'Game of Thrones'?",
+      "options": [
+        "House Targaryen",
+        "House Stark",
+        "House Baratheon",
+        "House Lannister"
+      ],
+      "answer": 1,
+      "explanation": "Their words are 'Winter is Coming'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_129",
+      "question": "In 'Stranger Things', what is the name of the alternate dimension?",
+      "options": [
+        "The Shadow Realm",
+        "The Upside Down",
+        "The Nether",
+        "The Void"
+      ],
+      "answer": 1,
+      "explanation": "Will gets trapped there.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_130",
+      "question": "What is the robbery leader called in 'Money Heist'?",
+      "options": [
+        "Tokyo",
+        "The Professor",
+        "Denver",
+        "Berlin"
+      ],
+      "answer": 1,
+      "explanation": "Members use city names as aliases.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_131",
+      "question": "'The Last of Us' series is based on what?",
+      "options": [
+        "A comic book",
+        "A novel",
+        "A film",
+        "A video game"
+      ],
+      "answer": 3,
+      "explanation": "It is based on the 2013 Naughty Dog game.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_132",
+      "question": "In 'Squid Game', what is the first game played?",
+      "options": [
+        "Red Light, Green Light",
+        "Glass bridge",
+        "Tug of war",
+        "Marbles"
+      ],
+      "answer": 0,
+      "explanation": "A giant doll watches the players.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_133",
+      "question": "In 'Friends', what is the name of Ross's pet capuchin monkey?",
+      "options": [
+        "Charlie",
+        "George",
+        "Marcel",
+        "Bubbles"
+      ],
+      "answer": 2,
+      "explanation": "Ross's monkey Marcel appears in the first season of 'Friends'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_134",
+      "question": "In 'Friends', what is Chandler Bing's embarrassing middle name?",
+      "options": [
+        "Muriel",
+        "Marcel",
+        "Morris",
+        "Melvin"
+      ],
+      "answer": 0,
+      "explanation": "Chandler's middle name Muriel is revealed in a running joke.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_135",
+      "question": "What is the name of Phoebe Buffay's twin sister in 'Friends'?",
+      "options": [
+        "Phyllis",
+        "Ursula",
+        "Paula",
+        "Ursella"
+      ],
+      "answer": 1,
+      "explanation": "Ursula, also played by Lisa Kudrow, crossed over from 'Mad About You'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_136",
+      "question": "Which actress played Rachel Green in 'Friends'?",
+      "options": [
+        "Jennifer Garner",
+        "Lisa Kudrow",
+        "Courteney Cox",
+        "Jennifer Aniston"
+      ],
+      "answer": 3,
+      "explanation": "Jennifer Aniston starred as Rachel Green for all ten seasons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_137",
+      "question": "In 'Seinfeld', which character lives across the hall from Jerry?",
+      "options": [
+        "Elaine Benes",
+        "Cosmo Kramer",
+        "Newman",
+        "George Costanza"
+      ],
+      "answer": 1,
+      "explanation": "Kramer famously bursts through Jerry's apartment door.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_138",
+      "question": "What holiday did Frank Costanza invent in 'Seinfeld'?",
+      "options": [
+        "Thanksmas",
+        "Festivus",
+        "Winterval",
+        "Chrismukkah"
+      ],
+      "answer": 1,
+      "explanation": "Festivus features an aluminium pole and the Airing of Grievances.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_139",
+      "question": "In 'Seinfeld', George's alias Art Vandelay works for which fictional company?",
+      "options": [
+        "Vandelay Industries",
+        "Play Now",
+        "Kramerica Industries",
+        "Pendant Publishing"
+      ],
+      "answer": 0,
+      "explanation": "George often invokes Vandelay Industries, an importer-exporter.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_140",
+      "question": "In the US version of 'The Office', what is the name of Dwight's family farm?",
+      "options": [
+        "Halpert Farms",
+        "Schrute Farms",
+        "Scranton Farms",
+        "Beesly Farms"
+      ],
+      "answer": 1,
+      "explanation": "Dwight runs Schrute Farms, a beet farm and agritourism bed and breakfast.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_141",
+      "question": "In which Pennsylvania city is the Dunder Mifflin branch in 'The Office' located?",
+      "options": [
+        "Harrisburg",
+        "Scranton",
+        "Pittsburgh",
+        "Allentown"
+      ],
+      "answer": 1,
+      "explanation": "The show follows the Scranton branch of Dunder Mifflin.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_142",
+      "question": "Which actor played Michael Scott in the US version of 'The Office'?",
+      "options": [
+        "Steve Carell",
+        "John Krasinski",
+        "Rainn Wilson",
+        "Ed Helms"
+      ],
+      "answer": 0,
+      "explanation": "Steve Carell played regional manager Michael Scott.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_143",
+      "question": "Who played David Brent in the original British 'The Office'?",
+      "options": [
+        "Stephen Merchant",
+        "Mackenzie Crook",
+        "Ricky Gervais",
+        "Martin Freeman"
+      ],
+      "answer": 2,
+      "explanation": "Ricky Gervais co-created the show and played manager David Brent.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_144",
+      "question": "At which restaurant does Penny work in the early seasons of 'The Big Bang Theory'?",
+      "options": [
+        "Olive Garden",
+        "Applebee's",
+        "Denny's",
+        "The Cheesecake Factory"
+      ],
+      "answer": 3,
+      "explanation": "Penny waits tables at The Cheesecake Factory while pursuing acting.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_145",
+      "question": "What is Sheldon Cooper's signature catchphrase after a prank?",
+      "options": [
+        "Bazinga",
+        "Cowabunga",
+        "Booyah",
+        "Eureka"
+      ],
+      "answer": 0,
+      "explanation": "Sheldon says Bazinga to signal he was joking.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_146",
+      "question": "Which actor plays Jake Peralta in 'Brooklyn Nine-Nine'?",
+      "options": [
+        "Joe Lo Truglio",
+        "Andy Samberg",
+        "Seth Rogen",
+        "Adam Sandler"
+      ],
+      "answer": 1,
+      "explanation": "Andy Samberg stars as detective Jake Peralta.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_147",
+      "question": "What is the name of Captain Holt's corgi in 'Brooklyn Nine-Nine'?",
+      "options": [
+        "Cheddar",
+        "Gouda",
+        "Biscuit",
+        "Brie"
+      ],
+      "answer": 0,
+      "explanation": "Holt and Kevin's beloved corgi is named Cheddar.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_148",
+      "question": "On which holiday does the annual heist take place in 'Brooklyn Nine-Nine'?",
+      "options": [
+        "Christmas",
+        "Halloween",
+        "New Year's Eve",
+        "Thanksgiving"
+      ],
+      "answer": 1,
+      "explanation": "The Halloween Heist is a yearly competition among the squad.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_149",
+      "question": "What is Phil Dunphy's job in 'Modern Family'?",
+      "options": [
+        "Dentist",
+        "Real estate agent",
+        "Teacher",
+        "Lawyer"
+      ],
+      "answer": 1,
+      "explanation": "Phil is an enthusiastic realtor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_150",
+      "question": "Who played Jesse Pinkman in 'Breaking Bad'?",
+      "options": [
+        "Bryan Cranston",
+        "Bob Odenkirk",
+        "Aaron Paul",
+        "Giancarlo Esposito"
+      ],
+      "answer": 2,
+      "explanation": "Aaron Paul played Walter White's former student and partner Jesse.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_151",
+      "question": "What is the name of Gus Fring's fast-food chicken chain in 'Breaking Bad'?",
+      "options": [
+        "El Pollo Loco",
+        "Pollo Feliz",
+        "Casa Pollo",
+        "Los Pollos Hermanos"
+      ],
+      "answer": 3,
+      "explanation": "Gus uses Los Pollos Hermanos as a front for his drug empire.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_152",
+      "question": "In which city is 'Breaking Bad' set?",
+      "options": [
+        "Phoenix",
+        "Santa Fe",
+        "El Paso",
+        "Albuquerque"
+      ],
+      "answer": 3,
+      "explanation": "The series takes place in Albuquerque, New Mexico.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_153",
+      "question": "What is the name of the car wash the Whites buy in 'Breaking Bad'?",
+      "options": [
+        "Sunny Car Wash",
+        "Blue Sky Car Wash",
+        "A1A Car Wash",
+        "Desert Shine Car Wash"
+      ],
+      "answer": 2,
+      "explanation": "Walt and Skyler buy the A1A Car Wash to launder money.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_154",
+      "question": "How many dragons hatch for Daenerys in 'Game of Thrones'?",
+      "options": [
+        "Three",
+        "Four",
+        "Two",
+        "Five"
+      ],
+      "answer": 0,
+      "explanation": "Drogon, Rhaegal and Viserion hatch at the end of season one.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_155",
+      "question": "Which actor played Tyrion Lannister in 'Game of Thrones'?",
+      "options": [
+        "Iain Glen",
+        "Kit Harington",
+        "Peter Dinklage",
+        "Nikolaj Coster-Waldau"
+      ],
+      "answer": 2,
+      "explanation": "Peter Dinklage played Tyrion in all eight seasons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_156",
+      "question": "In 'Game of Thrones', what phrase is the name Hodor revealed to come from?",
+      "options": [
+        "Hold the door",
+        "Hold the fort",
+        "Hold the line",
+        "Hold the horse"
+      ],
+      "answer": 0,
+      "explanation": "Hodor's name originates from Meera's shouted plea to hold the door.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_157",
+      "question": "What are the official house words of House Lannister in 'Game of Thrones'?",
+      "options": [
+        "Hear Me Roar",
+        "Winter Is Coming",
+        "Ours Is the Fury",
+        "Fire and Blood"
+      ],
+      "answer": 0,
+      "explanation": "Hear Me Roar is the official motto, though the Lannisters are known for paying debts.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_158",
+      "question": "Roughly how many years before the events of 'Game of Thrones' is 'House of the Dragon' set?",
+      "options": [
+        "About 500",
+        "About 1000",
+        "About 50",
+        "About 200"
+      ],
+      "answer": 3,
+      "explanation": "'House of the Dragon' is set nearly two centuries before Daenerys's story.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_159",
+      "question": "Which noble house is at the center of 'House of the Dragon'?",
+      "options": [
+        "House Baratheon",
+        "House Targaryen",
+        "House Stark",
+        "House Lannister"
+      ],
+      "answer": 1,
+      "explanation": "The series depicts the Targaryen civil war known as the Dance of the Dragons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_160",
+      "question": "Who plays Daemon Targaryen in 'House of the Dragon'?",
+      "options": [
+        "Ewan Mitchell",
+        "Matt Smith",
+        "Rhys Ifans",
+        "Paddy Considine"
+      ],
+      "answer": 1,
+      "explanation": "Former 'Doctor Who' star Matt Smith plays Prince Daemon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_161",
+      "question": "Which actor played Tony Soprano in 'The Sopranos'?",
+      "options": [
+        "Tony Sirico",
+        "Michael Imperioli",
+        "Steve Buscemi",
+        "James Gandolfini"
+      ],
+      "answer": 3,
+      "explanation": "James Gandolfini played the New Jersey mob boss.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_162",
+      "question": "In which US state is 'The Sopranos' mainly set?",
+      "options": [
+        "Pennsylvania",
+        "New Jersey",
+        "New York",
+        "Rhode Island"
+      ],
+      "answer": 1,
+      "explanation": "Tony Soprano's family lives in northern New Jersey.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_163",
+      "question": "What is the surname of the media dynasty in 'Succession'?",
+      "options": [
+        "Pierce",
+        "Roy",
+        "Carlisle",
+        "Hirsch"
+      ],
+      "answer": 1,
+      "explanation": "The series follows Logan Roy and his children.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_164",
+      "question": "What is the name of the Roy family's media conglomerate in 'Succession'?",
+      "options": [
+        "GoJo",
+        "Waystar Royco",
+        "Pierce Global Media",
+        "Vaulter"
+      ],
+      "answer": 1,
+      "explanation": "Waystar Royco is the family company at the heart of the power struggle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_165",
+      "question": "Which actor played Don Draper in 'Mad Men'?",
+      "options": [
+        "Vincent Kartheiser",
+        "Bryan Batt",
+        "John Slattery",
+        "Jon Hamm"
+      ],
+      "answer": 3,
+      "explanation": "Jon Hamm played the enigmatic advertising executive.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_166",
+      "question": "What is Don Draper's real birth name in 'Mad Men'?",
+      "options": [
+        "Roger Sterling",
+        "Lane Pryce",
+        "Dick Whitman",
+        "Pete Campbell"
+      ],
+      "answer": 2,
+      "explanation": "Don stole the identity of his commanding officer during the Korean War.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_167",
+      "question": "In which industry does 'Mad Men' take place?",
+      "options": [
+        "Banking",
+        "Publishing",
+        "Law",
+        "Advertising"
+      ],
+      "answer": 3,
+      "explanation": "The series follows a 1960s Madison Avenue advertising agency.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_168",
+      "question": "What is Eleven's favourite food in 'Stranger Things'?",
+      "options": [
+        "Pizza",
+        "Pancakes",
+        "Ice cream",
+        "Eggo waffles"
+      ],
+      "answer": 3,
+      "explanation": "Eleven is famously obsessed with Eggo waffles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_169",
+      "question": "Which actress plays Eleven in 'Stranger Things'?",
+      "options": [
+        "Natalia Dyer",
+        "Millie Bobby Brown",
+        "Sadie Sink",
+        "Maya Hawke"
+      ],
+      "answer": 1,
+      "explanation": "Millie Bobby Brown rose to fame as Eleven.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_170",
+      "question": "What species is the Doctor in 'Doctor Who'?",
+      "options": [
+        "Sontaran",
+        "Cyberman",
+        "Dalek",
+        "Time Lord"
+      ],
+      "answer": 3,
+      "explanation": "The Doctor is a time-travelling Time Lord.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_171",
+      "question": "What is the name of the Doctor's home planet in 'Doctor Who'?",
+      "options": [
+        "Trenzalore",
+        "Skaro",
+        "Mondas",
+        "Gallifrey"
+      ],
+      "answer": 3,
+      "explanation": "Gallifrey is the home world of the Time Lords.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_172",
+      "question": "What is the famous battle cry of the Daleks in 'Doctor Who'?",
+      "options": [
+        "Delete",
+        "Exterminate",
+        "Obey",
+        "Resistance is futile"
+      ],
+      "answer": 1,
+      "explanation": "Daleks shriek Exterminate as they attack.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_173",
+      "question": "Which actor played the First Doctor in 'Doctor Who' in 1963?",
+      "options": [
+        "Patrick Troughton",
+        "Jon Pertwee",
+        "Tom Baker",
+        "William Hartnell"
+      ],
+      "answer": 3,
+      "explanation": "William Hartnell originated the role when the series began in 1963.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_174",
+      "question": "Who is the captain of the USS Enterprise in the original 'Star Trek' series?",
+      "options": [
+        "Jean-Luc Picard",
+        "James T. Kirk",
+        "Kathryn Janeway",
+        "Benjamin Sisko"
+      ],
+      "answer": 1,
+      "explanation": "William Shatner played Captain Kirk in the 1960s series.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_175",
+      "question": "Spock's father belongs to which species in 'Star Trek'?",
+      "options": [
+        "Betazoid",
+        "Romulan",
+        "Klingon",
+        "Vulcan"
+      ],
+      "answer": 3,
+      "explanation": "Spock is half-human and half-Vulcan.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_176",
+      "question": "What is the name of the cybernetic collective in 'Star Trek' whose motto is 'Resistance is futile'?",
+      "options": [
+        "The Founders",
+        "The Borg",
+        "The Dominion",
+        "The Ferengi"
+      ],
+      "answer": 1,
+      "explanation": "The Borg assimilate other species into their hive mind.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_177",
+      "question": "For which agency do Mulder and Scully work in 'The X-Files'?",
+      "options": [
+        "DEA",
+        "CIA",
+        "NSA",
+        "FBI"
+      ],
+      "answer": 3,
+      "explanation": "Both are FBI special agents investigating unexplained cases.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_178",
+      "question": "Who created the anthology series 'Black Mirror'?",
+      "options": [
+        "Steven Moffat",
+        "Armando Iannucci",
+        "Russell T Davies",
+        "Charlie Brooker"
+      ],
+      "answer": 3,
+      "explanation": "Charlie Brooker created the dark tech anthology in 2011.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_179",
+      "question": "What are the android park residents called in 'Westworld'?",
+      "options": [
+        "Hosts",
+        "Cylons",
+        "Synths",
+        "Replicants"
+      ],
+      "answer": 0,
+      "explanation": "The lifelike androids in the theme park are known as hosts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_180",
+      "question": "What is the real name of the title character in 'The Mandalorian'?",
+      "options": [
+        "Paz Vizsla",
+        "Boba Fett",
+        "Cad Bane",
+        "Din Djarin"
+      ],
+      "answer": 3,
+      "explanation": "The Mandalorian is named Din Djarin.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_181",
+      "question": "Which sequence of numbers is famously significant in 'Lost'?",
+      "options": [
+        "4 8 15 16 23 42",
+        "3 7 12 19 28 41",
+        "2 4 6 8 10 12",
+        "1 2 3 5 8 13"
+      ],
+      "answer": 0,
+      "explanation": "The Numbers appear throughout the island's mysteries.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_182",
+      "question": "What was Rick Grimes's job at the start of 'The Walking Dead'?",
+      "options": [
+        "Teacher",
+        "Doctor",
+        "Sheriff's deputy",
+        "Soldier"
+      ],
+      "answer": 2,
+      "explanation": "Rick is a sheriff's deputy who wakes from a coma into the apocalypse.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_183",
+      "question": "What does Negan call his barbed-wire-wrapped baseball bat in 'The Walking Dead'?",
+      "options": [
+        "Lucille",
+        "Martha",
+        "Betsy",
+        "Daisy"
+      ],
+      "answer": 0,
+      "explanation": "Negan named the bat after his late wife Lucille.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_184",
+      "question": "Which actor played Geralt of Rivia in the first three seasons of Netflix's 'The Witcher'?",
+      "options": [
+        "Henry Cavill",
+        "Tom Hardy",
+        "Charlie Hunnam",
+        "Liam Hemsworth"
+      ],
+      "answer": 0,
+      "explanation": "Henry Cavill played Geralt before Liam Hemsworth took over.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_185",
+      "question": "Which character sings 'Toss a Coin to Your Witcher'?",
+      "options": [
+        "Ciri",
+        "Triss",
+        "Yennefer",
+        "Jaskier"
+      ],
+      "answer": 3,
+      "explanation": "The bard Jaskier composes the catchy song about Geralt.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_186",
+      "question": "What is Seong Gi-hun's player number in 'Squid Game'?",
+      "options": [
+        "067",
+        "218",
+        "001",
+        "456"
+      ],
+      "answer": 3,
+      "explanation": "Gi-hun is player 456, the last to enter the game.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_187",
+      "question": "Whose face is depicted on the masks worn in 'Money Heist'?",
+      "options": [
+        "Guy Fawkes",
+        "Pablo Picasso",
+        "Francisco Goya",
+        "Salvador Dali"
+      ],
+      "answer": 3,
+      "explanation": "The robbers wear red jumpsuits and Salvador Dali masks.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_188",
+      "question": "The robbers in 'Money Heist' use code names taken from what?",
+      "options": [
+        "Planets",
+        "Cities",
+        "Colours",
+        "Animals"
+      ],
+      "answer": 1,
+      "explanation": "Characters are named Tokyo, Berlin, Nairobi, Rio and so on.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_189",
+      "question": "Which school does Wednesday attend in Netflix's 'Wednesday'?",
+      "options": [
+        "Miskatonic Academy",
+        "Nevermore Academy",
+        "Ravenwood Academy",
+        "Blackthorn School"
+      ],
+      "answer": 1,
+      "explanation": "Wednesday is sent to Nevermore Academy for outcasts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_190",
+      "question": "Which actress played Queen Elizabeth II in the first two seasons of 'The Crown'?",
+      "options": [
+        "Imelda Staunton",
+        "Olivia Colman",
+        "Helen Mirren",
+        "Claire Foy"
+      ],
+      "answer": 3,
+      "explanation": "Claire Foy portrayed the young queen in seasons one and two.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_191",
+      "question": "Who played Jim Moriarty in the BBC series 'Sherlock'?",
+      "options": [
+        "Mark Gatiss",
+        "Martin Freeman",
+        "Andrew Scott",
+        "Rupert Graves"
+      ],
+      "answer": 2,
+      "explanation": "Andrew Scott played Sherlock's nemesis Moriarty.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_192",
+      "question": "Which actor played Thomas Shelby in 'Peaky Blinders'?",
+      "options": [
+        "Joe Cole",
+        "Paul Anderson",
+        "Tom Hardy",
+        "Cillian Murphy"
+      ],
+      "answer": 3,
+      "explanation": "Cillian Murphy starred as the gang leader Tommy Shelby.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_193",
+      "question": "What is the surname of the aristocratic family in 'Downton Abbey'?",
+      "options": [
+        "Bridgerton",
+        "Bellamy",
+        "Poldark",
+        "Crawley"
+      ],
+      "answer": 3,
+      "explanation": "Robert Crawley, Earl of Grantham, heads the family at Downton.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_194",
+      "question": "Under what pen name does the anonymous gossip writer publish in 'Bridgerton'?",
+      "options": [
+        "Lady Danbury",
+        "Lady Featherington",
+        "Lady Whistledown",
+        "Lady Gossip"
+      ],
+      "answer": 2,
+      "explanation": "Lady Whistledown's society papers drive much of the drama.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_195",
+      "question": "Which legendary actress voices the narrator Lady Whistledown in 'Bridgerton'?",
+      "options": [
+        "Helen Mirren",
+        "Julie Andrews",
+        "Judi Dench",
+        "Maggie Smith"
+      ],
+      "answer": 1,
+      "explanation": "Julie Andrews provides the voice of Lady Whistledown.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_196",
+      "question": "Who is ultimately revealed to be Gossip Girl in the original series?",
+      "options": [
+        "Blair Waldorf",
+        "Dan Humphrey",
+        "Nate Archibald",
+        "Serena van der Woodsen"
+      ],
+      "answer": 1,
+      "explanation": "The finale revealed Dan Humphrey as the anonymous blogger.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_197",
+      "question": "Which football club does Ted Lasso coach?",
+      "options": [
+        "Brentford",
+        "AFC Richmond",
+        "Fulham",
+        "Crystal Palace"
+      ],
+      "answer": 1,
+      "explanation": "Ted coaches fictional Premier League side AFC Richmond.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_198",
+      "question": "In which city is 'The Wire' set?",
+      "options": [
+        "Baltimore",
+        "Chicago",
+        "Detroit",
+        "Philadelphia"
+      ],
+      "answer": 0,
+      "explanation": "The Wire explores crime and institutions in Baltimore.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_199",
+      "question": "Which actor played Detective Jimmy McNulty in 'The Wire'?",
+      "options": [
+        "Idris Elba",
+        "Clarke Peters",
+        "Dominic West",
+        "Wendell Pierce"
+      ],
+      "answer": 2,
+      "explanation": "British actor Dominic West played McNulty.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_200",
+      "question": "What does Michael Scofield have tattooed on his body in 'Prison Break'?",
+      "options": [
+        "The prison's blueprints",
+        "His brother's name",
+        "A map of Chicago",
+        "Bank account numbers"
+      ],
+      "answer": 0,
+      "explanation": "Michael's full-body tattoo hides the plans needed to escape Fox River.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_201",
+      "question": "In '24', Jack Bauer works for which fictional agency?",
+      "options": [
+        "Division",
+        "SHIELD",
+        "IMF",
+        "CTU"
+      ],
+      "answer": 3,
+      "explanation": "Jack Bauer is an agent of the Counter Terrorist Unit.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_202",
+      "question": "Whose murder is investigated in 'Twin Peaks'?",
+      "options": [
+        "Laura Palmer",
+        "Donna Hayward",
+        "Shelly Johnson",
+        "Audrey Horne"
+      ],
+      "answer": 0,
+      "explanation": "The series asks the question Who killed Laura Palmer.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_203",
+      "question": "What is the first name of FBI Special Agent Cooper in 'Twin Peaks'?",
+      "options": [
+        "Daniel",
+        "Dean",
+        "Dale",
+        "David"
+      ],
+      "answer": 2,
+      "explanation": "Kyle MacLachlan plays Special Agent Dale Cooper.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_204",
+      "question": "What is the name of the hospital in 'House'?",
+      "options": [
+        "Princeton-Plainsboro Teaching Hospital",
+        "Seattle Grace Hospital",
+        "County General Hospital",
+        "Sacred Heart Hospital"
+      ],
+      "answer": 0,
+      "explanation": "House heads diagnostic medicine at Princeton-Plainsboro.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_205",
+      "question": "Who is J.D.'s sarcastic mentor in 'Scrubs'?",
+      "options": [
+        "Dr. Chris Turk",
+        "Dr. Elliot Reed",
+        "Dr. Bob Kelso",
+        "Dr. Perry Cox"
+      ],
+      "answer": 3,
+      "explanation": "Dr. Cox mentors J.D. while calling him girls' names.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_206",
+      "question": "In which fictional Indiana town is 'Parks and Recreation' set?",
+      "options": [
+        "Eagleton",
+        "Greendale",
+        "Pawnee",
+        "Stars Hollow"
+      ],
+      "answer": 2,
+      "explanation": "Leslie Knope works for the Pawnee parks department.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_207",
+      "question": "In which fictional Connecticut town is 'Gilmore Girls' set?",
+      "options": [
+        "Pawnee",
+        "Cicely",
+        "Stars Hollow",
+        "Sunnydale"
+      ],
+      "answer": 2,
+      "explanation": "Lorelai and Rory live in the quirky town of Stars Hollow.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_208",
+      "question": "What is Barney Stinson's signature catchphrase in 'How I Met Your Mother'?",
+      "options": [
+        "Bazinga!",
+        "Cowabunga!",
+        "Excelsior!",
+        "Suit up!"
+      ],
+      "answer": 3,
+      "explanation": "Barney constantly urges his friends to suit up.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_209",
+      "question": "What is the name of the bar where the gang hangs out in 'How I Met Your Mother'?",
+      "options": [
+        "Cheers",
+        "Moe's Tavern",
+        "MacLaren's Pub",
+        "Paddy's Pub"
+      ],
+      "answer": 2,
+      "explanation": "The friends meet at MacLaren's, below Ted's apartment.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_210",
+      "question": "What is the surname of the dysfunctional family in 'Arrested Development'?",
+      "options": [
+        "Bluth",
+        "Barone",
+        "Banks",
+        "Bundy"
+      ],
+      "answer": 0,
+      "explanation": "The series follows the wealthy Bluth family after its patriarch's arrest.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_211",
+      "question": "Who is the narrator of 'Arrested Development'?",
+      "options": [
+        "Ron Howard",
+        "Morgan Freeman",
+        "Bob Saget",
+        "Jim Parsons"
+      ],
+      "answer": 0,
+      "explanation": "Executive producer Ron Howard narrates the series.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_212",
+      "question": "Which actor played Basil Fawlty in 'Fawlty Towers'?",
+      "options": [
+        "Michael Palin",
+        "Eric Idle",
+        "Rowan Atkinson",
+        "John Cleese"
+      ],
+      "answer": 3,
+      "explanation": "John Cleese co-wrote and starred in the hotel sitcom.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_213",
+      "question": "What is the name of Del Boy's company in 'Only Fools and Horses'?",
+      "options": [
+        "Trotter and Sons",
+        "Trotters Independent Traders",
+        "Peckham Imports",
+        "Del Boy Enterprises"
+      ],
+      "answer": 1,
+      "explanation": "Del Boy's yellow Reliant Regal bears the TIT company name.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_214",
+      "question": "What is the name of Blackadder's dim-witted servant?",
+      "options": [
+        "Bob",
+        "Baldrick",
+        "Percy",
+        "Flashheart"
+      ],
+      "answer": 1,
+      "explanation": "Baldrick is famous for his cunning plans.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_215",
+      "question": "Who created and starred in the BBC series 'Fleabag'?",
+      "options": [
+        "Michaela Coel",
+        "Olivia Colman",
+        "Phoebe Waller-Bridge",
+        "Jodie Comer"
+      ],
+      "answer": 2,
+      "explanation": "Phoebe Waller-Bridge adapted 'Fleabag' from her one-woman show.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_216",
+      "question": "Which company does the IT department serve in 'The IT Crowd'?",
+      "options": [
+        "Reynholm Industries",
+        "Hooli",
+        "Wernham Hogg",
+        "Dunder Mifflin"
+      ],
+      "answer": 0,
+      "explanation": "Roy, Moss and Jen work in the basement of Reynholm Industries.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_217",
+      "question": "What is the name of the police anti-corruption unit in 'Line of Duty'?",
+      "options": [
+        "AC-12",
+        "CID-9",
+        "PSD-3",
+        "Unit 7"
+      ],
+      "answer": 0,
+      "explanation": "Superintendent Ted Hastings leads Anti-Corruption Unit 12.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_218",
+      "question": "In 'Red Dwarf', who is believed to be the last human alive?",
+      "options": [
+        "Arnold Rimmer",
+        "Dave Lister",
+        "Kryten",
+        "The Cat"
+      ],
+      "answer": 1,
+      "explanation": "Lister awakens from stasis three million years after the crew died.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_219",
+      "question": "What is the name of the anonymous masked racing driver on 'Top Gear'?",
+      "options": [
+        "The Mask",
+        "Racer X",
+        "The Driver",
+        "The Stig"
+      ],
+      "answer": 3,
+      "explanation": "The Stig sets lap times on the Top Gear test track.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_220",
+      "question": "Which judge on 'The Great British Bake Off' is known for his rare handshakes?",
+      "options": [
+        "Noel Fielding",
+        "Paul Hollywood",
+        "Prue Leith",
+        "Mary Berry"
+      ],
+      "answer": 1,
+      "explanation": "A Hollywood handshake is the show's highest compliment.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_221",
+      "question": "Where does Homer Simpson work?",
+      "options": [
+        "Krusty Burger",
+        "Springfield Nuclear Power Plant",
+        "Kwik-E-Mart",
+        "Springfield Elementary"
+      ],
+      "answer": 1,
+      "explanation": "Homer is a safety inspector at the nuclear power plant.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_222",
+      "question": "What is the name of the bar Homer Simpson frequents?",
+      "options": [
+        "MacLaren's",
+        "Paddy's Pub",
+        "The Drunken Clam",
+        "Moe's Tavern"
+      ],
+      "answer": 3,
+      "explanation": "Moe Szyslak runs Moe's Tavern.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_223",
+      "question": "What is Homer Simpson's middle name?",
+      "options": [
+        "Joseph",
+        "Jay",
+        "James",
+        "John"
+      ],
+      "answer": 1,
+      "explanation": "Homer J. Simpson's middle initial stands for Jay.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_224",
+      "question": "Who created 'The Simpsons'?",
+      "options": [
+        "Matt Groening",
+        "Trey Parker",
+        "Mike Judge",
+        "Seth MacFarlane"
+      ],
+      "answer": 0,
+      "explanation": "Matt Groening named many characters after his own family.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_225",
+      "question": "What is the name of the talking dog in 'Family Guy'?",
+      "options": [
+        "Rupert",
+        "Stewie",
+        "Quagmire",
+        "Brian"
+      ],
+      "answer": 3,
+      "explanation": "Brian Griffin is the family's martini-drinking dog.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_226",
+      "question": "In which fictional town is 'Family Guy' set?",
+      "options": [
+        "Springfield",
+        "Langley Falls",
+        "South Park",
+        "Quahog"
+      ],
+      "answer": 3,
+      "explanation": "The Griffins live in Quahog, Rhode Island.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_227",
+      "question": "What is the name of Stewie Griffin's teddy bear?",
+      "options": [
+        "Barnaby",
+        "Rupert",
+        "Mr. Snuggles",
+        "Teddy"
+      ],
+      "answer": 1,
+      "explanation": "Stewie treats his teddy bear Rupert as a close confidant.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_228",
+      "question": "What type of house does SpongeBob SquarePants live in?",
+      "options": [
+        "A shell",
+        "A coconut",
+        "A rock",
+        "A pineapple"
+      ],
+      "answer": 3,
+      "explanation": "SpongeBob lives in a pineapple under the sea.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_229",
+      "question": "What is the name of Plankton's restaurant in 'SpongeBob SquarePants'?",
+      "options": [
+        "The Krusty Krab",
+        "The Salty Spitoon",
+        "Goo Lagoon",
+        "The Chum Bucket"
+      ],
+      "answer": 3,
+      "explanation": "Plankton's failing Chum Bucket sits across from the Krusty Krab.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_230",
+      "question": "What is Rick's surname in 'Rick and Morty'?",
+      "options": [
+        "Rodriguez",
+        "Smith",
+        "Smithers",
+        "Sanchez"
+      ],
+      "answer": 3,
+      "explanation": "Rick Sanchez is Morty Smith's grandfather.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_231",
+      "question": "What is the name of Aang's flying sky bison in 'Avatar: The Last Airbender'?",
+      "options": [
+        "Bosco",
+        "Naga",
+        "Appa",
+        "Momo"
+      ],
+      "answer": 2,
+      "explanation": "Appa is Aang's loyal six-legged sky bison.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_232",
+      "question": "What is the name of Zuko's uncle in 'Avatar: The Last Airbender'?",
+      "options": [
+        "Iroh",
+        "Ozai",
+        "Zhao",
+        "Bumi"
+      ],
+      "answer": 0,
+      "explanation": "Uncle Iroh is famous for his love of tea and wisdom.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_233",
+      "question": "Which sequel series follows the Avatar after Aang?",
+      "options": [
+        "The Legend of Yangchen",
+        "The Legend of Kyoshi",
+        "The Legend of Roku",
+        "The Legend of Korra"
+      ],
+      "answer": 3,
+      "explanation": "'The Legend of Korra' follows Aang's successor, Korra.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_234",
+      "question": "Which 'South Park' character is famously killed in many early episodes?",
+      "options": [
+        "Kenny",
+        "Cartman",
+        "Kyle",
+        "Stan"
+      ],
+      "answer": 0,
+      "explanation": "Kenny's deaths prompted the line Oh my God, they killed Kenny.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_235",
+      "question": "In which US state is 'South Park' set?",
+      "options": [
+        "Montana",
+        "Wyoming",
+        "Colorado",
+        "Utah"
+      ],
+      "answer": 2,
+      "explanation": "South Park is a small mountain town in Colorado.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_236",
+      "question": "What was the name of BoJack's 1990s sitcom in 'BoJack Horseman'?",
+      "options": [
+        "Horsin' Around",
+        "Horse Play",
+        "Stable Family",
+        "Full Gallop"
+      ],
+      "answer": 0,
+      "explanation": "BoJack starred in the family sitcom Horsin' Around.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_237",
+      "question": "What is the name of the van driven by the gang in 'Scooby-Doo'?",
+      "options": [
+        "The Mystery Machine",
+        "The Ghost Wagon",
+        "The Spook Mobile",
+        "The Clue Van"
+      ],
+      "answer": 0,
+      "explanation": "The gang travels in the colourful Mystery Machine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_238",
+      "question": "What is the name of the pet platypus in 'Phineas and Ferb'?",
+      "options": [
+        "Perry",
+        "Pablo",
+        "Pinky",
+        "Peter"
+      ],
+      "answer": 0,
+      "explanation": "Perry the Platypus is secretly Agent P.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_239",
+      "question": "What breed of dog is Bluey?",
+      "options": [
+        "Border Collie",
+        "Kelpie",
+        "Blue Heeler",
+        "Labrador"
+      ],
+      "answer": 2,
+      "explanation": "Bluey and her family are Australian cattle dogs known as Blue Heelers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_240",
+      "question": "Where does Oscar the Grouch live on 'Sesame Street'?",
+      "options": [
+        "Under a bridge",
+        "In a nest",
+        "In a trash can",
+        "In a cave"
+      ],
+      "answer": 2,
+      "explanation": "Oscar grumbles from his trash can.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_241",
+      "question": "'Mighty Morphin Power Rangers' adapted footage from which Japanese franchise?",
+      "options": [
+        "Super Sentai",
+        "Kamen Rider",
+        "Ultraman",
+        "Gundam"
+      ],
+      "answer": 0,
+      "explanation": "The show reused action footage from 'Kyoryu Sentai Zyuranger'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_242",
+      "question": "Which Teenage Mutant Ninja Turtle wears the blue mask?",
+      "options": [
+        "Michelangelo",
+        "Donatello",
+        "Leonardo",
+        "Raphael"
+      ],
+      "answer": 2,
+      "explanation": "Leonardo, the leader, wears blue and wields twin katanas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_243",
+      "question": "What is Naruto Uzumaki's favourite food?",
+      "options": [
+        "Dumplings",
+        "Sushi",
+        "Onigiri",
+        "Ramen"
+      ],
+      "answer": 3,
+      "explanation": "Naruto loves ramen from Ichiraku Ramen.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_244",
+      "question": "What is the name of the Devil Fruit that gives Luffy his stretchy body in 'One Piece'?",
+      "options": [
+        "Rumble-Rumble Fruit",
+        "Gum-Gum Fruit",
+        "Chop-Chop Fruit",
+        "Flame-Flame Fruit"
+      ],
+      "answer": 1,
+      "explanation": "The Gum-Gum Fruit turns Luffy into a rubber man.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_245",
+      "question": "Which Straw Hat Pirate fights with three swords in 'One Piece'?",
+      "options": [
+        "Usopp",
+        "Sanji",
+        "Brook",
+        "Roronoa Zoro"
+      ],
+      "answer": 3,
+      "explanation": "Zoro uses his signature three-sword style.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_246",
+      "question": "What is the protagonist Eren's surname in 'Attack on Titan'?",
+      "options": [
+        "Braun",
+        "Arlert",
+        "Yeager",
+        "Ackerman"
+      ],
+      "answer": 2,
+      "explanation": "Eren Yeager vows to destroy all Titans.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_247",
+      "question": "What is the outermost of the three walls in 'Attack on Titan'?",
+      "options": [
+        "Wall Eldia",
+        "Wall Sina",
+        "Wall Maria",
+        "Wall Rose"
+      ],
+      "answer": 2,
+      "explanation": "Wall Maria falls first, followed by Rose and the inner Sina.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_248",
+      "question": "What alias does Light Yagami's killings earn him in 'Death Note'?",
+      "options": [
+        "L",
+        "Ryuk",
+        "Kira",
+        "Near"
+      ],
+      "answer": 2,
+      "explanation": "The public dubs the mysterious killer Kira.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_249",
+      "question": "What is Goku's Saiyan birth name in 'Dragon Ball'?",
+      "options": [
+        "Raditz",
+        "Tarble",
+        "Bardock",
+        "Kakarot"
+      ],
+      "answer": 3,
+      "explanation": "Goku was born on Planet Vegeta as Kakarot.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_250",
+      "question": "How many Dragon Balls must be gathered to summon Shenron?",
+      "options": [
+        "Five",
+        "Seven",
+        "Six",
+        "Nine"
+      ],
+      "answer": 1,
+      "explanation": "Gathering all seven Dragon Balls summons the wish-granting dragon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_251",
+      "question": "What is the civilian name of Sailor Moon?",
+      "options": [
+        "Makoto Kino",
+        "Usagi Tsukino",
+        "Rei Hino",
+        "Ami Mizuno"
+      ],
+      "answer": 1,
+      "explanation": "Usagi Tsukino transforms into Sailor Moon.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_252",
+      "question": "In 'Fullmetal Alchemist', whose soul is bound to a suit of armour?",
+      "options": [
+        "Roy Mustang",
+        "Edward Elric",
+        "Alphonse Elric",
+        "Van Hohenheim"
+      ],
+      "answer": 2,
+      "explanation": "Ed bonded his brother Al's soul to armour after a failed transmutation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_253",
+      "question": "What is the name of Tanjiro's sister who becomes a demon in 'Demon Slayer'?",
+      "options": [
+        "Nezuko",
+        "Mitsuri",
+        "Kanao",
+        "Shinobu"
+      ],
+      "answer": 0,
+      "explanation": "Tanjiro seeks to cure his sister Nezuko.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_254",
+      "question": "Who is the bounty hunter protagonist of 'Cowboy Bebop'?",
+      "options": [
+        "Spike Spiegel",
+        "Edward Wong",
+        "Jet Black",
+        "Vicious"
+      ],
+      "answer": 0,
+      "explanation": "Spike Spiegel hunts bounties aboard the ship Bebop.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_255",
+      "question": "In 'Crash Landing on You', how does Yoon Se-ri end up in North Korea?",
+      "options": [
+        "A shipwreck",
+        "A paragliding accident",
+        "A kidnapping",
+        "A plane crash"
+      ],
+      "answer": 1,
+      "explanation": "A sudden tornado blows her paraglider across the DMZ.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_256",
+      "question": "What animal is Woo Young-woo obsessed with in 'Extraordinary Attorney Woo'?",
+      "options": [
+        "Penguins",
+        "Whales",
+        "Sea turtles",
+        "Dolphins"
+      ],
+      "answer": 1,
+      "explanation": "Woo Young-woo constantly shares facts about whales.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_257",
+      "question": "Which historical Korean kingdom is the setting of the zombie series 'Kingdom'?",
+      "options": [
+        "Baekje",
+        "Goryeo",
+        "Joseon",
+        "Silla"
+      ],
+      "answer": 2,
+      "explanation": "The Netflix series sets a zombie plague in the Joseon dynasty.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_258",
+      "question": "What is the name of the elite private school in the Spanish series 'Elite'?",
+      "options": [
+        "Las Encinas",
+        "El Prado",
+        "San Roque",
+        "Los Pinos"
+      ],
+      "answer": 0,
+      "explanation": "Three scholarship students join Las Encinas in the first season.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_259",
+      "question": "Which was one of the three original lifelines on 'Who Wants to Be a Millionaire'?",
+      "options": [
+        "Ask the Expert",
+        "Phone a Friend",
+        "Double Dip",
+        "Switch the Question"
+      ],
+      "answer": 1,
+      "explanation": "The originals were 50:50, Phone a Friend and Ask the Audience.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_260",
+      "question": "On 'Jeopardy!', in what form must contestants give their responses?",
+      "options": [
+        "A number",
+        "A sentence starting with Yes",
+        "A question",
+        "A single word"
+      ],
+      "answer": 2,
+      "explanation": "Contestants must phrase responses as questions, such as What is.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_261",
+      "question": "What phrase does RuPaul say to eliminated queens on 'RuPaul's Drag Race'?",
+      "options": [
+        "Pack your knives and go",
+        "The tribe has spoken",
+        "You're fired",
+        "Sashay away"
+      ],
+      "answer": 3,
+      "explanation": "RuPaul tells the losing queen to sashay away.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_262",
+      "question": "Who leads the superhero team The Seven in 'The Boys'?",
+      "options": [
+        "A-Train",
+        "Homelander",
+        "The Deep",
+        "Billy Butcher"
+      ],
+      "answer": 1,
+      "explanation": "Homelander is the powerful and unstable leader of The Seven.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_263",
+      "question": "What is the name of the company that employs the 'severed' workers in 'Severance'?",
+      "options": [
+        "Lumon Industries",
+        "Wernham Hogg",
+        "Initech",
+        "Hooli"
+      ],
+      "answer": 0,
+      "explanation": "Mark and his colleagues work on the severed floor at Lumon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_264",
+      "question": "What game does Beth Harmon master in 'The Queen's Gambit'?",
+      "options": [
+        "Go",
+        "Poker",
+        "Chess",
+        "Bridge"
+      ],
+      "answer": 2,
+      "explanation": "Beth is an orphan chess prodigy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_265",
+      "question": "'Arcane' is based on which video game?",
+      "options": [
+        "Dota 2",
+        "League of Legends",
+        "World of Warcraft",
+        "Overwatch"
+      ],
+      "answer": 1,
+      "explanation": "The animated series is set in the League of Legends universe.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_266",
+      "question": "What car do the Winchester brothers drive in 'Supernatural'?",
+      "options": [
+        "1965 Pontiac GTO",
+        "1969 Dodge Charger",
+        "1970 Ford Mustang",
+        "1967 Chevrolet Impala"
+      ],
+      "answer": 3,
+      "explanation": "Dean's black 1967 Impala is nicknamed Baby.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_267",
+      "question": "Before moving to Bel-Air, where did Will grow up in 'The Fresh Prince of Bel-Air'?",
+      "options": [
+        "North Chicago",
+        "South Boston",
+        "West Philadelphia",
+        "East Baltimore"
+      ],
+      "answer": 2,
+      "explanation": "The theme song says he was born and raised in West Philadelphia.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_268",
+      "question": "What is the name of the Banks family's butler in 'The Fresh Prince of Bel-Air'?",
+      "options": [
+        "Geoffrey",
+        "Jeeves",
+        "Alfred",
+        "Hobson"
+      ],
+      "answer": 0,
+      "explanation": "Geoffrey the butler is known for his dry wit.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_269",
+      "question": "In which fictional Wisconsin town is 'That '70s Show' set?",
+      "options": [
+        "Point Place",
+        "Shermer",
+        "Lake Geneva",
+        "Green Bay"
+      ],
+      "answer": 0,
+      "explanation": "The friends hang out in Eric Forman's basement in Point Place.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_270",
+      "question": "In 'Malcolm in the Middle', which actor plays Malcolm's dad Hal?",
+      "options": [
+        "Bob Odenkirk",
+        "Ray Romano",
+        "Jon Cryer",
+        "Bryan Cranston"
+      ],
+      "answer": 3,
+      "explanation": "Bryan Cranston played Hal before starring in 'Breaking Bad'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_271",
+      "question": "What is the family surname in 'Schitt's Creek'?",
+      "options": [
+        "Rosen",
+        "Rose",
+        "Schitt",
+        "Rich"
+      ],
+      "answer": 1,
+      "explanation": "Johnny, Moira, David and Alexis Rose lose their fortune.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_272",
+      "question": "What is the name of the street where 'Desperate Housewives' is set?",
+      "options": [
+        "Magnolia Avenue",
+        "Elm Street",
+        "Wisteria Lane",
+        "Maple Drive"
+      ],
+      "answer": 2,
+      "explanation": "The housewives live on Wisteria Lane in Fairview.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_273",
+      "question": "Which actor played Dr. Doug Ross in 'ER'?",
+      "options": [
+        "Noah Wyle",
+        "Eriq La Salle",
+        "Anthony Edwards",
+        "George Clooney"
+      ],
+      "answer": 3,
+      "explanation": "George Clooney became a star as pediatrician Doug Ross.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_274",
+      "question": "What is the name of the spaceship in 'Firefly'?",
+      "options": [
+        "Rocinante",
+        "Serenity",
+        "Galactica",
+        "Bebop"
+      ],
+      "answer": 1,
+      "explanation": "Captain Mal Reynolds commands the Firefly-class ship Serenity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_275",
+      "question": "What is the fictional California town where 'Buffy the Vampire Slayer' is set?",
+      "options": [
+        "Smallville",
+        "Mystic Falls",
+        "Sunnydale",
+        "Riverdale"
+      ],
+      "answer": 2,
+      "explanation": "Sunnydale sits atop a Hellmouth.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_276",
+      "question": "During which war is 'M*A*S*H' set?",
+      "options": [
+        "World War II",
+        "Gulf War",
+        "Vietnam War",
+        "Korean War"
+      ],
+      "answer": 3,
+      "explanation": "The sitcom follows an army surgical hospital in Korea.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_277",
+      "question": "What was the famous tagline of the first season of 'Heroes'?",
+      "options": [
+        "The truth is out there",
+        "Trust no one",
+        "Save the cheerleader, save the world",
+        "Winter is coming"
+      ],
+      "answer": 2,
+      "explanation": "Claire Bennet was the cheerleader who needed saving.",
+      "difficulty": "hard"
+    }
+  ]
+}

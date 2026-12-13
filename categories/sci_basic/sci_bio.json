@@ -1,0 +1,3115 @@
+{
+  "id": "sci_bio",
+  "name": "Biology",
+  "icon": "🧬",
+  "color": "#CE93D8",
+  "questions": [
+    {
+      "id": "bio_001",
+      "question": "The powerhouse of the cell is:",
+      "options": [
+        "Mitochondria",
+        "Ribosome",
+        "Nucleus",
+        "Golgi apparatus"
+      ],
+      "answer": 0,
+      "explanation": "Mitochondria generate ATP and are called the powerhouse.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_002",
+      "question": "DNA stands for:",
+      "options": [
+        "Deoxyribo Nucleic Acid",
+        "Deoxyribose Nucleic Acid",
+        "Deoxyribonucleic Acid",
+        "Dioxyribonucleic Acid"
+      ],
+      "answer": 2,
+      "explanation": "Correct expansion is Deoxyribonucleic Acid.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_003",
+      "question": "Which vitamin is primarily obtained from sunlight?",
+      "options": [
+        "Vitamin K",
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin A"
+      ],
+      "answer": 1,
+      "explanation": "Vitamin D is synthesized in the skin upon exposure to sunlight.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_004",
+      "question": "The process by which plants make their food is:",
+      "options": [
+        "Photosynthesis",
+        "Fermentation",
+        "Transpiration",
+        "Respiration"
+      ],
+      "answer": 0,
+      "explanation": "Plants convert sunlight into glucose during photosynthesis.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_005",
+      "question": "The largest organ of the human body is:",
+      "options": [
+        "Brain",
+        "Skin",
+        "Heart",
+        "Liver"
+      ],
+      "answer": 1,
+      "explanation": "Skin covers the entire body and regulates temperature.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_006",
+      "question": "Which part of the cell contains genetic material?",
+      "options": [
+        "Mitochondria",
+        "Ribosome",
+        "Nucleus",
+        "Endoplasmic reticulum"
+      ],
+      "answer": 2,
+      "explanation": "Nucleus stores DNA in eukaryotic cells.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_007",
+      "question": "The basic unit of life is:",
+      "options": [
+        "Cell",
+        "Organ",
+        "Organism",
+        "Tissue"
+      ],
+      "answer": 0,
+      "explanation": "Cells are the smallest functional units.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_008",
+      "question": "Which blood cells are responsible for carrying oxygen?",
+      "options": [
+        "Red blood cells",
+        "Platelets",
+        "Plasma",
+        "White blood cells"
+      ],
+      "answer": 0,
+      "explanation": "RBCs contain hemoglobin, which binds oxygen.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_009",
+      "question": "The process of breathing in is called:",
+      "options": [
+        "Exhalation",
+        "Transpiration",
+        "Respiration",
+        "Inhalation"
+      ],
+      "answer": 3,
+      "explanation": "Inhalation = Intake of oxygen-rich air.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_010",
+      "question": "The largest bone in the human body is:",
+      "options": [
+        "Fibula",
+        "Tibia",
+        "Femur",
+        "Humerus"
+      ],
+      "answer": 2,
+      "explanation": "Femur (thigh bone) is the longest and strongest bone.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_011",
+      "question": "Which organ filters blood in the human body?",
+      "options": [
+        "Lungs",
+        "Liver",
+        "Kidney",
+        "Heart"
+      ],
+      "answer": 2,
+      "explanation": "Kidneys remove waste and regulate fluid balance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_012",
+      "question": "The green pigment in plants is:",
+      "options": [
+        "Xanthophyll",
+        "Carotene",
+        "Chlorophyll",
+        "Anthocyanin"
+      ],
+      "answer": 2,
+      "explanation": "Chlorophyll absorbs sunlight for photosynthesis.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_013",
+      "question": "Which system controls involuntary actions?",
+      "options": [
+        "Central nervous system",
+        "Peripheral nervous system",
+        "Autonomic nervous system",
+        "Endocrine system"
+      ],
+      "answer": 2,
+      "explanation": "Autonomic system regulates heart rate, digestion, etc.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_014",
+      "question": "The fluid that surrounds cells is:",
+      "options": [
+        "Interstitial fluid",
+        "Lymph",
+        "Cytoplasm",
+        "Blood"
+      ],
+      "answer": 0,
+      "explanation": "Interstitial fluid bathes cells and exchanges nutrients.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_015",
+      "question": "The study of tissues is called:",
+      "options": [
+        "Anatomy",
+        "Histology",
+        "Physiology",
+        "Cytology"
+      ],
+      "answer": 1,
+      "explanation": "Histology examines microscopic structure of tissues.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_016",
+      "question": "Which hormone regulates blood sugar levels?",
+      "options": [
+        "Estrogen",
+        "Insulin",
+        "Thyroxine",
+        "Adrenaline"
+      ],
+      "answer": 1,
+      "explanation": "Insulin lowers blood glucose by promoting uptake.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_017",
+      "question": "The process of elimination of waste from the body is:",
+      "options": [
+        "Excretion",
+        "Digestion",
+        "Respiration",
+        "Circulation"
+      ],
+      "answer": 0,
+      "explanation": "Excretion removes metabolic waste (e.g., urine, sweat).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_018",
+      "question": "The scientist who proposed the theory of evolution is:",
+      "options": [
+        "Lamarck",
+        "Mendel",
+        "Darwin",
+        "Pasteur"
+      ],
+      "answer": 2,
+      "explanation": "Charles Darwin: Natural selection drives evolution.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_019",
+      "question": "The part of the brain that controls balance is:",
+      "options": [
+        "Hypothalamus",
+        "Cerebellum",
+        "Cerebrum",
+        "Medulla oblongata"
+      ],
+      "answer": 1,
+      "explanation": "Cerebellum coordinates movement and balance.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_020",
+      "question": "The carrier of genetic information is:",
+      "options": [
+        "Lipid",
+        "Protein",
+        "DNA",
+        "Carbohydrate"
+      ],
+      "answer": 2,
+      "explanation": "DNA stores and transmits hereditary information.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_021",
+      "question": "The process by which water moves through a plant is:",
+      "options": [
+        "Osmosis",
+        "Respiration",
+        "Transpiration",
+        "Photosynthesis"
+      ],
+      "answer": 2,
+      "explanation": "Transpiration = Evaporation of water from leaves.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_022",
+      "question": "The largest gland in the human body is:",
+      "options": [
+        "Liver",
+        "Pituitary",
+        "Thyroid",
+        "Pancreas"
+      ],
+      "answer": 0,
+      "explanation": "Liver performs detoxification, metabolism, etc.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_023",
+      "question": "Which cells are responsible for fighting infections?",
+      "options": [
+        "Red blood cells",
+        "Neurons",
+        "White blood cells",
+        "Platelets"
+      ],
+      "answer": 2,
+      "explanation": "WBCs (leukocytes) defend against pathogens.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_024",
+      "question": "The building blocks of proteins are:",
+      "options": [
+        "Glucose",
+        "Fatty acids",
+        "Amino acids",
+        "Nucleotides"
+      ],
+      "answer": 2,
+      "explanation": "Proteins are polymers of amino acids.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_025",
+      "question": "The process of cell division is called:",
+      "options": [
+        "Respiration",
+        "Photosynthesis",
+        "Mitosis",
+        "Meiosis"
+      ],
+      "answer": 2,
+      "explanation": "Mitosis produces identical daughter cells.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_026",
+      "question": "The ribosomes are responsible for:",
+      "options": [
+        "Energy production",
+        "Protein synthesis",
+        "DNA replication",
+        "Lipid storage"
+      ],
+      "answer": 1,
+      "explanation": "Ribosomes translate mRNA into proteins.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_027",
+      "question": "The human body temperature is regulated by:",
+      "options": [
+        "Hypothalamus",
+        "Kidney",
+        "Liver",
+        "Pituitary gland"
+      ],
+      "answer": 0,
+      "explanation": "Hypothalamus acts as the body's thermostat.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_028",
+      "question": "The process of engulfing foreign particles by cells is:",
+      "options": [
+        "Pinocytosis",
+        "Exocytosis",
+        "Osmosis",
+        "Phagocytosis"
+      ],
+      "answer": 3,
+      "explanation": "Phagocytosis = Cell eating (e.g., WBCs).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_029",
+      "question": "The male reproductive organ that produces sperm is:",
+      "options": [
+        "Testes",
+        "Penis",
+        "Scrotum",
+        "Prostate gland"
+      ],
+      "answer": 0,
+      "explanation": "Testes produce sperm and testosterone.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_030",
+      "question": "The female reproductive cell is called:",
+      "options": [
+        "Zygote",
+        "Egg",
+        "Sperm",
+        "Embryo"
+      ],
+      "answer": 1,
+      "explanation": "Egg (ovum) is the female gamete.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_031",
+      "question": "The fusion of sperm and egg is called:",
+      "options": [
+        "Mitosis",
+        "Fertilization",
+        "Meiosis",
+        "Pollination"
+      ],
+      "answer": 1,
+      "explanation": "Forms a zygote (2n) during sexual reproduction.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_032",
+      "question": "The study of heredity and genes is:",
+      "options": [
+        "Evolution",
+        "Genetics",
+        "Ecology",
+        "Taxonomy"
+      ],
+      "answer": 1,
+      "explanation": "Genetics explores inheritance patterns.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_033",
+      "question": "The scientist who discovered the laws of inheritance is:",
+      "options": [
+        "Mendel",
+        "Darwin",
+        "Crick",
+        "Watson"
+      ],
+      "answer": 0,
+      "explanation": "Gregor Mendel: Father of Genetics.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_034",
+      "question": "The double helix structure of DNA was discovered by:",
+      "options": [
+        "Watson and Crick",
+        "Pasteur",
+        "Mendel",
+        "Darwin"
+      ],
+      "answer": 0,
+      "explanation": "1953: Watson and Crick's model.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_035",
+      "question": "The organism that can survive in extreme conditions is:",
+      "options": [
+        "Bacteria",
+        "Virus",
+        "Extremophiles",
+        "Fungi"
+      ],
+      "answer": 2,
+      "explanation": "Extremophiles live in hot springs, salty lakes, etc.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_036",
+      "question": "The process of breaking down food into simpler molecules is:",
+      "options": [
+        "Circulation",
+        "Excretion",
+        "Digestion",
+        "Respiration"
+      ],
+      "answer": 2,
+      "explanation": "Digestion occurs in the stomach and intestines.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_037",
+      "question": "The scientific study of plants is called:",
+      "options": [
+        "Zoology",
+        "Microbiology",
+        "Botany",
+        "Ecology"
+      ],
+      "answer": 2,
+      "explanation": "Botany explores plant structure, growth, and classification.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_038",
+      "question": "The waste product excreted by plants is:",
+      "options": [
+        "Water",
+        "Carbon dioxide",
+        "Oxygen",
+        "Glucose"
+      ],
+      "answer": 2,
+      "explanation": "O₂ is released during photosynthesis.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_039",
+      "question": "The movement of molecules from high to low concentration is:",
+      "options": [
+        "Endocytosis",
+        "Osmosis",
+        "Active transport",
+        "Diffusion"
+      ],
+      "answer": 3,
+      "explanation": "Diffusion = Passive movement (e.g., scent spreading).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_040",
+      "question": "The enzyme that helps in digestion of proteins is:",
+      "options": [
+        "Amylase",
+        "Lipase",
+        "Trypsin",
+        "Pepsin"
+      ],
+      "answer": 3,
+      "explanation": "Pepsin breaks down proteins in the stomach.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_041",
+      "question": "The fluid part of blood is:",
+      "options": [
+        "Cytosol",
+        "Lymph",
+        "Serum",
+        "Plasma"
+      ],
+      "answer": 3,
+      "explanation": "Plasma = Liquid component of blood (55%).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_042",
+      "question": "The organelle responsible for photosynthesis is:",
+      "options": [
+        "Nucleus",
+        "Mitochondria",
+        "Golgi apparatus",
+        "Chloroplast"
+      ],
+      "answer": 3,
+      "explanation": "Chloroplasts contain chlorophyll.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_043",
+      "question": "The process by which water enters plant roots is:",
+      "options": [
+        "Osmosis",
+        "Transpiration",
+        "Photosynthesis",
+        "Respiration"
+      ],
+      "answer": 0,
+      "explanation": "Osmosis drives water absorption in roots.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_044",
+      "question": "The largest artery in the human body is:",
+      "options": [
+        "Aorta",
+        "Carotid artery",
+        "Pulmonary artery",
+        "Femoral artery"
+      ],
+      "answer": 0,
+      "explanation": "Aorta carries oxygenated blood from the heart.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_045",
+      "question": "The study of the structure of the body is:",
+      "options": [
+        "Embryology",
+        "Physiology",
+        "Anatomy",
+        "Histology"
+      ],
+      "answer": 2,
+      "explanation": "Anatomy examines organs, bones, and tissues.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_046",
+      "question": "The main function of the respiratory system is:",
+      "options": [
+        "Hormone secretion",
+        "Excretion",
+        "Digestion",
+        "Oxygen intake and CO₂ removal"
+      ],
+      "answer": 3,
+      "explanation": "Lungs facilitate gas exchange.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_047",
+      "question": "The part of the brain that controls vision is:",
+      "options": [
+        "Parietal lobe",
+        "Temporal lobe",
+        "Frontal lobe",
+        "Occipital lobe"
+      ],
+      "answer": 3,
+      "explanation": "Occipital lobe processes visual signals.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_048",
+      "question": "The process of cell death is called:",
+      "options": [
+        "Meiosis",
+        "Apoptosis",
+        "Osmosis",
+        "Mitosis"
+      ],
+      "answer": 1,
+      "explanation": "Apoptosis = Programmed cell death (e.g., tadpole tail).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_049",
+      "question": "The smallest blood vessels are:",
+      "options": [
+        "Aorta",
+        "Arteries",
+        "Veins",
+        "Capillaries"
+      ],
+      "answer": 3,
+      "explanation": "Capillaries allow nutrient exchange with tissues.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_050",
+      "question": "The organ that stores bile is:",
+      "options": [
+        "Gallbladder",
+        "Stomach",
+        "Liver",
+        "Pancreas"
+      ],
+      "answer": 0,
+      "explanation": "Gallbladder releases bile for fat digestion.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_051",
+      "question": "The scientist who developed the germ theory of disease is:",
+      "options": [
+        "Fleming",
+        "Mendel",
+        "Pasteur",
+        "Darwin"
+      ],
+      "answer": 2,
+      "explanation": "Louis Pasteur: Microbes cause infections.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_052",
+      "question": "The process of copying DNA is called:",
+      "options": [
+        "Mutation",
+        "Translation",
+        "Transcription",
+        "Replication"
+      ],
+      "answer": 3,
+      "explanation": "Replication duplicates DNA before cell division.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_053",
+      "question": "The hormone responsible for growth in humans is:",
+      "options": [
+        "Adrenaline",
+        "Thyroxine",
+        "Insulin",
+        "Growth hormone"
+      ],
+      "answer": 3,
+      "explanation": "Growth hormone (GH) stimulates cell division.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_054",
+      "question": "The study of fungi is called:",
+      "options": [
+        "Phycology",
+        "Virology",
+        "Bacteriology",
+        "Mycology"
+      ],
+      "answer": 3,
+      "explanation": "Mycology explores mushrooms, molds, and yeasts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_055",
+      "question": "The process of converting genetic information into proteins is:",
+      "options": [
+        "Transcription",
+        "Translation",
+        "Replication",
+        "Mutation"
+      ],
+      "answer": 1,
+      "explanation": "Translation = mRNA → Protein (ribosomes).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_056",
+      "question": "The largest phylum in the animal kingdom is:",
+      "options": [
+        "Mollusca",
+        "Annelida",
+        "Chordata",
+        "Arthropoda"
+      ],
+      "answer": 3,
+      "explanation": "Arthropoda includes insects, spiders, crustaceans.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_057",
+      "question": "The organ that detoxifies harmful substances is:",
+      "options": [
+        "Lungs",
+        "Heart",
+        "Liver",
+        "Kidney"
+      ],
+      "answer": 2,
+      "explanation": "Liver metabolizes toxins (e.g., alcohol).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_058",
+      "question": "The process by which plants lose water is:",
+      "options": [
+        "Transpiration",
+        "Photosynthesis",
+        "Respiration",
+        "Osmosis"
+      ],
+      "answer": 0,
+      "explanation": "Transpiration occurs mainly through stomata.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_059",
+      "question": "The scientist who invented the microscope is:",
+      "options": [
+        "Robert Hooke",
+        "Antonie van Leeuwenhoek",
+        "Gregor Mendel",
+        "Louis Pasteur"
+      ],
+      "answer": 1,
+      "explanation": "Leeuwenhoek: First to observe microorganisms.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_061",
+      "question": "The process of maintaining a stable internal environment is:",
+      "options": [
+        "Evolution",
+        "Homeostasis",
+        "Metabolism",
+        "Reproduction"
+      ],
+      "answer": 1,
+      "explanation": "Homeostasis regulates temperature, pH, etc.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_062",
+      "question": "The largest vein in the human body is:",
+      "options": [
+        "Superior vena cava",
+        "Hepatic vein",
+        "Pulmonary vein",
+        "Inferior vena cava"
+      ],
+      "answer": 3,
+      "explanation": "Inferior vena cava returns deoxygenated blood to the heart.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_063",
+      "question": "The enzyme responsible for breaking down starch is:",
+      "options": [
+        "Amylase",
+        "Trypsin",
+        "Pepsin",
+        "Lipase"
+      ],
+      "answer": 0,
+      "explanation": "Amylase converts starch → sugars (saliva, pancreas).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_064",
+      "question": "The part of the ear responsible for balance is:",
+      "options": [
+        "Pinna",
+        "Cochlea",
+        "Semicircular canals",
+        "Eardrum"
+      ],
+      "answer": 2,
+      "explanation": "Semicircular canals detect rotational movement.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_065",
+      "question": "The process of bone formation is:",
+      "options": [
+        "Mineralization",
+        "Ossification",
+        "Calcification",
+        "Resorption"
+      ],
+      "answer": 1,
+      "explanation": "Ossification = Bone development (osteoblasts).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_066",
+      "question": "The scientist who classified organisms into five kingdoms is:",
+      "options": [
+        "Mendel",
+        "Whittaker",
+        "Darwin",
+        "Linnaeus"
+      ],
+      "answer": 1,
+      "explanation": "R.H. Whittaker: Monera, Protista, Fungi, Plantae, Animalia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_067",
+      "question": "The main function of the large intestine is:",
+      "options": [
+        "Digestion of proteins",
+        "Oxygen exchange",
+        "Absorption of water",
+        "Production of bile"
+      ],
+      "answer": 2,
+      "explanation": "Large intestine reabsorbs water and forms feces.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_068",
+      "question": "What is the basic unit of heredity?",
+      "options": [
+        "Protein",
+        "DNA",
+        "Chromosome",
+        "Gene"
+      ],
+      "answer": 3,
+      "explanation": "A gene is the basic unit of heredity. Genes are segments of DNA that contain instructions for making proteins, which determine specific traits passed from parents to offspring.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_069",
+      "question": "Which blood type is known as the universal donor?",
+      "options": [
+        "AB positive",
+        "O negative",
+        "A negative",
+        "B positive"
+      ],
+      "answer": 1,
+      "explanation": "O negative red cells lack A, B and Rh antigens, so almost anyone can receive them.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_070",
+      "question": "What is the process by which plants make their own food using sunlight?",
+      "options": [
+        "Fermentation",
+        "Transpiration",
+        "Photosynthesis",
+        "Respiration"
+      ],
+      "answer": 2,
+      "explanation": "Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce glucose (food) and oxygen. This process occurs primarily in the chloroplasts of plant cells.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_071",
+      "question": "What type of blood cells are responsible for fighting infections?",
+      "options": [
+        "Plasma cells",
+        "White blood cells",
+        "Platelets",
+        "Red blood cells"
+      ],
+      "answer": 1,
+      "explanation": "White blood cells, also called leukocytes, are part of the immune system and help defend the body against infections and foreign invaders. They identify and destroy pathogens like bacteria and viruses.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_072",
+      "question": "Which blood cells help the body fight infection?",
+      "options": [
+        "Platelets",
+        "Plasma cells",
+        "White blood cells",
+        "Red blood cells"
+      ],
+      "answer": 2,
+      "explanation": "White cells hunt germs; red cells carry oxygen and platelets help blood clot.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_073",
+      "question": "Lack of which vitamin causes scurvy?",
+      "options": [
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin B12",
+        "Vitamin K"
+      ],
+      "answer": 0,
+      "explanation": "Without vitamin C the body can't make collagen, so gums bleed and wounds heal slowly.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_074",
+      "question": "What is the normal human body temperature in degrees Celsius?",
+      "options": [
+        "37°C",
+        "39°C",
+        "40°C",
+        "35°C"
+      ],
+      "answer": 0,
+      "explanation": "The normal human body temperature is approximately 37°C (98.6°F). This temperature is maintained through thermoregulation, a process controlled by the hypothalamus in the brain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio_075",
+      "question": "What is the function of hemoglobin in red blood cells?",
+      "options": [
+        "Clot blood",
+        "Transport oxygen",
+        "Digest food",
+        "Fight infections"
+      ],
+      "answer": 1,
+      "explanation": "Hemoglobin is a protein in red blood cells that binds to oxygen in the lungs and transports it to tissues throughout the body. It also helps transport carbon dioxide back to the lungs for exhalation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_076",
+      "question": "Which process involves the division of a single cell into two identical daughter cells?",
+      "options": [
+        "Meiosis",
+        "Mitosis",
+        "Budding",
+        "Binary fission"
+      ],
+      "answer": 1,
+      "explanation": "Mitosis is the process of cell division that produces two genetically identical daughter cells from a single parent cell. It is essential for growth, tissue repair, and asexual reproduction in organisms.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_077",
+      "question": "What is the name of the pigment that gives plants their green color?",
+      "options": [
+        "Chlorophyll",
+        "Carotene",
+        "Anthocyanin",
+        "Xanthophyll"
+      ],
+      "answer": 0,
+      "explanation": "Chlorophyll is the green pigment found in chloroplasts that absorbs light energy for photosynthesis. It primarily absorbs blue and red light while reflecting green light, giving plants their characteristic color.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_078",
+      "question": "What type of organism can produce its own food from inorganic substances?",
+      "options": [
+        "Parasite",
+        "Saprophyte",
+        "Autotroph",
+        "Heterotroph"
+      ],
+      "answer": 2,
+      "explanation": "Autotrophs are organisms that can produce their own food from inorganic substances using light or chemical energy. Plants, algae, and some bacteria are autotrophs that form the base of most food chains.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_079",
+      "question": "Which chamber of the human heart receives oxygenated blood from the lungs?",
+      "options": [
+        "Right atrium",
+        "Right ventricle",
+        "Left atrium",
+        "Left ventricle"
+      ],
+      "answer": 2,
+      "explanation": "The left atrium receives oxygenated blood from the lungs through the pulmonary veins. This blood then flows to the left ventricle, which pumps it to the rest of the body through the aorta.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_080",
+      "question": "What is the term for organisms that live in or on another organism and derive nutrients at the host's expense?",
+      "options": [
+        "Parasites",
+        "Commensals",
+        "Saprophytes",
+        "Mutualists"
+      ],
+      "answer": 0,
+      "explanation": "Parasites are organisms that live in or on a host organism and obtain nutrients at the host's expense, often causing harm. Examples include tapeworms, ticks, and malaria-causing Plasmodium.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_081",
+      "question": "Which enzyme in saliva begins the digestion of carbohydrates?",
+      "options": [
+        "Amylase",
+        "Pepsin",
+        "Trypsin",
+        "Lipase"
+      ],
+      "answer": 0,
+      "explanation": "Salivary amylase, also called ptyalin, is an enzyme in saliva that begins breaking down starch into simpler sugars in the mouth. This is the first step of carbohydrate digestion.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_082",
+      "question": "What is the diploid chromosome number in humans?",
+      "options": [
+        "92",
+        "23",
+        "46",
+        "69"
+      ],
+      "answer": 2,
+      "explanation": "Humans have 46 chromosomes in their somatic (non-sex) cells, which is the diploid number (2n). These chromosomes consist of 22 pairs of autosomes and one pair of sex chromosomes (XX or XY).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio_083",
+      "question": "Which of these is NOT a function of the liver?",
+      "options": [
+        "Detoxification of blood",
+        "Production of insulin",
+        "Metabolism of fats and proteins",
+        "Production of bile"
+      ],
+      "answer": 1,
+      "explanation": "Insulin is produced by the beta cells of the pancreas, not the liver. The liver's many functions include producing bile, detoxifying blood, metabolizing nutrients, and synthesizing proteins like albumin.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_084",
+      "question": "In protein synthesis, what is the role of transfer RNA (tRNA)?",
+      "options": [
+        "Unwinds the DNA double helix",
+        "Carries the genetic code from DNA to the ribosome",
+        "Catalyzes the formation of peptide bonds",
+        "Brings amino acids to the ribosome"
+      ],
+      "answer": 3,
+      "explanation": "Transfer RNA (tRNA) molecules act as adaptors in protein synthesis. Each tRNA molecule carries a specific amino acid and has an anticodon that matches a corresponding codon on the messenger RNA (mRNA) at the ribosome.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_085",
+      "question": "A person with type AB blood can safely receive a transfusion of which blood type(s)?",
+      "options": [
+        "Types A, B, AB, and O",
+        "Type AB only",
+        "Type A only",
+        "Type B and Type O only"
+      ],
+      "answer": 0,
+      "explanation": "Individuals with type AB blood are considered 'universal recipients' because their red blood cells have both A and B antigens and their plasma does not contain anti-A or anti-B antibodies. They can receive blood from any ABO type.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_086",
+      "question": "What is the main function of the Calvin cycle?",
+      "options": [
+        "Fix carbon dioxide into organic molecules",
+        "Capture light energy",
+        "Produce ATP and NADPH",
+        "Split water to release oxygen"
+      ],
+      "answer": 0,
+      "explanation": "The Calvin cycle, also known as the light-independent reactions of photosynthesis, uses the ATP and NADPH produced during the light-dependent reactions to fix atmospheric carbon dioxide into glucose and other organic molecules.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_087",
+      "question": "What is the primary function of the Golgi apparatus in post-translational modification?",
+      "options": [
+        "Glycosylation",
+        "Ubiquitination",
+        "Acetylation",
+        "Phosphorylation"
+      ],
+      "answer": 0,
+      "explanation": "The Golgi apparatus is primarily responsible for glycosylation, the addition of carbohydrate groups to proteins. This includes both N-linked and O-linked glycosylation, which are crucial for protein folding, stability, and function.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_088",
+      "question": "In the Calvin cycle, which enzyme catalyzes the first step of carbon fixation?",
+      "options": [
+        "Aldolase",
+        "RuBisCO",
+        "Phosphoglycerate kinase",
+        "Transketolase"
+      ],
+      "answer": 1,
+      "explanation": "RuBisCO (Ribulose-1,5-bisphosphate carboxylase/oxygenase) catalyzes the fixation of CO2 to ribulose-1,5-bisphosphate, forming two molecules of 3-phosphoglycerate. It is considered the most abundant enzyme on Earth.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_089",
+      "question": "Which molecular mechanism is primarily responsible for X-inactivation in female mammals?",
+      "options": [
+        "MicroRNA silencing",
+        "Histone modification only",
+        "Xist RNA coating",
+        "DNA methylation only"
+      ],
+      "answer": 2,
+      "explanation": "X-inactivation is mediated by Xist (X-inactive specific transcript) long non-coding RNA, which coats one X chromosome and recruits repressive chromatin modifiers, leading to heterochromatin formation and transcriptional silencing.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_090",
+      "question": "In the electron transport chain, which complex does NOT pump protons across the inner mitochondrial membrane?",
+      "options": [
+        "Complex IV",
+        "Complex II",
+        "Complex I",
+        "Complex III"
+      ],
+      "answer": 1,
+      "explanation": "Complex II (succinate dehydrogenase) does not pump protons. It only transfers electrons from succinate to ubiquinone. Complexes I, III, and IV are proton pumps that contribute to the electrochemical gradient.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_091",
+      "question": "What type of selection is occurring when heterozygotes have higher fitness than either homozygote?",
+      "options": [
+        "Stabilizing selection",
+        "Disruptive selection",
+        "Balancing selection",
+        "Directional selection"
+      ],
+      "answer": 2,
+      "explanation": "Balancing selection, specifically heterozygote advantage (overdominance), maintains genetic variation by favoring heterozygotes. The classic example is sickle cell trait providing malaria resistance while avoiding severe anemia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_092",
+      "question": "Which transcription factor is known as the 'master regulator' of pluripotency in embryonic stem cells?",
+      "options": [
+        "Klf4",
+        "Sox2",
+        "Oct4",
+        "Nanog"
+      ],
+      "answer": 2,
+      "explanation": "Oct4 (Octamer-binding transcription factor 4) is considered the master regulator of pluripotency. It works with Sox2 and Nanog to maintain the undifferentiated state of embryonic stem cells.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_093",
+      "question": "In immunology, which process generates antibody diversity through random recombination of gene segments?",
+      "options": [
+        "Class switching",
+        "Somatic hypermutation",
+        "Clonal selection",
+        "V(D)J recombination"
+      ],
+      "answer": 3,
+      "explanation": "V(D)J recombination is the mechanism by which T and B cells randomly assemble different gene segments (Variable, Diversity, and Joining) to produce a diverse repertoire of antigen receptors.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_094",
+      "question": "What is the fate of the neural crest cells during vertebrate development?",
+      "options": [
+        "Form the notochord",
+        "Form the central nervous system",
+        "Form the neural tube",
+        "Form peripheral nervous system and melanocytes"
+      ],
+      "answer": 3,
+      "explanation": "Neural crest cells are multipotent cells that migrate from the neural tube and differentiate into diverse cell types including peripheral neurons, Schwann cells, melanocytes, craniofacial cartilage, and smooth muscle.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_095",
+      "question": "Which enzyme complex is deficient in individuals with Leigh syndrome affecting mitochondrial function?",
+      "options": [
+        "ATP synthase",
+        "Complex I or IV",
+        "Pyruvate dehydrogenase",
+        "Citrate synthase"
+      ],
+      "answer": 1,
+      "explanation": "Leigh syndrome is a severe neurological disorder caused by defects in mitochondrial energy production, most commonly affecting Complex I (NADH dehydrogenase) or Complex IV (cytochrome c oxidase) of the electron transport chain.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_096",
+      "question": "In plant biology, what is the role of the Casparian strip in the endodermis?",
+      "options": [
+        "Conducts photosynthesis",
+        "Prevents apoplastic movement of water",
+        "Stores starch",
+        "Facilitates water absorption"
+      ],
+      "answer": 1,
+      "explanation": "The Casparian strip is a band of suberin in the endodermal cell walls that blocks the apoplastic pathway, forcing water and solutes to pass through the selectively permeable cell membranes, allowing the plant to control mineral uptake.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_097",
+      "question": "Which phenomenon explains why the recombination frequency between two genes cannot exceed 50%?",
+      "options": [
+        "Independent assortment",
+        "Genetic drift",
+        "Gene linkage",
+        "Crossing over limitation"
+      ],
+      "answer": 0,
+      "explanation": "When genes are on different chromosomes or very far apart on the same chromosome, they assort independently, producing a maximum of 50% recombinant offspring (equal to parental types). This represents the limit of observable recombination.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_098",
+      "question": "What is the primary mechanism by which CRISPR-Cas9 recognizes its target DNA sequence?",
+      "options": [
+        "Protein-DNA recognition",
+        "Methylation pattern",
+        "Restriction site recognition",
+        "Guide RNA complementarity"
+      ],
+      "answer": 3,
+      "explanation": "CRISPR-Cas9 uses a guide RNA (gRNA) that is complementary to the target DNA sequence. The gRNA directs the Cas9 nuclease to the specific genomic location through Watson-Crick base pairing, followed by DNA cleavage.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_099",
+      "question": "In the sliding filament theory of muscle contraction, what causes the power stroke?",
+      "options": [
+        "ATP binding to myosin",
+        "ATP hydrolysis",
+        "Release of inorganic phosphate from myosin",
+        "Calcium binding to troponin"
+      ],
+      "answer": 2,
+      "explanation": "The power stroke occurs when inorganic phosphate (Pi) is released from the myosin head, causing a conformational change that pulls the actin filament. ADP is subsequently released, and ATP binding causes detachment.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_100",
+      "question": "Which structure in prokaryotes is functionally analogous to the spliceosome in eukaryotes?",
+      "options": [
+        "None - prokaryotes lack introns",
+        "Ribosome",
+        "Sigma factor",
+        "RNA polymerase"
+      ],
+      "answer": 0,
+      "explanation": "Prokaryotic genes generally lack introns, so they do not require splicing machinery like the spliceosome. Their genes are typically continuous coding sequences that are directly translated from mRNA.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_101",
+      "question": "What is the biochemical basis of sickle cell anemia at the molecular level?",
+      "options": [
+        "Nonsense mutation",
+        "Frameshift mutation",
+        "Point mutation causing Glu to Val substitution",
+        "Deletion in beta-globin gene"
+      ],
+      "answer": 2,
+      "explanation": "Sickle cell anemia results from a single nucleotide substitution (A to T) in the beta-globin gene, replacing glutamic acid with valine at position 6. This causes hemoglobin to polymerize under low oxygen, deforming red blood cells.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_102",
+      "question": "In synaptic transmission, which ion influx directly triggers neurotransmitter release?",
+      "options": [
+        "Potassium",
+        "Chloride",
+        "Sodium",
+        "Calcium"
+      ],
+      "answer": 3,
+      "explanation": "Calcium ion influx through voltage-gated calcium channels at the presynaptic terminal directly triggers the fusion of synaptic vesicles with the membrane and subsequent neurotransmitter release into the synaptic cleft.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_103",
+      "question": "Which enzyme is responsible for removing supercoiled tension ahead of the replication fork?",
+      "options": [
+        "Ligase",
+        "Primase",
+        "Topoisomerase",
+        "Helicase"
+      ],
+      "answer": 2,
+      "explanation": "Topoisomerases (especially topoisomerase II or DNA gyrase in prokaryotes) relieve the tension from supercoiling that builds up ahead of the replication fork as helicase unwinds the DNA double helix.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_104",
+      "question": "What is the primary role of microRNAs (miRNAs) in gene regulation?",
+      "options": [
+        "Transcriptional activation",
+        "DNA methylation",
+        "Histone modification",
+        "Post-transcriptional silencing"
+      ],
+      "answer": 3,
+      "explanation": "MicroRNAs are small non-coding RNAs that bind to complementary sequences in mRNA targets, leading to translational repression or mRNA degradation, thus regulating gene expression post-transcriptionally.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_105",
+      "question": "In the Hardy-Weinberg equilibrium, which condition is violated by genetic drift?",
+      "options": [
+        "No mutation",
+        "Random mating",
+        "No migration",
+        "Large population size"
+      ],
+      "answer": 3,
+      "explanation": "Genetic drift has a stronger effect in small populations where random sampling errors can significantly change allele frequencies. Hardy-Weinberg equilibrium assumes an infinitely large population to eliminate random sampling effects.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_106",
+      "question": "Which cellular process is directly inhibited by colchicine, making it useful in treating gout?",
+      "options": [
+        "Actin polymerization",
+        "Microtubule assembly",
+        "DNA replication",
+        "Protein synthesis"
+      ],
+      "answer": 1,
+      "explanation": "Colchicine binds to tubulin and prevents microtubule polymerization. In gout treatment, it inhibits neutrophil migration and phagocytosis by disrupting their microtubule-dependent cellular functions.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_107",
+      "question": "What is the primary function of telomerase in cellular aging?",
+      "options": [
+        "Extends telomeres",
+        "Repairs DNA damage",
+        "Prevents apoptosis",
+        "Enhances mitosis"
+      ],
+      "answer": 0,
+      "explanation": "Telomerase is a reverse transcriptase that adds TTAGGG repeats to chromosome ends (telomeres), counteracting the end-replication problem. Its absence in most somatic cells contributes to cellular senescence.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_108",
+      "question": "In bacterial gene regulation, what is the function of the lac repressor protein?",
+      "options": [
+        "Synthesizes cAMP",
+        "Activates transcription",
+        "Blocks RNA polymerase binding",
+        "Degrades lactose"
+      ],
+      "answer": 2,
+      "explanation": "The lac repressor binds to the operator region of the lac operon, physically blocking RNA polymerase from transcribing the genes. When lactose is present, it binds the repressor, causing it to release from the DNA.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_109",
+      "question": "Which membrane protein complex is defective in cystic fibrosis?",
+      "options": [
+        "Glucose transporter",
+        "Sodium channel",
+        "CFTR chloride channel",
+        "Aquaporin"
+      ],
+      "answer": 2,
+      "explanation": "Cystic fibrosis is caused by mutations in the CFTR (Cystic Fibrosis Transmembrane conductance Regulator) gene, which encodes a chloride channel. The most common mutation (ΔF508) prevents proper protein folding.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_110",
+      "question": "What is the immediate energy source for the Na+/K+ ATPase pump?",
+      "options": [
+        "Proton gradient",
+        "ATP",
+        "NADH",
+        "GTP"
+      ],
+      "answer": 1,
+      "explanation": "The Na+/K+ ATPase directly hydrolyzes ATP to pump 3 Na+ ions out and 2 K+ ions into the cell against their concentration gradients, maintaining the resting membrane potential and cell volume.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_111",
+      "question": "In eukaryotic transcription, which RNA polymerase transcribes protein-coding genes?",
+      "options": [
+        "RNA polymerase II",
+        "RNA polymerase IV",
+        "RNA polymerase I",
+        "RNA polymerase III"
+      ],
+      "answer": 0,
+      "explanation": "RNA polymerase II transcribes all protein-coding genes (mRNA), as well as microRNAs and long non-coding RNAs. RNA pol I transcribes rRNA, and RNA pol III transcribes tRNA and other small RNAs.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_112",
+      "question": "What is the primary mechanism of antibiotic resistance conferred by beta-lactamase enzymes?",
+      "options": [
+        "Efflux pump activation",
+        "Drug inactivation",
+        "Decreased permeability",
+        "Target site modification"
+      ],
+      "answer": 1,
+      "explanation": "Beta-lactamase enzymes hydrolyze the beta-lactam ring structure of penicillins and cephalosporins, inactivating these antibiotics before they can inhibit bacterial cell wall synthesis.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_113",
+      "question": "Which process describes the conversion of atmospheric nitrogen into ammonia by bacteria?",
+      "options": [
+        "Denitrification",
+        "Nitrogen fixation",
+        "Ammonification",
+        "Nitrification"
+      ],
+      "answer": 1,
+      "explanation": "Nitrogen fixation is performed by bacteria like Rhizobium using the nitrogenase enzyme complex to reduce atmospheric N2 to ammonia (NH3), making nitrogen available to plants. This process requires significant energy (16 ATP per N2).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_114",
+      "question": "In classical conditioning, what term describes the weakening of a conditioned response when the conditioned stimulus is repeatedly presented without the unconditioned stimulus?",
+      "options": [
+        "Extinction",
+        "Sensitization",
+        "Habituation",
+        "Generalization"
+      ],
+      "answer": 0,
+      "explanation": "Extinction occurs when the conditioned stimulus is repeatedly presented without the unconditioned stimulus, leading to a gradual decrease in the conditioned response, though the association is not completely forgotten (spontaneous recovery can occur).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_115",
+      "question": "What is the role of RecA protein in bacterial DNA repair?",
+      "options": [
+        "Unwinds DNA helices",
+        "Excises damaged bases",
+        "Seals DNA nicks",
+        "Catalyzes homologous recombination"
+      ],
+      "answer": 3,
+      "explanation": "RecA protein is essential for homologous recombination and SOS DNA repair in bacteria. It promotes strand exchange between damaged DNA and an undamaged homologous template, allowing accurate repair.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_116",
+      "question": "Which cellular structure is responsible for the formation of the mitotic spindle?",
+      "options": [
+        "Kinetochores",
+        "Centrioles",
+        "Nuclear envelope",
+        "Centrosomes"
+      ],
+      "answer": 3,
+      "explanation": "Centrosomes are the main microtubule-organizing centers (MTOCs) that nucleate and organize the mitotic spindle. They contain a pair of centrioles surrounded by pericentriolar material that nucleates microtubules.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_117",
+      "question": "In photosynthesis, what is the role of ferredoxin in the light reactions?",
+      "options": [
+        "Transfers electrons to NADP+ reductase",
+        "Generates ATP",
+        "Pumps protons",
+        "Accepts electrons from Photosystem II"
+      ],
+      "answer": 0,
+      "explanation": "Ferredoxin is an iron-sulfur protein that accepts electrons from Photosystem I and transfers them to ferredoxin-NADP+ reductase (FNR), which reduces NADP+ to NADPH for use in the Calvin cycle.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_118",
+      "question": "What is the molecular basis of blood type incompatibility in ABO system?",
+      "options": [
+        "Antibody-antigen reactions",
+        "pH differences",
+        "Enzyme deficiency",
+        "Different protein structures"
+      ],
+      "answer": 0,
+      "explanation": "Blood type incompatibility occurs when antibodies in the recipient's plasma recognize foreign carbohydrate antigens on donor red blood cells, causing agglutination. Type A has anti-B antibodies, type B has anti-A, and type O has both.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_119",
+      "question": "Which enzyme is deficient in phenylketonuria (PKU)?",
+      "options": [
+        "Phenylalanine hydroxylase",
+        "Tryptophan hydroxylase",
+        "Tyrosinase",
+        "Homogentisate oxidase"
+      ],
+      "answer": 0,
+      "explanation": "PKU results from deficiency of phenylalanine hydroxylase, which converts phenylalanine to tyrosine. Accumulated phenylalanine is converted to phenylpyruvate, causing intellectual disability if untreated. Early dietary restriction prevents symptoms.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_120",
+      "question": "In the citric acid cycle, which enzyme catalyzes the rate-limiting step?",
+      "options": [
+        "Isocitrate dehydrogenase",
+        "Succinate dehydrogenase",
+        "Citrate synthase",
+        "Alpha-ketoglutarate dehydrogenase"
+      ],
+      "answer": 0,
+      "explanation": "Isocitrate dehydrogenase catalyzes the rate-limiting step, converting isocitrate to alpha-ketoglutarate while producing NADH and CO2. It is allosterically activated by ADP and Ca2+ and inhibited by ATP and NADH.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_121",
+      "question": "What is the primary mechanism of action of statins in lowering cholesterol?",
+      "options": [
+        "Inhibit HMG-CoA reductase",
+        "Promote bile acid secretion",
+        "Enhance LDL receptor expression",
+        "Inhibit cholesterol absorption"
+      ],
+      "answer": 0,
+      "explanation": "Statins competitively inhibit HMG-CoA reductase, the rate-limiting enzyme in cholesterol biosynthesis. This leads to upregulation of LDL receptors on hepatocytes, increasing LDL clearance from blood.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_122",
+      "question": "Which molecule serves as the electron acceptor in lactic acid fermentation?",
+      "options": [
+        "Oxygen",
+        "Pyruvate",
+        "NAD+",
+        "Acetyl-CoA"
+      ],
+      "answer": 1,
+      "explanation": "In lactic acid fermentation, pyruvate serves as the electron acceptor, being reduced to lactate by NADH. This regenerates NAD+ for glycolysis to continue in the absence of oxygen.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_123",
+      "question": "What is the function of the signal recognition particle (SRP) in protein synthesis?",
+      "options": [
+        "Catalyzes peptide bonds",
+        "Initiates translation",
+        "Targets proteins to ER",
+        "Degrades misfolded proteins"
+      ],
+      "answer": 2,
+      "explanation": "SRP recognizes the signal sequence on nascent polypeptides emerging from ribosomes and directs the ribosome-mRNA complex to the ER membrane, where proteins destined for secretion or membrane insertion are synthesized.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_124",
+      "question": "In epigenetics, what is the primary function of DNA methyltransferases (DNMTs)?",
+      "options": [
+        "Add methyl groups to cytosine",
+        "Acetylate histones",
+        "Cleave DNA",
+        "Remove methyl groups"
+      ],
+      "answer": 0,
+      "explanation": "DNMTs catalyze the addition of methyl groups to cytosine residues, particularly in CpG dinucleotides. This methylation generally represses gene transcription and plays crucial roles in development, genomic imprinting, and X-inactivation.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bio_125",
+      "question": "Which cell organelle is primarily responsible for autophagy?",
+      "options": [
+        "Proteasome",
+        "Lysosome",
+        "Peroxisome",
+        "Ribosome"
+      ],
+      "answer": 1,
+      "explanation": "Lysosomes are the primary organelles for autophagy, degrading damaged organelles, protein aggregates, and pathogens. Autophagosomes engulf cellular components and fuse with lysosomes, where acidic hydrolases break down the contents.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_101",
+      "question": "How many bones are there in an adult human body?",
+      "options": [
+        "206",
+        "212",
+        "196",
+        "300"
+      ],
+      "answer": 0,
+      "explanation": "Babies have more bones that fuse over time.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_102",
+      "question": "Which is the smallest bone in the human body?",
+      "options": [
+        "Stapes",
+        "Incus",
+        "Malleus",
+        "Femur"
+      ],
+      "answer": 0,
+      "explanation": "The stapes is in the middle ear.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_103",
+      "question": "Which blood group is called the universal donor?",
+      "options": [
+        "O negative",
+        "AB positive",
+        "B negative",
+        "A positive"
+      ],
+      "answer": 0,
+      "explanation": "O negative red cells suit most recipients.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_104",
+      "question": "Which blood group is called the universal recipient?",
+      "options": [
+        "A negative",
+        "O negative",
+        "AB positive",
+        "B positive"
+      ],
+      "answer": 2,
+      "explanation": "AB positive can receive red cells from all groups.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_105",
+      "question": "Deficiency of Vitamin C causes which disease?",
+      "options": [
+        "Beriberi",
+        "Scurvy",
+        "Night blindness",
+        "Rickets"
+      ],
+      "answer": 1,
+      "explanation": "Scurvy causes bleeding gums.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_106",
+      "question": "Deficiency of Vitamin A causes which condition?",
+      "options": [
+        "Scurvy",
+        "Anaemia",
+        "Rickets",
+        "Night blindness"
+      ],
+      "answer": 3,
+      "explanation": "Vitamin A is needed for vision.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_107",
+      "question": "How many chromosomes are there in a normal human body cell?",
+      "options": [
+        "48",
+        "46",
+        "23",
+        "44"
+      ],
+      "answer": 1,
+      "explanation": "They are arranged in 23 pairs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_108",
+      "question": "What is the average lifespan of a human red blood cell?",
+      "options": [
+        "About 120 days",
+        "About 30 days",
+        "About 7 days",
+        "About 1 year"
+      ],
+      "answer": 0,
+      "explanation": "Old RBCs are removed by the spleen.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_109",
+      "question": "What is the functional unit of the kidney?",
+      "options": [
+        "Nephron",
+        "Alveolus",
+        "Villus",
+        "Neuron"
+      ],
+      "answer": 0,
+      "explanation": "Each kidney has about a million nephrons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_110",
+      "question": "Which gland is known as the master gland?",
+      "options": [
+        "Pancreas",
+        "Pituitary",
+        "Thyroid",
+        "Adrenal"
+      ],
+      "answer": 1,
+      "explanation": "It controls many other glands.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_111",
+      "question": "Where are the air sacs (alveoli) found?",
+      "options": [
+        "Kidneys",
+        "Lungs",
+        "Heart",
+        "Liver"
+      ],
+      "answer": 1,
+      "explanation": "Gas exchange happens in the alveoli.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_112",
+      "question": "Which animal is the largest mammal?",
+      "options": [
+        "Blue whale",
+        "Sperm whale",
+        "Giraffe",
+        "African elephant"
+      ],
+      "answer": 0,
+      "explanation": "Blue whales can exceed 30 m long.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_113",
+      "question": "Which pigment gives human skin its colour?",
+      "options": [
+        "Melanin",
+        "Chlorophyll",
+        "Keratin",
+        "Haemoglobin"
+      ],
+      "answer": 0,
+      "explanation": "Melanin protects against UV rays.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_114",
+      "question": "Malaria is caused by which type of organism?",
+      "options": [
+        "Bacterium",
+        "Virus",
+        "Protozoan (Plasmodium)",
+        "Fungus"
+      ],
+      "answer": 2,
+      "explanation": "It spreads through female Anopheles mosquitoes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_115",
+      "question": "Who first observed and named cells?",
+      "options": [
+        "Robert Hooke",
+        "Matthias Schleiden",
+        "Robert Brown",
+        "Rudolf Virchow"
+      ],
+      "answer": 0,
+      "explanation": "He saw cork cells in 1665.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_116",
+      "question": "Cell theory was proposed by?",
+      "options": [
+        "Mendel and Morgan",
+        "Watson and Crick",
+        "Schleiden and Schwann",
+        "Hooke and Brown"
+      ],
+      "answer": 2,
+      "explanation": "Proposed in 1838-39.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_117",
+      "question": "Who stated that all cells arise from pre-existing cells?",
+      "options": [
+        "Theodor Schwann",
+        "Robert Hooke",
+        "Louis Pasteur",
+        "Rudolf Virchow"
+      ],
+      "answer": 3,
+      "explanation": "'Omnis cellula e cellula' (1855).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_118",
+      "question": "Which organelle is the site of protein synthesis?",
+      "options": [
+        "Ribosome",
+        "Vacuole",
+        "Lysosome",
+        "Golgi apparatus"
+      ],
+      "answer": 0,
+      "explanation": "Ribosomes translate mRNA.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_119",
+      "question": "What is the main function of the Golgi apparatus?",
+      "options": [
+        "Photosynthesis",
+        "Packaging and secretion of proteins",
+        "DNA replication",
+        "Energy production"
+      ],
+      "answer": 1,
+      "explanation": "It modifies and ships proteins.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_120",
+      "question": "Plant cell walls are mainly made of?",
+      "options": [
+        "Cellulose",
+        "Starch",
+        "Peptidoglycan",
+        "Chitin"
+      ],
+      "answer": 0,
+      "explanation": "Cellulose is a glucose polymer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_121",
+      "question": "Fungal cell walls are mainly made of?",
+      "options": [
+        "Lignin",
+        "Cellulose",
+        "Chitin",
+        "Pectin"
+      ],
+      "answer": 2,
+      "explanation": "Chitin also forms insect exoskeletons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_122",
+      "question": "Bacterial cell walls are made of?",
+      "options": [
+        "Keratin",
+        "Cellulose",
+        "Chitin",
+        "Peptidoglycan"
+      ],
+      "answer": 3,
+      "explanation": "Penicillin blocks its synthesis.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_123",
+      "question": "Which is the longest cell in the human body?",
+      "options": [
+        "Neuron",
+        "Red blood cell",
+        "Egg cell",
+        "Muscle cell"
+      ],
+      "answer": 0,
+      "explanation": "Some neurons are over a metre long.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_124",
+      "question": "How many chambers does the human heart have?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "Two atria and two ventricles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_125",
+      "question": "Which structure is the natural pacemaker of the heart?",
+      "options": [
+        "Bundle of His",
+        "AV node",
+        "Sinoatrial (SA) node",
+        "Purkinje fibres"
+      ],
+      "answer": 2,
+      "explanation": "It sets the heart rhythm.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_126",
+      "question": "What is the normal blood pressure of an adult?",
+      "options": [
+        "160/90 mmHg",
+        "120/80 mmHg",
+        "100/60 mmHg",
+        "140/100 mmHg"
+      ],
+      "answer": 1,
+      "explanation": "Systolic over diastolic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_127",
+      "question": "Which vitamin is essential for blood clotting?",
+      "options": [
+        "Vitamin E",
+        "Vitamin C",
+        "Vitamin K",
+        "Vitamin A"
+      ],
+      "answer": 2,
+      "explanation": "It helps make clotting factors.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_128",
+      "question": "Deficiency of Vitamin B1 (thiamine) causes?",
+      "options": [
+        "Scurvy",
+        "Pellagra",
+        "Beriberi",
+        "Rickets"
+      ],
+      "answer": 2,
+      "explanation": "It affects nerves and heart.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_129",
+      "question": "Pellagra is caused by deficiency of?",
+      "options": [
+        "Vitamin B12",
+        "Vitamin D",
+        "Niacin (Vitamin B3)",
+        "Vitamin C"
+      ],
+      "answer": 2,
+      "explanation": "Symptoms: dermatitis, diarrhoea, dementia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_130",
+      "question": "Goitre is caused by deficiency of?",
+      "options": [
+        "Calcium",
+        "Iodine",
+        "Zinc",
+        "Iron"
+      ],
+      "answer": 1,
+      "explanation": "Iodine is needed for thyroid hormones.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_131",
+      "question": "Which metal is present in haemoglobin?",
+      "options": [
+        "Iron",
+        "Copper",
+        "Magnesium",
+        "Zinc"
+      ],
+      "answer": 0,
+      "explanation": "Iron binds oxygen.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_132",
+      "question": "Which metal is present at the centre of chlorophyll?",
+      "options": [
+        "Magnesium",
+        "Manganese",
+        "Iron",
+        "Copper"
+      ],
+      "answer": 0,
+      "explanation": "It is a porphyrin ring with Mg.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_133",
+      "question": "Which blood cells help in clotting?",
+      "options": [
+        "Lymphocytes",
+        "Neutrophils",
+        "Red blood cells",
+        "Platelets"
+      ],
+      "answer": 3,
+      "explanation": "Platelets form plugs at wounds.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_134",
+      "question": "Leukaemia is a cancer of?",
+      "options": [
+        "Lungs",
+        "Blood-forming tissues",
+        "Skin",
+        "Bones only"
+      ],
+      "answer": 1,
+      "explanation": "It causes abnormal white blood cells.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_135",
+      "question": "Which hormone causes the 'fight or flight' response?",
+      "options": [
+        "Oestrogen",
+        "Adrenaline",
+        "Thyroxine",
+        "Insulin"
+      ],
+      "answer": 1,
+      "explanation": "It is secreted by the adrenal glands.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_136",
+      "question": "Which hormone is produced by the thyroid gland?",
+      "options": [
+        "Cortisol",
+        "Adrenaline",
+        "Thyroxine",
+        "Glucagon"
+      ],
+      "answer": 2,
+      "explanation": "It regulates metabolism.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_137",
+      "question": "Which hormone regulates the sleep-wake cycle?",
+      "options": [
+        "Serotonin",
+        "Melatonin",
+        "Insulin",
+        "Oxytocin"
+      ],
+      "answer": 1,
+      "explanation": "It is secreted by the pineal gland.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_138",
+      "question": "Diabetes insipidus is caused by deficiency of?",
+      "options": [
+        "Glucagon",
+        "Insulin",
+        "ADH (vasopressin)",
+        "Thyroxine"
+      ],
+      "answer": 2,
+      "explanation": "The kidneys cannot conserve water.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_139",
+      "question": "The islets of Langerhans are found in which organ?",
+      "options": [
+        "Kidney",
+        "Liver",
+        "Pancreas",
+        "Spleen"
+      ],
+      "answer": 2,
+      "explanation": "They secrete insulin and glucagon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_140",
+      "question": "Which enzyme digests fats?",
+      "options": [
+        "Pepsin",
+        "Trypsin",
+        "Amylase",
+        "Lipase"
+      ],
+      "answer": 3,
+      "explanation": "Lipase breaks fats into fatty acids and glycerol.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_141",
+      "question": "Bile helps in the digestion of fats by?",
+      "options": [
+        "Oxidation",
+        "Hydrolysis",
+        "Absorption of water",
+        "Emulsification"
+      ],
+      "answer": 3,
+      "explanation": "It breaks fats into small droplets.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_142",
+      "question": "Most digestion and absorption of food happens in the?",
+      "options": [
+        "Oesophagus",
+        "Small intestine",
+        "Large intestine",
+        "Stomach"
+      ],
+      "answer": 1,
+      "explanation": "Villi increase the absorption area.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_143",
+      "question": "Finger-like projections in the small intestine are called?",
+      "options": [
+        "Nephrons",
+        "Villi",
+        "Cilia",
+        "Alveoli"
+      ],
+      "answer": 1,
+      "explanation": "They increase surface area.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_144",
+      "question": "How many teeth does a normal adult human have?",
+      "options": [
+        "32",
+        "36",
+        "28",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "Children have 20 milk teeth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_145",
+      "question": "What is the hardest substance in the human body?",
+      "options": [
+        "Cartilage",
+        "Tooth enamel",
+        "Bone",
+        "Nail"
+      ],
+      "answer": 1,
+      "explanation": "Enamel is mostly hydroxyapatite.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_146",
+      "question": "The voice box is also called the?",
+      "options": [
+        "Pharynx",
+        "Trachea",
+        "Epiglottis",
+        "Larynx"
+      ],
+      "answer": 3,
+      "explanation": "It contains the vocal cords.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_147",
+      "question": "Which flap prevents food from entering the windpipe?",
+      "options": [
+        "Epiglottis",
+        "Uvula",
+        "Diaphragm",
+        "Larynx"
+      ],
+      "answer": 0,
+      "explanation": "It closes during swallowing.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_148",
+      "question": "How many pairs of cranial nerves do humans have?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "31"
+      ],
+      "answer": 2,
+      "explanation": "There are 31 pairs of spinal nerves.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_149",
+      "question": "The junction between two neurons is called?",
+      "options": [
+        "Axon",
+        "Synapse",
+        "Node of Ranvier",
+        "Dendrite"
+      ],
+      "answer": 1,
+      "explanation": "Neurotransmitters cross it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_150",
+      "question": "Which part of the brain controls breathing and heartbeat?",
+      "options": [
+        "Cerebrum",
+        "Cerebellum",
+        "Thalamus",
+        "Medulla oblongata"
+      ],
+      "answer": 3,
+      "explanation": "It controls involuntary actions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_151",
+      "question": "Which is the largest part of the human brain?",
+      "options": [
+        "Cerebrum",
+        "Cerebellum",
+        "Medulla",
+        "Pons"
+      ],
+      "answer": 0,
+      "explanation": "It handles thinking and memory.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_152",
+      "question": "Which layer of the eye contains light-sensitive cells?",
+      "options": [
+        "Iris",
+        "Lens",
+        "Cornea",
+        "Retina"
+      ],
+      "answer": 3,
+      "explanation": "It has rods and cones.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_153",
+      "question": "Which retinal cells are responsible for colour vision?",
+      "options": [
+        "Rods",
+        "Bipolar cells",
+        "Ganglion cells",
+        "Cones"
+      ],
+      "answer": 3,
+      "explanation": "Rods work in dim light.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_154",
+      "question": "How many ossicles (tiny bones) are in each middle ear?",
+      "options": [
+        "4",
+        "6",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Malleus, incus and stapes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_155",
+      "question": "AIDS is caused by which pathogen?",
+      "options": [
+        "HPV",
+        "HIV",
+        "Hepatitis B virus",
+        "Plasmodium"
+      ],
+      "answer": 1,
+      "explanation": "HIV attacks helper T cells.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_156",
+      "question": "Tuberculosis is caused by a?",
+      "options": [
+        "Bacterium",
+        "Fungus",
+        "Virus",
+        "Protozoan"
+      ],
+      "answer": 0,
+      "explanation": "Mycobacterium tuberculosis.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_157",
+      "question": "Ringworm is caused by a?",
+      "options": [
+        "Fungus",
+        "Worm",
+        "Virus",
+        "Bacterium"
+      ],
+      "answer": 0,
+      "explanation": "Despite its name, it is a fungal infection.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_158",
+      "question": "Dengue is spread by which mosquito?",
+      "options": [
+        "Culex",
+        "Anopheles",
+        "Aedes",
+        "Mansonia"
+      ],
+      "answer": 2,
+      "explanation": "Aedes also spreads Zika and chikungunya.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_159",
+      "question": "The BCG vaccine protects against?",
+      "options": [
+        "Tuberculosis",
+        "Measles",
+        "Tetanus",
+        "Polio"
+      ],
+      "answer": 0,
+      "explanation": "BCG = Bacillus Calmette-Guerin.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_160",
+      "question": "Antibodies are produced by which cells?",
+      "options": [
+        "Neutrophils",
+        "B lymphocytes (plasma cells)",
+        "Red blood cells",
+        "Platelets"
+      ],
+      "answer": 1,
+      "explanation": "Plasma cells are activated B cells.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_161",
+      "question": "In DNA, adenine pairs with?",
+      "options": [
+        "Uracil",
+        "Thymine",
+        "Guanine",
+        "Cytosine"
+      ],
+      "answer": 1,
+      "explanation": "A-T and G-C pairs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_162",
+      "question": "In RNA, thymine is replaced by?",
+      "options": [
+        "Uracil",
+        "Adenine",
+        "Cytosine",
+        "Guanine"
+      ],
+      "answer": 0,
+      "explanation": "RNA uses A, U, G, C.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_163",
+      "question": "Which sex chromosomes does a human male have?",
+      "options": [
+        "XO",
+        "XX",
+        "XY",
+        "YY"
+      ],
+      "answer": 2,
+      "explanation": "Females are XX.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_164",
+      "question": "Down syndrome is caused by?",
+      "options": [
+        "Trisomy of chromosome 21",
+        "Monosomy X",
+        "Deletion on chromosome 5",
+        "Trisomy 18"
+      ],
+      "answer": 0,
+      "explanation": "There is an extra copy of chromosome 21.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_165",
+      "question": "Red-green colour blindness is inherited as?",
+      "options": [
+        "Autosomal recessive",
+        "Autosomal dominant",
+        "Y-linked",
+        "X-linked recessive"
+      ],
+      "answer": 3,
+      "explanation": "It is far more common in males.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_166",
+      "question": "Which plant did Mendel use in his experiments?",
+      "options": [
+        "Garden pea",
+        "Fruit fly",
+        "Wheat",
+        "Maize"
+      ],
+      "answer": 0,
+      "explanation": "He studied seven pea traits.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_167",
+      "question": "What is the F2 phenotypic ratio of a monohybrid cross?",
+      "options": [
+        "1:2:1",
+        "9:3:3:1",
+        "1:1",
+        "3:1"
+      ],
+      "answer": 3,
+      "explanation": "Three dominant to one recessive.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_168",
+      "question": "What is the F2 phenotypic ratio of a dihybrid cross?",
+      "options": [
+        "1:1:1:1",
+        "9:3:3:1",
+        "1:2:1",
+        "3:1"
+      ],
+      "answer": 1,
+      "explanation": "It shows independent assortment.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_169",
+      "question": "Which plant hormone promotes fruit ripening?",
+      "options": [
+        "Cytokinin",
+        "Gibberellin",
+        "Auxin",
+        "Ethylene"
+      ],
+      "answer": 3,
+      "explanation": "Ethylene is a gaseous hormone.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_170",
+      "question": "Which plant hormone promotes cell elongation and phototropism?",
+      "options": [
+        "Auxin",
+        "Ethylene",
+        "Abscisic acid",
+        "Cytokinin"
+      ],
+      "answer": 0,
+      "explanation": "Auxin moves to the shaded side.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_171",
+      "question": "Which plant hormone causes stomatal closure during water stress?",
+      "options": [
+        "Ethylene",
+        "Abscisic acid",
+        "Gibberellin",
+        "Auxin"
+      ],
+      "answer": 1,
+      "explanation": "ABA is called the stress hormone.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_172",
+      "question": "Xylem transports what in plants?",
+      "options": [
+        "Food",
+        "Hormones only",
+        "Oxygen",
+        "Water and minerals"
+      ],
+      "answer": 3,
+      "explanation": "It moves upward from the roots.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_173",
+      "question": "Phloem transports what in plants?",
+      "options": [
+        "Water",
+        "Carbon dioxide",
+        "Minerals only",
+        "Food (sugars)"
+      ],
+      "answer": 3,
+      "explanation": "This is called translocation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_174",
+      "question": "Opening and closing of stomata is controlled by?",
+      "options": [
+        "Xylem cells",
+        "Root hairs",
+        "Guard cells",
+        "Companion cells"
+      ],
+      "answer": 2,
+      "explanation": "Turgor changes open the pore.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_175",
+      "question": "The light reactions of photosynthesis occur in the?",
+      "options": [
+        "Mitochondria",
+        "Thylakoids",
+        "Stroma",
+        "Cytoplasm"
+      ],
+      "answer": 1,
+      "explanation": "They produce ATP and NADPH.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_176",
+      "question": "The Calvin cycle takes place in the?",
+      "options": [
+        "Thylakoid membrane",
+        "Cytoplasm",
+        "Stroma",
+        "Nucleus"
+      ],
+      "answer": 2,
+      "explanation": "CO2 is fixed into sugars there.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_177",
+      "question": "Where does glycolysis occur?",
+      "options": [
+        "Nucleus",
+        "Cytoplasm",
+        "Mitochondrial matrix",
+        "Chloroplast"
+      ],
+      "answer": 1,
+      "explanation": "Glucose splits into two pyruvates.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_178",
+      "question": "Where does the Krebs cycle occur in eukaryotes?",
+      "options": [
+        "Mitochondrial matrix",
+        "Ribosomes",
+        "Inner membrane space",
+        "Cytoplasm"
+      ],
+      "answer": 0,
+      "explanation": "It is also called the citric acid cycle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_179",
+      "question": "Anaerobic respiration in human muscles produces?",
+      "options": [
+        "Citric acid",
+        "Acetic acid",
+        "Ethanol",
+        "Lactic acid"
+      ],
+      "answer": 3,
+      "explanation": "It causes muscle fatigue.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_180",
+      "question": "Yeast fermentation produces?",
+      "options": [
+        "Methane",
+        "Oxygen and water",
+        "Ethanol and carbon dioxide",
+        "Lactic acid"
+      ],
+      "answer": 2,
+      "explanation": "Used in brewing and baking.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_181",
+      "question": "Mushrooms belong to which kingdom?",
+      "options": [
+        "Protista",
+        "Monera",
+        "Plantae",
+        "Fungi"
+      ],
+      "answer": 3,
+      "explanation": "Fungi lack chlorophyll.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_182",
+      "question": "Who introduced binomial nomenclature?",
+      "options": [
+        "Gregor Mendel",
+        "Aristotle",
+        "Charles Darwin",
+        "Carl Linnaeus"
+      ],
+      "answer": 3,
+      "explanation": "Each species has a genus and species name.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_183",
+      "question": "What is the scientific name of the tiger?",
+      "options": [
+        "Panthera tigris",
+        "Felis catus",
+        "Panthera leo",
+        "Panthera pardus"
+      ],
+      "answer": 0,
+      "explanation": "Panthera leo is the lion.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_184",
+      "question": "Fish breathe using?",
+      "options": [
+        "Gills",
+        "Lungs",
+        "Trachea",
+        "Skin only"
+      ],
+      "answer": 0,
+      "explanation": "Gills extract dissolved oxygen.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_185",
+      "question": "Earthworms breathe through their?",
+      "options": [
+        "Spiracles",
+        "Lungs",
+        "Gills",
+        "Skin"
+      ],
+      "answer": 3,
+      "explanation": "Gas exchange happens through moist skin.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_186",
+      "question": "Which is the only mammal capable of true flight?",
+      "options": [
+        "Flying squirrel",
+        "Sugar glider",
+        "Colugo",
+        "Bat"
+      ],
+      "answer": 3,
+      "explanation": "Others only glide.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_187",
+      "question": "Which mammal lays eggs?",
+      "options": [
+        "Platypus",
+        "Kangaroo",
+        "Dolphin",
+        "Bat"
+      ],
+      "answer": 0,
+      "explanation": "Platypus and echidnas are monotremes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_188",
+      "question": "How many hearts does an octopus have?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Two pump blood to the gills.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_189",
+      "question": "Which is the largest living bird?",
+      "options": [
+        "Emu",
+        "Condor",
+        "Ostrich",
+        "Albatross"
+      ],
+      "answer": 2,
+      "explanation": "Ostriches can weigh over 100 kg.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_190",
+      "question": "How many legs does an insect have?",
+      "options": [
+        "10",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Spiders, with 8 legs, are not insects.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_191",
+      "question": "The 10% law of energy transfer in food chains was given by?",
+      "options": [
+        "Arthur Tansley",
+        "Raymond Lindeman",
+        "Eugene Odum",
+        "Charles Elton"
+      ],
+      "answer": 1,
+      "explanation": "Only about 10% of energy passes to the next level.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_192",
+      "question": "Which bacteria fix nitrogen in root nodules of legumes?",
+      "options": [
+        "E. coli",
+        "Lactobacillus",
+        "Rhizobium",
+        "Nitrosomonas"
+      ],
+      "answer": 2,
+      "explanation": "They live symbiotically in nodules.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_193",
+      "question": "Conversion of nitrates into nitrogen gas is called?",
+      "options": [
+        "Ammonification",
+        "Nitrogen fixation",
+        "Nitrification",
+        "Denitrification"
+      ],
+      "answer": 3,
+      "explanation": "It returns nitrogen to the air.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_194",
+      "question": "CRISPR-Cas9 is used for?",
+      "options": [
+        "Blood typing",
+        "Protein folding",
+        "Cell counting",
+        "Gene editing"
+      ],
+      "answer": 3,
+      "explanation": "It won the 2020 Nobel Prize in Chemistry.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_195",
+      "question": "PCR is used to?",
+      "options": [
+        "Sequence proteins",
+        "Measure blood sugar",
+        "Grow bacteria",
+        "Amplify DNA"
+      ],
+      "answer": 3,
+      "explanation": "PCR = polymerase chain reaction.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_196",
+      "question": "The Hershey-Chase experiment proved that the genetic material is?",
+      "options": [
+        "Protein",
+        "Lipid",
+        "DNA",
+        "RNA"
+      ],
+      "answer": 2,
+      "explanation": "They used labelled bacteriophages.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_197",
+      "question": "The Meselson-Stahl experiment proved DNA replication is?",
+      "options": [
+        "Random",
+        "Semi-conservative",
+        "Conservative",
+        "Dispersive"
+      ],
+      "answer": 1,
+      "explanation": "They used N-15 and N-14 isotopes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_198",
+      "question": "Okazaki fragments are formed on which strand?",
+      "options": [
+        "Template RNA",
+        "Leading strand",
+        "Lagging strand",
+        "Coding mRNA"
+      ],
+      "answer": 2,
+      "explanation": "DNA is made discontinuously there.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_199",
+      "question": "Which codon is the universal start codon?",
+      "options": [
+        "UAA",
+        "UAG",
+        "UGA",
+        "AUG"
+      ],
+      "answer": 3,
+      "explanation": "It codes for methionine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_200",
+      "question": "Which of these is a stop codon?",
+      "options": [
+        "UAA",
+        "UUU",
+        "GCC",
+        "AUG"
+      ],
+      "answer": 0,
+      "explanation": "UAA, UAG and UGA are stop codons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_201",
+      "question": "How many codons are there in the genetic code?",
+      "options": [
+        "46",
+        "61",
+        "64",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "61 code for amino acids and 3 are stop codons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_202",
+      "question": "The lac operon model was proposed by?",
+      "options": [
+        "Beadle and Tatum",
+        "Hershey and Chase",
+        "Jacob and Monod",
+        "Watson and Crick"
+      ],
+      "answer": 2,
+      "explanation": "They won the 1965 Nobel Prize.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_203",
+      "question": "The sodium-potassium pump moves ions in which ratio?",
+      "options": [
+        "3 Na+ out, 2 K+ in",
+        "3 Na+ in, 2 K+ out",
+        "1 Na+ out, 1 K+ in",
+        "2 Na+ out, 3 K+ in"
+      ],
+      "answer": 0,
+      "explanation": "It uses one ATP per cycle.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_204",
+      "question": "What is the typical resting membrane potential of a neuron?",
+      "options": [
+        "About 0 mV",
+        "About -70 mV",
+        "About -10 mV",
+        "About +70 mV"
+      ],
+      "answer": 1,
+      "explanation": "The inside is negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_205",
+      "question": "Which neurotransmitter acts at the neuromuscular junction?",
+      "options": [
+        "Acetylcholine",
+        "Dopamine",
+        "GABA",
+        "Serotonin"
+      ],
+      "answer": 0,
+      "explanation": "It triggers muscle contraction.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_206",
+      "question": "Which protein filaments are responsible for muscle contraction?",
+      "options": [
+        "Keratin and collagen",
+        "Tubulin and dynein",
+        "Elastin and fibrin",
+        "Actin and myosin"
+      ],
+      "answer": 3,
+      "explanation": "They slide past each other.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_207",
+      "question": "The fluid mosaic model of membranes was proposed by?",
+      "options": [
+        "Robertson",
+        "Danielli and Davson",
+        "Singer and Nicolson",
+        "Watson and Crick"
+      ],
+      "answer": 2,
+      "explanation": "Proposed in 1972.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_208",
+      "question": "The endosymbiotic theory explains the origin of?",
+      "options": [
+        "Nucleus and ribosomes",
+        "Cell wall and vacuole",
+        "Golgi and ER",
+        "Mitochondria and chloroplasts"
+      ],
+      "answer": 3,
+      "explanation": "They came from engulfed bacteria.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_209",
+      "question": "What is the first stable product of carbon fixation in C4 plants?",
+      "options": [
+        "Pyruvate",
+        "Glucose",
+        "Oxaloacetate",
+        "3-phosphoglycerate"
+      ],
+      "answer": 2,
+      "explanation": "It is a four-carbon compound.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_210",
+      "question": "What is the first stable product of the Calvin cycle in C3 plants?",
+      "options": [
+        "Malate",
+        "Sucrose",
+        "Oxaloacetate",
+        "3-phosphoglycerate"
+      ],
+      "answer": 3,
+      "explanation": "It is a three-carbon compound.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_211",
+      "question": "Kranz anatomy is found in which plants?",
+      "options": [
+        "C3 plants",
+        "C4 plants",
+        "Algae",
+        "CAM plants only"
+      ],
+      "answer": 1,
+      "explanation": "Example: maize and sugarcane.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_212",
+      "question": "Which blood vessels carry blood away from the heart?",
+      "options": [
+        "Veins",
+        "Capillaries",
+        "Arteries",
+        "Lymph vessels"
+      ],
+      "answer": 2,
+      "explanation": "Most arteries carry oxygenated blood.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_213",
+      "question": "Which is the only artery that carries deoxygenated blood?",
+      "options": [
+        "Coronary artery",
+        "Renal artery",
+        "Pulmonary artery",
+        "Aorta"
+      ],
+      "answer": 2,
+      "explanation": "It carries blood to the lungs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_214",
+      "question": "Haemophilia is a disorder in which?",
+      "options": [
+        "Blood does not clot properly",
+        "Bones are brittle",
+        "Red cells are sickle-shaped",
+        "Insulin is not produced"
+      ],
+      "answer": 0,
+      "explanation": "It is X-linked recessive.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_215",
+      "question": "Sickle cell anaemia is caused by a mutation in which protein?",
+      "options": [
+        "Keratin",
+        "Haemoglobin",
+        "Collagen",
+        "Insulin"
+      ],
+      "answer": 1,
+      "explanation": "One amino acid change: glutamate to valine.",
+      "difficulty": "medium"
+    }
+  ]
+}

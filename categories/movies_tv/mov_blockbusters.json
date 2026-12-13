@@ -1,0 +1,2296 @@
+{
+  "id": "mov_blockbusters",
+  "name": "Modern Blockbusters",
+  "icon": "🍿",
+  "color": "#F44336",
+  "questions": [
+    {
+      "id": "mov_blockbusters_101",
+      "question": "Which film reclaimed the title of highest-grossing film ever after its 2021 re-release?",
+      "options": [
+        "Avengers: Endgame",
+        "Titanic",
+        "Avatar",
+        "Star Wars: The Force Awakens"
+      ],
+      "answer": 2,
+      "explanation": "Avatar has earned over $2.9 billion.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_102",
+      "question": "Which film briefly became the highest-grossing film ever in 2019?",
+      "options": [
+        "Avengers: Endgame",
+        "Frozen II",
+        "The Lion King",
+        "Avengers: Infinity War"
+      ],
+      "answer": 0,
+      "explanation": "Endgame passed Avatar in July 2019.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_103",
+      "question": "Who played Tony Stark / Iron Man in the MCU?",
+      "options": [
+        "Mark Ruffalo",
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth"
+      ],
+      "answer": 1,
+      "explanation": "He started in Iron Man (2008).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_104",
+      "question": "What was the first film of the Marvel Cinematic Universe?",
+      "options": [
+        "The Incredible Hulk",
+        "Thor",
+        "Captain America: The First Avenger",
+        "Iron Man"
+      ],
+      "answer": 3,
+      "explanation": "Iron Man was released in 2008.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_105",
+      "question": "How many Infinity Stones does Thanos collect?",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Space, Mind, Reality, Power, Time and Soul.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_106",
+      "question": "What is Black Panther's home nation?",
+      "options": [
+        "Wakanda",
+        "Latveria",
+        "Genovia",
+        "Sokovia"
+      ],
+      "answer": 0,
+      "explanation": "Wakanda is rich in vibranium.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_107",
+      "question": "Who played the Joker in 'The Dark Knight' (2008)?",
+      "options": [
+        "Joaquin Phoenix",
+        "Jack Nicholson",
+        "Jared Leto",
+        "Heath Ledger"
+      ],
+      "answer": 3,
+      "explanation": "He won a posthumous Oscar.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_108",
+      "question": "Which Christopher Nolan film is about stealing ideas through dreams?",
+      "options": [
+        "Tenet",
+        "Inception",
+        "Interstellar",
+        "Memento"
+      ],
+      "answer": 1,
+      "explanation": "Inception was released in 2010.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_109",
+      "question": "Which 2023 Nolan film tells the story of the atomic bomb's creator?",
+      "options": [
+        "Dunkirk",
+        "Tenet",
+        "The Prestige",
+        "Oppenheimer"
+      ],
+      "answer": 3,
+      "explanation": "Cillian Murphy played Oppenheimer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_110",
+      "question": "Who directed 'Barbie' (2023)?",
+      "options": [
+        "Greta Gerwig",
+        "Patty Jenkins",
+        "Chloe Zhao",
+        "Sofia Coppola"
+      ],
+      "answer": 0,
+      "explanation": "Margot Robbie starred as Barbie.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_111",
+      "question": "Who played Harry Potter in the film series?",
+      "options": [
+        "Tom Felton",
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Eddie Redmayne"
+      ],
+      "answer": 1,
+      "explanation": "He played Harry in all eight films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_112",
+      "question": "Who directed 'The Lord of the Rings' film trilogy?",
+      "options": [
+        "Guillermo del Toro",
+        "Peter Jackson",
+        "Sam Raimi",
+        "Ridley Scott"
+      ],
+      "answer": 1,
+      "explanation": "The trilogy was released 2001-2003.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_113",
+      "question": "In which country was 'The Lord of the Rings' trilogy filmed?",
+      "options": [
+        "Canada",
+        "New Zealand",
+        "Scotland",
+        "Ireland"
+      ],
+      "answer": 1,
+      "explanation": "New Zealand stood in for Middle-earth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_114",
+      "question": "Who played Frodo Baggins?",
+      "options": [
+        "Sean Astin",
+        "Dominic Monaghan",
+        "Orlando Bloom",
+        "Elijah Wood"
+      ],
+      "answer": 3,
+      "explanation": "Sean Astin played Sam.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_115",
+      "question": "Who played Captain Jack Sparrow?",
+      "options": [
+        "Javier Bardem",
+        "Johnny Depp",
+        "Orlando Bloom",
+        "Geoffrey Rush"
+      ],
+      "answer": 1,
+      "explanation": "He was nominated for an Oscar for the role.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_116",
+      "question": "Who plays Dominic Toretto in 'Fast & Furious'?",
+      "options": [
+        "Vin Diesel",
+        "Jason Statham",
+        "Paul Walker",
+        "Dwayne Johnson"
+      ],
+      "answer": 0,
+      "explanation": "The franchise began in 2001.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_117",
+      "question": "Which actor first played James Bond in the official film series?",
+      "options": [
+        "George Lazenby",
+        "Roger Moore",
+        "Sean Connery",
+        "Daniel Craig"
+      ],
+      "answer": 2,
+      "explanation": "Dr. No was released in 1962.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_118",
+      "question": "What was Daniel Craig's final James Bond film?",
+      "options": [
+        "No Time to Die",
+        "Spectre",
+        "Quantum of Solace",
+        "Skyfall"
+      ],
+      "answer": 0,
+      "explanation": "It was released in 2021.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_119",
+      "question": "Who stars as Ethan Hunt in 'Mission: Impossible'?",
+      "options": [
+        "Jeremy Renner",
+        "Matt Damon",
+        "Tom Cruise",
+        "Keanu Reeves"
+      ],
+      "answer": 2,
+      "explanation": "The series began in 1996.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_120",
+      "question": "What is the name of the moon in 'Avatar'?",
+      "options": [
+        "Endor",
+        "Pandora",
+        "Naboo",
+        "Arrakis"
+      ],
+      "answer": 1,
+      "explanation": "The Na'vi live on Pandora.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_121",
+      "question": "What is the desert planet in 'Dune'?",
+      "options": [
+        "Pandora",
+        "Arrakis",
+        "Tatooine",
+        "Jakku"
+      ],
+      "answer": 1,
+      "explanation": "Arrakis is the only source of spice.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_122",
+      "question": "Who directed 'Dune' (2021) and 'Dune: Part Two'?",
+      "options": [
+        "Ridley Scott",
+        "Christopher Nolan",
+        "David Lynch",
+        "Denis Villeneuve"
+      ],
+      "answer": 3,
+      "explanation": "David Lynch made a 1984 version.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_123",
+      "question": "How many live-action Spider-Man actors appear in 'Spider-Man: No Way Home'?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Tom Holland, Tobey Maguire and Andrew Garfield.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_124",
+      "question": "Who won an Oscar playing the title role in 'Joker' (2019)?",
+      "options": [
+        "Joaquin Phoenix",
+        "Jared Leto",
+        "Christian Bale",
+        "Heath Ledger"
+      ],
+      "answer": 0,
+      "explanation": "He won Best Actor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_125",
+      "question": "Who played Katniss Everdeen in 'The Hunger Games'?",
+      "options": [
+        "Emma Watson",
+        "Shailene Woodley",
+        "Kristen Stewart",
+        "Jennifer Lawrence"
+      ],
+      "answer": 3,
+      "explanation": "The first film released in 2012.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_126",
+      "question": "Who played Edward Cullen in 'Twilight'?",
+      "options": [
+        "Taylor Lautner",
+        "Zac Efron",
+        "Chris Pine",
+        "Robert Pattinson"
+      ],
+      "answer": 3,
+      "explanation": "He later played Batman.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_127",
+      "question": "Who directed 'Interstellar'?",
+      "options": [
+        "Christopher Nolan",
+        "Ridley Scott",
+        "James Cameron",
+        "Denis Villeneuve"
+      ],
+      "answer": 0,
+      "explanation": "It explores black holes and time dilation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_128",
+      "question": "Who played Wonder Woman in the DC films?",
+      "options": [
+        "Margot Robbie",
+        "Scarlett Johansson",
+        "Brie Larson",
+        "Gal Gadot"
+      ],
+      "answer": 3,
+      "explanation": "Wonder Woman released in 2017.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_129",
+      "question": "Who played Thor in the MCU?",
+      "options": [
+        "Tom Hiddleston",
+        "Chris Pratt",
+        "Chris Evans",
+        "Chris Hemsworth"
+      ],
+      "answer": 3,
+      "explanation": "Tom Hiddleston played Loki.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_130",
+      "question": "What is the name of Captain America's alter ego?",
+      "options": [
+        "Steve Rogers",
+        "Clint Barton",
+        "Bruce Banner",
+        "Peter Parker"
+      ],
+      "answer": 0,
+      "explanation": "Chris Evans played the role.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_131",
+      "question": "Which 2022 film was a sequel to the 1986 'Top Gun'?",
+      "options": [
+        "Top Gun: Legacy",
+        "Top Gun: Maverick",
+        "Top Gun: Rising",
+        "Danger Zone"
+      ],
+      "answer": 1,
+      "explanation": "It grossed nearly $1.5 billion.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_132",
+      "question": "In 'Jurassic Park', where is the park located?",
+      "options": [
+        "Amity Island",
+        "Isla Sorna",
+        "Skull Island",
+        "Isla Nublar"
+      ],
+      "answer": 3,
+      "explanation": "It is off the coast of Costa Rica.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_133",
+      "question": "Which film franchise features the Minions' boss Gru?",
+      "options": [
+        "Ice Age",
+        "Madagascar",
+        "Shrek",
+        "Despicable Me"
+      ],
+      "answer": 3,
+      "explanation": "Gru is voiced by Steve Carell.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_134",
+      "question": "Who played Bruce Wayne in 'Batman Begins' (2005)?",
+      "options": [
+        "Ben Affleck",
+        "Christian Bale",
+        "George Clooney",
+        "Robert Pattinson"
+      ],
+      "answer": 1,
+      "explanation": "Christian Bale played Batman throughout Christopher Nolan's Dark Knight trilogy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_135",
+      "question": "Who played the title role in 'The Batman' (2022)?",
+      "options": [
+        "Ben Affleck",
+        "Michael Keaton",
+        "Robert Pattinson",
+        "Christian Bale"
+      ],
+      "answer": 2,
+      "explanation": "Robert Pattinson starred as Bruce Wayne in Matt Reeves' 'The Batman'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_136",
+      "question": "Who played Hermione Granger in the Harry Potter films?",
+      "options": [
+        "Bonnie Wright",
+        "Emma Watson",
+        "Evanna Lynch",
+        "Emma Stone"
+      ],
+      "answer": 1,
+      "explanation": "Emma Watson played Hermione in all eight Harry Potter films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_137",
+      "question": "Who played Severus Snape in the Harry Potter films?",
+      "options": [
+        "Jason Isaacs",
+        "Gary Oldman",
+        "Alan Rickman",
+        "Ralph Fiennes"
+      ],
+      "answer": 2,
+      "explanation": "Alan Rickman portrayed Professor Snape in all eight films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_138",
+      "question": "Which actor played Lord Voldemort in the Harry Potter films from 'Goblet of Fire' onwards?",
+      "options": [
+        "Ralph Fiennes",
+        "Alan Rickman",
+        "Gary Oldman",
+        "Jason Isaacs"
+      ],
+      "answer": 0,
+      "explanation": "Ralph Fiennes took on Voldemort's fully restored form starting in 2005.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_139",
+      "question": "Who played Bellatrix Lestrange in the Harry Potter films?",
+      "options": [
+        "Helena Bonham Carter",
+        "Maggie Smith",
+        "Emma Thompson",
+        "Imelda Staunton"
+      ],
+      "answer": 0,
+      "explanation": "Helena Bonham Carter played the Death Eater Bellatrix Lestrange.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_140",
+      "question": "Who played Draco Malfoy in the Harry Potter films?",
+      "options": [
+        "Robert Pattinson",
+        "Matthew Lewis",
+        "Tom Felton",
+        "Rupert Grint"
+      ],
+      "answer": 2,
+      "explanation": "Tom Felton played Harry's rival Draco Malfoy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_141",
+      "question": "In which year was 'Harry Potter and the Philosopher's Stone' released in cinemas?",
+      "options": [
+        "2000",
+        "1999",
+        "2001",
+        "2003"
+      ],
+      "answer": 2,
+      "explanation": "The first Harry Potter film premiered in November 2001.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_142",
+      "question": "Who played Sirius Black in the Harry Potter films?",
+      "options": [
+        "Gary Oldman",
+        "David Thewlis",
+        "Kenneth Branagh",
+        "Jason Isaacs"
+      ],
+      "answer": 0,
+      "explanation": "Gary Oldman first appeared as Sirius Black in 'Prisoner of Azkaban'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_143",
+      "question": "Which actor took over the role of Dumbledore after Richard Harris died in 2002?",
+      "options": [
+        "Jim Broadbent",
+        "Michael Gambon",
+        "John Hurt",
+        "Ian McKellen"
+      ],
+      "answer": 1,
+      "explanation": "Michael Gambon played Dumbledore from 'Prisoner of Azkaban' onwards.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_144",
+      "question": "Who directed 'Harry Potter and the Prisoner of Azkaban' (2004)?",
+      "options": [
+        "Chris Columbus",
+        "David Yates",
+        "Alfonso Cuaron",
+        "Mike Newell"
+      ],
+      "answer": 2,
+      "explanation": "Mexican director Alfonso Cuaron helmed the third Harry Potter film.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_145",
+      "question": "Who plays the magizoologist Newt Scamander in the 'Fantastic Beasts' films?",
+      "options": [
+        "Jude Law",
+        "Dan Fogler",
+        "Eddie Redmayne",
+        "Ezra Miller"
+      ],
+      "answer": 2,
+      "explanation": "Eddie Redmayne stars as Newt Scamander in all three films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_146",
+      "question": "In which city is the first 'Fantastic Beasts and Where to Find Them' film mainly set?",
+      "options": [
+        "Paris",
+        "Berlin",
+        "London",
+        "New York"
+      ],
+      "answer": 3,
+      "explanation": "The 2016 film follows Newt Scamander in 1926 New York.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_147",
+      "question": "Which actor replaced Johnny Depp as Grindelwald in 'Fantastic Beasts: The Secrets of Dumbledore'?",
+      "options": [
+        "Mads Mikkelsen",
+        "Colin Farrell",
+        "Christoph Waltz",
+        "Ralph Fiennes"
+      ],
+      "answer": 0,
+      "explanation": "Mads Mikkelsen took over the role of Gellert Grindelwald in 2022.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_148",
+      "question": "Who played Aragorn in 'The Lord of the Rings' trilogy?",
+      "options": [
+        "Karl Urban",
+        "Hugo Weaving",
+        "Viggo Mortensen",
+        "Sean Bean"
+      ],
+      "answer": 2,
+      "explanation": "Viggo Mortensen played the ranger who becomes King of Gondor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_149",
+      "question": "Who played the elf Legolas in 'The Lord of the Rings' trilogy?",
+      "options": [
+        "Lee Pace",
+        "Elijah Wood",
+        "Orlando Bloom",
+        "Dominic Monaghan"
+      ],
+      "answer": 2,
+      "explanation": "Orlando Bloom played Legolas and returned for 'The Hobbit' films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_150",
+      "question": "Who played Samwise Gamgee in 'The Lord of the Rings' trilogy?",
+      "options": [
+        "Sean Astin",
+        "Dominic Monaghan",
+        "Billy Boyd",
+        "Elijah Wood"
+      ],
+      "answer": 0,
+      "explanation": "Sean Astin played Frodo's loyal companion Sam.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_151",
+      "question": "Who played Boromir in 'The Fellowship of the Ring'?",
+      "options": [
+        "Karl Urban",
+        "John Rhys-Davies",
+        "Sean Bean",
+        "David Wenham"
+      ],
+      "answer": 2,
+      "explanation": "Sean Bean played Boromir, son of the Steward of Gondor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_152",
+      "question": "In which volcano was the One Ring forged and finally destroyed?",
+      "options": [
+        "Weathertop",
+        "Mount Doom",
+        "Erebor",
+        "Caradhras"
+      ],
+      "answer": 1,
+      "explanation": "Frodo's quest ends at the fires of Mount Doom in Mordor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_153",
+      "question": "Who played Bilbo Baggins in 'The Hobbit' trilogy?",
+      "options": [
+        "Ian Holm",
+        "Elijah Wood",
+        "James McAvoy",
+        "Martin Freeman"
+      ],
+      "answer": 3,
+      "explanation": "Martin Freeman played the younger Bilbo in Peter Jackson's Hobbit films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_154",
+      "question": "Who voiced and performed the dragon Smaug in 'The Hobbit' films?",
+      "options": [
+        "Benedict Cumberbatch",
+        "Martin Freeman",
+        "Lee Pace",
+        "Luke Evans"
+      ],
+      "answer": 0,
+      "explanation": "Benedict Cumberbatch provided voice and motion capture for Smaug.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_155",
+      "question": "Who played the dwarf leader Thorin Oakenshield in 'The Hobbit' trilogy?",
+      "options": [
+        "Luke Evans",
+        "Aidan Turner",
+        "Lee Pace",
+        "Richard Armitage"
+      ],
+      "answer": 3,
+      "explanation": "Richard Armitage played Thorin, heir to the Lonely Mountain.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_156",
+      "question": "Which actress played the elf Tauriel, a character created for 'The Hobbit' films?",
+      "options": [
+        "Miranda Otto",
+        "Evangeline Lilly",
+        "Liv Tyler",
+        "Cate Blanchett"
+      ],
+      "answer": 1,
+      "explanation": "Evangeline Lilly played Tauriel, who does not appear in Tolkien's book.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_157",
+      "question": "Who played Natasha Romanoff / Black Widow in the MCU?",
+      "options": [
+        "Scarlett Johansson",
+        "Elizabeth Olsen",
+        "Zoe Saldana",
+        "Brie Larson"
+      ],
+      "answer": 0,
+      "explanation": "Scarlett Johansson first played Black Widow in 'Iron Man 2'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_158",
+      "question": "Which actor plays Thanos in the MCU?",
+      "options": [
+        "Dave Bautista",
+        "Josh Brolin",
+        "Idris Elba",
+        "Mark Ruffalo"
+      ],
+      "answer": 1,
+      "explanation": "Josh Brolin performed Thanos through motion capture.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_159",
+      "question": "Who played Bruce Banner / Hulk starting with 'The Avengers' (2012)?",
+      "options": [
+        "Eric Bana",
+        "Jeremy Renner",
+        "Mark Ruffalo",
+        "Edward Norton"
+      ],
+      "answer": 2,
+      "explanation": "Mark Ruffalo replaced Edward Norton as Bruce Banner.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_160",
+      "question": "Who directed 'Black Panther' (2018)?",
+      "options": [
+        "Ryan Coogler",
+        "Jon Watts",
+        "James Gunn",
+        "Taika Waititi"
+      ],
+      "answer": 0,
+      "explanation": "Ryan Coogler directed both Black Panther films.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_161",
+      "question": "What rare metal is the source of Wakanda's wealth and technology?",
+      "options": [
+        "Uru",
+        "Unobtanium",
+        "Vibranium",
+        "Adamantium"
+      ],
+      "answer": 2,
+      "explanation": "Wakanda sits on a huge deposit of vibranium from a meteorite.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_162",
+      "question": "Who plays Stephen Strange in the MCU?",
+      "options": [
+        "Chiwetel Ejiofor",
+        "Tom Hiddleston",
+        "Benedict Cumberbatch",
+        "Oscar Isaac"
+      ],
+      "answer": 2,
+      "explanation": "Benedict Cumberbatch debuted as Doctor Strange in 2016.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_163",
+      "question": "Which role did Tilda Swinton play in 'Doctor Strange' (2016)?",
+      "options": [
+        "Ayesha",
+        "The Ancient One",
+        "Hela",
+        "Nebula"
+      ],
+      "answer": 1,
+      "explanation": "Tilda Swinton played the Sorcerer Supreme known as the Ancient One.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_164",
+      "question": "Who plays Loki in the MCU?",
+      "options": [
+        "Sebastian Stan",
+        "Benedict Cumberbatch",
+        "Tom Holland",
+        "Tom Hiddleston"
+      ],
+      "answer": 3,
+      "explanation": "Tom Hiddleston first played Loki in 'Thor' (2011).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_165",
+      "question": "What is the name of Thor's enchanted hammer?",
+      "options": [
+        "Stormbreaker",
+        "Gungnir",
+        "Jarnbjorn",
+        "Mjolnir"
+      ],
+      "answer": 3,
+      "explanation": "Mjolnir is Thor's hammer, which only the worthy can lift.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_166",
+      "question": "Who played Hela, the goddess of death, in 'Thor: Ragnarok'?",
+      "options": [
+        "Cate Blanchett",
+        "Tilda Swinton",
+        "Charlize Theron",
+        "Rachel Weisz"
+      ],
+      "answer": 0,
+      "explanation": "Cate Blanchett played Thor's older sister Hela.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_167",
+      "question": "Who directed 'Thor: Ragnarok' (2017)?",
+      "options": [
+        "Taika Waititi",
+        "James Gunn",
+        "Alan Taylor",
+        "Kenneth Branagh"
+      ],
+      "answer": 0,
+      "explanation": "Taika Waititi directed Ragnarok and also voiced Korg.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_168",
+      "question": "Who plays Peter Quill / Star-Lord in the MCU?",
+      "options": [
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Chris Pratt",
+        "Chris Pine"
+      ],
+      "answer": 2,
+      "explanation": "Chris Pratt plays the half-human leader of the Guardians.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_169",
+      "question": "Who directed 'Guardians of the Galaxy' (2014)?",
+      "options": [
+        "Jon Favreau",
+        "Peyton Reed",
+        "Joss Whedon",
+        "James Gunn"
+      ],
+      "answer": 3,
+      "explanation": "James Gunn directed all three Guardians of the Galaxy films.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_170",
+      "question": "In 'Iron Man' (2008), in which country is Tony Stark held captive?",
+      "options": [
+        "Iraq",
+        "Afghanistan",
+        "Pakistan",
+        "Syria"
+      ],
+      "answer": 1,
+      "explanation": "Tony is captured by the Ten Rings in Afghanistan and builds his first suit.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_171",
+      "question": "What is the name of Tony Stark's AI assistant in the early Iron Man films?",
+      "options": [
+        "KAREN",
+        "FRIDAY",
+        "EDITH",
+        "JARVIS"
+      ],
+      "answer": 3,
+      "explanation": "JARVIS later became part of the android Vision.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_172",
+      "question": "Who directed 'Avengers: Infinity War' and 'Avengers: Endgame'?",
+      "options": [
+        "Jon Favreau",
+        "James Gunn",
+        "Anthony and Joe Russo",
+        "Joss Whedon"
+      ],
+      "answer": 2,
+      "explanation": "The Russo brothers directed both films back to back.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_173",
+      "question": "Who voiced the villain Ultron in 'Avengers: Age of Ultron'?",
+      "options": [
+        "James Spader",
+        "Paul Bettany",
+        "Hugo Weaving",
+        "Josh Brolin"
+      ],
+      "answer": 0,
+      "explanation": "James Spader provided voice and motion capture for Ultron.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_174",
+      "question": "On which planet is the Soul Stone hidden in 'Avengers: Infinity War'?",
+      "options": [
+        "Nidavellir",
+        "Vormir",
+        "Xandar",
+        "Titan"
+      ],
+      "answer": 1,
+      "explanation": "Thanos sacrifices Gamora on Vormir to obtain the Soul Stone.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_175",
+      "question": "What is the name of Thanos's ruined home planet?",
+      "options": [
+        "Titan",
+        "Xandar",
+        "Sakaar",
+        "Vormir"
+      ],
+      "answer": 0,
+      "explanation": "The heroes confront Thanos on his devastated homeworld Titan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_176",
+      "question": "Which Avenger sacrifices herself on Vormir in 'Avengers: Endgame' to obtain the Soul Stone?",
+      "options": [
+        "Captain Marvel",
+        "Black Widow",
+        "Scarlet Witch",
+        "Gamora"
+      ],
+      "answer": 1,
+      "explanation": "Natasha Romanoff gives her life so Clint Barton can take the Soul Stone.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_177",
+      "question": "Through which dimension do the Avengers travel back in time in 'Avengers: Endgame'?",
+      "options": [
+        "The Quantum Realm",
+        "The Negative Zone",
+        "The Mirror Dimension",
+        "The Dark Dimension"
+      ],
+      "answer": 0,
+      "explanation": "Scott Lang's experience in the Quantum Realm inspires the time heist.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_178",
+      "question": "Who plays Scott Lang / Ant-Man in the MCU?",
+      "options": [
+        "Michael Douglas",
+        "Paul Rudd",
+        "Seth Rogen",
+        "Jeremy Renner"
+      ],
+      "answer": 1,
+      "explanation": "Paul Rudd first played Ant-Man in 2015.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_179",
+      "question": "What is the real name of the Winter Soldier?",
+      "options": [
+        "Bucky Barnes",
+        "Sam Wilson",
+        "Brock Rumlow",
+        "Clint Barton"
+      ],
+      "answer": 0,
+      "explanation": "Bucky Barnes is Steve Rogers' brainwashed childhood friend.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_180",
+      "question": "Which villain does Captain America fight in 'Captain America: The First Avenger'?",
+      "options": [
+        "Baron Zemo",
+        "Ultron",
+        "Red Skull",
+        "Crossbones"
+      ],
+      "answer": 2,
+      "explanation": "Hugo Weaving played the HYDRA leader Red Skull.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_181",
+      "question": "What name is given to the government agreement that divides the heroes in 'Captain America: Civil War'?",
+      "options": [
+        "Sokovia Accords",
+        "Wakanda Treaty",
+        "Avengers Charter",
+        "Superhuman Registration Act"
+      ],
+      "answer": 0,
+      "explanation": "The Sokovia Accords would place the Avengers under UN oversight.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_182",
+      "question": "Who played the Green Goblin in 'Spider-Man' (2002)?",
+      "options": [
+        "Alfred Molina",
+        "Thomas Haden Church",
+        "Willem Dafoe",
+        "James Franco"
+      ],
+      "answer": 2,
+      "explanation": "Willem Dafoe played Norman Osborn and his alter ego.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_183",
+      "question": "Who played Gwen Stacy in 'The Amazing Spider-Man' (2012)?",
+      "options": [
+        "Zendaya",
+        "Emma Stone",
+        "Bryce Dallas Howard",
+        "Kirsten Dunst"
+      ],
+      "answer": 1,
+      "explanation": "Emma Stone starred opposite Andrew Garfield.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_184",
+      "question": "Who played the Vulture in 'Spider-Man: Homecoming'?",
+      "options": [
+        "Michael Keaton",
+        "Willem Dafoe",
+        "Jake Gyllenhaal",
+        "Jamie Foxx"
+      ],
+      "answer": 0,
+      "explanation": "Michael Keaton played salvage boss Adrian Toomes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_185",
+      "question": "Who plays Eddie Brock in 'Venom' (2018)?",
+      "options": [
+        "Woody Harrelson",
+        "Tom Hardy",
+        "Riz Ahmed",
+        "Topher Grace"
+      ],
+      "answer": 1,
+      "explanation": "Tom Hardy plays the journalist bonded with the Venom symbiote.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_186",
+      "question": "Who played Wolverine in the X-Men film series?",
+      "options": [
+        "James McAvoy",
+        "Hugh Jackman",
+        "Liev Schreiber",
+        "Ryan Reynolds"
+      ],
+      "answer": 1,
+      "explanation": "Hugh Jackman played Logan for more than two decades.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_187",
+      "question": "Who played the young Magneto in 'X-Men: First Class' (2011)?",
+      "options": [
+        "Nicholas Hoult",
+        "Kevin Bacon",
+        "Michael Fassbender",
+        "James McAvoy"
+      ],
+      "answer": 2,
+      "explanation": "Michael Fassbender played Erik Lehnsherr opposite James McAvoy's Xavier.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_188",
+      "question": "Which actress played the young mutant Laura in 'Logan' (2017)?",
+      "options": [
+        "Millie Bobby Brown",
+        "Hailee Steinfeld",
+        "Mckenna Grace",
+        "Dafne Keen"
+      ],
+      "answer": 3,
+      "explanation": "Dafne Keen played Laura, also known as X-23.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_189",
+      "question": "Who played Superman in 'Man of Steel' (2013)?",
+      "options": [
+        "Henry Cavill",
+        "Brandon Routh",
+        "David Corenswet",
+        "Tom Welling"
+      ],
+      "answer": 0,
+      "explanation": "Henry Cavill played Clark Kent in Zack Snyder's DC films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_190",
+      "question": "Which villain does Tom Hardy play in 'The Dark Knight Rises'?",
+      "options": [
+        "Ra's al Ghul",
+        "Bane",
+        "Scarecrow",
+        "Two-Face"
+      ],
+      "answer": 1,
+      "explanation": "Tom Hardy played the masked revolutionary Bane.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_191",
+      "question": "Who played Ra's al Ghul in 'Batman Begins'?",
+      "options": [
+        "Cillian Murphy",
+        "Liam Neeson",
+        "Ken Watanabe",
+        "Tom Wilkinson"
+      ],
+      "answer": 1,
+      "explanation": "Liam Neeson's Ducard is revealed as the true Ra's al Ghul.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_192",
+      "question": "Who played the Riddler in 'The Batman' (2022)?",
+      "options": [
+        "Paul Dano",
+        "Jeffrey Wright",
+        "Barry Keoghan",
+        "Colin Farrell"
+      ],
+      "answer": 0,
+      "explanation": "Paul Dano played the serial killer Edward Nashton.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_193",
+      "question": "Who played Harley Quinn in 'Suicide Squad' (2016)?",
+      "options": [
+        "Cara Delevingne",
+        "Margot Robbie",
+        "Amber Heard",
+        "Viola Davis"
+      ],
+      "answer": 1,
+      "explanation": "Margot Robbie played Harley Quinn in three DC films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_194",
+      "question": "Who played the Joker in 'Suicide Squad' (2016)?",
+      "options": [
+        "Barry Keoghan",
+        "Heath Ledger",
+        "Joaquin Phoenix",
+        "Jared Leto"
+      ],
+      "answer": 3,
+      "explanation": "Jared Leto's tattooed Joker appeared in David Ayer's film.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_195",
+      "question": "Who plays Aquaman in the DC films?",
+      "options": [
+        "Henry Cavill",
+        "Patrick Wilson",
+        "Dwayne Johnson",
+        "Jason Momoa"
+      ],
+      "answer": 3,
+      "explanation": "Jason Momoa plays Arthur Curry, king of Atlantis.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_196",
+      "question": "Who directed 'Wonder Woman' (2017)?",
+      "options": [
+        "Cathy Yan",
+        "Kathryn Bigelow",
+        "Ava DuVernay",
+        "Patty Jenkins"
+      ],
+      "answer": 3,
+      "explanation": "Patty Jenkins directed Wonder Woman and its 1984 sequel.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_197",
+      "question": "What is the real name of the title character in 'Joker' (2019)?",
+      "options": [
+        "Jack Napier",
+        "Arthur Fleck",
+        "Edward Nashton",
+        "Jerome Valeska"
+      ],
+      "answer": 1,
+      "explanation": "Joaquin Phoenix plays failed comedian Arthur Fleck.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_198",
+      "question": "Who played Rey in the Star Wars sequel trilogy?",
+      "options": [
+        "Kelly Marie Tran",
+        "Emilia Clarke",
+        "Daisy Ridley",
+        "Felicity Jones"
+      ],
+      "answer": 2,
+      "explanation": "Daisy Ridley starred as Rey from 2015 to 2019.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_199",
+      "question": "What is Kylo Ren's birth name?",
+      "options": [
+        "Anakin Solo",
+        "Ben Skywalker",
+        "Jacen Solo",
+        "Ben Solo"
+      ],
+      "answer": 3,
+      "explanation": "Kylo Ren was born Ben Solo to Han and Leia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_200",
+      "question": "Who played the stormtrooper-turned-hero Finn in the Star Wars sequels?",
+      "options": [
+        "John Boyega",
+        "Oscar Isaac",
+        "Daniel Kaluuya",
+        "Donald Glover"
+      ],
+      "answer": 0,
+      "explanation": "John Boyega played FN-2187, renamed Finn.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_201",
+      "question": "In which year was 'Star Wars: The Force Awakens' released?",
+      "options": [
+        "2017",
+        "2015",
+        "2016",
+        "2013"
+      ],
+      "answer": 1,
+      "explanation": "The Force Awakens opened in December 2015.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_202",
+      "question": "Who directed 'Star Wars: The Force Awakens'?",
+      "options": [
+        "J.J. Abrams",
+        "Colin Trevorrow",
+        "Rian Johnson",
+        "Gareth Edwards"
+      ],
+      "answer": 0,
+      "explanation": "J.J. Abrams directed Episodes VII and IX.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_203",
+      "question": "Who wrote and directed 'Star Wars: The Last Jedi'?",
+      "options": [
+        "Ron Howard",
+        "Gareth Edwards",
+        "Rian Johnson",
+        "J.J. Abrams"
+      ],
+      "answer": 2,
+      "explanation": "Rian Johnson made Episode VIII, released in 2017.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_204",
+      "question": "On which remote ocean planet is Luke Skywalker found living in exile?",
+      "options": [
+        "Jakku",
+        "Crait",
+        "Exegol",
+        "Ahch-To"
+      ],
+      "answer": 3,
+      "explanation": "Rey finds Luke on Ahch-To, site of the first Jedi temple.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_205",
+      "question": "Who played Jyn Erso in 'Rogue One'?",
+      "options": [
+        "Emilia Clarke",
+        "Felicity Jones",
+        "Daisy Ridley",
+        "Gwendoline Christie"
+      ],
+      "answer": 1,
+      "explanation": "Felicity Jones played the daughter of Death Star designer Galen Erso.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_206",
+      "question": "Who directed 'Rogue One: A Star Wars Story'?",
+      "options": [
+        "Ron Howard",
+        "Gareth Edwards",
+        "J.J. Abrams",
+        "Rian Johnson"
+      ],
+      "answer": 1,
+      "explanation": "Gareth Edwards, director of 'Godzilla' (2014), directed Rogue One.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_207",
+      "question": "Who played the young Han Solo in 'Solo: A Star Wars Story'?",
+      "options": [
+        "Taron Egerton",
+        "Ansel Elgort",
+        "Alden Ehrenreich",
+        "Miles Teller"
+      ],
+      "answer": 2,
+      "explanation": "Alden Ehrenreich took over the role from Harrison Ford.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_208",
+      "question": "Who plays velociraptor trainer Owen Grady in 'Jurassic World'?",
+      "options": [
+        "Jake Johnson",
+        "Omar Sy",
+        "Chris Evans",
+        "Chris Pratt"
+      ],
+      "answer": 3,
+      "explanation": "Chris Pratt starred in the Jurassic World trilogy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_209",
+      "question": "What is the genetically engineered hybrid dinosaur in 'Jurassic World' (2015)?",
+      "options": [
+        "Indoraptor",
+        "Giganotosaurus",
+        "Spinosaurus",
+        "Indominus rex"
+      ],
+      "answer": 3,
+      "explanation": "The Indominus rex escapes and wreaks havoc on the park.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_210",
+      "question": "Who directed 'Jurassic World' (2015)?",
+      "options": [
+        "Steven Spielberg",
+        "Gareth Edwards",
+        "J.A. Bayona",
+        "Colin Trevorrow"
+      ],
+      "answer": 3,
+      "explanation": "Colin Trevorrow directed the first and third Jurassic World films.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_211",
+      "question": "Which original 'Jurassic Park' character returns briefly in 'Jurassic World: Fallen Kingdom'?",
+      "options": [
+        "Alan Grant",
+        "Ian Malcolm",
+        "John Hammond",
+        "Ellie Sattler"
+      ],
+      "answer": 1,
+      "explanation": "Jeff Goldblum reprises Dr Ian Malcolm at a Senate hearing.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_212",
+      "question": "Who is the leader of the Autobots in the 'Transformers' films?",
+      "options": [
+        "Bumblebee",
+        "Optimus Prime",
+        "Jazz",
+        "Ironhide"
+      ],
+      "answer": 1,
+      "explanation": "Optimus Prime leads the heroic Autobots.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_213",
+      "question": "Who played Sam Witwicky in 'Transformers' (2007)?",
+      "options": [
+        "Mark Wahlberg",
+        "Josh Duhamel",
+        "Shia LaBeouf",
+        "Logan Lerman"
+      ],
+      "answer": 2,
+      "explanation": "Shia LaBeouf starred in the first three Transformers films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_214",
+      "question": "Which character does Megan Fox play in 'Transformers' (2007)?",
+      "options": [
+        "Mikaela Banes",
+        "Carly Spencer",
+        "Charlie Watson",
+        "Tessa Yeager"
+      ],
+      "answer": 0,
+      "explanation": "Megan Fox played Mikaela Banes in the first two films.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_215",
+      "question": "Who stars as Charlie Watson in the spin-off 'Bumblebee' (2018)?",
+      "options": [
+        "Elle Fanning",
+        "Hailee Steinfeld",
+        "Isabela Merced",
+        "Chloe Grace Moretz"
+      ],
+      "answer": 1,
+      "explanation": "Hailee Steinfeld befriends Bumblebee in the 1987-set prequel.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_216",
+      "question": "From which district does Katniss Everdeen come in 'The Hunger Games'?",
+      "options": [
+        "District 12",
+        "District 1",
+        "District 11",
+        "District 13"
+      ],
+      "answer": 0,
+      "explanation": "Katniss volunteers as tribute from the coal-mining District 12.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_217",
+      "question": "Who played Peeta Mellark in 'The Hunger Games' films?",
+      "options": [
+        "Alexander Ludwig",
+        "Sam Claflin",
+        "Josh Hutcherson",
+        "Liam Hemsworth"
+      ],
+      "answer": 2,
+      "explanation": "Josh Hutcherson played Katniss's fellow District 12 tribute.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_218",
+      "question": "Who played President Snow in the original 'Hunger Games' film series?",
+      "options": [
+        "Philip Seymour Hoffman",
+        "Stanley Tucci",
+        "Woody Harrelson",
+        "Donald Sutherland"
+      ],
+      "answer": 3,
+      "explanation": "Donald Sutherland played Panem's ruthless leader.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_219",
+      "question": "Who played Finnick Odair in 'Catching Fire'?",
+      "options": [
+        "Liam Hemsworth",
+        "Sam Claflin",
+        "Jack Quaid",
+        "Alexander Ludwig"
+      ],
+      "answer": 1,
+      "explanation": "Sam Claflin played the District 4 victor Finnick.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_220",
+      "question": "Who played the young Coriolanus Snow in 'The Hunger Games: The Ballad of Songbirds and Snakes'?",
+      "options": [
+        "Tom Blyth",
+        "Peter Dinklage",
+        "Jack Quaid",
+        "Josh Andres Rivera"
+      ],
+      "answer": 0,
+      "explanation": "Tom Blyth starred in the 2023 prequel alongside Rachel Zegler.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_221",
+      "question": "What event sets John Wick on his path of revenge in the first film?",
+      "options": [
+        "The burning of his house",
+        "The murder of his wife",
+        "The killing of his dog",
+        "The kidnapping of his son"
+      ],
+      "answer": 2,
+      "explanation": "Gangsters kill the puppy left to him by his late wife and steal his car.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_222",
+      "question": "What is the name of the hotel chain for assassins in the 'John Wick' films?",
+      "options": [
+        "The Continental",
+        "The Grand Budapest",
+        "The Excelsior",
+        "The Overlook"
+      ],
+      "answer": 0,
+      "explanation": "The Continental is neutral ground where no business may be conducted.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_223",
+      "question": "What breed is Daisy, the puppy given to John Wick in the first film?",
+      "options": [
+        "Labrador",
+        "Dachshund",
+        "Beagle",
+        "Pit bull"
+      ],
+      "answer": 2,
+      "explanation": "Daisy is a beagle puppy arranged by his late wife Helen.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_224",
+      "question": "Who plays the blind assassin Caine in 'John Wick: Chapter 4'?",
+      "options": [
+        "Donnie Yen",
+        "Mark Dacascos",
+        "Hiroyuki Sanada",
+        "Rina Sawayama"
+      ],
+      "answer": 0,
+      "explanation": "Martial arts star Donnie Yen plays Caine.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_225",
+      "question": "Who plays the villain Marquis de Gramont in 'John Wick: Chapter 4'?",
+      "options": [
+        "Scott Adkins",
+        "Alexander Skarsgard",
+        "Mads Mikkelsen",
+        "Bill Skarsgard"
+      ],
+      "answer": 3,
+      "explanation": "Bill Skarsgard plays the High Table's ambitious Marquis.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_226",
+      "question": "Who directed all four main 'John Wick' films?",
+      "options": [
+        "David Leitch",
+        "Chad Stahelski",
+        "Christopher McQuarrie",
+        "Len Wiseman"
+      ],
+      "answer": 1,
+      "explanation": "Former stuntman Chad Stahelski directed every main entry.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_227",
+      "question": "Who played Elizabeth Swann in the 'Pirates of the Caribbean' films?",
+      "options": [
+        "Penelope Cruz",
+        "Natalie Portman",
+        "Keira Knightley",
+        "Kaya Scodelario"
+      ],
+      "answer": 2,
+      "explanation": "Keira Knightley played the governor's daughter turned pirate king.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_228",
+      "question": "Who played Captain Barbossa in the 'Pirates of the Caribbean' films?",
+      "options": [
+        "Geoffrey Rush",
+        "Ian McShane",
+        "Bill Nighy",
+        "Javier Bardem"
+      ],
+      "answer": 0,
+      "explanation": "Geoffrey Rush played Hector Barbossa from the first film onwards.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_229",
+      "question": "Which ship is commanded by Davy Jones?",
+      "options": [
+        "Flying Dutchman",
+        "Black Pearl",
+        "Silent Mary",
+        "Endeavour"
+      ],
+      "answer": 0,
+      "explanation": "Davy Jones captains the cursed Flying Dutchman.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_230",
+      "question": "Which pirate villain does Ian McShane play in 'On Stranger Tides'?",
+      "options": [
+        "Sao Feng",
+        "Blackbeard",
+        "Captain Salazar",
+        "Davy Jones"
+      ],
+      "answer": 1,
+      "explanation": "Ian McShane played Blackbeard in the fourth Pirates film.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_231",
+      "question": "Where does Jack Sparrow's magical compass point?",
+      "options": [
+        "Toward danger",
+        "To what you want most",
+        "Always to treasure",
+        "Toward Tortuga"
+      ],
+      "answer": 1,
+      "explanation": "Jack's compass points to the thing its holder desires most.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_232",
+      "question": "Who plays Paul Atreides in 'Dune' (2021)?",
+      "options": [
+        "Austin Butler",
+        "Timothee Chalamet",
+        "Oscar Isaac",
+        "Tom Holland"
+      ],
+      "answer": 1,
+      "explanation": "Timothee Chalamet stars as the heir of House Atreides.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_233",
+      "question": "Who played Feyd-Rautha Harkonnen in 'Dune: Part Two'?",
+      "options": [
+        "Dave Bautista",
+        "Javier Bardem",
+        "Austin Butler",
+        "Stellan Skarsgard"
+      ],
+      "answer": 2,
+      "explanation": "Austin Butler played the Baron's psychotic nephew.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_234",
+      "question": "What are the native desert people of Arrakis called in 'Dune'?",
+      "options": [
+        "Sardaukar",
+        "Bene Gesserit",
+        "Mentats",
+        "Fremen"
+      ],
+      "answer": 3,
+      "explanation": "The Fremen live in the deep desert of Arrakis.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_235",
+      "question": "What precious substance is harvested on Arrakis in 'Dune'?",
+      "options": [
+        "Spice",
+        "Kyber",
+        "Unobtanium",
+        "Vibranium"
+      ],
+      "answer": 0,
+      "explanation": "The spice melange extends life and enables space travel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_236",
+      "question": "Who plays Chani in the 'Dune' films?",
+      "options": [
+        "Zendaya",
+        "Florence Pugh",
+        "Anya Taylor-Joy",
+        "Rebecca Ferguson"
+      ],
+      "answer": 0,
+      "explanation": "Zendaya plays the Fremen warrior Chani.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_237",
+      "question": "What was Daniel Craig's first James Bond film?",
+      "options": [
+        "Quantum of Solace",
+        "Casino Royale",
+        "Skyfall",
+        "Spectre"
+      ],
+      "answer": 1,
+      "explanation": "Casino Royale (2006) rebooted Bond with Daniel Craig.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_238",
+      "question": "Who played the villain Le Chiffre in 'Casino Royale' (2006)?",
+      "options": [
+        "Javier Bardem",
+        "Mathieu Amalric",
+        "Christoph Waltz",
+        "Mads Mikkelsen"
+      ],
+      "answer": 3,
+      "explanation": "Mads Mikkelsen played the banker who weeps blood.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_239",
+      "question": "Which card game is played in the high-stakes tournament in 'Casino Royale' (2006)?",
+      "options": [
+        "Blackjack",
+        "Baccarat",
+        "Texas hold 'em poker",
+        "Bridge"
+      ],
+      "answer": 2,
+      "explanation": "The film swapped the novel's baccarat for Texas hold 'em.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_240",
+      "question": "In which country is Bond's childhood home, Skyfall, located?",
+      "options": [
+        "Ireland",
+        "England",
+        "Scotland",
+        "Wales"
+      ],
+      "answer": 2,
+      "explanation": "The climax takes place at the Skyfall estate in the Scottish Highlands.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_241",
+      "question": "Who sang the theme song for the Bond film 'Skyfall'?",
+      "options": [
+        "Adele",
+        "Sam Smith",
+        "Alicia Keys",
+        "Billie Eilish"
+      ],
+      "answer": 0,
+      "explanation": "Adele co-wrote and performed 'Skyfall'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_242",
+      "question": "Who played the villain Safin in 'No Time to Die'?",
+      "options": [
+        "Rami Malek",
+        "Javier Bardem",
+        "Christoph Waltz",
+        "Mads Mikkelsen"
+      ],
+      "answer": 0,
+      "explanation": "Rami Malek played Lyutsifer Safin.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_243",
+      "question": "Who played the villain Dominic Greene in 'Quantum of Solace'?",
+      "options": [
+        "Jesper Christensen",
+        "Mathieu Amalric",
+        "Mads Mikkelsen",
+        "Giancarlo Giannini"
+      ],
+      "answer": 1,
+      "explanation": "French actor Mathieu Amalric played the eco-businessman villain.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_244",
+      "question": "Who played Q in 'Skyfall', 'Spectre' and 'No Time to Die'?",
+      "options": [
+        "Rory Kinnear",
+        "Ben Whishaw",
+        "Ralph Fiennes",
+        "Andrew Scott"
+      ],
+      "answer": 1,
+      "explanation": "Ben Whishaw played the young quartermaster Q.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_245",
+      "question": "What was Pierce Brosnan's final film as James Bond?",
+      "options": [
+        "GoldenEye",
+        "The World Is Not Enough",
+        "Die Another Day",
+        "Tomorrow Never Dies"
+      ],
+      "answer": 2,
+      "explanation": "Die Another Day (2002) was Brosnan's fourth and last Bond film.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_246",
+      "question": "Which skyscraper does Ethan Hunt climb in 'Mission: Impossible - Ghost Protocol'?",
+      "options": [
+        "Petronas Towers",
+        "Burj Khalifa",
+        "Shanghai Tower",
+        "Burj Al Arab"
+      ],
+      "answer": 1,
+      "explanation": "Tom Cruise scaled the outside of Dubai's Burj Khalifa.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_247",
+      "question": "In which film does Ethan Hunt cling to the side of an Airbus A400M during takeoff?",
+      "options": [
+        "Mission: Impossible - Fallout",
+        "Mission: Impossible - Ghost Protocol",
+        "Mission: Impossible - Rogue Nation",
+        "Mission: Impossible III"
+      ],
+      "answer": 2,
+      "explanation": "The plane stunt opens 'Rogue Nation' (2015).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_248",
+      "question": "Who played villain Owen Davian in 'Mission: Impossible III'?",
+      "options": [
+        "Sean Harris",
+        "Jon Voight",
+        "Philip Seymour Hoffman",
+        "Henry Cavill"
+      ],
+      "answer": 2,
+      "explanation": "Philip Seymour Hoffman played the arms dealer Davian.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_249",
+      "question": "Who directed 'Mission: Impossible 2' (2000)?",
+      "options": [
+        "John Woo",
+        "Brad Bird",
+        "J.J. Abrams",
+        "Brian De Palma"
+      ],
+      "answer": 0,
+      "explanation": "Hong Kong action director John Woo made the second film.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_250",
+      "question": "Who directed 'Rogue Nation', 'Fallout' and 'Dead Reckoning'?",
+      "options": [
+        "Brad Bird",
+        "Christopher McQuarrie",
+        "Chad Stahelski",
+        "J.J. Abrams"
+      ],
+      "answer": 1,
+      "explanation": "Christopher McQuarrie directed four consecutive Mission: Impossible films.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_251",
+      "question": "What rogue artificial intelligence is the main threat in 'Mission: Impossible - Dead Reckoning'?",
+      "options": [
+        "The Entity",
+        "The Syndicate",
+        "Skynet",
+        "Ultron"
+      ],
+      "answer": 0,
+      "explanation": "Ethan Hunt races to control a sentient AI called the Entity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_252",
+      "question": "Which character did Paul Walker play in the 'Fast & Furious' films?",
+      "options": [
+        "Deckard Shaw",
+        "Brian O'Conner",
+        "Luke Hobbs",
+        "Han Lue"
+      ],
+      "answer": 1,
+      "explanation": "Paul Walker played the undercover cop turned family member Brian O'Conner.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_253",
+      "question": "Who plays Deckard Shaw in the 'Fast & Furious' films?",
+      "options": [
+        "Jason Statham",
+        "Dwayne Johnson",
+        "Luke Evans",
+        "John Cena"
+      ],
+      "answer": 0,
+      "explanation": "Jason Statham debuted as Shaw in 'Furious 7'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_254",
+      "question": "Who plays Letty Ortiz in the 'Fast & Furious' films?",
+      "options": [
+        "Michelle Rodriguez",
+        "Gal Gadot",
+        "Nathalie Emmanuel",
+        "Jordana Brewster"
+      ],
+      "answer": 0,
+      "explanation": "Michelle Rodriguez plays Dom Toretto's partner Letty.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_255",
+      "question": "In which city is 'Fast Five' (2011) primarily set?",
+      "options": [
+        "Tokyo",
+        "Rio de Janeiro",
+        "Havana",
+        "Los Angeles"
+      ],
+      "answer": 1,
+      "explanation": "The crew pulls a vault heist in Rio de Janeiro.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_256",
+      "question": "Who played the cyberterrorist Cipher in 'The Fate of the Furious'?",
+      "options": [
+        "Gal Gadot",
+        "Charlize Theron",
+        "Helen Mirren",
+        "Michelle Rodriguez"
+      ],
+      "answer": 1,
+      "explanation": "Charlize Theron played the hacker who blackmails Dom.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_257",
+      "question": "Who plays villain Dante Reyes in 'Fast X' (2023)?",
+      "options": [
+        "Jason Momoa",
+        "John Cena",
+        "Luke Evans",
+        "Idris Elba"
+      ],
+      "answer": 0,
+      "explanation": "Jason Momoa plays the son of 'Fast Five' drug lord Hernan Reyes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_258",
+      "question": "Who plays the drifter Han Lue in the 'Fast & Furious' films?",
+      "options": [
+        "Ludacris",
+        "Tyrese Gibson",
+        "Sung Kang",
+        "Lucas Black"
+      ],
+      "answer": 2,
+      "explanation": "Sung Kang plays Han, introduced in 'Tokyo Drift'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_259",
+      "question": "Who directed 'Tokyo Drift' and the next three 'Fast & Furious' films?",
+      "options": [
+        "Rob Cohen",
+        "James Wan",
+        "F. Gary Gray",
+        "Justin Lin"
+      ],
+      "answer": 3,
+      "explanation": "Justin Lin directed parts three to six of the franchise.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_260",
+      "question": "Who played the gladiator Maximus in 'Gladiator' (2000)?",
+      "options": [
+        "Russell Crowe",
+        "Joaquin Phoenix",
+        "Gerard Butler",
+        "Brad Pitt"
+      ],
+      "answer": 0,
+      "explanation": "Russell Crowe starred in Ridley Scott's Roman epic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_261",
+      "question": "Who plays Lucius in 'Gladiator II' (2024)?",
+      "options": [
+        "Fred Hechinger",
+        "Joseph Quinn",
+        "Pedro Pascal",
+        "Paul Mescal"
+      ],
+      "answer": 3,
+      "explanation": "Paul Mescal plays Lucius, grandson of Marcus Aurelius.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_262",
+      "question": "What object does Dom Cobb use as his totem in 'Inception'?",
+      "options": [
+        "A coin",
+        "A spinning top",
+        "A chess piece",
+        "A loaded die"
+      ],
+      "answer": 1,
+      "explanation": "The spinning top reveals whether Cobb is dreaming.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_263",
+      "question": "What is the name of the robot whose humour setting Cooper adjusts in 'Interstellar'?",
+      "options": [
+        "HAL",
+        "TARS",
+        "GERTY",
+        "CHAPPiE"
+      ],
+      "answer": 1,
+      "explanation": "TARS is one of the Endurance's articulated robots.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_264",
+      "question": "Who plays the lead character known only as the Protagonist in Christopher Nolan's 'Tenet'?",
+      "options": [
+        "Robert Pattinson",
+        "John David Washington",
+        "Michael Caine",
+        "Kenneth Branagh"
+      ],
+      "answer": 1,
+      "explanation": "John David Washington stars as the unnamed Protagonist.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_265",
+      "question": "Who played Lewis Strauss in 'Oppenheimer' (2023)?",
+      "options": [
+        "Matt Damon",
+        "Josh Hartnett",
+        "Robert Downey Jr.",
+        "Casey Affleck"
+      ],
+      "answer": 2,
+      "explanation": "Robert Downey Jr. played the Atomic Energy Commission chairman.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_266",
+      "question": "Who plays Ken in 'Barbie' (2023)?",
+      "options": [
+        "Kingsley Ben-Adir",
+        "Simu Liu",
+        "Michael Cera",
+        "Ryan Gosling"
+      ],
+      "answer": 3,
+      "explanation": "Ryan Gosling plays the main Ken opposite Margot Robbie.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_267",
+      "question": "Who played Imperator Furiosa in 'Mad Max: Fury Road'?",
+      "options": [
+        "Charlize Theron",
+        "Rosie Huntington-Whiteley",
+        "Zoe Kravitz",
+        "Anya Taylor-Joy"
+      ],
+      "answer": 0,
+      "explanation": "Charlize Theron played Furiosa opposite Tom Hardy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_268",
+      "question": "What is the name of the tyrannical warlord in 'Mad Max: Fury Road'?",
+      "options": [
+        "Immortan Joe",
+        "Dementus",
+        "Toecutter",
+        "Humungus"
+      ],
+      "answer": 0,
+      "explanation": "Immortan Joe rules the Citadel and controls its water.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_269",
+      "question": "What are the blue-skinned natives of Pandora called in 'Avatar'?",
+      "options": [
+        "Na'vi",
+        "Kree",
+        "Ewoks",
+        "Fremen"
+      ],
+      "answer": 0,
+      "explanation": "The Na'vi are the tall humanoid inhabitants of Pandora.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_270",
+      "question": "Who plays Jake Sully in 'Avatar'?",
+      "options": [
+        "Joel David Moore",
+        "Stephen Lang",
+        "Sam Worthington",
+        "Giovanni Ribisi"
+      ],
+      "answer": 2,
+      "explanation": "Sam Worthington plays the paraplegic Marine Jake Sully.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_271",
+      "question": "Who co-starred with Sandra Bullock as an astronaut in 'Gravity' (2013)?",
+      "options": [
+        "Brad Pitt",
+        "Matt Damon",
+        "George Clooney",
+        "Ed Harris"
+      ],
+      "answer": 2,
+      "explanation": "George Clooney played veteran astronaut Matt Kowalski.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_272",
+      "question": "Who plays Rooster, the son of Goose, in 'Top Gun: Maverick'?",
+      "options": [
+        "Glen Powell",
+        "Lewis Pullman",
+        "Jon Hamm",
+        "Miles Teller"
+      ],
+      "answer": 3,
+      "explanation": "Miles Teller plays Lt. Bradley 'Rooster' Bradshaw.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_273",
+      "question": "Who directed the 2005 remake of 'King Kong'?",
+      "options": [
+        "Sam Raimi",
+        "Guillermo del Toro",
+        "Peter Jackson",
+        "Steven Spielberg"
+      ],
+      "answer": 2,
+      "explanation": "Peter Jackson followed his LOTR trilogy with King Kong.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_274",
+      "question": "Who plays US Marshal Teddy Daniels in 'Shutter Island'?",
+      "options": [
+        "Leonardo DiCaprio",
+        "Mark Ruffalo",
+        "Christian Bale",
+        "Matt Damon"
+      ],
+      "answer": 0,
+      "explanation": "DiCaprio stars in Martin Scorsese's psychological thriller.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_275",
+      "question": "Who played the hitman Anton Chigurh in 'No Country for Old Men'?",
+      "options": [
+        "Tommy Lee Jones",
+        "Woody Harrelson",
+        "Javier Bardem",
+        "Josh Brolin"
+      ],
+      "answer": 2,
+      "explanation": "Javier Bardem played the coin-tossing killer.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_276",
+      "question": "Who played Bella Swan in the 'Twilight' films?",
+      "options": [
+        "Dakota Fanning",
+        "Anna Kendrick",
+        "Ashley Greene",
+        "Kristen Stewart"
+      ],
+      "answer": 3,
+      "explanation": "Kristen Stewart starred in all five Twilight films.",
+      "difficulty": "easy"
+    }
+  ]
+}

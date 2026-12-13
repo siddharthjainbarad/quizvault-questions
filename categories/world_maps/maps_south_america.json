@@ -1,0 +1,188 @@
+{
+  "id": "maps_south_america",
+  "name": "South America",
+  "icon": "🦜",
+  "color": "#8E24AA",
+  "questions": [
+    {
+      "id": "map_samerica_001",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Colombia",
+        "Brazil",
+        "Peru",
+        "Argentina"
+      ],
+      "answer": 1,
+      "explanation": "The largest country in South America, covering nearly half the continent's landmass and home to the Amazon rainforest.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "br"
+    },
+    {
+      "id": "map_samerica_002",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Paraguay",
+        "Chile",
+        "Uruguay",
+        "Argentina"
+      ],
+      "answer": 3,
+      "explanation": "The second-largest country in South America, extending from the Andes to the Atlantic with a distinctive triangular southern region.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "ar"
+    },
+    {
+      "id": "map_samerica_003",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Chile",
+        "Bolivia",
+        "Argentina",
+        "Peru"
+      ],
+      "answer": 0,
+      "explanation": "An extremely long and narrow country stretching along South America's western coast for over 4,300 km.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "cl"
+    },
+    {
+      "id": "map_samerica_004",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Colombia",
+        "Peru",
+        "Ecuador",
+        "Venezuela"
+      ],
+      "answer": 0,
+      "explanation": "The only South American country with coastlines on both the Pacific Ocean and Caribbean Sea.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "co"
+    },
+    {
+      "id": "map_samerica_005",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Peru",
+        "Ecuador",
+        "Bolivia",
+        "Chile"
+      ],
+      "answer": 0,
+      "explanation": "A country on the western coast of South America, home to the ancient Inca civilization and Machu Picchu.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "pe"
+    },
+    {
+      "id": "map_samerica_006",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Guyana",
+        "Venezuela",
+        "Colombia",
+        "Brazil"
+      ],
+      "answer": 1,
+      "explanation": "A country on the northern coast of South America with extensive Caribbean coastline and the Orinoco River.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ve"
+    },
+    {
+      "id": "map_samerica_007",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Peru",
+        "Colombia",
+        "Ecuador",
+        "Bolivia"
+      ],
+      "answer": 2,
+      "explanation": "A country named after the equator that runs through it, located on the northwestern coast of South America.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ec"
+    },
+    {
+      "id": "map_samerica_008",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Chile",
+        "Paraguay",
+        "Peru",
+        "Bolivia"
+      ],
+      "answer": 3,
+      "explanation": "A landlocked country in central South America with two capitals, known for its high-altitude terrain.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "bo"
+    },
+    {
+      "id": "map_samerica_009",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Argentina",
+        "Uruguay",
+        "Paraguay",
+        "Bolivia"
+      ],
+      "answer": 2,
+      "explanation": "A landlocked country in the heart of South America, bordered by Argentina, Brazil, and Bolivia.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "py"
+    },
+    {
+      "id": "map_samerica_010",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Paraguay",
+        "Chile",
+        "Argentina",
+        "Uruguay"
+      ],
+      "answer": 3,
+      "explanation": "The second-smallest country in South America, located on the southeastern coast between Argentina and Brazil.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "uy"
+    },
+    {
+      "id": "map_samerica_011",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Suriname",
+        "French Guiana",
+        "Venezuela",
+        "Guyana"
+      ],
+      "answer": 3,
+      "explanation": "An English-speaking country on the northern coast of South America, known for its dense rainforests.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "gy"
+    },
+    {
+      "id": "map_samerica_012",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "French Guiana",
+        "Guyana",
+        "Suriname",
+        "Brazil"
+      ],
+      "answer": 2,
+      "explanation": "A Dutch-speaking country on the northeastern Atlantic coast of South America.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "sr"
+    }
+  ]
+}

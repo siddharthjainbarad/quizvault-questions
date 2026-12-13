@@ -1,0 +1,346 @@
+{
+  "id": "gk_transportation_engineering",
+  "name": "Transportation & Engineering",
+  "icon": "🚗",
+  "color": "#32CD32",
+  "questions": [
+    {
+      "id": "gk_trans_001",
+      "question": "Who invented the automobile?",
+      "options": [
+        "Gottlieb Daimler",
+        "Henry Ford",
+        "Nicolas-Joseph Cugnot",
+        "Karl Benz"
+      ],
+      "answer": 3,
+      "explanation": "Karl Benz created the first practical automobile with internal combustion engine in 1885.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_trans_002",
+      "question": "Who invented the airplane?",
+      "options": [
+        "Richard Pearse",
+        "Gustave Whitehead",
+        "Wright Brothers",
+        "Santos-Dumont"
+      ],
+      "answer": 2,
+      "explanation": "Orville and Wilbur Wright achieved the first powered flight at Kitty Hawk in 1903.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_trans_003",
+      "question": "Who invented the steam engine?",
+      "options": [
+        "Richard Trevithick",
+        "Thomas Newcomen",
+        "George Stephenson",
+        "James Watt"
+      ],
+      "answer": 1,
+      "explanation": "Thomas Newcomen invented the first practical steam engine in 1712; Watt improved it significantly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_trans_004",
+      "question": "Who built the first successful steamboat?",
+      "options": [
+        "Robert Fulton",
+        "James Rumsey",
+        "William Symington",
+        "John Fitch"
+      ],
+      "answer": 0,
+      "explanation": "Robert Fulton built the first commercially successful steamboat, the Clermont, in 1807.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_trans_005",
+      "question": "Who invented the bicycle?",
+      "options": [
+        "Karl Drais",
+        "John Starley",
+        "Kirkpatrick MacMillan",
+        "Pierre Michaux"
+      ],
+      "answer": 0,
+      "explanation": "Karl Drais invented the first bicycle-like vehicle called the 'draisine' in 1817.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_trans_006",
+      "question": "Who invented the locomotive?",
+      "options": [
+        "Matthew Murray",
+        "George Stephenson",
+        "John Blenkinsop",
+        "Richard Trevithick"
+      ],
+      "answer": 3,
+      "explanation": "Richard Trevithick built the first steam locomotive in 1804, though Stephenson made them practical.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_trans_007",
+      "question": "Who invented the helicopter?",
+      "options": [
+        "Igor Sikorsky",
+        "Heinrich Focke",
+        "Juan de la Cierva",
+        "Paul Cornu"
+      ],
+      "answer": 0,
+      "explanation": "Igor Sikorsky built the first practical helicopter, the VS-300, in 1939.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_trans_009",
+      "question": "Who invented the submarine?",
+      "options": [
+        "John Holland",
+        "Robert Fulton",
+        "Cornelis Drebbel",
+        "David Bushnell"
+      ],
+      "answer": 2,
+      "explanation": "Cornelis Drebbel built the first navigable submarine in 1620, though others improved the design.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_trans_010",
+      "question": "Who built the first rocket to reach space?",
+      "options": [
+        "Wernher von Braun",
+        "Konstantin Tsiolkovsky",
+        "Hermann Oberth",
+        "Robert Goddard"
+      ],
+      "answer": 0,
+      "explanation": "Wernher von Braun's V-2 rocket was the first to reach space in 1944, though Goddard pioneered liquid fuel rockets.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_transportation_engineering_101",
+      "question": "Who invented the turbojet engine in Britain?",
+      "options": [
+        "Frank Whittle",
+        "Rudolf Diesel",
+        "Wilbur Wright",
+        "Igor Sikorsky"
+      ],
+      "answer": 0,
+      "explanation": "Frank Whittle patented the turbojet in 1930.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_102",
+      "question": "Who invented the diesel engine?",
+      "options": [
+        "Rudolf Diesel",
+        "Karl Benz",
+        "Gottlieb Daimler",
+        "Nikolaus Otto"
+      ],
+      "answer": 0,
+      "explanation": "Rudolf Diesel patented it in 1892.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_transportation_engineering_103",
+      "question": "Who introduced the moving assembly line for mass car production?",
+      "options": [
+        "Karl Benz",
+        "Ferdinand Porsche",
+        "Walter Chrysler",
+        "Henry Ford"
+      ],
+      "answer": 3,
+      "explanation": "Ford introduced it in 1913 for the Model T.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_transportation_engineering_104",
+      "question": "Who developed the first practical pneumatic tyre in 1888?",
+      "options": [
+        "Charles Goodyear",
+        "John Boyd Dunlop",
+        "Henry Ford",
+        "Andre Michelin"
+      ],
+      "answer": 1,
+      "explanation": "Dunlop made it for his son's tricycle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_105",
+      "question": "Who invented vulcanized rubber?",
+      "options": [
+        "John Boyd Dunlop",
+        "Charles Goodyear",
+        "Henry Ford",
+        "Michael Faraday"
+      ],
+      "answer": 1,
+      "explanation": "Goodyear discovered vulcanization in 1839.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_106",
+      "question": "Who built the first four-stroke internal combustion engine?",
+      "options": [
+        "James Watt",
+        "Rudolf Diesel",
+        "Karl Benz",
+        "Nikolaus Otto"
+      ],
+      "answer": 3,
+      "explanation": "The four-stroke cycle is called the Otto cycle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_107",
+      "question": "Who invented the hot air balloon?",
+      "options": [
+        "Otto Lilienthal",
+        "Wright brothers",
+        "Ferdinand von Zeppelin",
+        "Montgolfier brothers"
+      ],
+      "answer": 3,
+      "explanation": "The Montgolfiers flew it in 1783.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_transportation_engineering_108",
+      "question": "Who invented the rigid airship?",
+      "options": [
+        "Igor Sikorsky",
+        "Montgolfier brothers",
+        "Alberto Santos-Dumont",
+        "Ferdinand von Zeppelin"
+      ],
+      "answer": 3,
+      "explanation": "Zeppelin's first airship flew in 1900.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_109",
+      "question": "Who promoted and developed the Suez Canal?",
+      "options": [
+        "Ferdinand de Lesseps",
+        "Gustave Eiffel",
+        "George Goethals",
+        "Isambard Kingdom Brunel"
+      ],
+      "answer": 0,
+      "explanation": "De Lesseps led its construction, completed in 1869.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_110",
+      "question": "Who designed the Brooklyn Bridge?",
+      "options": [
+        "Isambard Kingdom Brunel",
+        "Gustave Eiffel",
+        "Joseph Strauss",
+        "John A. Roebling"
+      ],
+      "answer": 3,
+      "explanation": "John Roebling designed it, completed in 1883.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_transportation_engineering_111",
+      "question": "Who invented the safety brake for elevators?",
+      "options": [
+        "Frank Sprague",
+        "Elisha Otis",
+        "Thomas Edison",
+        "George Westinghouse"
+      ],
+      "answer": 1,
+      "explanation": "Otis demonstrated it in 1854.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_112",
+      "question": "Who invented the railway air brake?",
+      "options": [
+        "Robert Stephenson",
+        "Elisha Otis",
+        "George Pullman",
+        "George Westinghouse"
+      ],
+      "answer": 3,
+      "explanation": "Westinghouse patented it in 1869.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_113",
+      "question": "Who built the famous locomotive 'Rocket' in 1829?",
+      "options": [
+        "Isambard Kingdom Brunel",
+        "Richard Trevithick",
+        "George and Robert Stephenson",
+        "James Watt"
+      ],
+      "answer": 2,
+      "explanation": "Rocket won the Rainhill Trials.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_114",
+      "question": "Who invented the hovercraft?",
+      "options": [
+        "Igor Sikorsky",
+        "Christopher Cockerell",
+        "Frank Whittle",
+        "Barnes Wallis"
+      ],
+      "answer": 1,
+      "explanation": "Cockerell patented the hovercraft in 1955.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_115",
+      "question": "Who made the first solo nonstop transatlantic flight in 1927?",
+      "options": [
+        "Charles Lindbergh",
+        "Louis Bleriot",
+        "Orville Wright",
+        "Amelia Earhart"
+      ],
+      "answer": 0,
+      "explanation": "Lindbergh flew the Spirit of St. Louis to Paris.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_transportation_engineering_116",
+      "question": "Who first flew an airplane across the English Channel in 1909?",
+      "options": [
+        "Charles Lindbergh",
+        "Louis Bleriot",
+        "Orville Wright",
+        "Alberto Santos-Dumont"
+      ],
+      "answer": 1,
+      "explanation": "Bleriot crossed the Channel on 25 July 1909.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_117",
+      "question": "Who built the first gasoline-powered motorcycle in 1885?",
+      "options": [
+        "Henry Ford",
+        "Karl Benz",
+        "William Harley",
+        "Gottlieb Daimler"
+      ],
+      "answer": 3,
+      "explanation": "Daimler and Maybach built the Reitwagen.",
+      "difficulty": "hard"
+    }
+  ]
+}

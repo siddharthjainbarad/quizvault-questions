@@ -1,0 +1,333 @@
+{
+  "id": "gk_medical_breakthroughs",
+  "name": "Medical & Health Breakthroughs",
+  "icon": "🏥",
+  "color": "#DC143C",
+  "questions": [
+    {
+      "id": "gk_med_001",
+      "question": "Who developed the first successful vaccine?",
+      "options": [
+        "Louis Pasteur",
+        "Jonas Salk",
+        "Alexander Fleming",
+        "Edward Jenner"
+      ],
+      "answer": 3,
+      "explanation": "Edward Jenner developed the first vaccine for smallpox in 1796.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_med_002",
+      "question": "Who invented the stethoscope?",
+      "options": [
+        "Louis Pasteur",
+        "Wilhelm Roentgen",
+        "Joseph Lister",
+        "René Laennec"
+      ],
+      "answer": 3,
+      "explanation": "René Laennec invented the stethoscope in 1816 to listen to heart and lung sounds.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_med_004",
+      "question": "Who performed the first heart transplant?",
+      "options": [
+        "Richard Lower",
+        "Norman Shumway",
+        "Christiaan Barnard",
+        "Michael DeBakey"
+      ],
+      "answer": 2,
+      "explanation": "Christiaan Barnard performed the first human heart transplant in South Africa in 1967.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_med_005",
+      "question": "Who discovered insulin?",
+      "options": [
+        "Charles Best",
+        "Frederick Banting",
+        "All contributed",
+        "John Macleod"
+      ],
+      "answer": 2,
+      "explanation": "Banting, Best, and Macleod discovered insulin at the University of Toronto in 1921-22.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_med_006",
+      "question": "Who invented anesthesia for surgery?",
+      "options": [
+        "William Morton",
+        "Crawford Long",
+        "All contributed",
+        "Horace Wells"
+      ],
+      "answer": 2,
+      "explanation": "Multiple doctors contributed to developing surgical anesthesia in the 1840s.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_med_007",
+      "question": "Who discovered the blood circulation system?",
+      "options": [
+        "Andreas Vesalius",
+        "Galen",
+        "William Harvey",
+        "Ibn al-Nafis"
+      ],
+      "answer": 2,
+      "explanation": "William Harvey described blood circulation in 1628, though Ibn al-Nafis described pulmonary circulation earlier.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_med_009",
+      "question": "Who invented the artificial heart?",
+      "options": [
+        "Michael DeBakey",
+        "All contributed",
+        "Willem Kolff",
+        "Robert Jarvik"
+      ],
+      "answer": 1,
+      "explanation": "Multiple inventors contributed to artificial heart development, with Jarvik-7 being most famous.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_med_010",
+      "question": "Who developed the MRI scanner?",
+      "options": [
+        "Raymond Damadian",
+        "Paul Lauterbur",
+        "All contributed",
+        "Peter Mansfield"
+      ],
+      "answer": 2,
+      "explanation": "MRI was developed through contributions from Damadian, Lauterbur, and Mansfield.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_breakthroughs_101",
+      "question": "Who developed the first injectable (inactivated) polio vaccine?",
+      "options": [
+        "Albert Sabin",
+        "Jonas Salk",
+        "Louis Pasteur",
+        "Edward Jenner"
+      ],
+      "answer": 1,
+      "explanation": "Salk's vaccine was introduced in 1955.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_breakthroughs_102",
+      "question": "Who developed the oral polio vaccine?",
+      "options": [
+        "Albert Sabin",
+        "Louis Pasteur",
+        "Edward Jenner",
+        "Jonas Salk"
+      ],
+      "answer": 0,
+      "explanation": "Sabin's oral vaccine was licensed in the early 1960s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_103",
+      "question": "Who developed the rabies vaccine?",
+      "options": [
+        "Robert Koch",
+        "Joseph Lister",
+        "Louis Pasteur",
+        "Edward Jenner"
+      ],
+      "answer": 2,
+      "explanation": "Pasteur first used it successfully in 1885.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_104",
+      "question": "Who discovered the bacterium that causes tuberculosis?",
+      "options": [
+        "Alexander Fleming",
+        "Robert Koch",
+        "Paul Ehrlich",
+        "Louis Pasteur"
+      ],
+      "answer": 1,
+      "explanation": "Koch identified Mycobacterium tuberculosis in 1882.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_105",
+      "question": "Who pioneered antiseptic surgery?",
+      "options": [
+        "Joseph Lister",
+        "Ignaz Semmelweis",
+        "Florence Nightingale",
+        "John Snow"
+      ],
+      "answer": 0,
+      "explanation": "Lister used carbolic acid to sterilise instruments.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_106",
+      "question": "Who discovered the ABO blood group system?",
+      "options": [
+        "William Harvey",
+        "Karl Landsteiner",
+        "Charles Drew",
+        "Paul Ehrlich"
+      ],
+      "answer": 1,
+      "explanation": "Landsteiner discovered blood groups in 1901.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_107",
+      "question": "Who is regarded as the founder of modern nursing?",
+      "options": [
+        "Florence Nightingale",
+        "Clara Barton",
+        "Mary Seacole",
+        "Edith Cavell"
+      ],
+      "answer": 0,
+      "explanation": "Nightingale reformed nursing during the Crimean War.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_breakthroughs_108",
+      "question": "Who proved that malaria is transmitted by mosquitoes?",
+      "options": [
+        "Patrick Manson",
+        "Charles Laveran",
+        "Ronald Ross",
+        "Walter Reed"
+      ],
+      "answer": 2,
+      "explanation": "Ross won the 1902 Nobel Prize for this work in India.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_109",
+      "question": "Who invented the practical electrocardiograph (ECG)?",
+      "options": [
+        "Wilhelm Rontgen",
+        "Hans Berger",
+        "Augustus Waller",
+        "Willem Einthoven"
+      ],
+      "answer": 3,
+      "explanation": "Einthoven won the 1924 Nobel Prize for the ECG.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_breakthroughs_110",
+      "question": "Who is known as the father of medicine?",
+      "options": [
+        "Avicenna",
+        "Paracelsus",
+        "Galen",
+        "Hippocrates"
+      ],
+      "answer": 3,
+      "explanation": "Hippocrates of ancient Greece is the father of medicine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_breakthroughs_111",
+      "question": "Who performed the first successful human kidney transplant in 1954?",
+      "options": [
+        "Michael DeBakey",
+        "Joseph Murray",
+        "Christiaan Barnard",
+        "Thomas Starzl"
+      ],
+      "answer": 1,
+      "explanation": "Joseph Murray performed it in Boston.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_breakthroughs_112",
+      "question": "Who discovered streptomycin, the first antibiotic effective against tuberculosis?",
+      "options": [
+        "Ernst Chain",
+        "Howard Florey",
+        "Alexander Fleming",
+        "Selman Waksman"
+      ],
+      "answer": 3,
+      "explanation": "Waksman's lab discovered streptomycin in 1943.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_breakthroughs_113",
+      "question": "Who coined the term vitamine?",
+      "options": [
+        "Frederick Hopkins",
+        "Christiaan Eijkman",
+        "Casimir Funk",
+        "Linus Pauling"
+      ],
+      "answer": 2,
+      "explanation": "Funk coined vitamine in 1912.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_breakthroughs_114",
+      "question": "Who traced a London cholera outbreak to a contaminated water pump?",
+      "options": [
+        "Louis Pasteur",
+        "John Snow",
+        "Robert Koch",
+        "Edward Jenner"
+      ],
+      "answer": 1,
+      "explanation": "John Snow's 1854 study founded modern epidemiology.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_115",
+      "question": "Who invented the CT scanner?",
+      "options": [
+        "Raymond Damadian",
+        "Paul Lauterbur",
+        "Wilhelm Rontgen",
+        "Godfrey Hounsfield"
+      ],
+      "answer": 3,
+      "explanation": "Hounsfield built the first CT scanner in 1971.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_breakthroughs_116",
+      "question": "Which scientists made the first IVF (test-tube) baby possible in 1978?",
+      "options": [
+        "Watson and Crick",
+        "Robert Edwards and Patrick Steptoe",
+        "Ian Wilmut and Keith Campbell",
+        "Banting and Best"
+      ],
+      "answer": 1,
+      "explanation": "Louise Brown was born through their IVF work.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_117",
+      "question": "Which scientist led the team that cloned Dolly the sheep?",
+      "options": [
+        "Craig Venter",
+        "James Watson",
+        "Robert Edwards",
+        "Ian Wilmut"
+      ],
+      "answer": 3,
+      "explanation": "Dolly was cloned at the Roslin Institute in 1996.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "gk_inventors",
+  "name": "Indian Inventions",
+  "description": "Indian inventors, scientists and their groundbreaking discoveries",
+  "icon": "💡",
+  "color": "#FFA500",
+  "requiredLevel": 22,
+  "questionTimerSeconds": 12,
+  "pointsPerQuestion": 10,
+  "order": 16,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

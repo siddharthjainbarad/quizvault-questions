@@ -1,0 +1,13 @@
+{
+  "id": "sci_basic",
+  "name": "Science",
+  "description": "Physics, Chemistry, Biology basics",
+  "icon": "🔬",
+  "color": "#9C27B0",
+  "requiredLevel": 0,
+  "questionTimerSeconds": 10,
+  "pointsPerQuestion": 10,
+  "order": 0,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

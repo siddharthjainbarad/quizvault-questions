@@ -1,0 +1,515 @@
+{
+  "id": "sports_global",
+  "name": "Tennis, F1 & More",
+  "icon": "🎾",
+  "color": "#1E88E5",
+  "questions": [
+    {
+      "id": "sports_global_101",
+      "question": "How many Grand Slam tournaments are there in tennis each year?",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Australian, French, Wimbledon and US Open.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_102",
+      "question": "Which Grand Slam is played on clay courts?",
+      "options": [
+        "Wimbledon",
+        "Australian Open",
+        "US Open",
+        "French Open"
+      ],
+      "answer": 3,
+      "explanation": "It is held at Roland Garros.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_103",
+      "question": "Which Grand Slam is played on grass?",
+      "options": [
+        "French Open",
+        "Australian Open",
+        "US Open",
+        "Wimbledon"
+      ],
+      "answer": 3,
+      "explanation": "It is the oldest tennis tournament.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_104",
+      "question": "Which man has won the most Grand Slam singles titles?",
+      "options": [
+        "Novak Djokovic",
+        "Rafael Nadal",
+        "Roger Federer",
+        "Pete Sampras"
+      ],
+      "answer": 0,
+      "explanation": "He has won 24.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_105",
+      "question": "How many French Open titles did Rafael Nadal win?",
+      "options": [
+        "10",
+        "9",
+        "14",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "He is called the King of Clay.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_106",
+      "question": "How many Grand Slam singles titles did Serena Williams win?",
+      "options": [
+        "22",
+        "20",
+        "23",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "It is the Open Era record.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_107",
+      "question": "How many players per team are on a basketball court?",
+      "options": [
+        "7",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Ten players in total.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_108",
+      "question": "Who is the NBA's all-time leading scorer?",
+      "options": [
+        "Michael Jordan",
+        "Kobe Bryant",
+        "Kareem Abdul-Jabbar",
+        "LeBron James"
+      ],
+      "answer": 3,
+      "explanation": "He passed Kareem in 2023.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_109",
+      "question": "Michael Jordan won six NBA titles with which team?",
+      "options": [
+        "Chicago Bulls",
+        "Washington Wizards",
+        "Boston Celtics",
+        "Los Angeles Lakers"
+      ],
+      "answer": 0,
+      "explanation": "He won two three-peats.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_110",
+      "question": "Which two drivers share the record of seven F1 World Championships?",
+      "options": [
+        "Sebastian Vettel and Max Verstappen",
+        "Niki Lauda and Juan Manuel Fangio",
+        "Lewis Hamilton and Michael Schumacher",
+        "Ayrton Senna and Alain Prost"
+      ],
+      "answer": 2,
+      "explanation": "Schumacher won his seventh in 2004.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_111",
+      "question": "The Tour de France is a race in which sport?",
+      "options": [
+        "Motor racing",
+        "Marathon running",
+        "Sailing",
+        "Cycling"
+      ],
+      "answer": 3,
+      "explanation": "It began in 1903.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_112",
+      "question": "How many major championships has Tiger Woods won?",
+      "options": [
+        "18",
+        "20",
+        "12",
+        "15"
+      ],
+      "answer": 3,
+      "explanation": "Jack Nicklaus holds the record with 18.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_113",
+      "question": "Magnus Carlsen, the chess champion, is from which country?",
+      "options": [
+        "Netherlands",
+        "Sweden",
+        "Norway",
+        "Russia"
+      ],
+      "answer": 2,
+      "explanation": "He became World Champion in 2013.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_114",
+      "question": "The Super Bowl is the championship of which sport?",
+      "options": [
+        "Basketball",
+        "American football",
+        "Ice hockey",
+        "Baseball"
+      ],
+      "answer": 1,
+      "explanation": "It is the NFL's final game.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_115",
+      "question": "The Stanley Cup is awarded in which sport?",
+      "options": [
+        "American football",
+        "Baseball",
+        "Golf",
+        "Ice hockey"
+      ],
+      "answer": 3,
+      "explanation": "It is the NHL's championship trophy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_116",
+      "question": "The Ryder Cup is contested in which sport?",
+      "options": [
+        "Tennis",
+        "Cricket",
+        "Golf",
+        "Polo"
+      ],
+      "answer": 2,
+      "explanation": "It is Europe versus the USA.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_117",
+      "question": "The Davis Cup is contested in which sport?",
+      "options": [
+        "Badminton",
+        "Golf",
+        "Tennis",
+        "Squash"
+      ],
+      "answer": 2,
+      "explanation": "It is the men's team world cup of tennis.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_118",
+      "question": "The America's Cup is a competition in which sport?",
+      "options": [
+        "Polo",
+        "Horse racing",
+        "Rowing",
+        "Sailing"
+      ],
+      "answer": 3,
+      "explanation": "It is the oldest international sporting trophy.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_119",
+      "question": "Which country has won the most men's Cricket World Cups?",
+      "options": [
+        "Australia",
+        "West Indies",
+        "England",
+        "Pakistan"
+      ],
+      "answer": 0,
+      "explanation": "Australia has won six titles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_120",
+      "question": "Which country won the 2023 Rugby World Cup?",
+      "options": [
+        "South Africa",
+        "New Zealand",
+        "England",
+        "France"
+      ],
+      "answer": 0,
+      "explanation": "It was their record fourth title.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_121",
+      "question": "Which boxer called himself 'The Greatest'?",
+      "options": [
+        "Mike Tyson",
+        "Joe Frazier",
+        "Muhammad Ali",
+        "Floyd Mayweather"
+      ],
+      "answer": 2,
+      "explanation": "He won Olympic gold in 1960.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_122",
+      "question": "Sumo wrestling is the national sport of which country?",
+      "options": [
+        "Japan",
+        "South Korea",
+        "Mongolia",
+        "China"
+      ],
+      "answer": 0,
+      "explanation": "Top wrestlers are called yokozuna.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_123",
+      "question": "Taekwondo originated in which country?",
+      "options": [
+        "Japan",
+        "Korea",
+        "China",
+        "Thailand"
+      ],
+      "answer": 1,
+      "explanation": "It became an Olympic sport in 2000.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_124",
+      "question": "In which sport would you perform a slam dunk?",
+      "options": [
+        "Volleyball",
+        "Basketball",
+        "Tennis",
+        "Handball"
+      ],
+      "answer": 1,
+      "explanation": "Players push the ball through the hoop.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_125",
+      "question": "What is the maximum break in snooker?",
+      "options": [
+        "147",
+        "180",
+        "100",
+        "155"
+      ],
+      "answer": 0,
+      "explanation": "It needs 15 reds with blacks plus all colours.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_126",
+      "question": "What is the highest score possible with three darts?",
+      "options": [
+        "150",
+        "120",
+        "180",
+        "200"
+      ],
+      "answer": 2,
+      "explanation": "Three treble 20s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_127",
+      "question": "Wimbledon is held in which city?",
+      "options": [
+        "London",
+        "Paris",
+        "New York",
+        "Melbourne"
+      ],
+      "answer": 0,
+      "explanation": "It started in 1877.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_128",
+      "question": "Which country hosted the first men's Cricket World Cup, in 1975?",
+      "options": [
+        "England",
+        "Australia",
+        "India",
+        "West Indies"
+      ],
+      "answer": 0,
+      "explanation": "The West Indies won it, beating Australia at Lord's.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_global_129",
+      "question": "How many players per team are in the water in a water polo match?",
+      "options": [
+        "6",
+        "5",
+        "8",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "That is six field players plus a goalkeeper.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_global_130",
+      "question": "In snooker, how many points is the black ball worth?",
+      "options": [
+        "6",
+        "5",
+        "8",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "A maximum break of 147 means fifteen reds, each followed by the black.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_global_131",
+      "question": "In which sport would you perform a 'Fosbury Flop'?",
+      "options": [
+        "Pole vault",
+        "Diving",
+        "Gymnastics",
+        "High jump"
+      ],
+      "answer": 3,
+      "explanation": "Dick Fosbury won Olympic gold with the backwards technique in 1968.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_global_132",
+      "question": "The Calcutta Cup is contested between England and Scotland in which sport?",
+      "options": [
+        "Cricket",
+        "Rugby union",
+        "Golf",
+        "Field hockey"
+      ],
+      "answer": 1,
+      "explanation": "England and Scotland have played for the Calcutta Cup since 1879.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_133",
+      "question": "How many players does each team have on the field in rugby union?",
+      "options": [
+        "11",
+        "13",
+        "15",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "Rugby union is played 15 a side, while rugby league uses 13.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_134",
+      "question": "Which cricketer finished his Test career with a batting average of 99.94?",
+      "options": [
+        "Garfield Sobers",
+        "Jack Hobbs",
+        "Wally Hammond",
+        "Don Bradman"
+      ],
+      "answer": 3,
+      "explanation": "Bradman needed only four runs in his last innings to average 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_135",
+      "question": "Which boxer did Muhammad Ali defeat in the 1974 'Rumble in the Jungle'?",
+      "options": [
+        "George Foreman",
+        "Joe Frazier",
+        "Sonny Liston",
+        "Ken Norton"
+      ],
+      "answer": 0,
+      "explanation": "Ali knocked out Foreman in Kinshasa, Zaire, to regain the title.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_136",
+      "question": "Who in 1938 became the first man to win all four tennis Grand Slams in one calendar year?",
+      "options": [
+        "Rod Laver",
+        "Don Budge",
+        "Fred Perry",
+        "Bill Tilden"
+      ],
+      "answer": 1,
+      "explanation": "American Don Budge completed the first calendar-year Grand Slam.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_global_137",
+      "question": "Who won the first Formula One World Championship, in 1950?",
+      "options": [
+        "Juan Manuel Fangio",
+        "Alberto Ascari",
+        "Giuseppe Farina",
+        "Stirling Moss"
+      ],
+      "answer": 2,
+      "explanation": "Farina won the 1950 title driving for Alfa Romeo.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_global_138",
+      "question": "Who was the first woman to win all four tennis Grand Slams in one calendar year?",
+      "options": [
+        "Margaret Court",
+        "Steffi Graf",
+        "Martina Navratilova",
+        "Maureen Connolly"
+      ],
+      "answer": 3,
+      "explanation": "Maureen Connolly achieved the feat in 1953.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_global_139",
+      "question": "Which country won the first Rugby World Cup, in 1987?",
+      "options": [
+        "New Zealand",
+        "Australia",
+        "France",
+        "England"
+      ],
+      "answer": 0,
+      "explanation": "New Zealand beat France 29-9 in the final in Auckland.",
+      "difficulty": "hard"
+    }
+  ]
+}

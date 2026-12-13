@@ -1,0 +1,580 @@
+{
+  "id": "myth_world_other",
+  "name": "Norse, Egyptian & More",
+  "icon": "🐉",
+  "color": "#4E342E",
+  "questions": [
+    {
+      "id": "myth_world_other_101",
+      "question": "Who is the chief god in Norse mythology?",
+      "options": [
+        "Thor",
+        "Freyr",
+        "Odin",
+        "Loki"
+      ],
+      "answer": 2,
+      "explanation": "He gave an eye for wisdom.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_102",
+      "question": "What is the name of Thor's hammer?",
+      "options": [
+        "Gungnir",
+        "Gram",
+        "Mjolnir",
+        "Excalibur"
+      ],
+      "answer": 2,
+      "explanation": "Only the worthy can lift it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_103",
+      "question": "What is the home of the Norse gods called?",
+      "options": [
+        "Midgard",
+        "Jotunheim",
+        "Valhalla",
+        "Asgard"
+      ],
+      "answer": 3,
+      "explanation": "Midgard is the world of humans.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_104",
+      "question": "Who is the Norse trickster god?",
+      "options": [
+        "Loki",
+        "Tyr",
+        "Baldur",
+        "Odin"
+      ],
+      "answer": 0,
+      "explanation": "He is a shapeshifter.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_105",
+      "question": "What is the Norse end of the world called?",
+      "options": [
+        "Armageddon",
+        "Ragnarok",
+        "Valhalla",
+        "Fimbulwinter"
+      ],
+      "answer": 1,
+      "explanation": "The gods fight their last battle.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_106",
+      "question": "In Norse mythology, Valhalla is a hall for whom?",
+      "options": [
+        "Dwarves",
+        "Warriors who died in battle",
+        "Elves",
+        "Giants"
+      ],
+      "answer": 1,
+      "explanation": "Valkyries bring them there.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_107",
+      "question": "What is the giant world tree in Norse mythology?",
+      "options": [
+        "Bifrost",
+        "Hlidskjalf",
+        "Ginnungagap",
+        "Yggdrasil"
+      ],
+      "answer": 3,
+      "explanation": "It connects the nine worlds.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_108",
+      "question": "Who is the Egyptian sun god?",
+      "options": [
+        "Osiris",
+        "Set",
+        "Anubis",
+        "Ra"
+      ],
+      "answer": 3,
+      "explanation": "He sails across the sky in a boat.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_109",
+      "question": "Which Egyptian god of the dead has a jackal head?",
+      "options": [
+        "Thoth",
+        "Sobek",
+        "Horus",
+        "Anubis"
+      ],
+      "answer": 3,
+      "explanation": "He weighs hearts against a feather.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_110",
+      "question": "Which Egyptian god rules the afterlife and is husband of Isis?",
+      "options": [
+        "Ptah",
+        "Ra",
+        "Set",
+        "Osiris"
+      ],
+      "answer": 3,
+      "explanation": "Set murdered him.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_111",
+      "question": "Which Egyptian god has a falcon head?",
+      "options": [
+        "Thoth",
+        "Horus",
+        "Khnum",
+        "Anubis"
+      ],
+      "answer": 1,
+      "explanation": "The Eye of Horus is a protective symbol.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_112",
+      "question": "Which Egyptian goddess has the form of a cat?",
+      "options": [
+        "Sekhmet",
+        "Isis",
+        "Hathor",
+        "Bastet"
+      ],
+      "answer": 3,
+      "explanation": "Cats were sacred in Egypt.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_113",
+      "question": "Who is the hero of the ancient Mesopotamian epic?",
+      "options": [
+        "Enkidu",
+        "Gilgamesh",
+        "Marduk",
+        "Hammurabi"
+      ],
+      "answer": 1,
+      "explanation": "It is one of the oldest stories.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_114",
+      "question": "Which Aztec god is the 'Feathered Serpent'?",
+      "options": [
+        "Tlaloc",
+        "Quetzalcoatl",
+        "Tezcatlipoca",
+        "Huitzilopochtli"
+      ],
+      "answer": 1,
+      "explanation": "Mayans called him Kukulkan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_115",
+      "question": "Who is the sun goddess in Japanese Shinto mythology?",
+      "options": [
+        "Amaterasu",
+        "Susanoo",
+        "Inari",
+        "Izanami"
+      ],
+      "answer": 0,
+      "explanation": "The imperial family claims descent from her.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_116",
+      "question": "How many animals are in the Chinese zodiac?",
+      "options": [
+        "13",
+        "12",
+        "10",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "The Rat comes first.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_117",
+      "question": "What is the name of King Arthur's legendary sword?",
+      "options": [
+        "Excalibur",
+        "Joyeuse",
+        "Mjolnir",
+        "Durendal"
+      ],
+      "answer": 0,
+      "explanation": "It was given by the Lady of the Lake.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_118",
+      "question": "Who is King Arthur's wizard advisor?",
+      "options": [
+        "Merlin",
+        "Lancelot",
+        "Gandalf",
+        "Morgana"
+      ],
+      "answer": 0,
+      "explanation": "He appears in Arthurian legend.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_119",
+      "question": "The mythical phoenix is reborn from what?",
+      "options": [
+        "A thunderbolt",
+        "An egg of gold",
+        "The sea",
+        "Its own ashes"
+      ],
+      "answer": 3,
+      "explanation": "It symbolises renewal.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_120",
+      "question": "In Irish folklore, what do leprechauns hide?",
+      "options": [
+        "A pot of gold",
+        "A golden harp",
+        "A magic sword",
+        "Silver shoes"
+      ],
+      "answer": 0,
+      "explanation": "It is at the end of a rainbow.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_121",
+      "question": "Which Polynesian demigod pulled islands from the sea with his fishhook?",
+      "options": [
+        "Maui",
+        "Pele",
+        "Tane",
+        "Tangaroa"
+      ],
+      "answer": 0,
+      "explanation": "Maori legend says he fished up the North Island.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_122",
+      "question": "Which Slavic witch lives in a hut on chicken legs?",
+      "options": [
+        "Baba Yaga",
+        "Koschei",
+        "Rusalka",
+        "Morana"
+      ],
+      "answer": 0,
+      "explanation": "She is a famous Slavic folklore figure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_123",
+      "question": "What is Odin's eight-legged horse called?",
+      "options": [
+        "Fenrir",
+        "Gullfaxi",
+        "Hugin",
+        "Sleipnir"
+      ],
+      "answer": 3,
+      "explanation": "Loki is Sleipnir's mother.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_124",
+      "question": "What is the giant wolf in Norse mythology that kills Odin at Ragnarok?",
+      "options": [
+        "Sleipnir",
+        "Jormungandr",
+        "Fenrir",
+        "Garmr"
+      ],
+      "answer": 2,
+      "explanation": "He is Loki's son.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_125",
+      "question": "What is the rainbow bridge connecting Asgard and Midgard?",
+      "options": [
+        "Yggdrasil",
+        "Gjallarbru",
+        "Bifrost",
+        "Vigrid"
+      ],
+      "answer": 2,
+      "explanation": "Heimdall guards it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_126",
+      "question": "In Egyptian mythology, what was weighed against a heart in the afterlife?",
+      "options": [
+        "A feather",
+        "Water",
+        "Gold",
+        "A stone"
+      ],
+      "answer": 0,
+      "explanation": "It was the feather of Ma'at.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_127",
+      "question": "The Sphinx has the body of a lion and the head of a?",
+      "options": [
+        "Snake",
+        "Human",
+        "Falcon",
+        "Eagle"
+      ],
+      "answer": 1,
+      "explanation": "The Great Sphinx is at Giza.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_128",
+      "question": "In Chinese mythology, which creature is a symbol of imperial power?",
+      "options": [
+        "Crane",
+        "Dragon",
+        "Phoenix",
+        "Tiger"
+      ],
+      "answer": 1,
+      "explanation": "Chinese dragons bring rain and luck.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_129",
+      "question": "In Norse myth, what is the name of the great tree that links the nine worlds?",
+      "options": [
+        "Yggdrasil",
+        "Bifrost",
+        "Valhalla",
+        "Midgard"
+      ],
+      "answer": 0,
+      "explanation": "Bifrost is the rainbow bridge; Yggdrasil is the world tree.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_130",
+      "question": "In Egyptian myth, which jackal-headed god weighed the hearts of the dead?",
+      "options": [
+        "Set",
+        "Anubis",
+        "Horus",
+        "Thoth"
+      ],
+      "answer": 1,
+      "explanation": "A heart lighter than the feather of truth let the soul pass on.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_131",
+      "question": "In Hindu mythology, which eagle-like bird carries the god Vishnu?",
+      "options": [
+        "Hamsa",
+        "Sampati",
+        "Garuda",
+        "Jatayu"
+      ],
+      "answer": 2,
+      "explanation": "Indonesia's national airline, Garuda Indonesia, is named after him.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_132",
+      "question": "In Japanese myth, who is the goddess of the sun?",
+      "options": [
+        "Tsukuyomi",
+        "Amaterasu",
+        "Izanami",
+        "Susanoo"
+      ],
+      "answer": 1,
+      "explanation": "Japan's imperial family traditionally traces its line to her.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_133",
+      "question": "In Hinduism, which elephant-headed god is known as the remover of obstacles?",
+      "options": [
+        "Hanuman",
+        "Ganesha",
+        "Indra",
+        "Kartikeya"
+      ],
+      "answer": 1,
+      "explanation": "Ganesha, son of Shiva and Parvati, is honoured at the start of new ventures.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_134",
+      "question": "Which Norse goddess of love rides a chariot pulled by two cats?",
+      "options": [
+        "Frigg",
+        "Sif",
+        "Freyja",
+        "Idun"
+      ],
+      "answer": 2,
+      "explanation": "Freyja's chariot is drawn by a pair of cats.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_135",
+      "question": "In the Ramayana, which monkey hero helps Rama rescue Sita?",
+      "options": [
+        "Sugriva",
+        "Vali",
+        "Jambavan",
+        "Hanuman"
+      ],
+      "answer": 3,
+      "explanation": "Hanuman leapt across the sea to Lanka to find Sita.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_136",
+      "question": "Which ibis-headed Egyptian god was the god of writing and wisdom?",
+      "options": [
+        "Thoth",
+        "Ptah",
+        "Khnum",
+        "Sobek"
+      ],
+      "answer": 0,
+      "explanation": "Thoth was credited with inventing writing.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_137",
+      "question": "The Kalevala is the national epic of which country?",
+      "options": [
+        "Estonia",
+        "Finland",
+        "Iceland",
+        "Norway"
+      ],
+      "answer": 1,
+      "explanation": "Elias Lonnrot compiled the Kalevala from Finnish folk poetry in the 1800s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_138",
+      "question": "In Norse myth, which god guards the Bifrost bridge?",
+      "options": [
+        "Tyr",
+        "Baldur",
+        "Heimdall",
+        "Njord"
+      ],
+      "answer": 2,
+      "explanation": "Heimdall watches the Bifrost and will blow the Gjallarhorn at Ragnarok.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_139",
+      "question": "Which Norse god lost his hand to the wolf Fenrir?",
+      "options": [
+        "Vidar",
+        "Bragi",
+        "Heimdall",
+        "Tyr"
+      ],
+      "answer": 3,
+      "explanation": "Tyr placed his hand in Fenrir's mouth as a pledge while the wolf was bound.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_140",
+      "question": "In Egyptian myth, which god murdered his brother Osiris?",
+      "options": [
+        "Set",
+        "Apep",
+        "Khonsu",
+        "Anubis"
+      ],
+      "answer": 0,
+      "explanation": "Set killed Osiris, who was later avenged by his son Horus.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_141",
+      "question": "In the Epic of Gilgamesh, who is the wild man who becomes Gilgamesh's friend?",
+      "options": [
+        "Utnapishtim",
+        "Enkidu",
+        "Humbaba",
+        "Enlil"
+      ],
+      "answer": 1,
+      "explanation": "Enkidu was created by the gods as a match for Gilgamesh.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_142",
+      "question": "What is the name of the Norse serpent that encircles Midgard?",
+      "options": [
+        "Nidhogg",
+        "Fafnir",
+        "Jormungandr",
+        "Ratatoskr"
+      ],
+      "answer": 2,
+      "explanation": "Jormungandr, a child of Loki, grew so large it circles the world.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_143",
+      "question": "Which Japanese storm god slew the eight-headed serpent Yamata no Orochi?",
+      "options": [
+        "Tsukuyomi",
+        "Izanagi",
+        "Raijin",
+        "Susanoo"
+      ],
+      "answer": 3,
+      "explanation": "Susanoo found the sword Kusanagi inside the serpent's tail.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_144",
+      "question": "Which Aztec god of war and the sun was the patron of Tenochtitlan?",
+      "options": [
+        "Huitzilopochtli",
+        "Tezcatlipoca",
+        "Tlaloc",
+        "Xipe Totec"
+      ],
+      "answer": 0,
+      "explanation": "Huitzilopochtli led the Mexica to found their capital Tenochtitlan.",
+      "difficulty": "hard"
+    }
+  ]
+}

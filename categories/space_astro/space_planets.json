@@ -1,0 +1,684 @@
+{
+  "id": "space_planets",
+  "name": "Planets & Stars",
+  "icon": "🪐",
+  "color": "#3949AB",
+  "questions": [
+    {
+      "id": "space_planets_101",
+      "question": "Which is the largest planet in our solar system?",
+      "options": [
+        "Neptune",
+        "Jupiter",
+        "Uranus",
+        "Saturn"
+      ],
+      "answer": 1,
+      "explanation": "More than 1,300 Earths could fit inside it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_102",
+      "question": "Which is the hottest planet in our solar system?",
+      "options": [
+        "Mars",
+        "Jupiter",
+        "Mercury",
+        "Venus"
+      ],
+      "answer": 3,
+      "explanation": "Its thick CO2 atmosphere traps heat.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_103",
+      "question": "Which planet is called the 'Red Planet'?",
+      "options": [
+        "Jupiter",
+        "Venus",
+        "Mercury",
+        "Mars"
+      ],
+      "answer": 3,
+      "explanation": "Iron oxide gives it a red colour.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_104",
+      "question": "Which planet has the most prominent ring system?",
+      "options": [
+        "Neptune",
+        "Saturn",
+        "Uranus",
+        "Jupiter"
+      ],
+      "answer": 1,
+      "explanation": "Its rings are mostly ice.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_105",
+      "question": "Which planet is closest to the Sun?",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "answer": 0,
+      "explanation": "It orbits in just 88 days.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_106",
+      "question": "Which planet rotates on its side?",
+      "options": [
+        "Neptune",
+        "Uranus",
+        "Venus",
+        "Saturn"
+      ],
+      "answer": 1,
+      "explanation": "Its axis is tilted about 98 degrees.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_107",
+      "question": "Which is the farthest planet from the Sun?",
+      "options": [
+        "Pluto",
+        "Uranus",
+        "Neptune",
+        "Saturn"
+      ],
+      "answer": 2,
+      "explanation": "Pluto is now a dwarf planet.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_108",
+      "question": "In which year was Pluto reclassified as a dwarf planet?",
+      "options": [
+        "2010",
+        "2000",
+        "2006",
+        "1998"
+      ],
+      "answer": 2,
+      "explanation": "The IAU made the decision.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_109",
+      "question": "Which is the largest moon in the solar system?",
+      "options": [
+        "Ganymede",
+        "Io",
+        "Titan",
+        "Callisto"
+      ],
+      "answer": 0,
+      "explanation": "Ganymede orbits Jupiter.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_110",
+      "question": "What is the name of Saturn's largest moon?",
+      "options": [
+        "Triton",
+        "Europa",
+        "Enceladus",
+        "Titan"
+      ],
+      "answer": 3,
+      "explanation": "Titan has a thick atmosphere.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_111",
+      "question": "What are the names of Mars's two moons?",
+      "options": [
+        "Charon and Nix",
+        "Titan and Rhea",
+        "Io and Europa",
+        "Phobos and Deimos"
+      ],
+      "answer": 3,
+      "explanation": "Their names mean fear and dread.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_112",
+      "question": "What is Jupiter's Great Red Spot?",
+      "options": [
+        "A volcano",
+        "A giant storm",
+        "A crater",
+        "An ocean"
+      ],
+      "answer": 1,
+      "explanation": "It is larger than Earth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_113",
+      "question": "Which is the closest star to the Sun?",
+      "options": [
+        "Proxima Centauri",
+        "Sirius",
+        "Vega",
+        "Betelgeuse"
+      ],
+      "answer": 0,
+      "explanation": "It is about 4.24 light-years away.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_114",
+      "question": "What is the name of our galaxy?",
+      "options": [
+        "Triangulum",
+        "Andromeda",
+        "Milky Way",
+        "Whirlpool"
+      ],
+      "answer": 2,
+      "explanation": "It is a barred spiral galaxy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_115",
+      "question": "Which is the nearest large galaxy to the Milky Way?",
+      "options": [
+        "Triangulum",
+        "Andromeda",
+        "Pinwheel",
+        "Sombrero"
+      ],
+      "answer": 1,
+      "explanation": "It is about 2.5 million light-years away.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_116",
+      "question": "How long does sunlight take to reach Earth?",
+      "options": [
+        "About 8 seconds",
+        "About 1 day",
+        "About 1 hour",
+        "About 8 minutes"
+      ],
+      "answer": 3,
+      "explanation": "About 8 minutes 20 seconds.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_117",
+      "question": "What is the average distance from Earth to the Sun?",
+      "options": [
+        "About 384,000 km",
+        "About 1 billion km",
+        "About 15 million km",
+        "About 150 million km"
+      ],
+      "answer": 3,
+      "explanation": "This is 1 astronomical unit (AU).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_118",
+      "question": "What is the Sun mostly made of?",
+      "options": [
+        "Carbon",
+        "Oxygen",
+        "Helium",
+        "Hydrogen"
+      ],
+      "answer": 3,
+      "explanation": "It is about 73% hydrogen by mass.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_119",
+      "question": "What type of star is the Sun?",
+      "options": [
+        "Red giant",
+        "White dwarf",
+        "Yellow dwarf",
+        "Blue supergiant"
+      ],
+      "answer": 2,
+      "explanation": "It is a G-type main-sequence star.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_120",
+      "question": "What is the approximate age of the universe?",
+      "options": [
+        "100 billion years",
+        "13.8 billion years",
+        "4.6 billion years",
+        "1 billion years"
+      ],
+      "answer": 1,
+      "explanation": "Measured from the cosmic microwave background.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_121",
+      "question": "What is the approximate age of the solar system?",
+      "options": [
+        "4.6 billion years",
+        "10 billion years",
+        "13.8 billion years",
+        "1 billion years"
+      ],
+      "answer": 0,
+      "explanation": "Dated from meteorites.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_122",
+      "question": "The main asteroid belt lies between which two planets?",
+      "options": [
+        "Jupiter and Saturn",
+        "Mars and Jupiter",
+        "Venus and Earth",
+        "Earth and Mars"
+      ],
+      "answer": 1,
+      "explanation": "Ceres is its largest object.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_123",
+      "question": "Which is the brightest star in the night sky?",
+      "options": [
+        "Vega",
+        "Betelgeuse",
+        "Sirius",
+        "Polaris"
+      ],
+      "answer": 2,
+      "explanation": "It is in Canis Major.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_124",
+      "question": "Polaris is commonly known as the?",
+      "options": [
+        "North Star",
+        "Morning Star",
+        "Dog Star",
+        "Evening Star"
+      ],
+      "answer": 0,
+      "explanation": "It sits almost above Earth's north pole.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_125",
+      "question": "Which comet returns about every 76 years?",
+      "options": [
+        "Hale-Bopp",
+        "Halley's Comet",
+        "Comet Encke",
+        "Shoemaker-Levy 9"
+      ],
+      "answer": 1,
+      "explanation": "It will next appear in 2061.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_126",
+      "question": "The massive explosion of a dying star is called a?",
+      "options": [
+        "Pulsar",
+        "Quasar",
+        "Supernova",
+        "Nebula"
+      ],
+      "answer": 2,
+      "explanation": "It can outshine a whole galaxy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_127",
+      "question": "A rapidly spinning neutron star that emits beams of radiation is called a?",
+      "options": [
+        "Red dwarf",
+        "Quasar",
+        "Pulsar",
+        "Brown dwarf"
+      ],
+      "answer": 2,
+      "explanation": "The first was found in 1967.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_128",
+      "question": "What is the average distance from Earth to the Moon?",
+      "options": [
+        "About 150 million km",
+        "About 1 million km",
+        "About 384,400 km",
+        "About 38,000 km"
+      ],
+      "answer": 2,
+      "explanation": "Light takes about 1.3 seconds.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_129",
+      "question": "About how long is the Moon's cycle of phases?",
+      "options": [
+        "24 days",
+        "31 days",
+        "29.5 days",
+        "27.3 hours"
+      ],
+      "answer": 2,
+      "explanation": "It is called a synodic month.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_130",
+      "question": "A solar eclipse occurs when what blocks the Sun?",
+      "options": [
+        "Earth",
+        "A comet",
+        "The Moon",
+        "Venus"
+      ],
+      "answer": 2,
+      "explanation": "The Moon passes between Earth and the Sun.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_131",
+      "question": "Which dwarf planet lies in the asteroid belt?",
+      "options": [
+        "Eris",
+        "Pluto",
+        "Ceres",
+        "Haumea"
+      ],
+      "answer": 2,
+      "explanation": "It was discovered in 1801.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_132",
+      "question": "What is a light-year a measure of?",
+      "options": [
+        "Brightness",
+        "Distance",
+        "Time",
+        "Speed"
+      ],
+      "answer": 1,
+      "explanation": "About 9.46 trillion km.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_133",
+      "question": "Betelgeuse is a red supergiant in which constellation?",
+      "options": [
+        "Ursa Major",
+        "Orion",
+        "Scorpius",
+        "Taurus"
+      ],
+      "answer": 1,
+      "explanation": "It marks Orion's shoulder.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_134",
+      "question": "What are the northern lights also called?",
+      "options": [
+        "Zodiacal light",
+        "Gegenschein",
+        "Aurora borealis",
+        "Aurora australis"
+      ],
+      "answer": 2,
+      "explanation": "Charged particles from the Sun cause them.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_135",
+      "question": "Which moon of Saturn has a thick, nitrogen-rich atmosphere?",
+      "options": [
+        "Rhea",
+        "Titan",
+        "Enceladus",
+        "Mimas"
+      ],
+      "answer": 1,
+      "explanation": "Titan's atmosphere is denser than Earth's and hides lakes of liquid methane.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_136",
+      "question": "Which planet spins on its side, with an axial tilt of about 98 degrees?",
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Saturn",
+        "Venus"
+      ],
+      "answer": 0,
+      "explanation": "A huge ancient collision probably knocked Uranus over.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_137",
+      "question": "What is the largest volcano in the solar system, found on Mars?",
+      "options": [
+        "Elysium Mons",
+        "Olympus Mons",
+        "Mauna Kea",
+        "Tharsis Tholus"
+      ],
+      "answer": 1,
+      "explanation": "Olympus Mons rises about 22 km, nearly three times the height of Everest.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_138",
+      "question": "Which planet has the fastest winds measured in the solar system?",
+      "options": [
+        "Saturn",
+        "Uranus",
+        "Neptune",
+        "Jupiter"
+      ],
+      "answer": 2,
+      "explanation": "Neptune's winds top 2,000 km/h even though it is so far from the Sun.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_139",
+      "question": "Which star system is the closest to our Sun?",
+      "options": [
+        "Vega",
+        "Alpha Centauri",
+        "Sirius",
+        "Barnard's Star"
+      ],
+      "answer": 1,
+      "explanation": "Its smallest star, Proxima Centauri, is about 4.2 light-years away.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_140",
+      "question": "Which planet has the shortest day in the solar system?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Earth",
+        "Neptune"
+      ],
+      "answer": 0,
+      "explanation": "Jupiter rotates once in just under 10 hours.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_141",
+      "question": "Which planet takes longer to rotate once on its axis than to orbit the Sun?",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Uranus"
+      ],
+      "answer": 1,
+      "explanation": "Venus rotates once every 243 Earth days but orbits the Sun in about 225.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_142",
+      "question": "Which moon of Jupiter is the most volcanically active body in the solar system?",
+      "options": [
+        "Europa",
+        "Ganymede",
+        "Io",
+        "Callisto"
+      ],
+      "answer": 2,
+      "explanation": "Tidal heating from Jupiter powers hundreds of volcanoes on Io.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_143",
+      "question": "What is the name of Neptune's largest moon?",
+      "options": [
+        "Nereid",
+        "Proteus",
+        "Oberon",
+        "Triton"
+      ],
+      "answer": 3,
+      "explanation": "Triton orbits Neptune in the opposite direction to the planet's spin.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_144",
+      "question": "What is the name of Pluto's largest moon?",
+      "options": [
+        "Charon",
+        "Nix",
+        "Hydra",
+        "Kerberos"
+      ],
+      "answer": 0,
+      "explanation": "Charon is about half the diameter of Pluto.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_145",
+      "question": "Which planet has the lowest average density?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+      ],
+      "answer": 1,
+      "explanation": "Saturn's average density is lower than that of water.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_146",
+      "question": "Which moon of Saturn sprays jets of water ice from its south polar region?",
+      "options": [
+        "Mimas",
+        "Iapetus",
+        "Enceladus",
+        "Rhea"
+      ],
+      "answer": 2,
+      "explanation": "Cassini flew through the icy plumes of Enceladus.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_147",
+      "question": "What is the name of the huge canyon system on Mars?",
+      "options": [
+        "Hellas Planitia",
+        "Tharsis Montes",
+        "Utopia Planitia",
+        "Valles Marineris"
+      ],
+      "answer": 3,
+      "explanation": "Valles Marineris stretches about 4,000 km across Mars.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_148",
+      "question": "Miranda, a moon with giant cliffs, orbits which planet?",
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Saturn",
+        "Jupiter"
+      ],
+      "answer": 0,
+      "explanation": "Miranda is one of the five major moons of Uranus.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_149",
+      "question": "Who discovered the planet Uranus in 1781?",
+      "options": [
+        "Galileo Galilei",
+        "William Herschel",
+        "Johannes Kepler",
+        "Urbain Le Verrier"
+      ],
+      "answer": 1,
+      "explanation": "William Herschel spotted Uranus with a telescope from Bath, England.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_150",
+      "question": "Which element was discovered in the Sun's spectrum before it was found on Earth?",
+      "options": [
+        "Neon",
+        "Argon",
+        "Helium",
+        "Hydrogen"
+      ],
+      "answer": 2,
+      "explanation": "Helium was detected in sunlight in 1868, named after the Greek word for Sun.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_151",
+      "question": "Which is the brightest star in the constellation Lyra?",
+      "options": [
+        "Deneb",
+        "Altair",
+        "Rigel",
+        "Vega"
+      ],
+      "answer": 3,
+      "explanation": "Vega is one of the three stars of the Summer Triangle.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_152",
+      "question": "Which dwarf planet has a moon named Dysnomia?",
+      "options": [
+        "Eris",
+        "Haumea",
+        "Makemake",
+        "Pluto"
+      ],
+      "answer": 0,
+      "explanation": "Dysnomia was found in 2005, the same year Eris was discovered.",
+      "difficulty": "hard"
+    }
+  ]
+}

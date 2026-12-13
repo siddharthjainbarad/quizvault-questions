@@ -1,0 +1,13 @@
+{
+  "id": "gk_world_inventors",
+  "name": "World Inventions",
+  "description": "Greatest inventors and groundbreaking inventions that changed the world",
+  "icon": "💡",
+  "color": "#4B0082",
+  "requiredLevel": 15,
+  "questionTimerSeconds": 12,
+  "pointsPerQuestion": 10,
+  "order": 4,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

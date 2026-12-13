@@ -1,0 +1,489 @@
+{
+  "id": "gk_culture",
+  "name": "Indian Culture & Heritage",
+  "icon": "🎭",
+  "color": "#FF6B6B",
+  "questions": [
+    {
+      "id": "gk_cult_001",
+      "question": "Which classical dance form originated in Kerala?",
+      "options": [
+        "Bharatanatyam",
+        "Odissi",
+        "Kuchipudi",
+        "Kathakali"
+      ],
+      "answer": 3,
+      "explanation": "Kathakali is a classical dance-drama from Kerala known for elaborate costumes and makeup.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_cult_002",
+      "question": "The Ajanta Caves are located in which state?",
+      "options": [
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Karnataka",
+        "Rajasthan"
+      ],
+      "answer": 0,
+      "explanation": "The Ajanta Caves are Buddhist cave monuments in Maharashtra dating from 2nd century BCE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_cult_003",
+      "question": "Who wrote the national anthem 'Jana Gana Mana'?",
+      "options": [
+        "Subramania Bharati",
+        "Rabindranath Tagore",
+        "Sarojini Naidu",
+        "Bankim Chandra Chatterjee"
+      ],
+      "answer": 1,
+      "explanation": "Rabindranath Tagore composed Jana Gana Mana, adopted as national anthem in 1950.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_cult_004",
+      "question": "The Konark Sun Temple is located in?",
+      "options": [
+        "Odisha",
+        "Gujarat",
+        "Rajasthan",
+        "Tamil Nadu"
+      ],
+      "answer": 0,
+      "explanation": "The 13th-century Konark Sun Temple in Odisha is a UNESCO World Heritage Site.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_cult_005",
+      "question": "Which is the oldest Veda?",
+      "options": [
+        "Sama Veda",
+        "Atharva Veda",
+        "Yajur Veda",
+        "Rig Veda"
+      ],
+      "answer": 3,
+      "explanation": "Rig Veda is the oldest of the four Vedas, composed around 1500 BCE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_cult_006",
+      "question": "The famous 'Hornbill Festival' is celebrated in which state?",
+      "options": [
+        "Manipur",
+        "Mizoram",
+        "Arunachal Pradesh",
+        "Nagaland"
+      ],
+      "answer": 3,
+      "explanation": "The Hornbill Festival is celebrated in Nagaland every December.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_cult_007",
+      "question": "Who is known as the 'Nightingale of India'?",
+      "options": [
+        "Lata Mangeshkar",
+        "Asha Bhosle",
+        "Sarojini Naidu",
+        "M.S. Subbulakshmi"
+      ],
+      "answer": 2,
+      "explanation": "Sarojini Naidu was called the 'Nightingale of India' for her poetry.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_cult_008",
+      "question": "The Khajuraho temples were built by which dynasty?",
+      "options": [
+        "Chandela",
+        "Pallava",
+        "Chola",
+        "Rashtrakuta"
+      ],
+      "answer": 0,
+      "explanation": "The Chandela dynasty built the Khajuraho temples between 950-1050 CE.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_cult_009",
+      "question": "Bihu is the folk dance of which state?",
+      "options": [
+        "Odisha",
+        "Assam",
+        "West Bengal",
+        "Bihar"
+      ],
+      "answer": 1,
+      "explanation": "Bihu is the folk dance of Assam performed during the Bihu festival.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_cult_010",
+      "question": "The Taj Mahal was built by which Mughal Emperor?",
+      "options": [
+        "Aurangzeb",
+        "Shah Jahan",
+        "Akbar",
+        "Jahangir"
+      ],
+      "answer": 1,
+      "explanation": "Shah Jahan built the Taj Mahal in memory of his wife Mumtaz Mahal.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_cult_011",
+      "question": "Which musical instrument did Pandit Ravi Shankar play?",
+      "options": [
+        "Veena",
+        "Tabla",
+        "Sarod",
+        "Sitar"
+      ],
+      "answer": 3,
+      "explanation": "Pandit Ravi Shankar was a world-renowned sitar maestro.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_cult_012",
+      "question": "The Ellora Caves represent which religions?",
+      "options": [
+        "Buddhism, Hinduism and Jainism",
+        "Only Hinduism",
+        "Buddhism and Hinduism",
+        "Only Buddhism"
+      ],
+      "answer": 0,
+      "explanation": "Ellora Caves have Buddhist, Hindu, and Jain monuments built between 600-1000 CE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_cult_013",
+      "question": "Pongal is the harvest festival of which state?",
+      "options": [
+        "Andhra Pradesh",
+        "Karnataka",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "answer": 2,
+      "explanation": "Pongal is the harvest festival celebrated in Tamil Nadu in January.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_cult_014",
+      "question": "The famous Meenakshi Temple is located in?",
+      "options": [
+        "Thanjavur",
+        "Chennai",
+        "Madurai",
+        "Kanchipuram"
+      ],
+      "answer": 2,
+      "explanation": "The Meenakshi Amman Temple is a historic Hindu temple in Madurai, Tamil Nadu.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_cult_015",
+      "question": "Which is the national flower of India?",
+      "options": [
+        "Jasmine",
+        "Marigold",
+        "Lotus",
+        "Rose"
+      ],
+      "answer": 2,
+      "explanation": "Lotus (Nelumbo nucifera) is the national flower of India.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_101",
+      "question": "Kathak primarily originated in which present-day state?",
+      "options": [
+        "Kerala",
+        "Uttar Pradesh",
+        "Andhra Pradesh",
+        "Odisha"
+      ],
+      "answer": 1,
+      "explanation": "Kathak developed in North India, notably Lucknow and Varanasi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_102",
+      "question": "Bharatanatyam originated in which state?",
+      "options": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Kerala"
+      ],
+      "answer": 0,
+      "explanation": "Bharatanatyam is the classical dance of Tamil Nadu.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_103",
+      "question": "Kuchipudi dance originates from which state?",
+      "options": [
+        "Andhra Pradesh",
+        "Odisha",
+        "Assam",
+        "Tamil Nadu"
+      ],
+      "answer": 0,
+      "explanation": "It is named after Kuchipudi village in Andhra Pradesh.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_104",
+      "question": "Odissi is the classical dance of which state?",
+      "options": [
+        "West Bengal",
+        "Assam",
+        "Bihar",
+        "Odisha"
+      ],
+      "answer": 3,
+      "explanation": "Odissi originated in the temples of Odisha.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_105",
+      "question": "Sattriya is the classical dance of which state?",
+      "options": [
+        "Tripura",
+        "Manipur",
+        "Assam",
+        "Odisha"
+      ],
+      "answer": 2,
+      "explanation": "Sattriya was introduced by Srimanta Sankardev.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_culture_106",
+      "question": "Garba is the folk dance of which state?",
+      "options": [
+        "Punjab",
+        "Maharashtra",
+        "Rajasthan",
+        "Gujarat"
+      ],
+      "answer": 3,
+      "explanation": "Garba is performed during Navratri.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_107",
+      "question": "Bhangra is the folk dance of which state?",
+      "options": [
+        "Haryana",
+        "Himachal Pradesh",
+        "Gujarat",
+        "Punjab"
+      ],
+      "answer": 3,
+      "explanation": "Bhangra is linked to the harvest festival Baisakhi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_108",
+      "question": "Onam is mainly celebrated in which state?",
+      "options": [
+        "Kerala",
+        "Karnataka",
+        "Goa",
+        "Tamil Nadu"
+      ],
+      "answer": 0,
+      "explanation": "Onam is Kerala's harvest festival.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_109",
+      "question": "Hampi was the capital of which empire?",
+      "options": [
+        "Chola Empire",
+        "Vijayanagara Empire",
+        "Maratha Empire",
+        "Mughal Empire"
+      ],
+      "answer": 1,
+      "explanation": "Hampi is a UNESCO World Heritage Site in Karnataka.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_110",
+      "question": "Which Mughal emperor built the Red Fort in Delhi?",
+      "options": [
+        "Shah Jahan",
+        "Aurangzeb",
+        "Akbar",
+        "Humayun"
+      ],
+      "answer": 0,
+      "explanation": "Shah Jahan built it in the 17th century.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_111",
+      "question": "Construction of the Qutub Minar was started by whom?",
+      "options": [
+        "Akbar",
+        "Iltutmish",
+        "Qutb-ud-din Aibak",
+        "Alauddin Khalji"
+      ],
+      "answer": 2,
+      "explanation": "Aibak started it and Iltutmish completed it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_culture_112",
+      "question": "Who built the Brihadeeswarar Temple at Thanjavur?",
+      "options": [
+        "Narasimhavarman I",
+        "Rajaraja Chola I",
+        "Rajendra Chola I",
+        "Krishnadeva Raya"
+      ],
+      "answer": 1,
+      "explanation": "It was completed around 1010 AD.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_culture_113",
+      "question": "The Great Stupa at Sanchi was originally commissioned by whom?",
+      "options": [
+        "Kanishka",
+        "Chandragupta Maurya",
+        "Harsha",
+        "Ashoka"
+      ],
+      "answer": 3,
+      "explanation": "Ashoka commissioned it in the 3rd century BC.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_culture_114",
+      "question": "Madhubani painting originates from which state?",
+      "options": [
+        "Odisha",
+        "Rajasthan",
+        "Bihar",
+        "West Bengal"
+      ],
+      "answer": 2,
+      "explanation": "Madhubani art comes from the Mithila region of Bihar.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_115",
+      "question": "Warli painting is a tribal art form of which state?",
+      "options": [
+        "Maharashtra",
+        "Jharkhand",
+        "Gujarat",
+        "Madhya Pradesh"
+      ],
+      "answer": 0,
+      "explanation": "Warli art is made by the Warli tribe of Maharashtra.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_culture_116",
+      "question": "Pattachitra is a traditional painting style of which state?",
+      "options": [
+        "Punjab",
+        "Assam",
+        "Kerala",
+        "Odisha"
+      ],
+      "answer": 3,
+      "explanation": "Pattachitra is cloth-based scroll painting from Odisha.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_culture_117",
+      "question": "How has UNESCO recognised the Kumbh Mela?",
+      "options": [
+        "World Heritage Site",
+        "Biosphere Reserve",
+        "Creative City",
+        "Intangible Cultural Heritage of Humanity"
+      ],
+      "answer": 3,
+      "explanation": "It was inscribed in 2017.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_culture_118",
+      "question": "Ustad Bismillah Khan is associated with which instrument?",
+      "options": [
+        "Shehnai",
+        "Sitar",
+        "Sarod",
+        "Tabla"
+      ],
+      "answer": 0,
+      "explanation": "He received the Bharat Ratna in 2001.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_119",
+      "question": "Ustad Zakir Hussain was a maestro of which instrument?",
+      "options": [
+        "Flute",
+        "Tabla",
+        "Santoor",
+        "Sitar"
+      ],
+      "answer": 1,
+      "explanation": "Zakir Hussain was a world-renowned tabla player.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_120",
+      "question": "Pandit Hariprasad Chaurasia plays which instrument?",
+      "options": [
+        "Santoor",
+        "Sarangi",
+        "Veena",
+        "Bansuri (flute)"
+      ],
+      "answer": 3,
+      "explanation": "He is a legendary bansuri player.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_121",
+      "question": "Pandit Shivkumar Sharma popularised which instrument?",
+      "options": [
+        "Santoor",
+        "Shehnai",
+        "Sarod",
+        "Sitar"
+      ],
+      "answer": 0,
+      "explanation": "He brought the santoor into classical music.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_culture_122",
+      "question": "The Carnatic music trinity is Tyagaraja, Muthuswami Dikshitar and who?",
+      "options": [
+        "Syama Shastri",
+        "Annamacharya",
+        "Swathi Thirunal",
+        "Purandara Dasa"
+      ],
+      "answer": 0,
+      "explanation": "The trinity lived in the 18th-19th centuries.",
+      "difficulty": "hard"
+    }
+  ]
+}

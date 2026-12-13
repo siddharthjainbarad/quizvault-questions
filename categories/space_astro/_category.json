@@ -1,0 +1,13 @@
+{
+  "id": "space_astro",
+  "name": "Space & Astronomy",
+  "description": "Planets, stars, galaxies and space exploration",
+  "icon": "🚀",
+  "color": "#283593",
+  "requiredLevel": 4,
+  "questionTimerSeconds": 12,
+  "pointsPerQuestion": 10,
+  "order": 10,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

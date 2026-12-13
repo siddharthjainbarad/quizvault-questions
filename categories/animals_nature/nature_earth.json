@@ -1,0 +1,593 @@
+{
+  "id": "nature_earth",
+  "name": "Natural Wonders",
+  "icon": "🏔️",
+  "color": "#33691E",
+  "questions": [
+    {
+      "id": "nature_earth_101",
+      "question": "What is the highest mountain on Earth above sea level?",
+      "options": [
+        "Mount Everest",
+        "K2",
+        "Kangchenjunga",
+        "Mount Kilimanjaro"
+      ],
+      "answer": 0,
+      "explanation": "It is 8,849 m high.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_102",
+      "question": "Which river is traditionally considered the longest in the world?",
+      "options": [
+        "Amazon",
+        "Yangtze",
+        "Nile",
+        "Mississippi"
+      ],
+      "answer": 2,
+      "explanation": "Some measurements favour the Amazon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_103",
+      "question": "What is the largest ocean?",
+      "options": [
+        "Pacific Ocean",
+        "Arctic Ocean",
+        "Indian Ocean",
+        "Atlantic Ocean"
+      ],
+      "answer": 0,
+      "explanation": "It covers about a third of Earth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_104",
+      "question": "What is the largest hot desert in the world?",
+      "options": [
+        "Gobi",
+        "Arabian",
+        "Kalahari",
+        "Sahara"
+      ],
+      "answer": 3,
+      "explanation": "It covers much of North Africa.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_105",
+      "question": "What is the largest desert of any kind?",
+      "options": [
+        "Sahara",
+        "Arctic Desert",
+        "Gobi",
+        "Antarctic Desert"
+      ],
+      "answer": 3,
+      "explanation": "Deserts are defined by low precipitation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_106",
+      "question": "What is the deepest known point in the ocean?",
+      "options": [
+        "Challenger Deep",
+        "Tonga Trench",
+        "Puerto Rico Trench",
+        "Java Trench"
+      ],
+      "answer": 0,
+      "explanation": "It is in the Mariana Trench, about 11 km deep.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_107",
+      "question": "What is the largest tropical rainforest?",
+      "options": [
+        "Daintree",
+        "Congo",
+        "Borneo",
+        "Amazon"
+      ],
+      "answer": 3,
+      "explanation": "It spans nine countries.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_108",
+      "question": "Which is the world's largest coral reef system?",
+      "options": [
+        "New Caledonia Reef",
+        "Red Sea Reef",
+        "Great Barrier Reef",
+        "Belize Barrier Reef"
+      ],
+      "answer": 2,
+      "explanation": "It is off Australia.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_109",
+      "question": "What is the highest uninterrupted waterfall in the world?",
+      "options": [
+        "Victoria Falls",
+        "Angel Falls",
+        "Iguazu Falls",
+        "Niagara Falls"
+      ],
+      "answer": 1,
+      "explanation": "It is in Venezuela.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_110",
+      "question": "Which is the largest lake by surface area?",
+      "options": [
+        "Caspian Sea",
+        "Lake Victoria",
+        "Lake Baikal",
+        "Lake Superior"
+      ],
+      "answer": 0,
+      "explanation": "It is salty but called a lake.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_111",
+      "question": "Which is the deepest lake in the world?",
+      "options": [
+        "Caspian Sea",
+        "Lake Baikal",
+        "Crater Lake",
+        "Lake Tanganyika"
+      ],
+      "answer": 1,
+      "explanation": "It is in Siberia, over 1,600 m deep.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_112",
+      "question": "What is the largest island in the world?",
+      "options": [
+        "Borneo",
+        "Greenland",
+        "New Guinea",
+        "Madagascar"
+      ],
+      "answer": 1,
+      "explanation": "Australia counts as a continent.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_113",
+      "question": "Which is the largest continent?",
+      "options": [
+        "North America",
+        "Asia",
+        "Europe",
+        "Africa"
+      ],
+      "answer": 1,
+      "explanation": "It holds about 60% of humanity.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_114",
+      "question": "Which is the smallest continent?",
+      "options": [
+        "Europe",
+        "Australia",
+        "Antarctica",
+        "South America"
+      ],
+      "answer": 1,
+      "explanation": "It is also called Oceania.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_115",
+      "question": "What is the driest non-polar desert in the world?",
+      "options": [
+        "Sahara",
+        "Atacama Desert",
+        "Namib",
+        "Death Valley"
+      ],
+      "answer": 1,
+      "explanation": "It is in Chile.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_116",
+      "question": "Which tree species is the tallest in the world?",
+      "options": [
+        "Giant sequoia",
+        "Coast redwood",
+        "Douglas fir",
+        "Mountain ash"
+      ],
+      "answer": 1,
+      "explanation": "Hyperion is over 115 m tall.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_117",
+      "question": "The 'Ring of Fire' surrounds which ocean?",
+      "options": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean"
+      ],
+      "answer": 2,
+      "explanation": "It has many volcanoes and earthquakes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_118",
+      "question": "What instrument records earthquakes?",
+      "options": [
+        "Seismograph",
+        "Barometer",
+        "Hygrometer",
+        "Anemometer"
+      ],
+      "answer": 0,
+      "explanation": "Magnitude is measured on scales.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_119",
+      "question": "Which is the largest active volcano on Earth?",
+      "options": [
+        "Mauna Loa",
+        "Mount Etna",
+        "Krakatoa",
+        "Mount Fuji"
+      ],
+      "answer": 0,
+      "explanation": "It is in Hawaii.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_120",
+      "question": "Which layer of the atmosphere absorbs most UV radiation?",
+      "options": [
+        "Ionosphere",
+        "Troposphere",
+        "Ozone layer",
+        "Exosphere"
+      ],
+      "answer": 2,
+      "explanation": "It lies in the stratosphere.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_121",
+      "question": "What is the lowest point on land on Earth?",
+      "options": [
+        "Death Valley",
+        "Lake Assal",
+        "Dead Sea shore",
+        "Caspian Depression"
+      ],
+      "answer": 2,
+      "explanation": "It is about 430 m below sea level.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_122",
+      "question": "Which is the largest country by area?",
+      "options": [
+        "USA",
+        "Russia",
+        "China",
+        "Canada"
+      ],
+      "answer": 1,
+      "explanation": "It spans 11 time zones.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_123",
+      "question": "Victoria Falls is on which river?",
+      "options": [
+        "Congo",
+        "Nile",
+        "Limpopo",
+        "Zambezi"
+      ],
+      "answer": 3,
+      "explanation": "It lies between Zambia and Zimbabwe.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_124",
+      "question": "Mount Kilimanjaro is in which country?",
+      "options": [
+        "Tanzania",
+        "Ethiopia",
+        "Kenya",
+        "Uganda"
+      ],
+      "answer": 0,
+      "explanation": "It is Africa's highest peak.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_125",
+      "question": "Which river carved the Grand Canyon?",
+      "options": [
+        "Rio Grande",
+        "Colorado River",
+        "Snake River",
+        "Mississippi River"
+      ],
+      "answer": 1,
+      "explanation": "It took millions of years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_126",
+      "question": "Which is the longest mountain range on land?",
+      "options": [
+        "Rocky Mountains",
+        "Himalayas",
+        "Andes",
+        "Alps"
+      ],
+      "answer": 2,
+      "explanation": "It runs about 7,000 km.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_127",
+      "question": "Which river carries the most water in the world?",
+      "options": [
+        "Congo",
+        "Amazon",
+        "Nile",
+        "Yangtze"
+      ],
+      "answer": 1,
+      "explanation": "It discharges about 20% of all river water to the oceans.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_128",
+      "question": "What is the second-highest mountain on Earth?",
+      "options": [
+        "Makalu",
+        "Kangchenjunga",
+        "Lhotse",
+        "K2"
+      ],
+      "answer": 3,
+      "explanation": "It is 8,611 m high.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_129",
+      "question": "Which country has the most active volcanoes?",
+      "options": [
+        "Chile",
+        "Indonesia",
+        "Iceland",
+        "Japan"
+      ],
+      "answer": 1,
+      "explanation": "Indonesia has over 120 active volcanoes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_130",
+      "question": "Which sea is so salty that people easily float in it?",
+      "options": [
+        "Dead Sea",
+        "Red Sea",
+        "Black Sea",
+        "Caspian Sea"
+      ],
+      "answer": 0,
+      "explanation": "It is about ten times saltier than the ocean.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_131",
+      "question": "What is the deepest known point in Earth's oceans?",
+      "options": [
+        "Puerto Rico Trench",
+        "Java Trench",
+        "Tonga Trench",
+        "Challenger Deep"
+      ],
+      "answer": 3,
+      "explanation": "It lies in the Mariana Trench, almost 11 km below the surface.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_132",
+      "question": "Which layer of the atmosphere contains most of the ozone layer?",
+      "options": [
+        "Stratosphere",
+        "Troposphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "answer": 0,
+      "explanation": "Ozone there absorbs most of the Sun's harmful ultraviolet light.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_133",
+      "question": "What was the supercontinent that existed about 300 million years ago called?",
+      "options": [
+        "Laurasia",
+        "Rodinia",
+        "Pangaea",
+        "Gondwana"
+      ],
+      "answer": 2,
+      "explanation": "Pangaea later split into Laurasia in the north and Gondwana in the south.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_134",
+      "question": "Which gas makes up most of Earth's atmosphere?",
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Argon",
+        "Carbon dioxide"
+      ],
+      "answer": 0,
+      "explanation": "Nitrogen makes up about 78 percent of Earth's atmosphere.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_135",
+      "question": "Which is the largest lake in Africa by area?",
+      "options": [
+        "Lake Tanganyika",
+        "Lake Victoria",
+        "Lake Malawi",
+        "Lake Chad"
+      ],
+      "answer": 1,
+      "explanation": "Lake Victoria is Africa's largest lake and is shared by Uganda, Kenya and Tanzania.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_136",
+      "question": "Rock formed when magma or lava cools and hardens is called?",
+      "options": [
+        "Sedimentary",
+        "Metamorphic",
+        "Igneous",
+        "Evaporite"
+      ],
+      "answer": 2,
+      "explanation": "Igneous rocks such as granite and basalt form from cooled molten rock.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_137",
+      "question": "In which layer of the atmosphere does almost all weather occur?",
+      "options": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "answer": 0,
+      "explanation": "The troposphere is the lowest layer and holds nearly all water vapour and weather.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_138",
+      "question": "Which mineral formations hang down from cave ceilings?",
+      "options": [
+        "Stalagmites",
+        "Stalactites",
+        "Geodes",
+        "Fumaroles"
+      ],
+      "answer": 1,
+      "explanation": "Stalactites hang from the ceiling while stalagmites rise from the floor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_139",
+      "question": "Which mineral is the softest on the Mohs hardness scale?",
+      "options": [
+        "Gypsum",
+        "Calcite",
+        "Talc",
+        "Quartz"
+      ],
+      "answer": 2,
+      "explanation": "Talc has a Mohs hardness of 1, the lowest on the scale.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_140",
+      "question": "Which is the longest river in Europe?",
+      "options": [
+        "Danube",
+        "Rhine",
+        "Dnieper",
+        "Volga"
+      ],
+      "answer": 3,
+      "explanation": "The Volga flows about 3,500 km through Russia to the Caspian Sea.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_141",
+      "question": "The boundary between Earth's crust and mantle is known as the?",
+      "options": [
+        "Gutenberg discontinuity",
+        "Moho discontinuity",
+        "Lehmann discontinuity",
+        "Conrad discontinuity"
+      ],
+      "answer": 1,
+      "explanation": "The Mohorovicic discontinuity marks where the crust meets the mantle.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_142",
+      "question": "Which mountain is the tallest when measured from its base to its peak?",
+      "options": [
+        "Mount Everest",
+        "Denali",
+        "Mauna Kea",
+        "Kilimanjaro"
+      ],
+      "answer": 2,
+      "explanation": "Mauna Kea rises over 10,000 metres from its base on the ocean floor.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_143",
+      "question": "The Gobi Desert lies in which two countries?",
+      "options": [
+        "Mongolia and Kazakhstan",
+        "China and Kazakhstan",
+        "Russia and Mongolia",
+        "China and Mongolia"
+      ],
+      "answer": 3,
+      "explanation": "The Gobi stretches across northern China and southern Mongolia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_144",
+      "question": "The world's largest salt flat, Salar de Uyuni, is in which country?",
+      "options": [
+        "Bolivia",
+        "Chile",
+        "Peru",
+        "Argentina"
+      ],
+      "answer": 0,
+      "explanation": "Salar de Uyuni covers over 10,000 square km in southwest Bolivia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_145",
+      "question": "Which scale estimates wind speed from observed conditions at sea or on land?",
+      "options": [
+        "Beaufort scale",
+        "Richter scale",
+        "Mercalli scale",
+        "Kelvin scale"
+      ],
+      "answer": 0,
+      "explanation": "The Beaufort scale runs from 0 for calm to 12 for hurricane force.",
+      "difficulty": "hard"
+    }
+  ]
+}

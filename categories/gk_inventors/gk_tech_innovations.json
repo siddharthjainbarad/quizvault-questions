@@ -1,0 +1,541 @@
+{
+  "id": "gk_tech_innovations",
+  "name": "Technology & Engineering",
+  "icon": "⚙️",
+  "color": "#32CD32",
+  "questions": [
+    {
+      "id": "gk_tech_innovations_115",
+      "question": "Who co-founded Hotmail?",
+      "options": [
+        "Rajeev Motwani",
+        "Sabeer Bhatia",
+        "Vinod Khosla",
+        "Vinod Dham"
+      ],
+      "answer": 1,
+      "explanation": "Sabeer Bhatia co-founded Hotmail, one of the first web-based email services.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_116",
+      "question": "The USB technology was co-invented by?",
+      "options": [
+        "Vinod Dham",
+        "Rajeev Motwani",
+        "Ajay Bhatt",
+        "Pradeep Sindhu"
+      ],
+      "answer": 2,
+      "explanation": "Ajay Bhatt led the team that developed USB technology at Intel.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_innovations_117",
+      "question": "Who founded Juniper Networks?",
+      "options": [
+        "Vinod Khosla",
+        "Sabeer Bhatia",
+        "Pradeep Sindhu",
+        "Rajeev Motwani"
+      ],
+      "answer": 2,
+      "explanation": "Pradeep Sindhu founded Juniper Networks, a major networking equipment company.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_innovations_118",
+      "question": "Who designed India's fastest supercomputer?",
+      "options": [
+        "ISRO",
+        "C-DAC",
+        "Param Padma team",
+        "IIT Kharagpur"
+      ],
+      "answer": 1,
+      "explanation": "C-DAC (Centre for Development of Advanced Computing) designed India's Param series supercomputers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_006",
+      "question": "The world's cheapest tablet Aakash was developed by?",
+      "options": [
+        "DataWind",
+        "IIT Bombay",
+        "IIT Rajasthan",
+        "IIT Delhi"
+      ],
+      "answer": 0,
+      "explanation": "DataWind developed the Aakash tablet in collaboration with IIT Rajasthan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_innovations_119",
+      "question": "Who developed the world's first email system in an Indian language?",
+      "options": [
+        "Narayana Murthy",
+        "Sabeer Bhatia",
+        "Rajesh Jain",
+        "Azim Premji"
+      ],
+      "answer": 2,
+      "explanation": "Rajesh Jain developed email systems supporting Indian languages through his work.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_tech_innovations_120",
+      "question": "Who developed India's indigenous microprocessor Shakti?",
+      "options": [
+        "IISc Bangalore",
+        "CDAC",
+        "IIT Madras",
+        "IIT Bombay"
+      ],
+      "answer": 2,
+      "explanation": "IIT Madras developed the Shakti series of open-source processors.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_010",
+      "question": "The electronic voting machine (EVM) was developed by?",
+      "options": [
+        "ISRO",
+        "DRDO",
+        "HAL",
+        "ECIL and BEL"
+      ],
+      "answer": 3,
+      "explanation": "Electronics Corporation of India and Bharat Electronics developed India's EVMs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_011",
+      "question": "Who invented the Intel 80486 microprocessor?",
+      "options": [
+        "Anant Agarwal",
+        "Ajay Bhatt",
+        "Avtar Saini",
+        "Vinod Dham"
+      ],
+      "answer": 2,
+      "explanation": "Avtar Saini led the team that developed the Intel 80486 processor.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_tech_012",
+      "question": "The indigenously developed Light Combat Aircraft is called?",
+      "options": [
+        "Arjun",
+        "Akash",
+        "Prithvi",
+        "Tejas"
+      ],
+      "answer": 3,
+      "explanation": "HAL Tejas is India's indigenous light combat aircraft developed by ADA and HAL.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_013",
+      "question": "Who developed India's nuclear submarine reactor?",
+      "options": [
+        "BARC",
+        "ISRO",
+        "HAL",
+        "DRDO"
+      ],
+      "answer": 0,
+      "explanation": "Bhabha Atomic Research Centre (BARC) developed the nuclear reactor for INS Arihant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_014",
+      "question": "Who co-founded Sun Microsystems?",
+      "options": [
+        "Vinod Khosla",
+        "Sabeer Bhatia",
+        "Vinod Dham",
+        "Pradeep Sindhu"
+      ],
+      "answer": 0,
+      "explanation": "Vinod Khosla co-founded Sun Microsystems in 1982.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_015",
+      "question": "The Simputer (Simple Computer) was developed by?",
+      "options": [
+        "IIT Madras",
+        "IIT Bombay",
+        "C-DAC",
+        "IISc Bangalore"
+      ],
+      "answer": 3,
+      "explanation": "Scientists from IISc Bangalore developed the Simputer for rural connectivity.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_tech_016",
+      "question": "Who developed the Intel Xeon processor?",
+      "options": [
+        "Anant Agarwal",
+        "Avtar Saini",
+        "Rajeev Chandrasekhar",
+        "Vinod Dham"
+      ],
+      "answer": 0,
+      "explanation": "Anant Agarwal contributed to the development of Intel Xeon processors.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_tech_017",
+      "question": "India's Mars Orbiter was designed by?",
+      "options": [
+        "DRDO",
+        "BARC",
+        "HAL",
+        "ISRO"
+      ],
+      "answer": 3,
+      "explanation": "ISRO designed and launched Mangalyaan (Mars Orbiter Mission) in 2013.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_018",
+      "question": "Who developed the BrahMos cruise missile?",
+      "options": [
+        "ISRO",
+        "HAL",
+        "DRDO and NPO",
+        "BEL"
+      ],
+      "answer": 2,
+      "explanation": "DRDO and Russia's NPO Mashinostroyeniya jointly developed BrahMos.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_020",
+      "question": "Who developed India's first 3D printer?",
+      "options": [
+        "TCS",
+        "HCL",
+        "Wipro",
+        "Brahma3"
+      ],
+      "answer": 3,
+      "explanation": "Brahma3 developed one of India's first commercial 3D printers.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_tech_021",
+      "question": "The Mangalyaan mission cost was approximately?",
+      "options": [
+        "$500 million",
+        "$74 million",
+        "$100 million",
+        "$1 billion"
+      ],
+      "answer": 1,
+      "explanation": "Mangalyaan cost only $74 million, making it the cheapest Mars mission.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_022",
+      "question": "Who developed the Prithvi missile?",
+      "options": [
+        "HAL",
+        "BEL",
+        "DRDO",
+        "ISRO"
+      ],
+      "answer": 2,
+      "explanation": "DRDO developed the Prithvi series of tactical surface-to-surface missiles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_023",
+      "question": "The Agni missile series was developed under whose leadership?",
+      "options": [
+        "V.K. Saraswat",
+        "Avinash Chander",
+        "A.P.J. Abdul Kalam",
+        "G. Satheesh Reddy"
+      ],
+      "answer": 2,
+      "explanation": "A.P.J. Abdul Kalam led the development of Agni missile series.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_024",
+      "question": "Who invented the 'Mitticool' clay refrigerator?",
+      "options": [
+        "Sonam Wangchuk",
+        "Arunachalam Muruganantham",
+        "Mansukhbhai Prajapati",
+        "Arvind Gupta"
+      ],
+      "answer": 2,
+      "explanation": "Mansukhbhai Prajapati invented the Mitticool refrigerator that works without electricity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_025",
+      "question": "The Chandrayaan-1 discovered water on?",
+      "options": [
+        "Moon",
+        "Mars",
+        "Venus",
+        "Asteroid"
+      ],
+      "answer": 0,
+      "explanation": "Chandrayaan-1 confirmed the presence of water molecules on the Moon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_026",
+      "question": "Who developed the Indian Navy's first indigenous aircraft carrier?",
+      "options": [
+        "Hindustan Shipyard",
+        "Garden Reach",
+        "Mazagon Dock",
+        "Cochin Shipyard"
+      ],
+      "answer": 3,
+      "explanation": "Cochin Shipyard built INS Vikrant, India's first indigenous aircraft carrier.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_027",
+      "question": "The K-15 Sagarika missile was developed for?",
+      "options": [
+        "Submarines",
+        "Fighter jets",
+        "Land-based launch",
+        "Ships"
+      ],
+      "answer": 0,
+      "explanation": "K-15 Sagarika is a submarine-launched ballistic missile.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_028",
+      "question": "Who invented the Ice Stupa technique?",
+      "options": [
+        "Nawang Dorje",
+        "Tsewang Rigzin",
+        "Sonam Wangchuk",
+        "Chewang Norphel"
+      ],
+      "answer": 2,
+      "explanation": "Sonam Wangchuk invented Ice Stupas to solve water crisis in Ladakh.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_029",
+      "question": "The Rustom drone was developed by?",
+      "options": [
+        "NAL",
+        "DRDO",
+        "HAL",
+        "BEL"
+      ],
+      "answer": 1,
+      "explanation": "DRDO developed the Rustom series of unmanned aerial vehicles.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_030",
+      "question": "Who developed India's first hydrogen fuel cell bus?",
+      "options": [
+        "KPIT-Cummins",
+        "Mahindra",
+        "Tata Motors",
+        "Ashok Leyland"
+      ],
+      "answer": 0,
+      "explanation": "KPIT-Cummins developed India's first hydrogen fuel cell bus.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_tech_innovations_101",
+      "question": "Who co-founded Infosys and served as its first CEO?",
+      "options": [
+        "Shiv Nadar",
+        "Azim Premji",
+        "Nandan Nilekani",
+        "N.R. Narayana Murthy"
+      ],
+      "answer": 3,
+      "explanation": "Infosys was founded in 1981.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_102",
+      "question": "Who is known as the father of the Indian IT industry?",
+      "options": [
+        "Shiv Nadar",
+        "F.C. Kohli",
+        "N.R. Narayana Murthy",
+        "Sam Pitroda"
+      ],
+      "answer": 1,
+      "explanation": "Faqir Chand Kohli was TCS's first CEO.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_innovations_103",
+      "question": "Who was the founding chairman of UIDAI (Aadhaar)?",
+      "options": [
+        "Raghuram Rajan",
+        "Nandan Nilekani",
+        "Azim Premji",
+        "Sam Pitroda"
+      ],
+      "answer": 1,
+      "explanation": "He led Aadhaar from 2009.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_104",
+      "question": "Who founded C-DOT and led India's telecom revolution?",
+      "options": [
+        "Vinod Dham",
+        "F.C. Kohli",
+        "Ajai Chowdhry",
+        "Sam Pitroda"
+      ],
+      "answer": 3,
+      "explanation": "C-DOT was founded in 1984.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_innovations_105",
+      "question": "Who founded HCL?",
+      "options": [
+        "Ratan Tata",
+        "Shiv Nadar",
+        "Azim Premji",
+        "N.R. Narayana Murthy"
+      ],
+      "answer": 1,
+      "explanation": "HCL was founded in 1976.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_106",
+      "question": "Who founded Flipkart?",
+      "options": [
+        "Sachin Bansal and Binny Bansal",
+        "Bhavish Aggarwal",
+        "Vijay Shekhar Sharma",
+        "Kunal Bahl and Rohit Bansal"
+      ],
+      "answer": 0,
+      "explanation": "Flipkart was founded in 2007.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_107",
+      "question": "Who founded Paytm?",
+      "options": [
+        "Kunal Shah",
+        "Ritesh Agarwal",
+        "Vijay Shekhar Sharma",
+        "Byju Raveendran"
+      ],
+      "answer": 2,
+      "explanation": "Paytm was launched in 2010.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_108",
+      "question": "Which Indian-origin executive became CEO of Microsoft in 2014?",
+      "options": [
+        "Sundar Pichai",
+        "Shantanu Narayen",
+        "Satya Nadella",
+        "Arvind Krishna"
+      ],
+      "answer": 2,
+      "explanation": "Satya Nadella succeeded Steve Ballmer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_109",
+      "question": "Who is known as India's 'Metro Man'?",
+      "options": [
+        "Verghese Kurien",
+        "Sam Pitroda",
+        "M. Visvesvaraya",
+        "E. Sreedharan"
+      ],
+      "answer": 3,
+      "explanation": "He built the Konkan Railway and Delhi Metro.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_110",
+      "question": "India's first metro rail service started in which city?",
+      "options": [
+        "Chennai",
+        "Mumbai",
+        "Delhi",
+        "Kolkata"
+      ],
+      "answer": 3,
+      "explanation": "Kolkata Metro opened in 1984.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_111",
+      "question": "The Chenab Bridge, the world's highest railway arch bridge, is in which region?",
+      "options": [
+        "Sikkim",
+        "Himachal Pradesh",
+        "Jammu and Kashmir",
+        "Uttarakhand"
+      ],
+      "answer": 2,
+      "explanation": "It stands about 359 m above the river.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_112",
+      "question": "India's first bullet train corridor connects Mumbai with which city?",
+      "options": [
+        "Surat",
+        "Pune",
+        "Ahmedabad",
+        "Delhi"
+      ],
+      "answer": 2,
+      "explanation": "It uses Japanese Shinkansen technology.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_113",
+      "question": "Where was the Vande Bharat Express first built?",
+      "options": [
+        "Integral Coach Factory, Chennai",
+        "BEML, Bengaluru",
+        "Rail Coach Factory, Kapurthala",
+        "Modern Coach Factory, Rae Bareli"
+      ],
+      "answer": 0,
+      "explanation": "ICF Chennai built the first train in 2018.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_innovations_114",
+      "question": "Which engineer's birthday, 15 September, is celebrated as Engineers' Day in India?",
+      "options": [
+        "M. Visvesvaraya",
+        "Homi Bhabha",
+        "Satish Dhawan",
+        "E. Sreedharan"
+      ],
+      "answer": 0,
+      "explanation": "Visvesvaraya was a noted civil engineer.",
+      "difficulty": "easy"
+    }
+  ]
+}

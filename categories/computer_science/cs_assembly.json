@@ -1,0 +1,658 @@
+{
+  "id": "cs_assembly",
+  "name": "Assembly Language",
+  "icon": "🔧",
+  "color": "#3949AB",
+  "questions": [
+    {
+      "id": "cs_assembly_001",
+      "question": "Assembly language is a:",
+      "options": [
+        "Database query language",
+        "High-level language",
+        "Low-level language that uses mnemonics",
+        "Markup language"
+      ],
+      "answer": 2,
+      "explanation": "Each assembly instruction maps closely to one machine instruction, written as a mnemonic like MOV.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_002",
+      "question": "Which program converts assembly code into machine code?",
+      "options": [
+        "Interpreter",
+        "Debugger",
+        "Assembler",
+        "Compiler"
+      ],
+      "answer": 2,
+      "explanation": "An assembler such as NASM turns mnemonics into binary opcodes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_003",
+      "question": "NASM stands for:",
+      "options": [
+        "New Assembly Machine",
+        "Network Assembly Manager",
+        "Netwide Assembler",
+        "Native Assembler System"
+      ],
+      "answer": 2,
+      "explanation": "NASM is a popular open-source assembler for x86.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_004",
+      "question": "An assembly statement has up to how many parts (label, mnemonic, operands, comment)?",
+      "options": [
+        "5",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "[label] mnemonic [operands] [;comment].",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_005",
+      "question": "In NASM, comments begin with:",
+      "options": [
+        "//",
+        "#",
+        "--",
+        ";"
+      ],
+      "answer": 3,
+      "explanation": "Everything after a semicolon on a line is a comment.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_006",
+      "question": "Which section holds initialised data and constants?",
+      "options": [
+        "section .data",
+        "section .stack",
+        "section .bss",
+        "section .text"
+      ],
+      "answer": 0,
+      "explanation": ".data holds variables with initial values, declared with DB, DW, DD and so on.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_007",
+      "question": "Which section reserves space for uninitialised variables?",
+      "options": [
+        "section .text",
+        "section .bss",
+        "section .rodata only",
+        "section .data"
+      ],
+      "answer": 1,
+      "explanation": ".bss reserves memory with RESB, RESW, RESD and similar directives.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_008",
+      "question": "Which section contains the program's instructions?",
+      "options": [
+        "section .text",
+        "section .data",
+        "section .heap",
+        "section .bss"
+      ],
+      "answer": 0,
+      "explanation": ".text is the code section; execution starts at the global _start label.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_009",
+      "question": "On Linux, the entry point declared for the linker is usually:",
+      "options": [
+        "_start",
+        "init",
+        "begin",
+        "main"
+      ],
+      "answer": 0,
+      "explanation": "global _start tells the linker where the program begins.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_010",
+      "question": "Which register is the accumulator used in many arithmetic operations?",
+      "options": [
+        "EDX",
+        "ECX",
+        "EBX",
+        "EAX"
+      ],
+      "answer": 3,
+      "explanation": "EAX (AX, AL) is the primary accumulator for arithmetic and I/O.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_011",
+      "question": "Which register is commonly used as a loop counter?",
+      "options": [
+        "ESP",
+        "EAX",
+        "EBX",
+        "ECX"
+      ],
+      "answer": 3,
+      "explanation": "ECX is the counter register; the LOOP instruction decrements it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_012",
+      "question": "Which register points to the top of the stack?",
+      "options": [
+        "EIP",
+        "ESP",
+        "EBP",
+        "ESI"
+      ],
+      "answer": 1,
+      "explanation": "ESP (stack pointer) changes with every PUSH and POP.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_013",
+      "question": "Which register holds the address of the next instruction to execute?",
+      "options": [
+        "EDI",
+        "EIP",
+        "EBX",
+        "ESP"
+      ],
+      "answer": 1,
+      "explanation": "EIP is the instruction pointer; it is changed by jumps and calls.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_014",
+      "question": "Which flag is set when the result of an operation is zero?",
+      "options": [
+        "Zero flag",
+        "Sign flag",
+        "Overflow flag",
+        "Carry flag"
+      ],
+      "answer": 0,
+      "explanation": "ZF = 1 when the result is 0; JE/JZ jump when ZF is set.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_015",
+      "question": "Which flag is set when an unsigned addition produces a carry out of the top bit?",
+      "options": [
+        "Carry flag",
+        "Parity flag",
+        "Zero flag",
+        "Direction flag"
+      ],
+      "answer": 0,
+      "explanation": "CF signals unsigned overflow; OF signals signed overflow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_016",
+      "question": "In 32-bit Linux, which instruction calls the kernel for a system call?",
+      "options": [
+        "SYSRET",
+        "JMP 80h",
+        "INT 0x80",
+        "CALL kernel"
+      ],
+      "answer": 2,
+      "explanation": "The syscall number goes in EAX and arguments in EBX, ECX, EDX before INT 0x80.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_017",
+      "question": "In 32-bit Linux, the system call number for sys_write is:",
+      "options": [
+        "6",
+        "1",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "sys_exit = 1, sys_read = 3, sys_write = 4.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_018",
+      "question": "In 32-bit Linux, the system call number for sys_exit is:",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "11"
+      ],
+      "answer": 1,
+      "explanation": "mov eax, 1 then int 0x80 ends the program.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_019",
+      "question": "In MOV EAX, 5 the value 5 uses which addressing mode?",
+      "options": [
+        "Direct memory addressing",
+        "Indirect addressing",
+        "Immediate addressing",
+        "Register addressing"
+      ],
+      "answer": 2,
+      "explanation": "An immediate operand is a constant written inside the instruction.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_020",
+      "question": "In MOV EAX, EBX both operands use:",
+      "options": [
+        "Immediate addressing",
+        "Indexed addressing",
+        "Register addressing",
+        "Memory addressing"
+      ],
+      "answer": 2,
+      "explanation": "Register addressing moves data between registers, which is fastest.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_021",
+      "question": "MOV EAX, [EBX] is an example of:",
+      "options": [
+        "Direct addressing",
+        "Relative addressing",
+        "Register indirect addressing",
+        "Immediate addressing"
+      ],
+      "answer": 2,
+      "explanation": "Square brackets mean use the memory at the address held in EBX.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_022",
+      "question": "Which directive defines a byte-sized variable?",
+      "options": [
+        "DW",
+        "DD",
+        "DB",
+        "DQ"
+      ],
+      "answer": 2,
+      "explanation": "DB = define byte, DW = word (2 bytes), DD = doubleword (4), DQ = quadword (8).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_023",
+      "question": "DW defines data of size:",
+      "options": [
+        "8 bytes",
+        "1 byte",
+        "2 bytes",
+        "4 bytes"
+      ],
+      "answer": 2,
+      "explanation": "A word is 2 bytes on x86.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_024",
+      "question": "Which directive defines a constant that cannot be changed?",
+      "options": [
+        "DB",
+        "RESB",
+        "TIMES",
+        "EQU"
+      ],
+      "answer": 3,
+      "explanation": "LENGTH EQU 20 gives a name to a constant value.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_025",
+      "question": "The TIMES directive is used to:",
+      "options": [
+        "Repeat an instruction or data definition",
+        "Measure execution time",
+        "Start a loop at run time",
+        "Multiply registers"
+      ],
+      "answer": 0,
+      "explanation": "For example, TIMES 9 DB 0 reserves nine zero bytes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_026",
+      "question": "Which instruction adds 1 to a register?",
+      "options": [
+        "IMUL",
+        "INC",
+        "INT",
+        "ADD"
+      ],
+      "answer": 1,
+      "explanation": "INC EAX increases EAX by one; DEC decreases by one.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_027",
+      "question": "Which instruction performs unsigned multiplication?",
+      "options": [
+        "TIMES",
+        "MUL",
+        "MULT",
+        "IMUL"
+      ],
+      "answer": 1,
+      "explanation": "MUL is unsigned; IMUL is signed multiplication.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_028",
+      "question": "After DIV with a 32-bit divisor, where is the quotient stored?",
+      "options": [
+        "EBX",
+        "ECX",
+        "ESP",
+        "EAX"
+      ],
+      "answer": 3,
+      "explanation": "The dividend is in EDX:EAX; the quotient goes to EAX and the remainder to EDX.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_029",
+      "question": "Which instruction is a fast way to set a register to zero?",
+      "options": [
+        "OR EAX, EAX",
+        "AND EAX, 1",
+        "XOR EAX, EAX",
+        "NOT EAX"
+      ],
+      "answer": 2,
+      "explanation": "Any value XOR itself is 0, and the instruction is short and fast.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_030",
+      "question": "Which logical instruction can test whether a number is even by checking the last bit?",
+      "options": [
+        "INC AL",
+        "ADD AL, 1",
+        "TEST AL, 1",
+        "MOV AL, 1"
+      ],
+      "answer": 2,
+      "explanation": "TEST performs AND without storing the result; ZF = 1 means the last bit is 0 (even).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_031",
+      "question": "Which instruction compares two operands by subtracting without storing the result?",
+      "options": [
+        "TEST",
+        "MOV",
+        "CMP",
+        "SUB"
+      ],
+      "answer": 2,
+      "explanation": "CMP sets the flags for the conditional jump that follows.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_032",
+      "question": "Which instruction jumps only if the last comparison was equal?",
+      "options": [
+        "JG",
+        "JMP",
+        "JE",
+        "JNE"
+      ],
+      "answer": 2,
+      "explanation": "JE (jump if equal) checks the zero flag.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_033",
+      "question": "Which jump is unconditional?",
+      "options": [
+        "JNZ",
+        "JMP",
+        "JZ",
+        "JE"
+      ],
+      "answer": 1,
+      "explanation": "JMP always transfers control to the target label.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_034",
+      "question": "JG and JL are used for comparing:",
+      "options": [
+        "Unsigned numbers",
+        "Strings only",
+        "Signed numbers",
+        "Floating-point only"
+      ],
+      "answer": 2,
+      "explanation": "JG/JL are signed; JA/JB are their unsigned versions.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_035",
+      "question": "The LOOP instruction decrements which register and jumps if it is not zero?",
+      "options": [
+        "EBX",
+        "EAX",
+        "EDX",
+        "ECX"
+      ],
+      "answer": 3,
+      "explanation": "LOOP label decrements ECX and jumps while ECX is not zero.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_036",
+      "question": "Numbers stored as one decimal digit per byte are:",
+      "options": [
+        "Unpacked BCD",
+        "Packed BCD",
+        "Two's complement",
+        "Floating point"
+      ],
+      "answer": 0,
+      "explanation": "In packed BCD, two decimal digits share one byte.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_037",
+      "question": "To print a number, each digit must be converted to its ASCII code by adding:",
+      "options": [
+        "255",
+        "'A' (65)",
+        "'0' (48)",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "The digit 7 becomes ASCII '7' (55) by adding 48.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_038",
+      "question": "Which instruction moves a byte from [ESI] to [EDI] and updates both pointers?",
+      "options": [
+        "LODSB",
+        "CMPSB",
+        "STOSB",
+        "MOVSB"
+      ],
+      "answer": 3,
+      "explanation": "MOVS copies string elements; the direction flag decides whether pointers go up or down.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_039",
+      "question": "The REP prefix repeats a string instruction:",
+      "options": [
+        "Until the zero flag is set only",
+        "Once",
+        "Forever",
+        "ECX times"
+      ],
+      "answer": 3,
+      "explanation": "REP MOVSB copies ECX bytes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_040",
+      "question": "Which instruction clears the direction flag so string operations move forwards?",
+      "options": [
+        "STC",
+        "CLD",
+        "STD",
+        "CLC"
+      ],
+      "answer": 1,
+      "explanation": "CLD makes ESI/EDI increase after each string operation.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_041",
+      "question": "Array elements are accessed using a base address plus an:",
+      "options": [
+        "Interrupt",
+        "Label only",
+        "Opcode",
+        "Offset (index × element size)"
+      ],
+      "answer": 3,
+      "explanation": "e.g. [array + ecx*4] for 4-byte elements.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_042",
+      "question": "Which instruction calls a procedure and saves the return address on the stack?",
+      "options": [
+        "PUSH",
+        "CALL",
+        "RET",
+        "JMP"
+      ],
+      "answer": 1,
+      "explanation": "CALL pushes the return address and jumps to the procedure.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_043",
+      "question": "Which instruction returns from a procedure?",
+      "options": [
+        "RET",
+        "EXIT",
+        "POP",
+        "END"
+      ],
+      "answer": 0,
+      "explanation": "RET pops the return address from the stack into EIP.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_044",
+      "question": "The stack in x86 works as:",
+      "options": [
+        "Random access only",
+        "A circular queue",
+        "FIFO",
+        "LIFO"
+      ],
+      "answer": 3,
+      "explanation": "PUSH stores on top and POP removes the most recently pushed value.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_045",
+      "question": "A procedure that calls itself is:",
+      "options": [
+        "Inline",
+        "Interrupt-driven",
+        "Iterative",
+        "Recursive"
+      ],
+      "answer": 3,
+      "explanation": "Recursion needs a base case and uses the stack for each call.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_046",
+      "question": "A macro differs from a procedure because a macro is:",
+      "options": [
+        "Always slower",
+        "Stored in the BIOS",
+        "Expanded in place by the assembler",
+        "Called at run time with CALL"
+      ],
+      "answer": 2,
+      "explanation": "Each use of a macro is replaced by its body at assembly time; no CALL or RET is needed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_047",
+      "question": "In NASM, a multi-line macro is defined with:",
+      "options": [
+        "%macro … %endmacro",
+        "PROC … ENDP",
+        "DEF … END",
+        "#define"
+      ],
+      "answer": 0,
+      "explanation": "%macro name number_of_params ... %endmacro.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_048",
+      "question": "To open a file in 32-bit Linux assembly, you use the system call:",
+      "options": [
+        "sys_write (4)",
+        "sys_brk (45)",
+        "sys_exit (1)",
+        "sys_open (5)"
+      ],
+      "answer": 3,
+      "explanation": "sys_open is 5; sys_creat is 8 and sys_close is 6.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_049",
+      "question": "A file descriptor of 1 refers to:",
+      "options": [
+        "Standard error",
+        "A new file",
+        "Standard output",
+        "Standard input"
+      ],
+      "answer": 2,
+      "explanation": "0 = stdin, 1 = stdout, 2 = stderr.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_050",
+      "question": "The sys_brk system call is used to:",
+      "options": [
+        "Allocate memory on the heap by moving the program break",
+        "Close a file",
+        "Exit the program",
+        "Read from the keyboard"
+      ],
+      "answer": 0,
+      "explanation": "sys_brk (45) grows or shrinks the data segment at run time.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,3050 @@
+{
+  "id": "sci_chem",
+  "name": "Chemistry",
+  "icon": "⚗️",
+  "color": "#AB47BC",
+  "questions": [
+    {
+      "id": "chem_001",
+      "question": "The atomic number of carbon is:",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Carbon has atomic number 6.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_002",
+      "question": "pH of a neutral solution at 25°C is:",
+      "options": [
+        "1",
+        "14",
+        "0",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "Neutral pH at 25°C is 7.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_003",
+      "question": "Which bond involves sharing of electron pairs between atoms?",
+      "options": [
+        "Ionic bond",
+        "Hydrogen bond",
+        "Covalent bond",
+        "Metallic bond"
+      ],
+      "answer": 2,
+      "explanation": "Covalent bonds involve sharing of electrons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_004",
+      "question": "The smallest unit of an element is:",
+      "options": [
+        "Molecule",
+        "Compound",
+        "Atom",
+        "Mixture"
+      ],
+      "answer": 2,
+      "explanation": "An atom is the smallest indivisible unit.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_005",
+      "question": "Which gas is responsible for global warming?",
+      "options": [
+        "Helium",
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "answer": 1,
+      "explanation": "CO₂ traps heat in the atmosphere.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_006",
+      "question": "The process of conversion of water into vapor is called:",
+      "options": [
+        "Condensation",
+        "Sublimation",
+        "Evaporation",
+        "Deposition"
+      ],
+      "answer": 2,
+      "explanation": "Evaporation occurs at the surface of liquids.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_007",
+      "question": "The chemical formula of water is:",
+      "options": [
+        "H₂O",
+        "H₂O₂",
+        "CO₂",
+        "O₂"
+      ],
+      "answer": 0,
+      "explanation": "Water consists of two hydrogen and one oxygen atom.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_008",
+      "question": "The pH scale ranges from:",
+      "options": [
+        "1 to 10",
+        "0 to 14",
+        "-1 to 15",
+        "0 to 7"
+      ],
+      "answer": 1,
+      "explanation": "pH = 0 (acidic) to 14 (basic).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_009",
+      "question": "Which element has the highest electronegativity?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Fluorine",
+        "Chlorine"
+      ],
+      "answer": 2,
+      "explanation": "Fluorine is the most electronegative element.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_010",
+      "question": "The law of conservation of mass states:",
+      "options": [
+        "Mass is destroyed in reactions",
+        "Mass remains constant in a closed system",
+        "Mass is created in reactions",
+        "Mass varies with temperature"
+      ],
+      "answer": 1,
+      "explanation": "Law of conservation of mass (Lavoisier, 1789).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_011",
+      "question": "The process of gaining electrons is called:",
+      "options": [
+        "Electrolysis",
+        "Reduction",
+        "Ionization",
+        "Oxidation"
+      ],
+      "answer": 1,
+      "explanation": "Reduction = Gain of electrons (GER: Gain Electrons Reduce).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_012",
+      "question": "Which of the following is a noble gas?",
+      "options": [
+        "Argon",
+        "Nitrogen",
+        "Hydrogen",
+        "Oxygen"
+      ],
+      "answer": 0,
+      "explanation": "Argon (Ar) is a noble gas (Group 18).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_013",
+      "question": "The chemical formula for ammonia is:",
+      "options": [
+        "N₂H₄",
+        "NH₃",
+        "HNO₃",
+        "NH₄"
+      ],
+      "answer": 1,
+      "explanation": "Ammonia = NH₃ (1 nitrogen, 3 hydrogens).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_014",
+      "question": "The periodic table is arranged by:",
+      "options": [
+        "Density",
+        "Atomic mass",
+        "Reactivity",
+        "Atomic number"
+      ],
+      "answer": 3,
+      "explanation": "Modern periodic table uses atomic number (Z).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_015",
+      "question": "The reaction of an acid with a base produces:",
+      "options": [
+        "Salt and water",
+        "Only water",
+        "Only salt",
+        "Salt and gas"
+      ],
+      "answer": 0,
+      "explanation": "Neutralization reaction: Acid + Base → Salt + H₂O.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_016",
+      "question": "The most abundant gas in Earth's atmosphere is:",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Argon",
+        "Nitrogen"
+      ],
+      "answer": 3,
+      "explanation": "N₂ ≈ 78% of air.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_017",
+      "question": "Rusting of iron is an example of:",
+      "options": [
+        "Reduction",
+        "Oxidation",
+        "Sublimation",
+        "Combustion"
+      ],
+      "answer": 1,
+      "explanation": "Rusting = Iron + Oxygen + Water → Iron oxide (oxidation).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_018",
+      "question": "The atomic number is equal to:",
+      "options": [
+        "Sum of protons and neutrons",
+        "Number of protons",
+        "Number of electrons",
+        "Number of neutrons"
+      ],
+      "answer": 1,
+      "explanation": "Z = Number of protons in the nucleus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_019",
+      "question": "Isotopes have the same:",
+      "options": [
+        "Mass number",
+        "Chemical properties",
+        "Atomic number",
+        "Number of neutrons"
+      ],
+      "answer": 2,
+      "explanation": "Isotopes = Same Z (protons), different N (neutrons).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_020",
+      "question": "The pH of a strong acid is:",
+      "options": [
+        "Around 14",
+        "Greater than 7",
+        "Around 7",
+        "Close to 0"
+      ],
+      "answer": 3,
+      "explanation": "Strong acids fully dissociate (e.g., HCl → H⁺ + Cl⁻).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_021",
+      "question": "Dalton's atomic theory states that:",
+      "options": [
+        "Atoms are divisible",
+        "All of the above",
+        "Atoms cannot be created or destroyed",
+        "Atoms of the same element are identical"
+      ],
+      "answer": 1,
+      "explanation": "Dalton's postulates: indivisible, identical atoms, conservation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_022",
+      "question": "The process of conversion of solid directly into gas is:",
+      "options": [
+        "Sublimation",
+        "Melting",
+        "Boiling",
+        "Deposition"
+      ],
+      "answer": 0,
+      "explanation": "Examples: Iodine, Dry ice (CO₂).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_023",
+      "question": "Mendeleev's periodic table was based on:",
+      "options": [
+        "Atomic mass",
+        "Atomic number",
+        "Electronegativity",
+        "Valence electrons"
+      ],
+      "answer": 0,
+      "explanation": "Mendeleev arranged elements by increasing atomic mass.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_024",
+      "question": "The chemical symbol for gold is:",
+      "options": [
+        "Hg",
+        "Ag",
+        "Au",
+        "Pb"
+      ],
+      "answer": 2,
+      "explanation": "Au from Latin 'Aurum'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_025",
+      "question": "The valency of noble gases is:",
+      "options": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Noble gases have a full octet (stable).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_026",
+      "question": "In the modern periodic table, elements are arranged in:",
+      "options": [
+        "Alphabetical order",
+        "Increasing atomic number",
+        "Increasing atomic mass",
+        "Decreasing reactivity"
+      ],
+      "answer": 1,
+      "explanation": "Henry Moseley corrected Mendeleev's arrangement.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_027",
+      "question": "The formula for sulfuric acid is:",
+      "options": [
+        "H₂SO₄",
+        "HCl",
+        "HNO₃",
+        "CH₃COOH"
+      ],
+      "answer": 0,
+      "explanation": "Sulfuric acid = H₂SO₄.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_028",
+      "question": "The reaction between sodium and chlorine produces:",
+      "options": [
+        "Sodium oxide",
+        "Sodium chloride",
+        "Hydrogen gas",
+        "Chlorine gas"
+      ],
+      "answer": 1,
+      "explanation": "2Na + Cl₂ → 2NaCl (table salt).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_029",
+      "question": "The cathode in an electrochemical cell is where:",
+      "options": [
+        "Reduction occurs",
+        "Oxidation occurs",
+        "Ionization occurs",
+        "Neutralization occurs"
+      ],
+      "answer": 0,
+      "explanation": "Cathode = Reduction (Cations move toward it).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_030",
+      "question": "The SI unit of amount of substance is:",
+      "options": [
+        "Gram",
+        "Kilogram",
+        "Liter",
+        "Mole"
+      ],
+      "answer": 3,
+      "explanation": "1 mole = 6.022 × 10²³ particles (Avogadro's number).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_031",
+      "question": "Which law relates the volume of a gas to the number of moles?",
+      "options": [
+        "Boyle's law",
+        "Avogadro's law",
+        "Ideal gas law",
+        "Charles's law"
+      ],
+      "answer": 1,
+      "explanation": "V ∝ n (at constant T and P).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_032",
+      "question": "The process of adding hydrogen to a compound is called:",
+      "options": [
+        "Polymerization",
+        "Oxidation",
+        "Halogenation",
+        "Reduction"
+      ],
+      "answer": 3,
+      "explanation": "Reduction = Gain of hydrogen or loss of oxygen.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_033",
+      "question": "The chemical formula of baking soda is:",
+      "options": [
+        "CaCO₃",
+        "KCl",
+        "Na₂CO₃",
+        "NaHCO₃"
+      ],
+      "answer": 3,
+      "explanation": "Sodium bicarbonate = NaHCO₃.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_034",
+      "question": "The hardest naturally occurring substance is:",
+      "options": [
+        "Silica",
+        "Diamond",
+        "Graphite",
+        "Gold"
+      ],
+      "answer": 1,
+      "explanation": "Diamond has a tetrahedral carbon lattice.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_035",
+      "question": "The gas produced during photosynthesis is:",
+      "options": [
+        "Hydrogen",
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen"
+      ],
+      "answer": 1,
+      "explanation": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_036",
+      "question": "The most reactive metal in the periodic table is:",
+      "options": [
+        "Potassium",
+        "Lithium",
+        "Francium",
+        "Sodium"
+      ],
+      "answer": 2,
+      "explanation": "Francium (Fr) is the most reactive (alkali metal).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_037",
+      "question": "The chemical name for vinegar is:",
+      "options": [
+        "Citric acid",
+        "Oxalic acid",
+        "Acetic acid",
+        "Formic acid"
+      ],
+      "answer": 2,
+      "explanation": "Vinegar = CH₃COOH (acetic acid).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_038",
+      "question": "The element with atomic number 1 is:",
+      "options": [
+        "Hydrogen",
+        "Lithium",
+        "Oxygen",
+        "Helium"
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen (H) has Z = 1.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_039",
+      "question": "The molecular formula of glucose is:",
+      "options": [
+        "CH₄",
+        "C₆H₁₂O₆",
+        "C₁₂H₂₂O₁₁",
+        "C₂H₅OH"
+      ],
+      "answer": 1,
+      "explanation": "Glucose is a simple sugar (monosaccharide).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_040",
+      "question": "The process of electrolysis of water produces:",
+      "options": [
+        "Oxygen and hydrogen",
+        "Only hydrogen",
+        "Carbon dioxide",
+        "Only oxygen"
+      ],
+      "answer": 0,
+      "explanation": "2H₂O → 2H₂ + O₂.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_041",
+      "question": "The chemical symbol for silver is:",
+      "options": [
+        "Pb",
+        "Au",
+        "Ag",
+        "Hg"
+      ],
+      "answer": 2,
+      "explanation": "Ag from Latin 'Argentum'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_042",
+      "question": "The valency of oxygen is:",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Oxygen needs 2 electrons to complete its octet.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_043",
+      "question": "The gas law PV = nRT is called:",
+      "options": [
+        "Boyle's law",
+        "Avogadro's law",
+        "Ideal gas law",
+        "Charles's law"
+      ],
+      "answer": 2,
+      "explanation": "Combines Boyle's, Charles's, and Avogadro's laws.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_044",
+      "question": "The element with the highest melting point is:",
+      "options": [
+        "Copper",
+        "Iron",
+        "Tungsten",
+        "Carbon"
+      ],
+      "answer": 2,
+      "explanation": "Tungsten (W): 3422°C.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_045",
+      "question": "The chemical formula for rust is:",
+      "options": [
+        "FeO",
+        "Fe₃O₄",
+        "Fe₂O₃·nH₂O",
+        "Fe₂O₃"
+      ],
+      "answer": 2,
+      "explanation": "Rust = Hydrated iron(III) oxide.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_046",
+      "question": "The pH of pure water at 25°C is:",
+      "options": [
+        "6",
+        "14",
+        "8",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "Neutral solution: [H⁺] = [OH⁻] = 10⁻⁷ M.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_047",
+      "question": "The scientist who discovered the nucleus of an atom:",
+      "options": [
+        "Rutherford",
+        "Thomson",
+        "Dalton",
+        "Bohr"
+      ],
+      "answer": 0,
+      "explanation": "Rutherford's gold foil experiment (1911).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_048",
+      "question": "The type of bond in NaCl is:",
+      "options": [
+        "Metallic",
+        "Ionic",
+        "Covalent",
+        "Hydrogen"
+      ],
+      "answer": 1,
+      "explanation": "Electron transfer from Na to Cl.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_049",
+      "question": "The chemical formula of ozone is:",
+      "options": [
+        "CO₂",
+        "H₂O",
+        "O₃",
+        "O₂"
+      ],
+      "answer": 2,
+      "explanation": "Ozone = Triatomic oxygen (O₃).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_050",
+      "question": "What is the common name for sodium bicarbonate?",
+      "options": [
+        "Bleach",
+        "Washing soda",
+        "Baking soda",
+        "Table salt"
+      ],
+      "answer": 2,
+      "explanation": "It releases carbon dioxide with acid or heat, which is what makes cakes rise.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_051",
+      "question": "The atomic mass unit (amu) is defined as:",
+      "options": [
+        "1/16th mass of O-16",
+        "Mass of a proton",
+        "1/12th mass of C-12",
+        "Mass of an electron"
+      ],
+      "answer": 2,
+      "explanation": "1 amu = 1.66 × 10⁻²⁴ grams.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_052",
+      "question": "The most electronegative element in the periodic table is:",
+      "options": [
+        "Fluorine",
+        "Oxygen",
+        "Chlorine",
+        "Nitrogen"
+      ],
+      "answer": 0,
+      "explanation": "F has the highest tendency to attract electrons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_053",
+      "question": "The chemical formula for limestone is:",
+      "options": [
+        "Ca(OH)₂",
+        "CaO",
+        "CaCO₃",
+        "CaSO₄"
+      ],
+      "answer": 2,
+      "explanation": "Limestone = Calcium carbonate.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_054",
+      "question": "The process of decay of organic matter by microorganisms is:",
+      "options": [
+        "Photosynthesis",
+        "Respiration",
+        "Fermentation",
+        "Decomposition"
+      ],
+      "answer": 3,
+      "explanation": "Decomposition breaks down complex molecules.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_055",
+      "question": "The gas law that relates pressure and volume at constant temperature is:",
+      "options": [
+        "Gay-Lussac's law",
+        "Charles's law",
+        "Boyle's law",
+        "Avogadro's law"
+      ],
+      "answer": 2,
+      "explanation": "P₁V₁ = P₂V₂ (Boyle's law).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_056",
+      "question": "The chemical name for washing soda is:",
+      "options": [
+        "Sodium carbonate",
+        "Potassium carbonate",
+        "Calcium carbonate",
+        "Sodium bicarbonate"
+      ],
+      "answer": 0,
+      "explanation": "Washing soda = Na₂CO₃·10H₂O.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_058",
+      "question": "The catalyst used in the Haber process is:",
+      "options": [
+        "Manganese",
+        "Iron",
+        "Platinum",
+        "Nickel"
+      ],
+      "answer": 1,
+      "explanation": "N₂ + 3H₂ → 2NH₃ (iron catalyst).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_059",
+      "question": "The chemical formula of methane is:",
+      "options": [
+        "CH₄",
+        "C₃H₈",
+        "C₂H₆",
+        "C₄H₁₀"
+      ],
+      "answer": 0,
+      "explanation": "Methane = Simplest alkane (CH₄).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_060",
+      "question": "The process of heating a substance to convert it into its oxide is:",
+      "options": [
+        "Smelting",
+        "Electrolysis",
+        "Roasting",
+        "Calcination"
+      ],
+      "answer": 3,
+      "explanation": "Calcination: Thermal decomposition (e.g., CaCO₃ → CaO + CO₂).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_061",
+      "question": "The scientist who formulated the periodic law is:",
+      "options": [
+        "Moseley",
+        "Newlands",
+        "Dalton",
+        "Mendeleev"
+      ],
+      "answer": 3,
+      "explanation": "Mendeleev: Properties are periodic functions of atomic mass.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_062",
+      "question": "The type of reaction where heat is absorbed is:",
+      "options": [
+        "Exothermic",
+        "Endothermic",
+        "Combustion",
+        "Neutralization"
+      ],
+      "answer": 1,
+      "explanation": "Endothermic: ΔH is positive (heat absorbed).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_063",
+      "question": "The chemical formula of ethanol is:",
+      "options": [
+        "C₃H₇OH",
+        "C₂H₅OH",
+        "C₄H₉OH",
+        "CH₃OH"
+      ],
+      "answer": 1,
+      "explanation": "Ethanol (alcohol) = C₂H₅OH.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_064",
+      "question": "The gas that turns limewater milky is:",
+      "options": [
+        "Hydrogen",
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen"
+      ],
+      "answer": 2,
+      "explanation": "CO₂ + Ca(OH)₂ → CaCO₃ (white ppt.).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_065",
+      "question": "The reaction of acids with metals produces:",
+      "options": [
+        "Salt and water",
+        "Only gas",
+        "Only salt",
+        "Salt and hydrogen gas"
+      ],
+      "answer": 3,
+      "explanation": "Zn + 2HCl → ZnCl₂ + H₂↑.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_066",
+      "question": "The element with the lowest atomic mass is:",
+      "options": [
+        "Hydrogen",
+        "Helium",
+        "Beryllium",
+        "Lithium"
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen (H): Atomic mass ≈ 1 amu.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_067",
+      "question": "The process of coating iron with zinc to prevent rusting is:",
+      "options": [
+        "Tinning",
+        "Electroplating",
+        "Galvanization",
+        "Anodizing"
+      ],
+      "answer": 2,
+      "explanation": "Zinc protects iron by sacrificial oxidation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_068",
+      "question": "Which of these is a noble gas?",
+      "options": [
+        "Chlorine",
+        "Neon",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "answer": 1,
+      "explanation": "Noble gases have full outer electron shells, so they hardly react.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_069",
+      "question": "Which state of matter has a definite volume but no definite shape?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Plasma",
+        "Gas"
+      ],
+      "answer": 1,
+      "explanation": "Liquids have a definite volume but take the shape of their container. The particles in liquids are close together but can move past one another, allowing them to flow while maintaining a constant volume.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_070",
+      "question": "What is the most abundant element in Earth's atmosphere?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "answer": 1,
+      "explanation": "Nitrogen makes up approximately 78% of Earth's atmosphere by volume. Oxygen is the second most abundant at about 21%, with other gases making up the remaining 1%.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_071",
+      "question": "What do we call a substance that speeds up a reaction without being used up?",
+      "options": [
+        "Catalyst",
+        "Solvent",
+        "Indicator",
+        "Reactant"
+      ],
+      "answer": 0,
+      "explanation": "Enzymes in our bodies are catalysts made by living cells.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_072",
+      "question": "What is the chemical formula for table salt?",
+      "options": [
+        "NaCl",
+        "MgCl₂",
+        "KCl",
+        "CaCl₂"
+      ],
+      "answer": 0,
+      "explanation": "Table salt is sodium chloride with the chemical formula NaCl. It consists of sodium cations (Na⁺) and chloride anions (Cl⁻) held together by ionic bonds in a crystalline structure.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_073",
+      "question": "Which process converts a solid directly into a gas without passing through the liquid state?",
+      "options": [
+        "Deposition",
+        "Condensation",
+        "Sublimation",
+        "Evaporation"
+      ],
+      "answer": 2,
+      "explanation": "Sublimation is the phase transition where a solid changes directly to a gas without becoming a liquid. Dry ice (solid CO₂) and iodine are common examples of substances that undergo sublimation at normal atmospheric pressure.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_074",
+      "question": "Which gas is commonly called 'laughing gas'?",
+      "options": [
+        "Nitrogen dioxide",
+        "Methane",
+        "Nitrous oxide",
+        "Carbon monoxide"
+      ],
+      "answer": 2,
+      "explanation": "Dentists have used it as a mild anaesthetic since the 1840s.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem_075",
+      "question": "What is the molar mass of water (H₂O) in g/mol?",
+      "options": [
+        "18 g/mol",
+        "20 g/mol",
+        "16 g/mol",
+        "22 g/mol"
+      ],
+      "answer": 0,
+      "explanation": "Water has a molar mass of 18 g/mol, calculated by adding the masses of 2 hydrogen atoms (2 × 1 g/mol) and 1 oxygen atom (16 g/mol). This value is essential for stoichiometric calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_076",
+      "question": "Which type of reaction is represented by: A + BC → AC + B?",
+      "options": [
+        "Synthesis",
+        "Decomposition",
+        "Single displacement",
+        "Double displacement"
+      ],
+      "answer": 2,
+      "explanation": "This is a single displacement (or single replacement) reaction where element A replaces element B in compound BC. These reactions occur when a more reactive element displaces a less reactive one from a compound.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_077",
+      "question": "What is the electron configuration of a neutral sodium atom (atomic number 11)?",
+      "options": [
+        "1s² 2s² 2p⁶ 3s¹",
+        "1s² 2s² 2p⁶ 3s²",
+        "1s² 2s² 2p⁵ 3s²",
+        "1s² 2s² 2p⁶"
+      ],
+      "answer": 0,
+      "explanation": "Sodium's electron configuration is 1s² 2s² 2p⁶ 3s¹. With 11 electrons, sodium fills the first two shells completely and has one valence electron in the 3s orbital, making it highly reactive and part of the alkali metal group.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_078",
+      "question": "What is the shape of a molecule with sp³ hybridization and no lone pairs?",
+      "options": [
+        "Tetrahedral",
+        "Trigonal planar",
+        "Linear",
+        "Bent"
+      ],
+      "answer": 0,
+      "explanation": "A molecule with sp³ hybridization and no lone pairs has a tetrahedral geometry with bond angles of approximately 109.5°. Methane (CH₄) is a classic example of this molecular shape.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_079",
+      "question": "Which gas law states that pressure and volume are inversely proportional at constant temperature?",
+      "options": [
+        "Gay-Lussac's Law",
+        "Avogadro's Law",
+        "Charles's Law",
+        "Boyle's Law"
+      ],
+      "answer": 3,
+      "explanation": "Boyle's Law states that P₁V₁ = P₂V₂ at constant temperature. As volume decreases, pressure increases proportionally, and vice versa. This relationship is fundamental to understanding gas behavior.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_080",
+      "question": "What is the oxidation state of sulfur in H₂SO₄?",
+      "options": [
+        "+6",
+        "+4",
+        "-2",
+        "+2"
+      ],
+      "answer": 0,
+      "explanation": "In sulfuric acid (H₂SO₄), sulfur has an oxidation state of +6. Calculated as: 2(+1) + x + 4(-2) = 0, where x represents sulfur's oxidation state. This is sulfur's highest common oxidation state.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_081",
+      "question": "Which functional group characterizes alcohols?",
+      "options": [
+        "Hydroxyl (OH)",
+        "Amino (NH₂)",
+        "Carbonyl (C=O)",
+        "Carboxyl (COOH)"
+      ],
+      "answer": 0,
+      "explanation": "Alcohols contain the hydroxyl functional group (OH) bonded to a carbon atom. Examples include methanol (CH₃OH) and ethanol (C₂H₅OH). The hydroxyl group gives alcohols their characteristic properties.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_082",
+      "question": "What is the empirical formula of glucose (C₆H₁₂O₆)?",
+      "options": [
+        "C₃H₆O₃",
+        "C₂H₄O₂",
+        "CH₂O",
+        "C₆H₁₂O₆"
+      ],
+      "answer": 2,
+      "explanation": "The empirical formula represents the simplest whole-number ratio of atoms. For glucose, dividing all subscripts by 6 gives CH₂O, which shows the simplest ratio of carbon, hydrogen, and oxygen atoms.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem_084",
+      "question": "Calculate the number of moles in 88 grams of CO₂ (molar mass = 44 g/mol).",
+      "options": [
+        "2 moles",
+        "4 moles",
+        "3 moles",
+        "1 mole"
+      ],
+      "answer": 0,
+      "explanation": "Using the formula: moles = mass/molar mass = 88 g / 44 g/mol = 2 moles. This calculation is fundamental in stoichiometry for converting between mass and number of moles.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_085",
+      "question": "For the reaction 2NO(g) + O₂(g) → 2NO₂(g), if the rate of formation of NO₂ is 4.0 × 10⁻³ M/s, what is the rate of consumption of O₂?",
+      "options": [
+        "1.0 × 10⁻³ M/s",
+        "8.0 × 10⁻³ M/s",
+        "2.0 × 10⁻³ M/s",
+        "4.0 × 10⁻³ M/s"
+      ],
+      "answer": 2,
+      "explanation": "The stoichiometric ratio shows 1 mole of O₂ produces 2 moles of NO₂. Therefore, the rate of O₂ consumption = (1/2) × rate of NO₂ formation = (1/2) × 4.0 × 10⁻³ = 2.0 × 10⁻³ M/s.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_086",
+      "question": "What is the wavelength of light (in nm) emitted when an electron transitions from n=3 to n=2 in hydrogen? (Rydberg constant = 1.097 × 10⁷ m⁻¹)",
+      "options": [
+        "656 nm",
+        "434 nm",
+        "410 nm",
+        "486 nm"
+      ],
+      "answer": 0,
+      "explanation": "Using the Rydberg formula: 1/λ = R(1/n₁² - 1/n₂²) = 1.097 × 10⁷(1/4 - 1/9) = 1.52 × 10⁶ m⁻¹. Therefore λ = 656 nm. This transition produces the red H-alpha line in hydrogen's Balmer series.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_087",
+      "question": "Which quantum number determines the shape of an atomic orbital?",
+      "options": [
+        "Spin quantum number (s)",
+        "Principal quantum number (n)",
+        "Magnetic quantum number (m)",
+        "Azimuthal quantum number (l)"
+      ],
+      "answer": 3,
+      "explanation": "The azimuthal (angular momentum) quantum number (l) determines the shape of the orbital. Values of l=0,1,2,3 correspond to s, p, d, and f orbitals with different shapes.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_088",
+      "question": "In coordination chemistry, what is the term for ligands that can donate two pairs of electrons from two different atoms?",
+      "options": [
+        "Bidentate",
+        "Ambidentate",
+        "Monodentate",
+        "Polydentate"
+      ],
+      "answer": 0,
+      "explanation": "Bidentate ligands have two donor atoms and can form two coordinate bonds with the central metal ion, such as ethylenediamine or oxalate ion.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_089",
+      "question": "What type of isomerism is exhibited by [Co(NH3)5Br]SO4 and [Co(NH3)5SO4]Br?",
+      "options": [
+        "Optical isomerism",
+        "Linkage isomerism",
+        "Geometrical isomerism",
+        "Ionization isomerism"
+      ],
+      "answer": 3,
+      "explanation": "Ionization isomerism occurs when the counter ion and a ligand exchange places. These complexes produce different ions in solution: one produces Br⁻ and the other produces SO4²⁻.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_090",
+      "question": "In thermodynamics, what is the criterion for spontaneity at constant temperature and pressure?",
+      "options": [
+        "ΔH < 0",
+        "ΔS > 0",
+        "ΔG < 0",
+        "ΔU < 0"
+      ],
+      "answer": 2,
+      "explanation": "The Gibbs free energy change (ΔG < 0) is the criterion for spontaneity at constant temperature and pressure. A negative ΔG indicates that the process can occur spontaneously.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_091",
+      "question": "What effect describes the electron-withdrawing influence transmitted through sigma bonds in organic molecules?",
+      "options": [
+        "Electromeric effect",
+        "Inductive effect",
+        "Mesomeric effect",
+        "Hyperconjugation"
+      ],
+      "answer": 1,
+      "explanation": "The inductive effect is the permanent polarization of a σ bond due to electronegativity differences. It's transmitted through the chain and decreases with distance.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_092",
+      "question": "In crystal field theory, what is the electronic configuration of Fe²⁺ in a strong field octahedral complex?",
+      "options": [
+        "t2g³ eg³",
+        "t2g⁴ eg²",
+        "t2g⁵ eg¹",
+        "t2g⁶ eg⁰"
+      ],
+      "answer": 3,
+      "explanation": "Fe²⁺ has 6 d-electrons. In a strong field octahedral complex, the crystal field splitting is large, causing all electrons to pair in the lower t2g orbitals: t2g⁶ eg⁰.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_093",
+      "question": "Which spectroscopic technique is most useful for determining the functional groups present in an organic compound?",
+      "options": [
+        "Infrared spectroscopy",
+        "Mass spectrometry",
+        "X-ray crystallography",
+        "UV-Vis spectroscopy"
+      ],
+      "answer": 0,
+      "explanation": "Infrared (IR) spectroscopy is most useful for identifying functional groups as different bonds absorb IR radiation at characteristic frequencies, producing a molecular fingerprint.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_094",
+      "question": "What is the hybridization of the central atom in XeF4?",
+      "options": [
+        "sp³d³",
+        "sp³d²",
+        "sp³",
+        "sp³d"
+      ],
+      "answer": 1,
+      "explanation": "XeF4 has 4 bond pairs and 2 lone pairs, requiring 6 orbitals. This corresponds to sp³d² hybridization, resulting in a square planar geometry.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_095",
+      "question": "In electrochemistry, what is the relationship between Gibbs free energy and cell potential?",
+      "options": [
+        "ΔG = RT ln K",
+        "ΔG = -nFE°",
+        "ΔG = nFE°",
+        "ΔG = -RT ln K"
+      ],
+      "answer": 1,
+      "explanation": "The Gibbs free energy change is related to the standard cell potential by ΔG° = -nFE°, where n is the number of electrons transferred and F is Faraday's constant.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_096",
+      "question": "What is the correct order of stability for carbocations?",
+      "options": [
+        "Secondary > Tertiary > Primary",
+        "Primary > Tertiary > Secondary",
+        "Tertiary > Secondary > Primary",
+        "Primary > Secondary > Tertiary"
+      ],
+      "answer": 2,
+      "explanation": "Tertiary carbocations are most stable due to hyperconjugation and inductive effects from three alkyl groups. Stability order: 3° > 2° > 1° > methyl.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_097",
+      "question": "In chemical kinetics, what does the Arrhenius equation relate?",
+      "options": [
+        "Equilibrium constant to temperature",
+        "Activation energy to enthalpy",
+        "Rate to concentration",
+        "Rate constant to temperature"
+      ],
+      "answer": 3,
+      "explanation": "The Arrhenius equation k = Ae^(-Ea/RT) relates the rate constant (k) to temperature (T), activation energy (Ea), and the pre-exponential factor (A).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_098",
+      "question": "Which type of intermolecular force is responsible for the high boiling point of water?",
+      "options": [
+        "London dispersion forces",
+        "Hydrogen bonding",
+        "Ion-dipole forces",
+        "Dipole-dipole interactions"
+      ],
+      "answer": 1,
+      "explanation": "Hydrogen bonding between water molecules is exceptionally strong due to the high electronegativity of oxygen and small size of hydrogen, resulting in water's unusually high boiling point.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_099",
+      "question": "What is the IUPAC name of the compound CH3CH2CH(OH)CH2CHO?",
+      "options": [
+        "3-hydroxypentanal",
+        "4-hydroxypentanal",
+        "2-hydroxypentanal",
+        "1-hydroxy-4-pentanone"
+      ],
+      "answer": 0,
+      "explanation": "The aldehyde group has priority, so the chain is numbered from the CHO end. The OH group is on carbon 3, making it 3-hydroxypentanal.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_100",
+      "question": "In resonance structures, which factor determines the major contributor?",
+      "options": [
+        "Complete octets",
+        "All of the above",
+        "Minimum charge separation",
+        "More bonds"
+      ],
+      "answer": 1,
+      "explanation": "The major resonance contributor has: maximum bonds, complete octets on all atoms, minimum formal charges, and negative charge on more electronegative atoms.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_101",
+      "question": "What is the coordination number of the central metal ion in [Fe(CN)6]⁴⁻?",
+      "options": [
+        "4",
+        "12",
+        "8",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "The coordination number is the number of ligand donor atoms bonded to the central metal. In [Fe(CN)6]⁴⁻, six cyanide ligands are coordinated to Fe, giving a coordination number of 6.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_102",
+      "question": "Which rule states that electrons occupy orbitals singly before pairing up?",
+      "options": [
+        "Aufbau principle",
+        "Heisenberg uncertainty principle",
+        "Pauli exclusion principle",
+        "Hund's rule"
+      ],
+      "answer": 3,
+      "explanation": "Hund's rule states that electrons fill degenerate orbitals singly with parallel spins before pairing, as this minimizes electron-electron repulsion and maximizes spin multiplicity.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_103",
+      "question": "What type of reaction is the Claisen condensation?",
+      "options": [
+        "Aldol condensation",
+        "Ester condensation",
+        "Dieckmann condensation",
+        "Friedel-Crafts acylation"
+      ],
+      "answer": 1,
+      "explanation": "The Claisen condensation is an ester condensation where two ester molecules react in the presence of a strong base to form a β-keto ester.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_104",
+      "question": "In molecular orbital theory, which type of orbital overlap leads to the formation of a sigma bond?",
+      "options": [
+        "End-to-end overlap",
+        "Side-to-side overlap",
+        "π-π overlap",
+        "No overlap"
+      ],
+      "answer": 0,
+      "explanation": "Sigma (σ) bonds form through end-to-end (head-on) overlap of atomic orbitals along the internuclear axis, creating electron density between the nuclei.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_105",
+      "question": "What is the oxidation state of chromium in K2Cr2O7?",
+      "options": [
+        "+3",
+        "+4",
+        "+6",
+        "+5"
+      ],
+      "answer": 2,
+      "explanation": "In K2Cr2O7, K has +1 and O has -2. Using 2(+1) + 2x + 7(-2) = 0, we get x = +6. Each chromium atom has an oxidation state of +6.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_106",
+      "question": "Which effect explains the stability of benzene through delocalization of π electrons?",
+      "options": [
+        "Resonance effect",
+        "Steric effect",
+        "Inductive effect",
+        "Hyperconjugation"
+      ],
+      "answer": 0,
+      "explanation": "The resonance effect (mesomeric effect) explains benzene's stability. The six π electrons are delocalized over the ring, creating resonance stabilization energy of about 36 kcal/mol.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_107",
+      "question": "What is the geometry of SF6 according to VSEPR theory?",
+      "options": [
+        "Octahedral",
+        "Tetrahedral",
+        "Trigonal bipyramidal",
+        "Square planar"
+      ],
+      "answer": 0,
+      "explanation": "SF6 has 6 bond pairs and 0 lone pairs around sulfur, resulting in octahedral geometry with bond angles of 90°. All F-S-F bonds are equivalent.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_108",
+      "question": "In a zero-order reaction, what is the relationship between concentration and time?",
+      "options": [
+        "Exponential",
+        "Linear",
+        "Logarithmic",
+        "Inverse"
+      ],
+      "answer": 1,
+      "explanation": "For a zero-order reaction, the rate is independent of concentration. The integrated rate law is [A] = [A]₀ - kt, showing a linear decrease of concentration with time.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_109",
+      "question": "What type of isomerism is shown by [Co(en)2Cl2]⁺ complexes?",
+      "options": [
+        "Both geometrical and optical",
+        "Linkage isomerism",
+        "Geometrical isomerism",
+        "Optical isomerism"
+      ],
+      "answer": 0,
+      "explanation": "[Co(en)2Cl2]⁺ shows geometrical isomerism (cis and trans) and the cis form also shows optical isomerism due to the lack of a plane of symmetry.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_110",
+      "question": "Which parameter in the Nernst equation accounts for the effect of concentration on electrode potential?",
+      "options": [
+        "Temperature",
+        "Standard potential",
+        "Number of electrons",
+        "Reaction quotient Q"
+      ],
+      "answer": 3,
+      "explanation": "The Nernst equation E = E° - (RT/nF)lnQ includes the reaction quotient Q, which represents the ratio of product to reactant concentrations.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_111",
+      "question": "What is the product when benzene reacts with chlorine in the presence of anhydrous AlCl3?",
+      "options": [
+        "Benzoyl chloride",
+        "Benzyl chloride",
+        "Chlorobenzene",
+        "Hexachlorobenzene"
+      ],
+      "answer": 2,
+      "explanation": "This is an electrophilic substitution reaction where AlCl3 acts as a Lewis acid catalyst, producing chlorobenzene (C6H5Cl) and HCl.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_112",
+      "question": "In thermodynamics, what is the relationship between ΔG°, ΔH°, and ΔS°?",
+      "options": [
+        "ΔG° = ΔH° - TΔS°",
+        "ΔG° = ΔH°/TΔS°",
+        "ΔG° = ΔH° + TΔS°",
+        "ΔG° = TΔH° - ΔS°"
+      ],
+      "answer": 0,
+      "explanation": "The Gibbs-Helmholtz equation ΔG° = ΔH° - TΔS° relates standard free energy change to enthalpy and entropy changes at temperature T.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_113",
+      "question": "What is the correct electronic configuration of Cu²⁺ ion?",
+      "options": [
+        "[Ar] 3d⁹",
+        "[Ar] 3d⁷ 4s²",
+        "[Ar] 3d¹⁰",
+        "[Ar] 3d⁸ 4s¹"
+      ],
+      "answer": 0,
+      "explanation": "Copper has configuration [Ar] 3d¹⁰ 4s¹. When it loses two electrons to form Cu²⁺, both come from the 4s and one from 3d, giving [Ar] 3d⁹.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_114",
+      "question": "Which type of chromatography separates compounds based on their polarity?",
+      "options": [
+        "Ion exchange chromatography",
+        "Gel filtration chromatography",
+        "Size exclusion chromatography",
+        "Adsorption chromatography"
+      ],
+      "answer": 3,
+      "explanation": "Adsorption chromatography (like thin-layer or column chromatography) separates compounds based on their different polarities and affinities for the stationary phase.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_115",
+      "question": "What is the oxidation state of sulfur in H2SO5 (peroxomonosulfuric acid)?",
+      "options": [
+        "+4",
+        "+6",
+        "+5",
+        "+8"
+      ],
+      "answer": 1,
+      "explanation": "In H2SO5, there is a peroxo linkage (-O-O-) where each O has -1 oxidation state. Using 2(+1) + x + 3(-2) + 2(-1) = 0, we get x = +6 for sulfur.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_116",
+      "question": "In the Friedel-Crafts alkylation, what is the role of AlCl3?",
+      "options": [
+        "Base",
+        "Reducing agent",
+        "Electrophile generator",
+        "Nucleophile"
+      ],
+      "answer": 2,
+      "explanation": "AlCl3 acts as a Lewis acid catalyst, coordinating with the alkyl halide to generate a more reactive electrophilic carbocation that attacks the benzene ring.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_117",
+      "question": "What is the half-life of a first-order reaction independent of?",
+      "options": [
+        "Activation energy",
+        "Rate constant",
+        "Initial concentration",
+        "Temperature"
+      ],
+      "answer": 2,
+      "explanation": "For first-order reactions, t₁/₂ = 0.693/k is independent of initial concentration and depends only on the rate constant.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_118",
+      "question": "Which principle explains why P4 is more reactive than N2?",
+      "options": [
+        "Bond angle strain",
+        "Lone pair repulsion",
+        "Electronegativity difference",
+        "Triple bond strength"
+      ],
+      "answer": 3,
+      "explanation": "N2 has a very strong triple bond (945 kJ/mol) making it unreactive, while P4 has weaker single bonds with angle strain, making it much more reactive.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_119",
+      "question": "What is the major product when propene undergoes hydroboration-oxidation?",
+      "options": [
+        "1-propanol",
+        "Acetone",
+        "2-propanol",
+        "Propanal"
+      ],
+      "answer": 0,
+      "explanation": "Hydroboration-oxidation is an anti-Markovnikov addition of water. The OH group adds to the less substituted carbon, producing 1-propanol.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_120",
+      "question": "In quantum chemistry, what does the Schrödinger equation describe?",
+      "options": [
+        "Energy levels only",
+        "Wave function of a system",
+        "Electron spin",
+        "Nuclear properties"
+      ],
+      "answer": 1,
+      "explanation": "The Schrödinger equation Hψ = Eψ is a fundamental equation that describes the wave function ψ of a quantum system and its energy eigenvalues.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_121",
+      "question": "What type of bond is formed between boron and fluorine in BF3?",
+      "options": [
+        "Ionic",
+        "Coordinate covalent",
+        "Polar covalent",
+        "Pure covalent"
+      ],
+      "answer": 2,
+      "explanation": "BF3 has polar covalent bonds due to the electronegativity difference between B (2.0) and F (4.0), though the molecule is nonpolar due to its trigonal planar symmetry.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_122",
+      "question": "Which reagent is used in the Clemmensen reduction?",
+      "options": [
+        "Zn-Hg/HCl",
+        "NaBH4",
+        "H2/Pd",
+        "LiAlH4"
+      ],
+      "answer": 0,
+      "explanation": "The Clemmensen reduction uses Zn-Hg amalgam in concentrated HCl to reduce carbonyl groups (aldehydes and ketones) to methylene groups (-CH2-).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_123",
+      "question": "What is the magnetic behavior of [Ni(CN)4]²⁻ complex?",
+      "options": [
+        "Paramagnetic with 2 unpaired electrons",
+        "Diamagnetic",
+        "Paramagnetic with 4 unpaired electrons",
+        "Ferromagnetic"
+      ],
+      "answer": 1,
+      "explanation": "[Ni(CN)4]²⁻ is square planar with dsp² hybridization. CN⁻ is a strong field ligand causing electron pairing, resulting in zero unpaired electrons and diamagnetic behavior.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_124",
+      "question": "In the van't Hoff equation, what does the parameter 'i' represent?",
+      "options": [
+        "van't Hoff factor",
+        "Molarity",
+        "Osmotic pressure",
+        "Molality"
+      ],
+      "answer": 0,
+      "explanation": "The van't Hoff factor (i) represents the number of particles a solute produces in solution. For NaCl, i ≈ 2; for glucose, i = 1.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "chem_125",
+      "question": "What is the product distribution when toluene undergoes nitration with HNO3/H2SO4?",
+      "options": [
+        "Only para-nitrotoluene",
+        "Only ortho-nitrotoluene",
+        "Only meta-nitrotoluene",
+        "Ortho and para mixture"
+      ],
+      "answer": 3,
+      "explanation": "The methyl group is an ortho-para directing activating group due to +I effect. Nitration of toluene gives a mixture of o-nitrotoluene (60%) and p-nitrotoluene (40%).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_chem_101",
+      "question": "What is the chemical symbol for tungsten?",
+      "options": [
+        "W",
+        "Wo",
+        "Tn",
+        "Tu"
+      ],
+      "answer": 0,
+      "explanation": "W comes from its German name Wolfram.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_102",
+      "question": "What is the chemical symbol for lead?",
+      "options": [
+        "Ld",
+        "Le",
+        "Pl",
+        "Pb"
+      ],
+      "answer": 3,
+      "explanation": "Pb comes from the Latin plumbum.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_103",
+      "question": "What is the common name of nitrous oxide?",
+      "options": [
+        "Marsh gas",
+        "Tear gas",
+        "Dry ice",
+        "Laughing gas"
+      ],
+      "answer": 3,
+      "explanation": "N2O is used as a mild anaesthetic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_104",
+      "question": "What is the chemical name of baking soda?",
+      "options": [
+        "Sodium chloride",
+        "Sodium bicarbonate",
+        "Calcium carbonate",
+        "Sodium carbonate"
+      ],
+      "answer": 1,
+      "explanation": "Its formula is NaHCO3.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_105",
+      "question": "Which metal is liquid at room temperature?",
+      "options": [
+        "Gallium",
+        "Lead",
+        "Mercury",
+        "Sodium"
+      ],
+      "answer": 2,
+      "explanation": "Mercury melts at about -39 degrees C.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_106",
+      "question": "Vinegar mainly contains which acid?",
+      "options": [
+        "Acetic acid",
+        "Citric acid",
+        "Formic acid",
+        "Lactic acid"
+      ],
+      "answer": 0,
+      "explanation": "Vinegar is about 4-8% acetic acid.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_107",
+      "question": "Brass is an alloy of copper and which metal?",
+      "options": [
+        "Aluminium",
+        "Nickel",
+        "Tin",
+        "Zinc"
+      ],
+      "answer": 3,
+      "explanation": "Bronze uses tin instead.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_108",
+      "question": "Bronze is an alloy of copper and which metal?",
+      "options": [
+        "Tin",
+        "Lead",
+        "Zinc",
+        "Iron"
+      ],
+      "answer": 0,
+      "explanation": "Bronze was used widely in the Bronze Age.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_109",
+      "question": "What is dry ice?",
+      "options": [
+        "Solid carbon dioxide",
+        "Frozen water",
+        "Frozen ammonia",
+        "Solid nitrogen"
+      ],
+      "answer": 0,
+      "explanation": "Dry ice sublimates at -78.5 degrees C.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_110",
+      "question": "Plaster of Paris is a form of which compound?",
+      "options": [
+        "Calcium carbonate",
+        "Calcium oxide",
+        "Calcium chloride",
+        "Calcium sulphate"
+      ],
+      "answer": 3,
+      "explanation": "It is calcium sulphate hemihydrate.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_111",
+      "question": "What is the approximate value of Avogadro's number?",
+      "options": [
+        "6.022 x 10^23",
+        "1.6 x 10^-19",
+        "3 x 10^8",
+        "6.67 x 10^-11"
+      ],
+      "answer": 0,
+      "explanation": "It is the number of particles in one mole.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_112",
+      "question": "Which gas is known as marsh gas?",
+      "options": [
+        "Hydrogen sulphide",
+        "Methane",
+        "Ethane",
+        "Carbon monoxide"
+      ],
+      "answer": 1,
+      "explanation": "Methane forms in marshes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_113",
+      "question": "What is the chemical formula of ozone?",
+      "options": [
+        "H2O2",
+        "CO2",
+        "O3",
+        "O2"
+      ],
+      "answer": 2,
+      "explanation": "Ozone has three oxygen atoms.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_114",
+      "question": "Which acid is found in ant stings?",
+      "options": [
+        "Citric acid",
+        "Acetic acid",
+        "Formic acid",
+        "Oxalic acid"
+      ],
+      "answer": 2,
+      "explanation": "Formic acid gets its name from the Latin word for ant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_115",
+      "question": "What is the chemical name of quicklime?",
+      "options": [
+        "Calcium hydroxide",
+        "Calcium carbonate",
+        "Calcium oxide",
+        "Calcium sulphate"
+      ],
+      "answer": 2,
+      "explanation": "Its formula is CaO.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_116",
+      "question": "Which gas is used in fluorescent advertising signs to give a red-orange glow?",
+      "options": [
+        "Argon",
+        "Helium",
+        "Neon",
+        "Xenon"
+      ],
+      "answer": 2,
+      "explanation": "Neon glows red-orange when electrified.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_117",
+      "question": "What is the chemical symbol for sodium?",
+      "options": [
+        "S",
+        "So",
+        "Sd",
+        "Na"
+      ],
+      "answer": 3,
+      "explanation": "From the Latin natrium.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_118",
+      "question": "What is the chemical symbol for potassium?",
+      "options": [
+        "P",
+        "K",
+        "Po",
+        "Pt"
+      ],
+      "answer": 1,
+      "explanation": "From the Latin kalium.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_119",
+      "question": "What is the chemical symbol for iron?",
+      "options": [
+        "Fe",
+        "In",
+        "Ir",
+        "I"
+      ],
+      "answer": 0,
+      "explanation": "From the Latin ferrum.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_120",
+      "question": "What is the chemical symbol for copper?",
+      "options": [
+        "Cu",
+        "C",
+        "Co",
+        "Cp"
+      ],
+      "answer": 0,
+      "explanation": "From the Latin cuprum.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_121",
+      "question": "What is the chemical symbol for tin?",
+      "options": [
+        "St",
+        "Tn",
+        "Ti",
+        "Sn"
+      ],
+      "answer": 3,
+      "explanation": "From the Latin stannum.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_122",
+      "question": "What is the atomic number of oxygen?",
+      "options": [
+        "16",
+        "8",
+        "6",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "Oxygen has 8 protons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_123",
+      "question": "Which is the most abundant metal in Earth's crust?",
+      "options": [
+        "Iron",
+        "Aluminium",
+        "Calcium",
+        "Sodium"
+      ],
+      "answer": 1,
+      "explanation": "Aluminium makes up about 8% of the crust.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_124",
+      "question": "Group 17 elements are called?",
+      "options": [
+        "Alkali metals",
+        "Halogens",
+        "Chalcogens",
+        "Noble gases"
+      ],
+      "answer": 1,
+      "explanation": "They include F, Cl, Br and I.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_125",
+      "question": "Group 1 elements (except hydrogen) are called?",
+      "options": [
+        "Halogens",
+        "Alkaline earth metals",
+        "Transition metals",
+        "Alkali metals"
+      ],
+      "answer": 3,
+      "explanation": "They include Li, Na and K.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_126",
+      "question": "Group 18 elements are called?",
+      "options": [
+        "Halogens",
+        "Noble gases",
+        "Metalloids",
+        "Lanthanides"
+      ],
+      "answer": 1,
+      "explanation": "They have full valence shells.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_127",
+      "question": "How many periods are there in the modern periodic table?",
+      "options": [
+        "9",
+        "8",
+        "18",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "There are 7 periods and 18 groups.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_128",
+      "question": "Atoms with the same mass number but different atomic numbers are called?",
+      "options": [
+        "Isotopes",
+        "Allotropes",
+        "Isotones",
+        "Isobars"
+      ],
+      "answer": 3,
+      "explanation": "Example: Ar-40 and Ca-40.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_129",
+      "question": "Which isotope is used in radiocarbon dating?",
+      "options": [
+        "Carbon-12",
+        "Uranium-238",
+        "Carbon-14",
+        "Carbon-13"
+      ],
+      "answer": 2,
+      "explanation": "C-14 has a half-life of about 5,730 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_130",
+      "question": "What is the formula of heavy water?",
+      "options": [
+        "D2O",
+        "H2O2",
+        "HDO2",
+        "H2O"
+      ],
+      "answer": 0,
+      "explanation": "It contains deuterium.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_131",
+      "question": "Hardness of water is caused by salts of?",
+      "options": [
+        "Sodium and potassium",
+        "Calcium and magnesium",
+        "Zinc and lead",
+        "Iron and copper"
+      ],
+      "answer": 1,
+      "explanation": "They prevent soap from lathering.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_132",
+      "question": "Temporary hardness of water can be removed by?",
+      "options": [
+        "Adding salt",
+        "Filtering",
+        "Boiling",
+        "Freezing"
+      ],
+      "answer": 2,
+      "explanation": "Boiling precipitates bicarbonates.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_133",
+      "question": "What is the chemical formula of washing soda?",
+      "options": [
+        "NaHCO3",
+        "NaOH",
+        "Na2CO3.10H2O",
+        "CaCO3"
+      ],
+      "answer": 2,
+      "explanation": "It is hydrated sodium carbonate.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_134",
+      "question": "What is the chemical formula of bleaching powder?",
+      "options": [
+        "Ca(OH)2",
+        "CaCl2",
+        "CaOCl2",
+        "NaOCl"
+      ],
+      "answer": 2,
+      "explanation": "It is calcium oxychloride.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_135",
+      "question": "Which acid is present in the human stomach?",
+      "options": [
+        "Sulphuric acid",
+        "Citric acid",
+        "Nitric acid",
+        "Hydrochloric acid"
+      ],
+      "answer": 3,
+      "explanation": "HCl helps digestion and kills microbes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_136",
+      "question": "Which acid is found in lemons and oranges?",
+      "options": [
+        "Citric acid",
+        "Lactic acid",
+        "Malic acid",
+        "Tartaric acid"
+      ],
+      "answer": 0,
+      "explanation": "Citrus fruits are rich in citric acid.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_137",
+      "question": "Which acid is present in curd?",
+      "options": [
+        "Acetic acid",
+        "Citric acid",
+        "Formic acid",
+        "Lactic acid"
+      ],
+      "answer": 3,
+      "explanation": "Bacteria ferment lactose into lactic acid.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_138",
+      "question": "Which acid is found in tamarind?",
+      "options": [
+        "Tartaric acid",
+        "Malic acid",
+        "Citric acid",
+        "Oxalic acid"
+      ],
+      "answer": 0,
+      "explanation": "Tamarind is rich in tartaric acid.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_139",
+      "question": "Which acid is found in tomatoes and spinach?",
+      "options": [
+        "Acetic acid",
+        "Lactic acid",
+        "Citric acid",
+        "Oxalic acid"
+      ],
+      "answer": 3,
+      "explanation": "Oxalates can form kidney stones.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_140",
+      "question": "Aqua regia is a mixture of?",
+      "options": [
+        "HCl and H2SO4 (1:3)",
+        "Conc. HCl and HNO3 (3:1)",
+        "Conc. H2SO4 and HNO3",
+        "HNO3 and water"
+      ],
+      "answer": 1,
+      "explanation": "It can dissolve gold and platinum.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_141",
+      "question": "What is the normal pH of human blood?",
+      "options": [
+        "About 5.5",
+        "About 6.0",
+        "About 7.4",
+        "About 8.5"
+      ],
+      "answer": 2,
+      "explanation": "Blood is slightly basic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_142",
+      "question": "Blue litmus turns red in which solution?",
+      "options": [
+        "Neutral",
+        "Salt",
+        "Basic",
+        "Acidic"
+      ],
+      "answer": 3,
+      "explanation": "Acids turn blue litmus red.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_143",
+      "question": "Phenolphthalein turns what colour in a basic solution?",
+      "options": [
+        "Colourless",
+        "Pink",
+        "Yellow",
+        "Blue"
+      ],
+      "answer": 1,
+      "explanation": "It is colourless in acids.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_144",
+      "question": "Which substance is called the universal solvent?",
+      "options": [
+        "Benzene",
+        "Alcohol",
+        "Water",
+        "Acetone"
+      ],
+      "answer": 2,
+      "explanation": "Water dissolves more substances than any other liquid.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_145",
+      "question": "Vegetable oils are converted into solid fats by?",
+      "options": [
+        "Saponification",
+        "Oxidation",
+        "Hydrolysis",
+        "Hydrogenation"
+      ],
+      "answer": 3,
+      "explanation": "Nickel is used as the catalyst.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_146",
+      "question": "The Ostwald process is used to manufacture?",
+      "options": [
+        "Ammonia",
+        "Sodium hydroxide",
+        "Sulphuric acid",
+        "Nitric acid"
+      ],
+      "answer": 3,
+      "explanation": "Ammonia is oxidised over platinum.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_147",
+      "question": "Which is the main ore of aluminium?",
+      "options": [
+        "Galena",
+        "Bauxite",
+        "Cinnabar",
+        "Haematite"
+      ],
+      "answer": 1,
+      "explanation": "Al is extracted by electrolysis of alumina.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_148",
+      "question": "Haematite is an ore of which metal?",
+      "options": [
+        "Zinc",
+        "Aluminium",
+        "Copper",
+        "Iron"
+      ],
+      "answer": 3,
+      "explanation": "Haematite is Fe2O3.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_149",
+      "question": "Galena is an ore of which metal?",
+      "options": [
+        "Copper",
+        "Lead",
+        "Iron",
+        "Zinc"
+      ],
+      "answer": 1,
+      "explanation": "Galena is PbS.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_150",
+      "question": "Froth flotation is used to concentrate which ores?",
+      "options": [
+        "Halide ores",
+        "Carbonate ores",
+        "Sulphide ores",
+        "Oxide ores"
+      ],
+      "answer": 2,
+      "explanation": "Sulphide particles stick to froth.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_151",
+      "question": "Teflon is the common name of?",
+      "options": [
+        "Polyethylene",
+        "Polystyrene",
+        "Polytetrafluoroethylene",
+        "Polyvinyl chloride"
+      ],
+      "answer": 2,
+      "explanation": "It is used in non-stick cookware.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_152",
+      "question": "What is the monomer of natural rubber?",
+      "options": [
+        "Ethylene",
+        "Styrene",
+        "Isoprene",
+        "Chloroprene"
+      ],
+      "answer": 2,
+      "explanation": "Natural rubber is cis-polyisoprene.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_153",
+      "question": "Nylon-6,6 is an example of a?",
+      "options": [
+        "Polysaccharide",
+        "Polyester",
+        "Polyamide",
+        "Polyolefin"
+      ],
+      "answer": 2,
+      "explanation": "It forms from hexamethylenediamine and adipic acid.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_154",
+      "question": "Bakelite is made from phenol and?",
+      "options": [
+        "Formaldehyde",
+        "Ethanol",
+        "Benzene",
+        "Urea"
+      ],
+      "answer": 0,
+      "explanation": "It was one of the first synthetic plastics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_155",
+      "question": "Vulcanisation of rubber involves heating with?",
+      "options": [
+        "Chlorine",
+        "Carbon",
+        "Sulphur",
+        "Nitrogen"
+      ],
+      "answer": 2,
+      "explanation": "Sulphur cross-links make rubber tougher.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_156",
+      "question": "LPG mainly consists of?",
+      "options": [
+        "Hydrogen",
+        "Methane and ethane",
+        "Carbon monoxide",
+        "Butane and propane"
+      ],
+      "answer": 3,
+      "explanation": "LPG = liquefied petroleum gas.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_157",
+      "question": "The octane number of petrol measures its?",
+      "options": [
+        "Anti-knock property",
+        "Colour",
+        "Density",
+        "Boiling point"
+      ],
+      "answer": 0,
+      "explanation": "Higher octane resists knocking.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_158",
+      "question": "Which gas smells like rotten eggs?",
+      "options": [
+        "Sulphur dioxide",
+        "Chlorine",
+        "Hydrogen sulphide",
+        "Ammonia"
+      ],
+      "answer": 2,
+      "explanation": "H2S is toxic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_159",
+      "question": "Which compounds are mainly responsible for ozone layer depletion?",
+      "options": [
+        "Methane",
+        "Carbon dioxide",
+        "Nitrogen gas",
+        "Chlorofluorocarbons (CFCs)"
+      ],
+      "answer": 3,
+      "explanation": "CFCs release chlorine radicals in the stratosphere.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_160",
+      "question": "Acid rain is mainly caused by which gases?",
+      "options": [
+        "Carbon monoxide and methane",
+        "Sulphur dioxide and nitrogen oxides",
+        "Helium and argon",
+        "Oxygen and nitrogen"
+      ],
+      "answer": 1,
+      "explanation": "They form H2SO4 and HNO3.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_161",
+      "question": "Which gas leaked in the Bhopal gas tragedy of 1984?",
+      "options": [
+        "Hydrogen cyanide",
+        "Chlorine",
+        "Phosgene",
+        "Methyl isocyanate"
+      ],
+      "answer": 3,
+      "explanation": "It leaked from the Union Carbide plant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_162",
+      "question": "What is the functional group of aldehydes?",
+      "options": [
+        "-NH2",
+        "-OH",
+        "-COOH",
+        "-CHO"
+      ],
+      "answer": 3,
+      "explanation": "Example: formaldehyde, HCHO.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_163",
+      "question": "Acetone belongs to which class of compounds?",
+      "options": [
+        "Ketones",
+        "Esters",
+        "Aldehydes",
+        "Alcohols"
+      ],
+      "answer": 0,
+      "explanation": "Acetone is propanone.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_164",
+      "question": "What is the general formula of alkanes?",
+      "options": [
+        "CnH2n+2",
+        "CnH2n-2",
+        "CnH2n",
+        "CnHn"
+      ],
+      "answer": 0,
+      "explanation": "Alkanes are saturated hydrocarbons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_165",
+      "question": "What is the general formula of alkenes?",
+      "options": [
+        "CnH2n-2",
+        "CnH2n",
+        "CnH2n+2",
+        "CnH2n+1"
+      ],
+      "answer": 1,
+      "explanation": "Alkenes have one C=C double bond.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_166",
+      "question": "What is the molecular formula of benzene?",
+      "options": [
+        "C5H5",
+        "C6H12",
+        "C6H6",
+        "C6H14"
+      ],
+      "answer": 2,
+      "explanation": "Benzene is an aromatic ring.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_167",
+      "question": "What is the hybridisation of carbon in ethyne (acetylene)?",
+      "options": [
+        "sp3",
+        "sp3d",
+        "sp2",
+        "sp"
+      ],
+      "answer": 3,
+      "explanation": "Each carbon forms a triple bond.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_168",
+      "question": "What is the shape of a water molecule?",
+      "options": [
+        "Bent",
+        "Trigonal planar",
+        "Tetrahedral",
+        "Linear"
+      ],
+      "answer": 0,
+      "explanation": "Lone pairs give a bond angle of about 104.5 degrees.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_169",
+      "question": "What is the bond angle in methane?",
+      "options": [
+        "120 degrees",
+        "109.5 degrees",
+        "180 degrees",
+        "90 degrees"
+      ],
+      "answer": 1,
+      "explanation": "Methane is tetrahedral.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_170",
+      "question": "What is the shape of the ammonia molecule?",
+      "options": [
+        "Trigonal pyramidal",
+        "Tetrahedral",
+        "Bent",
+        "Trigonal planar"
+      ],
+      "answer": 0,
+      "explanation": "One lone pair on nitrogen.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_171",
+      "question": "What is the hybridisation of boron in BF3?",
+      "options": [
+        "sp2",
+        "sp3",
+        "sp",
+        "dsp2"
+      ],
+      "answer": 0,
+      "explanation": "BF3 is trigonal planar.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_172",
+      "question": "Le Chatelier's principle predicts what?",
+      "options": [
+        "Rate of reaction",
+        "How equilibrium shifts when conditions change",
+        "Electron configuration",
+        "Atomic radius"
+      ],
+      "answer": 1,
+      "explanation": "The system opposes the change.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_173",
+      "question": "For which reaction order is half-life independent of initial concentration?",
+      "options": [
+        "First order",
+        "Third order",
+        "Second order",
+        "Zero order"
+      ],
+      "answer": 0,
+      "explanation": "t1/2 = 0.693/k.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_174",
+      "question": "What is the unit of rate constant for a first-order reaction?",
+      "options": [
+        "L mol^-1 s^-1",
+        "mol s",
+        "s^-1",
+        "mol L^-1 s^-1"
+      ],
+      "answer": 2,
+      "explanation": "It is independent of concentration units.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_175",
+      "question": "A catalyst speeds up a reaction by lowering the?",
+      "options": [
+        "Equilibrium constant",
+        "Activation energy",
+        "Enthalpy change",
+        "Temperature"
+      ],
+      "answer": 1,
+      "explanation": "It provides an alternative pathway.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_176",
+      "question": "What is the approximate value of the Faraday constant?",
+      "options": [
+        "8.314 C/mol",
+        "96,485 C/mol",
+        "1.6 x 10^-19 C/mol",
+        "6.022 x 10^23 C/mol"
+      ],
+      "answer": 1,
+      "explanation": "It is the charge of one mole of electrons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_177",
+      "question": "Electrolysis of brine produces?",
+      "options": [
+        "Sodium and chlorine only",
+        "Chlorine, hydrogen and sodium hydroxide",
+        "Oxygen and hydrogen only",
+        "Hydrochloric acid"
+      ],
+      "answer": 1,
+      "explanation": "This is the chlor-alkali process.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_178",
+      "question": "Which alkali metal is the strongest reducing agent in water?",
+      "options": [
+        "Lithium",
+        "Potassium",
+        "Caesium",
+        "Sodium"
+      ],
+      "answer": 0,
+      "explanation": "Lithium has the most negative standard reduction potential.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_chem_179",
+      "question": "Which element forms the largest number of compounds?",
+      "options": [
+        "Oxygen",
+        "Hydrogen",
+        "Carbon",
+        "Silicon"
+      ],
+      "answer": 2,
+      "explanation": "Carbon catenates and forms millions of compounds.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_180",
+      "question": "Which allotrope of carbon conducts electricity?",
+      "options": [
+        "Charcoal only",
+        "None",
+        "Graphite",
+        "Diamond"
+      ],
+      "answer": 2,
+      "explanation": "Graphite has delocalised electrons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_181",
+      "question": "What is the formula of buckminsterfullerene?",
+      "options": [
+        "C60",
+        "C20",
+        "C6",
+        "C70"
+      ],
+      "answer": 0,
+      "explanation": "It is shaped like a football.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_182",
+      "question": "Graphene consists of?",
+      "options": [
+        "Amorphous carbon",
+        "A single layer of carbon atoms",
+        "Carbon nanotubes",
+        "Stacked diamond layers"
+      ],
+      "answer": 1,
+      "explanation": "Its discovery won the 2010 Nobel Prize.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_183",
+      "question": "What is the chemical formula of chloroform?",
+      "options": [
+        "CH3Cl",
+        "CCl4",
+        "CHCl3",
+        "CH2Cl2"
+      ],
+      "answer": 2,
+      "explanation": "It was once used as an anaesthetic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_184",
+      "question": "What is the value of the universal gas constant R?",
+      "options": [
+        "8.314 J/mol K",
+        "6.022 J/mol K",
+        "0.0821 J/mol K",
+        "1.38 J/mol K"
+      ],
+      "answer": 0,
+      "explanation": "R = 0.0821 L atm/mol K as well.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_185",
+      "question": "What volume does one mole of an ideal gas occupy at STP (273 K, 1 atm)?",
+      "options": [
+        "22.4 L",
+        "24.0 L",
+        "11.2 L",
+        "1 L"
+      ],
+      "answer": 0,
+      "explanation": "This is the molar volume.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_186",
+      "question": "EDTA is what type of ligand?",
+      "options": [
+        "Monodentate",
+        "Bidentate",
+        "Hexadentate",
+        "Tridentate"
+      ],
+      "answer": 2,
+      "explanation": "It binds through six donor atoms.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_187",
+      "question": "Zeolites are commonly used for?",
+      "options": [
+        "Water softening",
+        "Making glass",
+        "Explosives",
+        "Fertilisers"
+      ],
+      "answer": 0,
+      "explanation": "They exchange Ca2+ and Mg2+ ions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_188",
+      "question": "Transition metal compounds are often coloured due to?",
+      "options": [
+        "Hydrogen bonding",
+        "d-d electron transitions",
+        "Nuclear decay",
+        "Ionic size"
+      ],
+      "answer": 1,
+      "explanation": "Light is absorbed to excite d electrons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_189",
+      "question": "Ziegler-Natta catalysts are used for?",
+      "options": [
+        "Cracking petroleum",
+        "Polymerisation of alkenes",
+        "Ammonia synthesis",
+        "Hydrogenation of oils"
+      ],
+      "answer": 1,
+      "explanation": "They produce polyethylene and polypropylene.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_chem_190",
+      "question": "What is the general formula of a Grignard reagent?",
+      "options": [
+        "RLi",
+        "RNa",
+        "RMgX",
+        "R2CuLi"
+      ],
+      "answer": 2,
+      "explanation": "X is a halogen.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_191",
+      "question": "Markovnikov's rule applies to which reaction?",
+      "options": [
+        "Esterification",
+        "Combustion",
+        "Nitration of benzene",
+        "Addition of HX to unsymmetrical alkenes"
+      ],
+      "answer": 3,
+      "explanation": "H adds to the carbon with more hydrogens.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_192",
+      "question": "Which intermediate is formed in an SN1 reaction?",
+      "options": [
+        "Carbene",
+        "Free radical",
+        "Carbocation",
+        "Carbanion"
+      ],
+      "answer": 2,
+      "explanation": "SN1 is a two-step mechanism.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_193",
+      "question": "An SN2 reaction at a chiral carbon causes?",
+      "options": [
+        "No change",
+        "Retention of configuration",
+        "Racemisation",
+        "Inversion of configuration"
+      ],
+      "answer": 3,
+      "explanation": "This is the Walden inversion.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_chem_194",
+      "question": "What is the chemical name of aspirin?",
+      "options": [
+        "Salicylic acid",
+        "Paracetamol",
+        "Ibuprofen",
+        "Acetylsalicylic acid"
+      ],
+      "answer": 3,
+      "explanation": "It is used as a painkiller.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_195",
+      "question": "Dynamite was made by stabilising which explosive?",
+      "options": [
+        "RDX",
+        "Nitroglycerin",
+        "Gunpowder",
+        "TNT"
+      ],
+      "answer": 1,
+      "explanation": "Alfred Nobel invented it in 1867.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_196",
+      "question": "Who is known as the father of modern chemistry?",
+      "options": [
+        "Antoine Lavoisier",
+        "Robert Boyle",
+        "Joseph Priestley",
+        "John Dalton"
+      ],
+      "answer": 0,
+      "explanation": "He established conservation of mass.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_197",
+      "question": "Who proposed the atomic theory in 1808?",
+      "options": [
+        "John Dalton",
+        "Niels Bohr",
+        "J.J. Thomson",
+        "Democritus"
+      ],
+      "answer": 0,
+      "explanation": "Dalton said elements are made of atoms.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_198",
+      "question": "Who is credited with discovering oxygen in 1774?",
+      "options": [
+        "Humphry Davy",
+        "Joseph Priestley",
+        "Antoine Lavoisier",
+        "Henry Cavendish"
+      ],
+      "answer": 1,
+      "explanation": "Scheele found it independently.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_199",
+      "question": "Who discovered hydrogen as a distinct element?",
+      "options": [
+        "Robert Boyle",
+        "Henry Cavendish",
+        "John Dalton",
+        "Joseph Priestley"
+      ],
+      "answer": 1,
+      "explanation": "He called it 'inflammable air' in 1766.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_200",
+      "question": "Cathode rays are streams of?",
+      "options": [
+        "Alpha particles",
+        "Protons",
+        "Electrons",
+        "Neutrons"
+      ],
+      "answer": 2,
+      "explanation": "J.J. Thomson identified them.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_201",
+      "question": "Which noble gas is radioactive?",
+      "options": [
+        "Argon",
+        "Neon",
+        "Radon",
+        "Krypton"
+      ],
+      "answer": 2,
+      "explanation": "Radon is a health hazard in homes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_202",
+      "question": "Which element is used in pencil 'lead'?",
+      "options": [
+        "Lead",
+        "Graphite (carbon)",
+        "Antimony",
+        "Tin"
+      ],
+      "answer": 1,
+      "explanation": "Pencils contain graphite and clay.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_203",
+      "question": "What is the oxidation state of oxygen in hydrogen peroxide?",
+      "options": [
+        "-2",
+        "-1",
+        "+1",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "H2O2 has an O-O bond.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_204",
+      "question": "What is the chemical formula of slaked lime?",
+      "options": [
+        "CaSO4",
+        "CaO",
+        "Ca(OH)2",
+        "CaCO3"
+      ],
+      "answer": 2,
+      "explanation": "It forms when quicklime reacts with water.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_205",
+      "question": "Which element has the highest electrical conductivity?",
+      "options": [
+        "Silver",
+        "Gold",
+        "Copper",
+        "Aluminium"
+      ],
+      "answer": 0,
+      "explanation": "Copper is used more because it is cheaper.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_206",
+      "question": "Esters are responsible for which property of fruits?",
+      "options": [
+        "Colour",
+        "Sourness",
+        "Hardness",
+        "Fragrance"
+      ],
+      "answer": 3,
+      "explanation": "Esters have sweet fruity smells.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_207",
+      "question": "Soap is made by which reaction?",
+      "options": [
+        "Esterification",
+        "Fermentation",
+        "Polymerisation",
+        "Saponification"
+      ],
+      "answer": 3,
+      "explanation": "Fats react with alkali.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_208",
+      "question": "Glucose is converted to ethanol by which process?",
+      "options": [
+        "Distillation",
+        "Hydrogenation",
+        "Fermentation",
+        "Cracking"
+      ],
+      "answer": 2,
+      "explanation": "Yeast enzymes carry out fermentation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_209",
+      "question": "Which gas is evolved when metals react with dilute acids?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Chlorine",
+        "Hydrogen"
+      ],
+      "answer": 3,
+      "explanation": "It burns with a pop sound.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_210",
+      "question": "What is the IUPAC name of CH3CH2OH?",
+      "options": [
+        "Methanol",
+        "Propanol",
+        "Ethanol",
+        "Ethanal"
+      ],
+      "answer": 2,
+      "explanation": "It is common alcohol.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_211",
+      "question": "Lanthanide contraction is caused by poor shielding of which electrons?",
+      "options": [
+        "3d electrons",
+        "2p electrons",
+        "5s electrons",
+        "4f electrons"
+      ],
+      "answer": 3,
+      "explanation": "It makes Zr and Hf similar in size.",
+      "difficulty": "hard"
+    }
+  ]
+}

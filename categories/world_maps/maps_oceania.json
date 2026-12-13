@@ -1,0 +1,173 @@
+{
+  "id": "maps_oceania",
+  "name": "Oceania",
+  "icon": "🐨",
+  "color": "#00796B",
+  "questions": [
+    {
+      "id": "map_oceania_001",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Australia",
+        "New Zealand",
+        "Indonesia",
+        "Papua New Guinea"
+      ],
+      "answer": 0,
+      "explanation": "The world's sixth-largest country and smallest continent, with a distinctive shape including the island of Tasmania to the south.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "au"
+    },
+    {
+      "id": "map_oceania_002",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Australia",
+        "Fiji",
+        "Papua New Guinea",
+        "New Zealand"
+      ],
+      "answer": 3,
+      "explanation": "An island nation consisting of two main landmasses - the North Island and South Island - plus over 700 smaller islands.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "nz"
+    },
+    {
+      "id": "map_oceania_003",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Indonesia",
+        "Papua New Guinea",
+        "Solomon Islands",
+        "Australia"
+      ],
+      "answer": 1,
+      "explanation": "A country occupying the eastern half of New Guinea island, known for its incredible cultural and biological diversity with over 850 languages.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "pg"
+    },
+    {
+      "id": "map_oceania_004",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Tonga",
+        "Samoa",
+        "Fiji",
+        "Vanuatu"
+      ],
+      "answer": 2,
+      "explanation": "An archipelago of more than 300 islands in the South Pacific, famous for its palm-lined beaches and coral reefs.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "fj"
+    },
+    {
+      "id": "map_oceania_005",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Papua New Guinea",
+        "Vanuatu",
+        "Solomon Islands",
+        "Fiji"
+      ],
+      "answer": 2,
+      "explanation": "A nation of hundreds of islands in the South Pacific, known for its World War II history and diverse marine life.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "sb"
+    },
+    {
+      "id": "map_oceania_006",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Fiji",
+        "Solomon Islands",
+        "New Caledonia",
+        "Vanuatu"
+      ],
+      "answer": 3,
+      "explanation": "A Y-shaped chain of about 80 islands in the South Pacific, known for active volcanoes and underwater caves.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "vu"
+    },
+    {
+      "id": "map_oceania_007",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Fiji",
+        "Tonga",
+        "American Samoa",
+        "Samoa"
+      ],
+      "answer": 3,
+      "explanation": "A Polynesian island nation consisting of two main islands and several smaller ones, known for its beaches and rainforests.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ws"
+    },
+    {
+      "id": "map_oceania_008",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Marshall Islands",
+        "Micronesia",
+        "Kiribati",
+        "Tuvalu"
+      ],
+      "answer": 2,
+      "explanation": "An island republic in the central Pacific consisting of 33 coral atolls and reef islands straddling the equator.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ki"
+    },
+    {
+      "id": "map_oceania_010",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Fiji",
+        "Vanuatu",
+        "Tonga",
+        "Samoa"
+      ],
+      "answer": 2,
+      "explanation": "A Polynesian kingdom of over 170 islands in the South Pacific, the only monarchy in Oceania and never colonized.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "to"
+    },
+    {
+      "id": "map_oceania_012",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Micronesia",
+        "Palau",
+        "Philippines",
+        "Marshall Islands"
+      ],
+      "answer": 1,
+      "explanation": "An archipelago of over 500 islands in the western Pacific Ocean, part of Micronesia, known for its spectacular diving sites.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "pw"
+    },
+    {
+      "id": "map_oceania_013",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Nauru",
+        "Kiribati",
+        "Tuvalu",
+        "Palau"
+      ],
+      "answer": 0,
+      "explanation": "The world's smallest island nation and third-smallest country, a single oval-shaped coral island in the Pacific.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "nr"
+    }
+  ]
+}

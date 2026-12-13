@@ -1,0 +1,528 @@
+{
+  "id": "gk_ancient_inventions",
+  "name": "Ancient Indian Discoveries",
+  "icon": "⚗️",
+  "color": "#CD853F",
+  "questions": [
+    {
+      "id": "gk_anc_001",
+      "question": "Who invented the concept of zero?",
+      "options": [
+        "Aryabhata",
+        "Varahamihira",
+        "Brahmagupta",
+        "Bhaskara"
+      ],
+      "answer": 2,
+      "explanation": "Brahmagupta (628 CE) first gave rules for computing with zero and negative numbers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_002",
+      "question": "The decimal system was invented by?",
+      "options": [
+        "Arabs",
+        "Ancient Indians",
+        "Chinese",
+        "Greeks"
+      ],
+      "answer": 1,
+      "explanation": "The decimal system including place value notation was developed in ancient India.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_anc_003",
+      "question": "Who calculated the value of pi (π) accurately?",
+      "options": [
+        "Madhava",
+        "Aryabhata",
+        "Bhaskara II",
+        "Brahmagupta"
+      ],
+      "answer": 0,
+      "explanation": "Madhava of Sangamagrama calculated π to 11 decimal places in the 14th century.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_anc_004",
+      "question": "The game of chess originated in which ancient Indian kingdom?",
+      "options": [
+        "Chola Empire",
+        "Mauryan Empire",
+        "Gupta Empire",
+        "Pallava Empire"
+      ],
+      "answer": 2,
+      "explanation": "Chess (originally Chaturanga) was invented during the Gupta Empire around 6th century CE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_005",
+      "question": "Who wrote the ancient surgical text 'Sushruta Samhita'?",
+      "options": [
+        "Dhanvantari",
+        "Patanjali",
+        "Sushruta",
+        "Charaka"
+      ],
+      "answer": 2,
+      "explanation": "Sushruta wrote the Sushruta Samhita, describing over 300 surgical procedures.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_006",
+      "question": "The concept of infinity was first discussed by?",
+      "options": [
+        "Pingala",
+        "Aryabhata",
+        "Bhaskara II",
+        "Brahmagupta"
+      ],
+      "answer": 2,
+      "explanation": "Bhaskara II discussed the concept of infinity in his work Lilavati.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_anc_007",
+      "question": "Who invented cataract surgery?",
+      "options": [
+        "Vagbhata",
+        "Sushruta",
+        "Charaka",
+        "Kashyapa"
+      ],
+      "answer": 1,
+      "explanation": "Sushruta performed the first cataract surgery and described the procedure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_008",
+      "question": "The binary number system was first described by?",
+      "options": [
+        "Pingala",
+        "Brahmagupta",
+        "Aryabhata",
+        "Varahamihira"
+      ],
+      "answer": 0,
+      "explanation": "Pingala described binary numbers in his work on Sanskrit prosody around 200 BCE.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_anc_009",
+      "question": "Who calculated the Earth's circumference accurately?",
+      "options": [
+        "Al-Biruni",
+        "Aryabhata",
+        "Brahmagupta",
+        "Varahamihira"
+      ],
+      "answer": 1,
+      "explanation": "Aryabhata calculated Earth's circumference as 24,835 miles, very close to the actual 24,902 miles.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_010",
+      "question": "The concept of plastic surgery was first described in?",
+      "options": [
+        "Ashtanga Hridaya",
+        "Sushruta Samhita",
+        "Charaka Samhita",
+        "Madhava Nidana"
+      ],
+      "answer": 1,
+      "explanation": "Sushruta Samhita describes plastic surgery techniques including rhinoplasty.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_011",
+      "question": "Who invented the flush toilet system?",
+      "options": [
+        "Harappan Civilization",
+        "Mauryan Empire",
+        "Gupta Empire",
+        "Mughal Empire"
+      ],
+      "answer": 0,
+      "explanation": "The Harappan civilization had sophisticated sewage and water management systems.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_anc_012",
+      "question": "The steel-making process was first developed in?",
+      "options": [
+        "West India",
+        "East India",
+        "South India",
+        "North India"
+      ],
+      "answer": 2,
+      "explanation": "Wootz steel was first produced in South India and was famous worldwide.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_013",
+      "question": "Who wrote the Yoga Sutras?",
+      "options": [
+        "Sushruta",
+        "Patanjali",
+        "Aryabhata",
+        "Charaka"
+      ],
+      "answer": 1,
+      "explanation": "Patanjali compiled the Yoga Sutras, the foundational text of Yoga philosophy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_anc_014",
+      "question": "The concept of negative numbers was introduced by?",
+      "options": [
+        "Bhaskara",
+        "Brahmagupta",
+        "Varahamihira",
+        "Aryabhata"
+      ],
+      "answer": 1,
+      "explanation": "Brahmagupta was the first to give rules for mathematical operations with negative numbers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_015",
+      "question": "Who invented the spinning wheel (charkha)?",
+      "options": [
+        "Greeks",
+        "Chinese",
+        "Egyptians",
+        "Ancient Indians"
+      ],
+      "answer": 3,
+      "explanation": "The spinning wheel was invented in India between 500 and 1000 CE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_016",
+      "question": "The Pythagoras theorem was known in India as?",
+      "options": [
+        "Brahmagupta theorem",
+        "Baudhayana theorem",
+        "Bhaskara theorem",
+        "Aryabhata theorem"
+      ],
+      "answer": 1,
+      "explanation": "Baudhayana stated the theorem centuries before Pythagoras in his Sulba Sutras.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_anc_017",
+      "question": "Who first calculated the solar year accurately?",
+      "options": [
+        "Bhaskara",
+        "Varahamihira",
+        "Aryabhata",
+        "Brahmagupta"
+      ],
+      "answer": 2,
+      "explanation": "Aryabhata calculated the solar year as 365.2588 days, very close to the modern value.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_018",
+      "question": "The game of Snakes and Ladders originated in ancient India as?",
+      "options": [
+        "Ashta Chamma",
+        "Pachisi",
+        "Chaturanga",
+        "Moksha Patam"
+      ],
+      "answer": 3,
+      "explanation": "Moksha Patam was the original name, representing the journey of life and karma.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_019",
+      "question": "Who developed the concept of atom (Anu)?",
+      "options": [
+        "Kapila",
+        "Jaimini",
+        "Kanada",
+        "Gautama"
+      ],
+      "answer": 2,
+      "explanation": "Sage Kanada proposed the atomic theory in his Vaisheshika Sutra around 600 BCE.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_anc_020",
+      "question": "The earliest known university in the world was?",
+      "options": [
+        "Vikramshila",
+        "Nalanda",
+        "Takshashila",
+        "Vallabhi"
+      ],
+      "answer": 2,
+      "explanation": "Takshashila (Taxila) University existed around 700 BCE, predating Nalanda.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_021",
+      "question": "Who invented the ruler (measuring scale)?",
+      "options": [
+        "Guptas",
+        "Harappan Civilization",
+        "Vedic Indians",
+        "Mauryans"
+      ],
+      "answer": 1,
+      "explanation": "The Harappans used standardized rulers made of ivory around 2500 BCE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_anc_022",
+      "question": "The concept of square root was first given by?",
+      "options": [
+        "Bhaskara",
+        "Aryabhata",
+        "Baudhayana",
+        "Brahmagupta"
+      ],
+      "answer": 2,
+      "explanation": "Baudhayana gave methods for finding square roots in his Sulba Sutras.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_anc_023",
+      "question": "Who invented the bow-drill for fire making?",
+      "options": [
+        "Mauryan Empire",
+        "Harappan Civilization",
+        "Vedic Civilization",
+        "Stone Age Indians"
+      ],
+      "answer": 3,
+      "explanation": "Archaeological evidence shows bow-drills were used in ancient India for fire-making.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_anc_024",
+      "question": "The diamond mining and polishing was first done in?",
+      "options": [
+        "Brazil",
+        "Africa",
+        "Russia",
+        "India"
+      ],
+      "answer": 3,
+      "explanation": "India was the only source of diamonds until the 18th century.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_anc_025",
+      "question": "Who wrote the first book on algebra?",
+      "options": [
+        "Aryabhata",
+        "Mahavira",
+        "Brahmagupta",
+        "Bhaskara II"
+      ],
+      "answer": 2,
+      "explanation": "Brahmagupta's Brahmasphutasiddhanta contained the first systematic treatment of algebra.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_101",
+      "question": "Who wrote 'Brahmasphutasiddhanta'?",
+      "options": [
+        "Brahmagupta",
+        "Bhaskara II",
+        "Aryabhata",
+        "Varahamihira"
+      ],
+      "answer": 0,
+      "explanation": "Brahmagupta wrote it in 628 AD.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_102",
+      "question": "Who wrote the mathematical text 'Lilavati'?",
+      "options": [
+        "Aryabhata",
+        "Mahavira",
+        "Bhaskara II",
+        "Brahmagupta"
+      ],
+      "answer": 2,
+      "explanation": "Bhaskara II wrote it in the 12th century.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_103",
+      "question": "The 'Charaka Samhita' is a classic text on what?",
+      "options": [
+        "Medicine (Ayurveda)",
+        "Astronomy",
+        "Grammar",
+        "Architecture"
+      ],
+      "answer": 0,
+      "explanation": "It is a foundational Ayurvedic text.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_ancient_inventions_104",
+      "question": "The Iron Pillar of Delhi is famous for what property?",
+      "options": [
+        "Making sound",
+        "Changing colour",
+        "Resistance to rust",
+        "Magnetism"
+      ],
+      "answer": 2,
+      "explanation": "It has resisted corrosion for over 1,600 years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_ancient_inventions_105",
+      "question": "Which Harappan site had one of the world's earliest dockyards?",
+      "options": [
+        "Harappa",
+        "Rakhigarhi",
+        "Lothal",
+        "Kalibangan"
+      ],
+      "answer": 2,
+      "explanation": "Lothal in Gujarat had a tidal dockyard.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_106",
+      "question": "The Great Bath was found at which Indus Valley site?",
+      "options": [
+        "Lothal",
+        "Dholavira",
+        "Harappa",
+        "Mohenjo-daro"
+      ],
+      "answer": 3,
+      "explanation": "It is an early public water tank.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_ancient_inventions_107",
+      "question": "Varahamihira wrote which encyclopedic work?",
+      "options": [
+        "Aryabhatiya",
+        "Brihat Samhita",
+        "Surya Siddhanta",
+        "Lilavati"
+      ],
+      "answer": 1,
+      "explanation": "It covers astronomy, weather and architecture.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_108",
+      "question": "Who founded the Kerala school of mathematics, known for infinite series?",
+      "options": [
+        "Madhava of Sangamagrama",
+        "Mahavira",
+        "Bhaskara I",
+        "Nilakantha Somayaji"
+      ],
+      "answer": 0,
+      "explanation": "Madhava worked on series for pi and sine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_ancient_inventions_109",
+      "question": "Who built the Jantar Mantar observatories?",
+      "options": [
+        "Raja Man Singh",
+        "Sawai Jai Singh II",
+        "Akbar",
+        "Shah Jahan"
+      ],
+      "answer": 1,
+      "explanation": "He built five observatories in the 18th century.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_110",
+      "question": "The earliest evidence of cotton cultivation comes from which civilisation?",
+      "options": [
+        "Mesopotamian",
+        "Indus Valley Civilisation",
+        "Egyptian",
+        "Chinese"
+      ],
+      "answer": 1,
+      "explanation": "Cotton was grown in the Indus region over 5,000 years ago.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_111",
+      "question": "The word 'shampoo' comes from which language?",
+      "options": [
+        "Persian",
+        "Sanskrit",
+        "Tamil",
+        "Hindi"
+      ],
+      "answer": 3,
+      "explanation": "It comes from 'champo', meaning to press or massage.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_112",
+      "question": "Indian numerals reached Europe mainly through which people?",
+      "options": [
+        "Chinese",
+        "Romans",
+        "Greeks",
+        "Arabs"
+      ],
+      "answer": 3,
+      "explanation": "They are called Hindu-Arabic numerals.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_ancient_inventions_113",
+      "question": "The modern game Ludo comes from which ancient Indian game?",
+      "options": [
+        "Chaupar",
+        "Pachisi",
+        "Moksha Patam",
+        "Chaturanga"
+      ],
+      "answer": 1,
+      "explanation": "Pachisi was played in Mughal courts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_ancient_inventions_114",
+      "question": "Kautilya's 'Arthashastra' deals mainly with what?",
+      "options": [
+        "Medicine",
+        "Astronomy",
+        "Music",
+        "Statecraft and economics"
+      ],
+      "answer": 3,
+      "explanation": "It is a treatise on governance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_ancient_inventions_115",
+      "question": "Which Harappan city is known for its advanced water conservation system?",
+      "options": [
+        "Banawali",
+        "Lothal",
+        "Mohenjo-daro",
+        "Dholavira"
+      ],
+      "answer": 3,
+      "explanation": "Dholavira in Gujarat had large reservoirs.",
+      "difficulty": "medium"
+    }
+  ]
+}

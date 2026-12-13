@@ -1,0 +1,2088 @@
+{
+  "id": "mov_awards",
+  "name": "Oscars & Awards",
+  "icon": "🏆",
+  "color": "#FFB300",
+  "questions": [
+    {
+      "id": "mov_awards_101",
+      "question": "What is the official name of the Oscar?",
+      "options": [
+        "Film Excellence Award",
+        "Academy Award of Merit",
+        "Golden Statue Award",
+        "Hollywood Merit Award"
+      ],
+      "answer": 1,
+      "explanation": "It is commonly called the Oscar.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_102",
+      "question": "Which organisation presents the Oscars?",
+      "options": [
+        "Screen Actors Guild",
+        "Academy of Motion Picture Arts and Sciences",
+        "BAFTA",
+        "Hollywood Foreign Press Association"
+      ],
+      "answer": 1,
+      "explanation": "The first ceremony was in 1929.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_103",
+      "question": "Which film won 11 Oscars at the 2004 ceremony, sweeping every category it was nominated in?",
+      "options": [
+        "The Lord of the Rings: The Return of the King",
+        "Ben-Hur",
+        "Titanic",
+        "Gladiator"
+      ],
+      "answer": 0,
+      "explanation": "It won all 11 of its nominations.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_104",
+      "question": "What was the first non-English-language film to win Best Picture?",
+      "options": [
+        "Roma",
+        "Life Is Beautiful",
+        "Parasite",
+        "Crouching Tiger, Hidden Dragon"
+      ],
+      "answer": 2,
+      "explanation": "Parasite won in 2020.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_105",
+      "question": "Who has won the most Oscars of any individual?",
+      "options": [
+        "John Williams",
+        "Walt Disney",
+        "Katharine Hepburn",
+        "Steven Spielberg"
+      ],
+      "answer": 1,
+      "explanation": "Disney won 22 competitive Oscars.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_106",
+      "question": "Which actress won a record four Best Actress Oscars?",
+      "options": [
+        "Meryl Streep",
+        "Frances McDormand",
+        "Katharine Hepburn",
+        "Ingrid Bergman"
+      ],
+      "answer": 2,
+      "explanation": "Her last came for On Golden Pond (1981).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_107",
+      "question": "Who holds the record for the most Oscar acting nominations?",
+      "options": [
+        "Jack Nicholson",
+        "Katharine Hepburn",
+        "Denzel Washington",
+        "Meryl Streep"
+      ],
+      "answer": 3,
+      "explanation": "She has 21 nominations.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_108",
+      "question": "Which film won Best Picture at the 2024 Oscars?",
+      "options": [
+        "Barbie",
+        "Poor Things",
+        "Oppenheimer",
+        "Killers of the Flower Moon"
+      ],
+      "answer": 2,
+      "explanation": "It won seven Oscars.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_109",
+      "question": "Which film won Best Picture at the 2023 Oscars?",
+      "options": [
+        "All Quiet on the Western Front",
+        "The Banshees of Inisherin",
+        "Top Gun: Maverick",
+        "Everything Everywhere All at Once"
+      ],
+      "answer": 3,
+      "explanation": "It won seven Oscars.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_110",
+      "question": "Which film won Best Picture at the 2025 Oscars?",
+      "options": [
+        "Conclave",
+        "The Brutalist",
+        "Dune: Part Two",
+        "Anora"
+      ],
+      "answer": 3,
+      "explanation": "Sean Baker won four Oscars for it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_111",
+      "question": "For which film did Leonardo DiCaprio win his Best Actor Oscar?",
+      "options": [
+        "The Revenant",
+        "Inception",
+        "Titanic",
+        "The Wolf of Wall Street"
+      ],
+      "answer": 0,
+      "explanation": "He won in 2016.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_112",
+      "question": "What was the first film to win Best Picture?",
+      "options": [
+        "Wings",
+        "All Quiet on the Western Front",
+        "Sunrise",
+        "The Jazz Singer"
+      ],
+      "answer": 0,
+      "explanation": "It won at the first ceremony in 1929.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_113",
+      "question": "Who was the first woman to win the Oscar for Best Director?",
+      "options": [
+        "Jane Campion",
+        "Kathryn Bigelow",
+        "Greta Gerwig",
+        "Chloe Zhao"
+      ],
+      "answer": 1,
+      "explanation": "She won for The Hurt Locker in 2010.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_114",
+      "question": "What is the top prize at the Cannes Film Festival?",
+      "options": [
+        "Palme d'Or",
+        "Golden Globe",
+        "Golden Lion",
+        "Golden Bear"
+      ],
+      "answer": 0,
+      "explanation": "Palme d'Or means Golden Palm.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_115",
+      "question": "What is the top prize at the Venice Film Festival?",
+      "options": [
+        "Palme d'Or",
+        "Golden Bear",
+        "Crystal Globe",
+        "Golden Lion"
+      ],
+      "answer": 3,
+      "explanation": "Venice is the oldest film festival.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_116",
+      "question": "What is the top prize at the Berlin International Film Festival?",
+      "options": [
+        "Golden Lion",
+        "Golden Shell",
+        "Palme d'Or",
+        "Golden Bear"
+      ],
+      "answer": 3,
+      "explanation": "The bear is Berlin's symbol.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_117",
+      "question": "Who won Best Actor at the 2024 Oscars?",
+      "options": [
+        "Paul Giamatti",
+        "Bradley Cooper",
+        "Cillian Murphy",
+        "Colman Domingo"
+      ],
+      "answer": 2,
+      "explanation": "He played J. Robert Oppenheimer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_118",
+      "question": "Which film was wrongly announced as Best Picture before 'Moonlight' at the 2017 Oscars?",
+      "options": [
+        "La La Land",
+        "Hidden Figures",
+        "Manchester by the Sea",
+        "Arrival"
+      ],
+      "answer": 0,
+      "explanation": "The wrong envelope was handed over.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_119",
+      "question": "Who was the first Black woman to win the Oscar for Best Actress?",
+      "options": [
+        "Whoopi Goldberg",
+        "Halle Berry",
+        "Viola Davis",
+        "Lupita Nyong'o"
+      ],
+      "answer": 1,
+      "explanation": "She won for Monster's Ball (2002).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_120",
+      "question": "For which film did Sidney Poitier win Best Actor in 1964?",
+      "options": [
+        "Lilies of the Field",
+        "Guess Who's Coming to Dinner",
+        "To Sir, with Love",
+        "In the Heat of the Night"
+      ],
+      "answer": 0,
+      "explanation": "He was the first Black man to win Best Actor.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_121",
+      "question": "Who won Best Director at the 2024 Oscars?",
+      "options": [
+        "Yorgos Lanthimos",
+        "Greta Gerwig",
+        "Martin Scorsese",
+        "Christopher Nolan"
+      ],
+      "answer": 3,
+      "explanation": "It was his first Oscar.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_122",
+      "question": "Which composer has the most Oscar nominations of any living person?",
+      "options": [
+        "John Williams",
+        "Ennio Morricone",
+        "Alan Menken",
+        "Hans Zimmer"
+      ],
+      "answer": 0,
+      "explanation": "He scored Star Wars, Jaws and Harry Potter.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_123",
+      "question": "Which award honours excellence in American television?",
+      "options": [
+        "Emmy Award",
+        "Grammy Award",
+        "Tony Award",
+        "Oscar"
+      ],
+      "answer": 0,
+      "explanation": "Tonys are for theatre and Grammys for music.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_124",
+      "question": "BAFTA awards are presented in which country?",
+      "options": [
+        "United Kingdom",
+        "United States",
+        "Canada",
+        "France"
+      ],
+      "answer": 0,
+      "explanation": "BAFTA = British Academy of Film and Television Arts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_125",
+      "question": "Who won Best Actress at the 2024 Oscars for 'Poor Things'?",
+      "options": [
+        "Emma Stone",
+        "Lily Gladstone",
+        "Carey Mulligan",
+        "Margot Robbie"
+      ],
+      "answer": 0,
+      "explanation": "It was her second Best Actress win.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_126",
+      "question": "Which film won Best Picture at the 2022 Oscars?",
+      "options": [
+        "Dune",
+        "Belfast",
+        "The Power of the Dog",
+        "CODA"
+      ],
+      "answer": 3,
+      "explanation": "It was the first streaming film to win Best Picture.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_127",
+      "question": "Chloe Zhao won Best Director for which film?",
+      "options": [
+        "Nomadland",
+        "Eternals",
+        "Minari",
+        "The Rider"
+      ],
+      "answer": 0,
+      "explanation": "Nomadland also won Best Picture in 2021.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_128",
+      "question": "Which film won Best Picture at the 1998 Oscars ceremony?",
+      "options": [
+        "L.A. Confidential",
+        "As Good as It Gets",
+        "Good Will Hunting",
+        "Titanic"
+      ],
+      "answer": 3,
+      "explanation": "James Cameron's 'Titanic' won Best Picture among its 11 Oscars at the 1998 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_129",
+      "question": "Which film won Best Picture at the 1995 Oscars ceremony?",
+      "options": [
+        "Forrest Gump",
+        "The Shawshank Redemption",
+        "Pulp Fiction",
+        "Quiz Show"
+      ],
+      "answer": 0,
+      "explanation": "'Forrest Gump' beat 'Pulp Fiction' and 'The Shawshank Redemption' for Best Picture at the 1995 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_130",
+      "question": "Which was the first sequel to win the Oscar for Best Picture?",
+      "options": [
+        "The Empire Strikes Back",
+        "The Godfather Part II",
+        "Aliens",
+        "Terminator 2: Judgment Day"
+      ],
+      "answer": 1,
+      "explanation": "'The Godfather Part II' won Best Picture at the 1975 ceremony, the first sequel to do so.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_131",
+      "question": "Which film won Best Picture at the 1994 Oscars ceremony?",
+      "options": [
+        "The Fugitive",
+        "The Piano",
+        "Schindler's List",
+        "The Remains of the Day"
+      ],
+      "answer": 2,
+      "explanation": "Steven Spielberg's 'Schindler's List' won seven Oscars including Best Picture at the 1994 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_132",
+      "question": "Who became the first African American to win an Oscar, for 'Gone with the Wind'?",
+      "options": [
+        "Hattie McDaniel",
+        "Ethel Waters",
+        "Dorothy Dandridge",
+        "Butterfly McQueen"
+      ],
+      "answer": 0,
+      "explanation": "Hattie McDaniel won Best Supporting Actress for playing Mammy at the 1940 ceremony.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_133",
+      "question": "Which comedian hosted the Oscars nine times, second only to Bob Hope?",
+      "options": [
+        "Billy Crystal",
+        "Steve Martin",
+        "Johnny Carson",
+        "Whoopi Goldberg"
+      ],
+      "answer": 0,
+      "explanation": "Billy Crystal hosted the Oscars nine times between 1990 and 2012.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_134",
+      "question": "Who hosted the Oscars ceremony in March 2025?",
+      "options": [
+        "John Mulaney",
+        "Jimmy Fallon",
+        "Jimmy Kimmel",
+        "Conan O'Brien"
+      ],
+      "answer": 3,
+      "explanation": "Conan O'Brien made his Oscars hosting debut at the 97th Academy Awards in 2025.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_135",
+      "question": "Anthony Hopkins became the oldest acting Oscar winner at 83 for which film?",
+      "options": [
+        "Nixon",
+        "The Father",
+        "The Remains of the Day",
+        "The Two Popes"
+      ],
+      "answer": 1,
+      "explanation": "Anthony Hopkins won Best Actor for 'The Father' at the 2021 ceremony aged 83.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_136",
+      "question": "Who won Best Actress at the 2025 Oscars for 'Anora'?",
+      "options": [
+        "Karla Sofia Gascon",
+        "Cynthia Erivo",
+        "Demi Moore",
+        "Mikey Madison"
+      ],
+      "answer": 3,
+      "explanation": "Mikey Madison won Best Actress for playing Ani in 'Anora' at the 2025 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_137",
+      "question": "For which film did Adrien Brody win his second Best Actor Oscar at the 2025 ceremony?",
+      "options": [
+        "A Complete Unknown",
+        "Sing Sing",
+        "The Brutalist",
+        "Conclave"
+      ],
+      "answer": 2,
+      "explanation": "Adrien Brody won Best Actor for playing architect Laszlo Toth in 'The Brutalist'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_138",
+      "question": "Zoe Saldana won Best Supporting Actress at the 2025 Oscars for which film?",
+      "options": [
+        "Conclave",
+        "Emilia Perez",
+        "The Brutalist",
+        "Wicked"
+      ],
+      "answer": 1,
+      "explanation": "Zoe Saldana won for playing lawyer Rita in 'Emilia Perez'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_139",
+      "question": "Which song won Best Original Song at the 2025 Oscars?",
+      "options": [
+        "Mi Camino",
+        "The Journey",
+        "El Mal",
+        "Like a Bird"
+      ],
+      "answer": 2,
+      "explanation": "'El Mal' from 'Emilia Perez' won Best Original Song at the 2025 ceremony.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_140",
+      "question": "Which Brazilian film won Best International Feature at the 2025 Oscars?",
+      "options": [
+        "City of God",
+        "Central Station",
+        "The Second Mother",
+        "I'm Still Here"
+      ],
+      "answer": 3,
+      "explanation": "Walter Salles' 'I'm Still Here' gave Brazil its first Best International Feature win.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_141",
+      "question": "Who won Best Original Score at the 2025 Oscars for 'The Brutalist'?",
+      "options": [
+        "Volker Bertelmann",
+        "Kris Bowers",
+        "Clement Ducol",
+        "Daniel Blumberg"
+      ],
+      "answer": 3,
+      "explanation": "Daniel Blumberg won Best Original Score for 'The Brutalist' at the 2025 ceremony.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_142",
+      "question": "Da'Vine Joy Randolph won Best Supporting Actress at the 2024 Oscars for which film?",
+      "options": [
+        "Oppenheimer",
+        "Rustin",
+        "The Color Purple",
+        "The Holdovers"
+      ],
+      "answer": 3,
+      "explanation": "Da'Vine Joy Randolph won for playing school cook Mary Lamb in 'The Holdovers'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_143",
+      "question": "Which film won Best International Feature for the United Kingdom at the 2024 Oscars?",
+      "options": [
+        "The Zone of Interest",
+        "Society of the Snow",
+        "The Teachers' Lounge",
+        "Perfect Days"
+      ],
+      "answer": 0,
+      "explanation": "Jonathan Glazer's 'The Zone of Interest' won Best International Feature at the 2024 ceremony.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_144",
+      "question": "Who won Best Supporting Actress at the 2023 Oscars for 'Everything Everywhere All at Once'?",
+      "options": [
+        "Stephanie Hsu",
+        "Kerry Condon",
+        "Angela Bassett",
+        "Jamie Lee Curtis"
+      ],
+      "answer": 3,
+      "explanation": "Jamie Lee Curtis won her first Oscar for playing tax inspector Deirdre Beaubeirdre.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_145",
+      "question": "At the 2022 Oscars, Will Smith walked on stage and slapped which presenter?",
+      "options": [
+        "Chris Rock",
+        "Jimmy Kimmel",
+        "Ricky Gervais",
+        "Kevin Hart"
+      ],
+      "answer": 0,
+      "explanation": "Will Smith slapped Chris Rock over a joke about Jada Pinkett Smith.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_146",
+      "question": "Who won Best Director at the 2022 Oscars for 'The Power of the Dog'?",
+      "options": [
+        "Kenneth Branagh",
+        "Jane Campion",
+        "Paul Thomas Anderson",
+        "Steven Spielberg"
+      ],
+      "answer": 1,
+      "explanation": "Jane Campion became the third woman to win Best Director.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_147",
+      "question": "Billie Eilish and Finneas won their first Oscar for the theme song of which James Bond film?",
+      "options": [
+        "Skyfall",
+        "No Time to Die",
+        "Spectre",
+        "Quantum of Solace"
+      ],
+      "answer": 1,
+      "explanation": "'No Time to Die' won Best Original Song at the 2022 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_148",
+      "question": "Who won Best Actor at the 2020 Oscars for 'Joker'?",
+      "options": [
+        "Joaquin Phoenix",
+        "Leonardo DiCaprio",
+        "Adam Driver",
+        "Antonio Banderas"
+      ],
+      "answer": 0,
+      "explanation": "Joaquin Phoenix won Best Actor for playing Arthur Fleck in 'Joker'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_149",
+      "question": "Who won Best Original Score at the 2020 Oscars for 'Joker'?",
+      "options": [
+        "Hildur Gudnadottir",
+        "Alexandre Desplat",
+        "John Williams",
+        "Thomas Newman"
+      ],
+      "answer": 0,
+      "explanation": "Icelandic composer Hildur Gudnadottir won Best Original Score for 'Joker'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_150",
+      "question": "Brad Pitt won his first acting Oscar at the 2020 ceremony for which film?",
+      "options": [
+        "Ad Astra",
+        "The Curious Case of Benjamin Button",
+        "Moneyball",
+        "Once Upon a Time in Hollywood"
+      ],
+      "answer": 3,
+      "explanation": "Brad Pitt won Best Supporting Actor for playing stuntman Cliff Booth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_151",
+      "question": "Laura Dern won Best Supporting Actress at the 2020 Oscars for which film?",
+      "options": [
+        "Jurassic Park",
+        "Wild at Heart",
+        "Little Women",
+        "Marriage Story"
+      ],
+      "answer": 3,
+      "explanation": "Laura Dern won for playing divorce lawyer Nora Fanshaw in 'Marriage Story'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_152",
+      "question": "Which film won Best Picture at the 2019 Oscars ceremony?",
+      "options": [
+        "Green Book",
+        "The Favourite",
+        "Roma",
+        "BlacKkKlansman"
+      ],
+      "answer": 0,
+      "explanation": "'Green Book' won Best Picture at the 2019 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_153",
+      "question": "Who won Best Director at the 2019 Oscars for 'Roma'?",
+      "options": [
+        "Pawel Pawlikowski",
+        "Alfonso Cuaron",
+        "Yorgos Lanthimos",
+        "Spike Lee"
+      ],
+      "answer": 1,
+      "explanation": "Alfonso Cuaron won his second Best Director Oscar for 'Roma'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_154",
+      "question": "Which song from 'A Star Is Born' won Best Original Song at the 2019 Oscars?",
+      "options": [
+        "All the Stars",
+        "I'll Never Love Again",
+        "Shallow",
+        "Always Remember Us This Way"
+      ],
+      "answer": 2,
+      "explanation": "'Shallow' won Best Original Song for Lady Gaga and her co-writers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_155",
+      "question": "Which film won Best Picture at the 2018 Oscars ceremony?",
+      "options": [
+        "The Shape of Water",
+        "Get Out",
+        "Three Billboards Outside Ebbing, Missouri",
+        "Lady Bird"
+      ],
+      "answer": 0,
+      "explanation": "Guillermo del Toro's 'The Shape of Water' won Best Picture at the 2018 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_156",
+      "question": "The song 'Remember Me' won Best Original Song at the 2018 Oscars for which Pixar film?",
+      "options": [
+        "Up",
+        "Coco",
+        "Inside Out",
+        "Toy Story 3"
+      ],
+      "answer": 1,
+      "explanation": "'Remember Me' from 'Coco' won Best Original Song at the 2018 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_157",
+      "question": "Which presenting duo announced the wrong Best Picture winner at the 2017 Oscars?",
+      "options": [
+        "Robert Redford and Jane Fonda",
+        "Warren Beatty and Faye Dunaway",
+        "Dustin Hoffman and Meryl Streep",
+        "Jack Nicholson and Diane Keaton"
+      ],
+      "answer": 1,
+      "explanation": "The 'Bonnie and Clyde' stars were handed the wrong envelope and announced 'La La Land'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_158",
+      "question": "Mahershala Ali won Best Supporting Actor for 'Green Book' and which other film?",
+      "options": [
+        "Moonlight",
+        "Swan Song",
+        "The Curious Case of Benjamin Button",
+        "Hidden Figures"
+      ],
+      "answer": 0,
+      "explanation": "Mahershala Ali won his first Oscar for playing Juan in 'Moonlight'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_159",
+      "question": "Sam Smith won Best Original Song for 'Writing's on the Wall' from which film?",
+      "options": [
+        "Skyfall",
+        "No Time to Die",
+        "Quantum of Solace",
+        "Spectre"
+      ],
+      "answer": 3,
+      "explanation": "'Writing's on the Wall' from the Bond film 'Spectre' won at the 2016 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_160",
+      "question": "Brie Larson won Best Actress at the 2016 Oscars for which film?",
+      "options": [
+        "Short Term 12",
+        "Captain Marvel",
+        "Room",
+        "Trainwreck"
+      ],
+      "answer": 2,
+      "explanation": "Brie Larson won for playing Ma in Lenny Abrahamson's 'Room'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_161",
+      "question": "Eddie Redmayne won Best Actor for playing which scientist in 'The Theory of Everything'?",
+      "options": [
+        "Alan Turing",
+        "Richard Feynman",
+        "Albert Einstein",
+        "Stephen Hawking"
+      ],
+      "answer": 3,
+      "explanation": "Eddie Redmayne won Best Actor at the 2015 ceremony for portraying Stephen Hawking.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_162",
+      "question": "J.K. Simmons won Best Supporting Actor playing a ruthless music teacher in which film?",
+      "options": [
+        "Foxcatcher",
+        "Whiplash",
+        "Boyhood",
+        "Birdman"
+      ],
+      "answer": 1,
+      "explanation": "J.K. Simmons won for playing jazz instructor Terence Fletcher in 'Whiplash'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_163",
+      "question": "Which film won Best Picture at the 2014 Oscars ceremony?",
+      "options": [
+        "American Hustle",
+        "The Wolf of Wall Street",
+        "Gravity",
+        "12 Years a Slave"
+      ],
+      "answer": 3,
+      "explanation": "Steve McQueen's '12 Years a Slave' won Best Picture at the 2014 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_164",
+      "question": "Which 'Frozen' song won Best Original Song at the 2014 Oscars?",
+      "options": [
+        "For the First Time in Forever",
+        "Into the Unknown",
+        "Let It Go",
+        "Do You Want to Build a Snowman?"
+      ],
+      "answer": 2,
+      "explanation": "'Let It Go' by Kristen Anderson-Lopez and Robert Lopez won Best Original Song.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_165",
+      "question": "Which film won Best Picture at the 2013 Oscars ceremony?",
+      "options": [
+        "Zero Dark Thirty",
+        "Life of Pi",
+        "Argo",
+        "Lincoln"
+      ],
+      "answer": 2,
+      "explanation": "Ben Affleck's 'Argo' won Best Picture at the 2013 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_166",
+      "question": "Adele won an Oscar for the theme song of which James Bond film?",
+      "options": [
+        "Quantum of Solace",
+        "Spectre",
+        "Skyfall",
+        "Casino Royale"
+      ],
+      "answer": 2,
+      "explanation": "'Skyfall' won Best Original Song at the 2013 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_167",
+      "question": "Anne Hathaway won Best Supporting Actress for playing Fantine in which film?",
+      "options": [
+        "Rachel Getting Married",
+        "Les Miserables",
+        "Interstellar",
+        "The Devil Wears Prada"
+      ],
+      "answer": 1,
+      "explanation": "Anne Hathaway won at the 2013 ceremony for 'Les Miserables'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_168",
+      "question": "Meryl Streep won her third Oscar playing which politician in 'The Iron Lady'?",
+      "options": [
+        "Golda Meir",
+        "Angela Merkel",
+        "Indira Gandhi",
+        "Margaret Thatcher"
+      ],
+      "answer": 3,
+      "explanation": "Meryl Streep won Best Actress at the 2012 ceremony for portraying Margaret Thatcher.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_169",
+      "question": "Which film won Best Picture at the 2011 Oscars ceremony?",
+      "options": [
+        "Inception",
+        "The King's Speech",
+        "Black Swan",
+        "The Social Network"
+      ],
+      "answer": 1,
+      "explanation": "'The King's Speech' won Best Picture, Director, Actor and Original Screenplay at the 2011 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_170",
+      "question": "Which film beat 'Avatar' to Best Picture at the 2010 Oscars?",
+      "options": [
+        "The Hurt Locker",
+        "Up in the Air",
+        "Precious",
+        "Inglourious Basterds"
+      ],
+      "answer": 0,
+      "explanation": "Kathryn Bigelow's 'The Hurt Locker' beat her ex-husband James Cameron's 'Avatar'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_171",
+      "question": "Which actress won a Razzie for 'All About Steve' and an Oscar for 'The Blind Side' on consecutive days in 2010?",
+      "options": [
+        "Sandra Bullock",
+        "Halle Berry",
+        "Julia Roberts",
+        "Meryl Streep"
+      ],
+      "answer": 0,
+      "explanation": "Sandra Bullock accepted her Razzie in person the day before winning Best Actress.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_172",
+      "question": "Christoph Waltz won his first Oscar for playing Hans Landa in which film?",
+      "options": [
+        "Inglourious Basterds",
+        "Django Unchained",
+        "The Hateful Eight",
+        "Spectre"
+      ],
+      "answer": 0,
+      "explanation": "Christoph Waltz won Best Supporting Actor at the 2010 ceremony for 'Inglourious Basterds'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_173",
+      "question": "Which film won Best Picture at the 2008 Oscars ceremony?",
+      "options": [
+        "Atonement",
+        "There Will Be Blood",
+        "Juno",
+        "No Country for Old Men"
+      ],
+      "answer": 3,
+      "explanation": "The Coen brothers' 'No Country for Old Men' won Best Picture at the 2008 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_174",
+      "question": "For which film did Martin Scorsese finally win Best Director?",
+      "options": [
+        "Gangs of New York",
+        "Goodfellas",
+        "The Departed",
+        "The Aviator"
+      ],
+      "answer": 2,
+      "explanation": "Martin Scorsese won Best Director at the 2007 ceremony for 'The Departed'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_175",
+      "question": "Forest Whitaker won Best Actor playing which leader in 'The Last King of Scotland'?",
+      "options": [
+        "Idi Amin",
+        "Jomo Kenyatta",
+        "Robert Mugabe",
+        "Nelson Mandela"
+      ],
+      "answer": 0,
+      "explanation": "Forest Whitaker won at the 2007 ceremony for portraying Ugandan dictator Idi Amin.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_176",
+      "question": "Three 6 Mafia won Best Original Song for 'It's Hard out Here for a Pimp' from which film?",
+      "options": [
+        "Hustle and Flow",
+        "Ray",
+        "Get Rich or Die Tryin'",
+        "8 Mile"
+      ],
+      "answer": 0,
+      "explanation": "The song from 'Hustle and Flow' won at the 2006 ceremony.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_177",
+      "question": "Jamie Foxx won Best Actor at the 2005 Oscars for playing which musician?",
+      "options": [
+        "Marvin Gaye",
+        "Ray Charles",
+        "Otis Redding",
+        "Stevie Wonder"
+      ],
+      "answer": 1,
+      "explanation": "Jamie Foxx won for portraying Ray Charles in 'Ray'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_178",
+      "question": "Which Eminem song from '8 Mile' became the first rap song to win Best Original Song?",
+      "options": [
+        "Lose Yourself",
+        "Stan",
+        "The Real Slim Shady",
+        "Without Me"
+      ],
+      "answer": 0,
+      "explanation": "'Lose Yourself' won Best Original Song at the 2003 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_179",
+      "question": "Which musical won Best Picture at the 2003 Oscars ceremony?",
+      "options": [
+        "Moulin Rouge!",
+        "Dreamgirls",
+        "Chicago",
+        "Les Miserables"
+      ],
+      "answer": 2,
+      "explanation": "Rob Marshall's 'Chicago' won Best Picture at the 2003 ceremony.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_180",
+      "question": "Which Studio Ghibli film won Best Animated Feature at the 2003 Oscars?",
+      "options": [
+        "Spirited Away",
+        "My Neighbor Totoro",
+        "Princess Mononoke",
+        "Howl's Moving Castle"
+      ],
+      "answer": 0,
+      "explanation": "Hayao Miyazaki's 'Spirited Away' won Best Animated Feature at the 2003 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_181",
+      "question": "Bob Dylan won an Oscar for the song 'Things Have Changed' from which film?",
+      "options": [
+        "Almost Famous",
+        "I'm Not There",
+        "Wonder Boys",
+        "O Brother, Where Art Thou?"
+      ],
+      "answer": 2,
+      "explanation": "Bob Dylan won Best Original Song at the 2001 ceremony for 'Wonder Boys'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_182",
+      "question": "Judi Dench won Best Supporting Actress for about eight minutes of screen time as which monarch?",
+      "options": [
+        "Mary I",
+        "Elizabeth I",
+        "Catherine of Aragon",
+        "Queen Victoria"
+      ],
+      "answer": 1,
+      "explanation": "Judi Dench won for playing Elizabeth I in 'Shakespeare in Love'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_183",
+      "question": "Which actor famously climbed over seats to accept his Best Actor Oscar for 'Life Is Beautiful'?",
+      "options": [
+        "Jean Dujardin",
+        "Javier Bardem",
+        "Roberto Benigni",
+        "Marcello Mastroianni"
+      ],
+      "answer": 2,
+      "explanation": "Roberto Benigni's exuberant celebration was a highlight of the 1999 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_184",
+      "question": "Which film earned Matt Damon and Ben Affleck the Oscar for Best Original Screenplay?",
+      "options": [
+        "Chasing Amy",
+        "Gone Baby Gone",
+        "Good Will Hunting",
+        "Argo"
+      ],
+      "answer": 2,
+      "explanation": "Damon and Affleck won for 'Good Will Hunting' at the 1998 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_185",
+      "question": "Mel Gibson won Best Director for which film?",
+      "options": [
+        "Apocalypto",
+        "Braveheart",
+        "Hacksaw Ridge",
+        "The Passion of the Christ"
+      ],
+      "answer": 1,
+      "explanation": "'Braveheart' won Best Picture and Best Director at the 1996 ceremony.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_186",
+      "question": "Hans Zimmer won his first Oscar for scoring which film?",
+      "options": [
+        "Inception",
+        "The Lion King",
+        "Gladiator",
+        "Rain Man"
+      ],
+      "answer": 1,
+      "explanation": "Hans Zimmer won Best Original Score for 'The Lion King' at the 1995 ceremony.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_187",
+      "question": "Anthony Hopkins won Best Actor with only about 16 minutes of screen time in which film?",
+      "options": [
+        "Red Dragon",
+        "The Silence of the Lambs",
+        "Hannibal",
+        "Nixon"
+      ],
+      "answer": 1,
+      "explanation": "Hopkins' brief but iconic Hannibal Lecter performance won at the 1992 ceremony.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_188",
+      "question": "Which was the first animated film nominated for Best Picture?",
+      "options": [
+        "Beauty and the Beast",
+        "Snow White and the Seven Dwarfs",
+        "The Lion King",
+        "Toy Story"
+      ],
+      "answer": 0,
+      "explanation": "Disney's 'Beauty and the Beast' was nominated for Best Picture at the 1992 ceremony.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_189",
+      "question": "Kathy Bates won Best Actress for playing obsessive fan Annie Wilkes in which film?",
+      "options": [
+        "Dolores Claiborne",
+        "Fried Green Tomatoes",
+        "Titanic",
+        "Misery"
+      ],
+      "answer": 3,
+      "explanation": "Kathy Bates won at the 1991 ceremony for the Stephen King adaptation 'Misery'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_190",
+      "question": "Which Steven Spielberg film received 11 Oscar nominations but won none?",
+      "options": [
+        "Raiders of the Lost Ark",
+        "The Color Purple",
+        "Jaws",
+        "Empire of the Sun"
+      ],
+      "answer": 1,
+      "explanation": "'The Color Purple' went 0 for 11 at the 1986 ceremony.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_191",
+      "question": "Which composer won Best Original Score for 'Chariots of Fire'?",
+      "options": [
+        "John Williams",
+        "Jean-Michel Jarre",
+        "Vangelis",
+        "Ennio Morricone"
+      ],
+      "answer": 2,
+      "explanation": "Greek composer Vangelis won for 'Chariots of Fire' at the 1982 ceremony.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_192",
+      "question": "Robert De Niro won Best Actor for playing which boxer in 'Raging Bull'?",
+      "options": [
+        "Muhammad Ali",
+        "Sugar Ray Robinson",
+        "Rocky Marciano",
+        "Jake LaMotta"
+      ],
+      "answer": 3,
+      "explanation": "De Niro won at the 1981 ceremony for portraying Jake LaMotta.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_193",
+      "question": "Which 1970 film was the only X-rated film to win Best Picture?",
+      "options": [
+        "Easy Rider",
+        "Midnight Cowboy",
+        "Last Tango in Paris",
+        "A Clockwork Orange"
+      ],
+      "answer": 1,
+      "explanation": "'Midnight Cowboy' won Best Picture at the 1970 ceremony with an X rating.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_194",
+      "question": "Which two actresses tied for Best Actress at the 1969 Oscars?",
+      "options": [
+        "Katharine Hepburn and Barbra Streisand",
+        "Elizabeth Taylor and Julie Andrews",
+        "Jane Fonda and Vanessa Redgrave",
+        "Audrey Hepburn and Sophia Loren"
+      ],
+      "answer": 0,
+      "explanation": "Hepburn ('The Lion in Winter') and Streisand ('Funny Girl') received identical votes.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_195",
+      "question": "Which 1972 film holds the record, as of 2025, for most Oscars won without winning Best Picture?",
+      "options": [
+        "A Place in the Sun",
+        "Star Wars",
+        "Mad Max: Fury Road",
+        "Cabaret"
+      ],
+      "answer": 3,
+      "explanation": "'Cabaret' won eight Oscars at the 1973 ceremony but lost Best Picture to 'The Godfather'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_196",
+      "question": "Who sent Sacheen Littlefeather to decline his Best Actor Oscar in 1973?",
+      "options": [
+        "Al Pacino",
+        "George C. Scott",
+        "Jack Nicholson",
+        "Marlon Brando"
+      ],
+      "answer": 3,
+      "explanation": "Marlon Brando declined his Oscar for 'The Godfather' to protest Hollywood's treatment of Native Americans.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_197",
+      "question": "Which was the first non-American film to win Best Picture?",
+      "options": [
+        "The Third Man",
+        "Hamlet",
+        "Brief Encounter",
+        "The Red Shoes"
+      ],
+      "answer": 1,
+      "explanation": "Laurence Olivier's British film 'Hamlet' won Best Picture at the 1949 ceremony.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_198",
+      "question": "Who won the very first Best Actor Oscar in 1929?",
+      "options": [
+        "Rudolph Valentino",
+        "Charlie Chaplin",
+        "Emil Jannings",
+        "Richard Barthelmess"
+      ],
+      "answer": 2,
+      "explanation": "Emil Jannings won for 'The Last Command' and 'The Way of All Flesh'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_199",
+      "question": "Who won the very first Best Actress Oscar in 1929?",
+      "options": [
+        "Gloria Swanson",
+        "Mary Pickford",
+        "Janet Gaynor",
+        "Greta Garbo"
+      ],
+      "answer": 2,
+      "explanation": "Janet Gaynor won for three films including 'Sunrise' and '7th Heaven'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_200",
+      "question": "Who was the first performer to win back-to-back acting Oscars?",
+      "options": [
+        "Spencer Tracy",
+        "Katharine Hepburn",
+        "Bette Davis",
+        "Luise Rainer"
+      ],
+      "answer": 3,
+      "explanation": "Luise Rainer won Best Actress for 'The Great Ziegfeld' and 'The Good Earth'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_201",
+      "question": "Which director holds the record for most Best Director Oscars, with four wins?",
+      "options": [
+        "John Ford",
+        "William Wyler",
+        "Frank Capra",
+        "Steven Spielberg"
+      ],
+      "answer": 0,
+      "explanation": "John Ford won Best Director four times, including for 'The Grapes of Wrath'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_202",
+      "question": "Which costume designer won eight Oscars, the most by any woman?",
+      "options": [
+        "Irene Sharaff",
+        "Edith Head",
+        "Sandy Powell",
+        "Colleen Atwood"
+      ],
+      "answer": 1,
+      "explanation": "Edith Head won eight Academy Awards for costume design.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_203",
+      "question": "Which actor won a record three Best Supporting Actor Oscars?",
+      "options": [
+        "Mahershala Ali",
+        "Jack Nicholson",
+        "Christoph Waltz",
+        "Walter Brennan"
+      ],
+      "answer": 3,
+      "explanation": "Walter Brennan won Best Supporting Actor three times between 1937 and 1941.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_204",
+      "question": "Which film won the Palme d'Or at Cannes in 1994?",
+      "options": [
+        "Burnt by the Sun",
+        "Three Colours: Red",
+        "Pulp Fiction",
+        "Forrest Gump"
+      ],
+      "answer": 2,
+      "explanation": "Quentin Tarantino's 'Pulp Fiction' won the 1994 Palme d'Or.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_205",
+      "question": "Which Martin Scorsese film won the Palme d'Or in 1976?",
+      "options": [
+        "Mean Streets",
+        "Raging Bull",
+        "Taxi Driver",
+        "Alice Doesn't Live Here Anymore"
+      ],
+      "answer": 2,
+      "explanation": "'Taxi Driver' won the Palme d'Or at the 1976 Cannes Film Festival.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_206",
+      "question": "Jane Campion became the first woman to win the Palme d'Or for which film?",
+      "options": [
+        "The Piano",
+        "The Power of the Dog",
+        "Bright Star",
+        "An Angel at My Table"
+      ],
+      "answer": 0,
+      "explanation": "'The Piano' shared the 1993 Palme d'Or with 'Farewell My Concubine'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_207",
+      "question": "Which Julia Ducournau body horror film won the Palme d'Or in 2021?",
+      "options": [
+        "The Substance",
+        "Raw",
+        "Crimes of the Future",
+        "Titane"
+      ],
+      "answer": 3,
+      "explanation": "'Titane' made Ducournau the second woman to win the Palme d'Or.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_208",
+      "question": "Which film won the Palme d'Or at Cannes in 2023?",
+      "options": [
+        "Anatomy of a Fall",
+        "The Zone of Interest",
+        "Monster",
+        "Perfect Days"
+      ],
+      "answer": 0,
+      "explanation": "Justine Triet's 'Anatomy of a Fall' won the 2023 Palme d'Or.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_209",
+      "question": "Which Coen brothers film won the Palme d'Or, Best Director and Best Actor at Cannes in 1991?",
+      "options": [
+        "Blood Simple",
+        "Fargo",
+        "Barton Fink",
+        "Miller's Crossing"
+      ],
+      "answer": 2,
+      "explanation": "'Barton Fink' became the first film to win all three of those prizes at Cannes.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_210",
+      "question": "Which film shared the 1979 Palme d'Or with 'The Tin Drum'?",
+      "options": [
+        "Apocalypse Now",
+        "Alien",
+        "All That Jazz",
+        "The Deer Hunter"
+      ],
+      "answer": 0,
+      "explanation": "Francis Ford Coppola's 'Apocalypse Now' shared the 1979 Palme d'Or.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_211",
+      "question": "Which Michael Moore documentary won the Palme d'Or in 2004?",
+      "options": [
+        "Roger and Me",
+        "Sicko",
+        "Bowling for Columbine",
+        "Fahrenheit 9/11"
+      ],
+      "answer": 3,
+      "explanation": "'Fahrenheit 9/11' was the first documentary in decades to win the Palme d'Or.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_212",
+      "question": "Which Swedish director won the Palme d'Or for both 'The Square' and 'Triangle of Sadness'?",
+      "options": [
+        "Ruben Ostlund",
+        "Roy Andersson",
+        "Lasse Hallstrom",
+        "Tomas Alfredson"
+      ],
+      "answer": 0,
+      "explanation": "Ruben Ostlund won the Palme d'Or in 2017 and 2022.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_213",
+      "question": "Which British director won the Palme d'Or for 'The Wind That Shakes the Barley' and 'I, Daniel Blake'?",
+      "options": [
+        "Mike Leigh",
+        "Stephen Frears",
+        "Steve McQueen",
+        "Ken Loach"
+      ],
+      "answer": 3,
+      "explanation": "Ken Loach won the Palme d'Or in 2006 and 2016.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_214",
+      "question": "Which Austrian director won the Palme d'Or for 'The White Ribbon' and 'Amour'?",
+      "options": [
+        "Ulrich Seidl",
+        "Jessica Hausner",
+        "Michael Haneke",
+        "Stefan Ruzowitzky"
+      ],
+      "answer": 2,
+      "explanation": "Michael Haneke won the Palme d'Or in 2009 and 2012.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_215",
+      "question": "In 2013, the Cannes jury awarded the Palme d'Or for 'Blue Is the Warmest Colour' to the director and which two actresses?",
+      "options": [
+        "Marion Cotillard and Audrey Tautou",
+        "Adele Exarchopoulos and Lea Seydoux",
+        "Isabelle Huppert and Catherine Deneuve",
+        "Eva Green and Juliette Binoche"
+      ],
+      "answer": 1,
+      "explanation": "The jury, led by Steven Spielberg, gave the prize jointly to Abdellatif Kechiche and his two leads.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_216",
+      "question": "Who served as jury president of the 2024 Cannes Film Festival?",
+      "options": [
+        "Cate Blanchett",
+        "Ruben Ostlund",
+        "Steven Spielberg",
+        "Greta Gerwig"
+      ],
+      "answer": 3,
+      "explanation": "Greta Gerwig led the 2024 jury that awarded the Palme d'Or to 'Anora'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_217",
+      "question": "Which dog from 'Anatomy of a Fall' won the Palm Dog award at Cannes in 2023?",
+      "options": [
+        "Hagrid",
+        "Brandy",
+        "Uggie",
+        "Messi"
+      ],
+      "answer": 3,
+      "explanation": "Messi the border collie won the Palm Dog for his role as Snoop.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_218",
+      "question": "In which French Riviera town is the Cannes Film Festival held?",
+      "options": [
+        "Monaco",
+        "Nice",
+        "Saint-Tropez",
+        "Cannes"
+      ],
+      "answer": 3,
+      "explanation": "The festival takes place each May at the Palais des Festivals in Cannes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_219",
+      "question": "Which is the oldest film festival in the world, first held in 1932?",
+      "options": [
+        "Venice Film Festival",
+        "Toronto International Film Festival",
+        "Cannes Film Festival",
+        "Berlin International Film Festival"
+      ],
+      "answer": 0,
+      "explanation": "The Venice Film Festival began in 1932 as part of the Venice Biennale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_220",
+      "question": "Which film won the Golden Lion at the 2019 Venice Film Festival?",
+      "options": [
+        "Marriage Story",
+        "Ad Astra",
+        "An Officer and a Spy",
+        "Joker"
+      ],
+      "answer": 3,
+      "explanation": "Todd Phillips' 'Joker' won the Golden Lion in 2019.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_221",
+      "question": "Which Yorgos Lanthimos film won the Golden Lion at Venice in 2023?",
+      "options": [
+        "Kinds of Kindness",
+        "The Lobster",
+        "Poor Things",
+        "The Favourite"
+      ],
+      "answer": 2,
+      "explanation": "'Poor Things' won the 2023 Golden Lion before Emma Stone's Oscar win.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_222",
+      "question": "Which Pedro Almodovar film won the Golden Lion at Venice in 2024?",
+      "options": [
+        "Pain and Glory",
+        "The Room Next Door",
+        "Talk to Her",
+        "Parallel Mothers"
+      ],
+      "answer": 1,
+      "explanation": "'The Room Next Door' was Almodovar's first English-language feature.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_223",
+      "question": "Which Ang Lee film won the Golden Lion at Venice in 2005?",
+      "options": [
+        "Brokeback Mountain",
+        "The Ice Storm",
+        "Life of Pi",
+        "Lust, Caution"
+      ],
+      "answer": 0,
+      "explanation": "'Brokeback Mountain' won the 2005 Golden Lion.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_224",
+      "question": "What is the name of the acting award presented at the Venice Film Festival?",
+      "options": [
+        "Silver Bear",
+        "Golden Shell",
+        "Volpi Cup",
+        "Prix d'interpretation"
+      ],
+      "answer": 2,
+      "explanation": "The Coppa Volpi is awarded for best actor and best actress at Venice.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_225",
+      "question": "Which Mati Diop documentary won the Golden Bear at the 2024 Berlin Film Festival?",
+      "options": [
+        "On the Adamant",
+        "Atlantics",
+        "Alcarras",
+        "Dahomey"
+      ],
+      "answer": 3,
+      "explanation": "'Dahomey' won the Golden Bear at the 2024 Berlinale.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_226",
+      "question": "In which US state is the Sundance Film Festival traditionally held?",
+      "options": [
+        "Colorado",
+        "Utah",
+        "California",
+        "Wyoming"
+      ],
+      "answer": 1,
+      "explanation": "Sundance has been held in Park City, Utah.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_227",
+      "question": "Which actor founded the Sundance Institute, named after one of his famous roles?",
+      "options": [
+        "Robert Redford",
+        "Clint Eastwood",
+        "Warren Beatty",
+        "Paul Newman"
+      ],
+      "answer": 0,
+      "explanation": "Robert Redford named Sundance after his role in 'Butch Cassidy and the Sundance Kid'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_228",
+      "question": "Which body awarded the Golden Globes until its dissolution in 2023?",
+      "options": [
+        "Academy of Motion Picture Arts and Sciences",
+        "Hollywood Foreign Press Association",
+        "Screen Actors Guild",
+        "National Board of Review"
+      ],
+      "answer": 1,
+      "explanation": "The HFPA ran the Golden Globes before it was dissolved in 2023.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_229",
+      "question": "What is the name of the Golden Globes' lifetime achievement award for film?",
+      "options": [
+        "AFI Life Achievement Award",
+        "Cecil B. DeMille Award",
+        "Jean Hersholt Award",
+        "Irving G. Thalberg Award"
+      ],
+      "answer": 1,
+      "explanation": "The Cecil B. DeMille Award has been presented at the Golden Globes since 1952.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_230",
+      "question": "Which British comedian hosted the Golden Globes five times?",
+      "options": [
+        "Jimmy Carr",
+        "John Oliver",
+        "James Corden",
+        "Ricky Gervais"
+      ],
+      "answer": 3,
+      "explanation": "Ricky Gervais hosted the Golden Globes in 2010, 2011, 2012, 2016 and 2020.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_231",
+      "question": "Which film won the first Golden Globe for Cinematic and Box Office Achievement in 2024?",
+      "options": [
+        "Barbie",
+        "Spider-Man: Across the Spider-Verse",
+        "Taylor Swift: The Eras Tour",
+        "Oppenheimer"
+      ],
+      "answer": 0,
+      "explanation": "'Barbie' won the newly created category at the 2024 Golden Globes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_232",
+      "question": "Who became the first woman to host the Golden Globes solo, in January 2025?",
+      "options": [
+        "Ali Wong",
+        "Tina Fey",
+        "Nikki Glaser",
+        "Amy Poehler"
+      ],
+      "answer": 2,
+      "explanation": "Nikki Glaser hosted the 82nd Golden Globes as the first solo female host.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_233",
+      "question": "The BAFTA award trophy is in the shape of what?",
+      "options": [
+        "A knight with a sword",
+        "A winged woman",
+        "A golden globe",
+        "A theatrical mask"
+      ],
+      "answer": 3,
+      "explanation": "The BAFTA mask was designed by American sculptor Mitzi Cunliffe.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_234",
+      "question": "Which American sculptor designed the BAFTA mask trophy?",
+      "options": [
+        "Louise Bourgeois",
+        "George Stanley",
+        "Mitzi Cunliffe",
+        "Cedric Gibbons"
+      ],
+      "answer": 2,
+      "explanation": "Mitzi Cunliffe designed the iconic mask in 1955.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_235",
+      "question": "The Emmy statuette depicts a winged woman holding what?",
+      "options": [
+        "A film reel",
+        "An atom",
+        "A torch",
+        "A globe"
+      ],
+      "answer": 1,
+      "explanation": "The winged muse holds an atom, symbolising the electron of television.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_236",
+      "question": "Which drama series holds the record, as of 2025, for most Emmy wins by a drama with 59?",
+      "options": [
+        "Mad Men",
+        "Breaking Bad",
+        "Game of Thrones",
+        "The West Wing"
+      ],
+      "answer": 2,
+      "explanation": "'Game of Thrones' won 59 Primetime Emmys over its eight seasons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_237",
+      "question": "Which series set a record of 18 Emmys for a single season in 2024?",
+      "options": [
+        "Succession",
+        "Shogun",
+        "The Bear",
+        "Baby Reindeer"
+      ],
+      "answer": 1,
+      "explanation": "FX's 'Shogun' won 18 Emmys for its first season.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_238",
+      "question": "Which comedy won Outstanding Comedy Series at the Emmys in both 2021 and 2022?",
+      "options": [
+        "Ted Lasso",
+        "Abbott Elementary",
+        "Hacks",
+        "The Marvelous Mrs. Maisel"
+      ],
+      "answer": 0,
+      "explanation": "Apple TV+'s 'Ted Lasso' won Outstanding Comedy Series two years running.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_239",
+      "question": "Which actor won four Emmys for Lead Actor in a Drama for 'Breaking Bad'?",
+      "options": [
+        "Aaron Paul",
+        "Bryan Cranston",
+        "Jon Hamm",
+        "Bob Odenkirk"
+      ],
+      "answer": 1,
+      "explanation": "Bryan Cranston won four Emmys for playing Walter White.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_240",
+      "question": "What does the acronym EGOT stand for?",
+      "options": [
+        "Emmy, Grammy, Oscar, Tony",
+        "Emmy, Grammy, Olivier, Tony",
+        "Emmy, Golden Globe, Olivier, Tony",
+        "Emmy, Golden Globe, Oscar, Tony"
+      ],
+      "answer": 0,
+      "explanation": "An EGOT means winning competitive Emmy, Grammy, Oscar and Tony awards.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_241",
+      "question": "Who was the first person to achieve an EGOT?",
+      "options": [
+        "Mel Brooks",
+        "Richard Rodgers",
+        "Rita Moreno",
+        "Audrey Hepburn"
+      ],
+      "answer": 1,
+      "explanation": "Composer Richard Rodgers completed his EGOT in 1962.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_242",
+      "question": "Which actress completed her EGOT in 2023 with a Grammy for her audiobook memoir?",
+      "options": [
+        "Jennifer Hudson",
+        "Whoopi Goldberg",
+        "Rita Moreno",
+        "Viola Davis"
+      ],
+      "answer": 3,
+      "explanation": "Viola Davis won a Grammy for 'Finding Me', completing her EGOT.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_243",
+      "question": "What are the Razzies officially called?",
+      "options": [
+        "Golden Turkey Awards",
+        "Golden Raspberry Awards",
+        "Stinkers Awards",
+        "Golden Lemon Awards"
+      ],
+      "answer": 1,
+      "explanation": "The Golden Raspberry Awards mock the worst in film each year.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_244",
+      "question": "Who founded the Golden Raspberry Awards in 1981?",
+      "options": [
+        "Harry Medved",
+        "Roger Ebert",
+        "Michael Moore",
+        "John J. B. Wilson"
+      ],
+      "answer": 3,
+      "explanation": "Publicist John J. B. Wilson founded the Razzies as a spoof of the Oscars.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_245",
+      "question": "Which John Travolta sci-fi film won Worst Picture at the Razzies?",
+      "options": [
+        "Battlefield Earth",
+        "The Fan",
+        "Swordfish",
+        "Gotti"
+      ],
+      "answer": 0,
+      "explanation": "'Battlefield Earth' won Worst Picture at the 2001 Razzies.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_246",
+      "question": "Which musical film adaptation won Worst Picture at the 2020 Razzies?",
+      "options": [
+        "Cats",
+        "Mamma Mia! Here We Go Again",
+        "Dear Evan Hansen",
+        "The Phantom of the Opera"
+      ],
+      "answer": 0,
+      "explanation": "Tom Hooper's 'Cats' won Worst Picture at the 2020 Razzies.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_247",
+      "question": "What is the name of the lion in the MGM logo?",
+      "options": [
+        "Rex",
+        "Simba",
+        "Leo",
+        "Aslan"
+      ],
+      "answer": 2,
+      "explanation": "MGM's roaring mascot is known as Leo the Lion.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_248",
+      "question": "Which three men founded DreamWorks in 1994?",
+      "options": [
+        "Steven Spielberg, Ron Howard and Brian Grazer",
+        "Michael Eisner, Jeffrey Katzenberg and Roy Disney",
+        "George Lucas, Steven Spielberg and Francis Ford Coppola",
+        "Steven Spielberg, Jeffrey Katzenberg and David Geffen"
+      ],
+      "answer": 3,
+      "explanation": "Spielberg, Katzenberg and Geffen formed DreamWorks SKG.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_249",
+      "question": "The hopping desk lamp in Pixar's logo comes from which short film?",
+      "options": [
+        "For the Birds",
+        "Luxo Jr.",
+        "Geri's Game",
+        "Tin Toy"
+      ],
+      "answer": 1,
+      "explanation": "The lamp first appeared in Pixar's 1986 short 'Luxo Jr.'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_250",
+      "question": "Miramax was named after the parents of which brothers?",
+      "options": [
+        "Joel and Ethan Coen",
+        "Bob and Harvey Weinstein",
+        "Harry and Jack Warner",
+        "Ridley and Tony Scott"
+      ],
+      "answer": 1,
+      "explanation": "The company name combines Miriam and Max, the Weinsteins' parents.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_251",
+      "question": "Charlie Chaplin, Mary Pickford, Douglas Fairbanks and D. W. Griffith founded which studio in 1919?",
+      "options": [
+        "Universal Pictures",
+        "Paramount Pictures",
+        "Columbia Pictures",
+        "United Artists"
+      ],
+      "answer": 3,
+      "explanation": "They founded United Artists to control their own work.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_252",
+      "question": "Which studio's logo features a mountain encircled by stars?",
+      "options": [
+        "Columbia Pictures",
+        "Paramount Pictures",
+        "Universal Pictures",
+        "Warner Bros."
+      ],
+      "answer": 1,
+      "explanation": "The Paramount mountain logo dates back to the studio's early years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_253",
+      "question": "Which studio was founded in 1912 by Carl Laemmle?",
+      "options": [
+        "RKO Pictures",
+        "United Artists",
+        "Universal Pictures",
+        "Columbia Pictures"
+      ],
+      "answer": 2,
+      "explanation": "Carl Laemmle founded Universal, one of the oldest surviving Hollywood studios.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_254",
+      "question": "The studio founded by brothers Harry, Albert, Sam and Jack is known as what?",
+      "options": [
+        "Paramount Pictures",
+        "Columbia Pictures",
+        "Warner Bros.",
+        "Universal Pictures"
+      ],
+      "answer": 2,
+      "explanation": "The four Warner brothers founded Warner Bros. in 1923.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_255",
+      "question": "Which studio's logo features a woman holding a torch?",
+      "options": [
+        "TriStar Pictures",
+        "Paramount Pictures",
+        "Universal Pictures",
+        "Columbia Pictures"
+      ],
+      "answer": 3,
+      "explanation": "Columbia's 'Torch Lady' has been its logo since the 1920s.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_256",
+      "question": "What did the Hollywood sign originally spell when built in 1923?",
+      "options": [
+        "Holly Wood Studios",
+        "Hollywood Hills",
+        "Hollywoodland",
+        "Hollywood USA"
+      ],
+      "answer": 2,
+      "explanation": "The sign advertised a real estate development and the 'land' was removed in 1949.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_257",
+      "question": "Which tech giant completed its acquisition of MGM in 2022?",
+      "options": [
+        "Sony",
+        "Netflix",
+        "Amazon",
+        "Apple"
+      ],
+      "answer": 2,
+      "explanation": "Amazon completed its roughly 8.5 billion dollar purchase of MGM in March 2022.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_258",
+      "question": "Which company bought Lucasfilm in 2012?",
+      "options": [
+        "Comcast",
+        "Sony",
+        "The Walt Disney Company",
+        "Warner Bros."
+      ],
+      "answer": 2,
+      "explanation": "Disney acquired Lucasfilm from George Lucas for about 4 billion dollars.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_259",
+      "question": "After Disney's acquisition, 20th Century Fox was renamed what in 2020?",
+      "options": [
+        "20th Century Studios",
+        "Disney Century Pictures",
+        "Century Pictures",
+        "Fox Searchlight Studios"
+      ],
+      "answer": 0,
+      "explanation": "Disney dropped 'Fox' from the studio's name in 2020.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_260",
+      "question": "Which three people founded Studio Ghibli in 1985?",
+      "options": [
+        "Hayao Miyazaki, Goro Miyazaki and Joe Hisaishi",
+        "Isao Takahata, Katsuhiro Otomo and Hideaki Anno",
+        "Hayao Miyazaki, Mamoru Oshii and Satoshi Kon",
+        "Hayao Miyazaki, Isao Takahata and Toshio Suzuki"
+      ],
+      "answer": 3,
+      "explanation": "Miyazaki, Takahata and producer Toshio Suzuki co-founded Studio Ghibli.",
+      "difficulty": "medium"
+    }
+  ]
+}

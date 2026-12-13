@@ -1,0 +1,372 @@
+{
+  "id": "gk_modern_authors",
+  "name": "Modern Indian Authors",
+  "icon": "✍️",
+  "color": "#4682B4",
+  "questions": [
+    {
+      "id": "gk_mod_001",
+      "question": "Who wrote 'Gitanjali'?",
+      "options": [
+        "Bankim Chandra Chatterjee",
+        "Rabindranath Tagore",
+        "Michael Madhusudan Dutt",
+        "Sarojini Naidu"
+      ],
+      "answer": 1,
+      "explanation": "Rabindranath Tagore wrote 'Gitanjali', for which he won the Nobel Prize in Literature in 1913.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_mod_002",
+      "question": "The novel 'Anandmath' was written by?",
+      "options": [
+        "Bankim Chandra Chatterjee",
+        "Ishwar Chandra Vidyasagar",
+        "Sarat Chandra Chattopadhyay",
+        "Rabindranath Tagore"
+      ],
+      "answer": 0,
+      "explanation": "Bankim Chandra Chatterjee wrote 'Anandmath', which contains the song 'Vande Mataram'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_003",
+      "question": "Who wrote 'Godan'?",
+      "options": [
+        "Sumitranandan Pant",
+        "Maithili Sharan Gupt",
+        "Harivansh Rai Bachchan",
+        "Premchand"
+      ],
+      "answer": 3,
+      "explanation": "Munshi Premchand wrote 'Godan', considered one of the greatest Hindi novels.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_004",
+      "question": "The God of Small Things was written by?",
+      "options": [
+        "Arundhati Roy",
+        "Anita Desai",
+        "Jhumpa Lahiri",
+        "Kiran Desai"
+      ],
+      "answer": 0,
+      "explanation": "Arundhati Roy wrote 'The God of Small Things', which won the Booker Prize in 1997.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_mod_005",
+      "question": "Who wrote 'Midnight's Children'?",
+      "options": [
+        "V.S. Naipaul",
+        "Salman Rushdie",
+        "Vikram Seth",
+        "R.K. Narayan"
+      ],
+      "answer": 1,
+      "explanation": "Salman Rushdie wrote 'Midnight's Children', which won the Booker Prize in 1981.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_mod_006",
+      "question": "The novel 'Train to Pakistan' was written by?",
+      "options": [
+        "Raja Rao",
+        "Bhabani Bhattacharya",
+        "Khushwant Singh",
+        "Mulk Raj Anand"
+      ],
+      "answer": 2,
+      "explanation": "Khushwant Singh wrote 'Train to Pakistan', a novel about the partition of India.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_007",
+      "question": "Who wrote 'Kamayani'?",
+      "options": [
+        "Surya Kant Tripathi",
+        "Sumitranandan Pant",
+        "Maithili Sharan Gupt",
+        "Jaishankar Prasad"
+      ],
+      "answer": 3,
+      "explanation": "Jaishankar Prasad wrote 'Kamayani', considered the greatest epic in modern Hindi literature.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_mod_008",
+      "question": "The novel 'Coolie' was written by?",
+      "options": [
+        "Raja Rao",
+        "Khushwant Singh",
+        "Mulk Raj Anand",
+        "R.K. Narayan"
+      ],
+      "answer": 2,
+      "explanation": "Mulk Raj Anand wrote 'Coolie', a novel about the exploitation of the working class.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_101",
+      "question": "Who wrote 'The Guide'?",
+      "options": [
+        "Mulk Raj Anand",
+        "R.K. Narayan",
+        "Raja Rao",
+        "Anita Desai"
+      ],
+      "answer": 1,
+      "explanation": "The Guide won the Sahitya Akademi Award in 1960.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_102",
+      "question": "Who wrote the novel 'Untouchable'?",
+      "options": [
+        "Mulk Raj Anand",
+        "Premchand",
+        "Raja Rao",
+        "R.K. Narayan"
+      ],
+      "answer": 0,
+      "explanation": "Untouchable was published in 1935.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_103",
+      "question": "Who wrote the Booker-winning 'The White Tiger'?",
+      "options": [
+        "Amitav Ghosh",
+        "Kiran Desai",
+        "Aravind Adiga",
+        "Arundhati Roy"
+      ],
+      "answer": 2,
+      "explanation": "It won the Booker Prize in 2008.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_104",
+      "question": "Who wrote 'The Inheritance of Loss'?",
+      "options": [
+        "Shashi Tharoor",
+        "Jhumpa Lahiri",
+        "Anita Desai",
+        "Kiran Desai"
+      ],
+      "answer": 3,
+      "explanation": "It won the Booker Prize in 2006.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_105",
+      "question": "Who wrote 'A Suitable Boy'?",
+      "options": [
+        "Amitav Ghosh",
+        "Salman Rushdie",
+        "Rohinton Mistry",
+        "Vikram Seth"
+      ],
+      "answer": 3,
+      "explanation": "Published in 1993, it is one of the longest English novels.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_106",
+      "question": "Who wrote 'The Namesake'?",
+      "options": [
+        "Jhumpa Lahiri",
+        "Kiran Desai",
+        "Chitra Banerjee Divakaruni",
+        "Anita Desai"
+      ],
+      "answer": 0,
+      "explanation": "The Namesake was published in 2003.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_107",
+      "question": "'Wings of Fire' is the autobiography of whom?",
+      "options": [
+        "Homi Bhabha",
+        "A.P.J. Abdul Kalam",
+        "Vikram Sarabhai",
+        "C.V. Raman"
+      ],
+      "answer": 1,
+      "explanation": "Written with Arun Tiwari, published in 1999.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_108",
+      "question": "Who wrote 'The Discovery of India'?",
+      "options": [
+        "B.R. Ambedkar",
+        "Jawaharlal Nehru",
+        "Mahatma Gandhi",
+        "Rabindranath Tagore"
+      ],
+      "answer": 1,
+      "explanation": "Nehru wrote it in Ahmednagar Fort prison.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_109",
+      "question": "'The Story of My Experiments with Truth' is whose autobiography?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Mahatma Gandhi",
+        "Gopal Krishna Gokhale",
+        "Bal Gangadhar Tilak"
+      ],
+      "answer": 1,
+      "explanation": "Gandhi's autobiography was first published in Gujarati.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_110",
+      "question": "Who wrote 'Malgudi Days'?",
+      "options": [
+        "Khushwant Singh",
+        "Ruskin Bond",
+        "R.K. Narayan",
+        "Mulk Raj Anand"
+      ],
+      "answer": 2,
+      "explanation": "Malgudi is Narayan's fictional town.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_111",
+      "question": "Who wrote 'The Shadow Lines'?",
+      "options": [
+        "Amitav Ghosh",
+        "Upamanyu Chatterjee",
+        "Salman Rushdie",
+        "Vikram Seth"
+      ],
+      "answer": 0,
+      "explanation": "It won the Sahitya Akademi Award in 1989.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_112",
+      "question": "Who wrote 'Kanthapura'?",
+      "options": [
+        "Mulk Raj Anand",
+        "Bhabani Bhattacharya",
+        "R.K. Narayan",
+        "Raja Rao"
+      ],
+      "answer": 3,
+      "explanation": "Kanthapura (1938) depicts Gandhian struggle in a village.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_113",
+      "question": "Who wrote 'The Room on the Roof'?",
+      "options": [
+        "Anita Desai",
+        "Khushwant Singh",
+        "R.K. Narayan",
+        "Ruskin Bond"
+      ],
+      "answer": 3,
+      "explanation": "It was Ruskin Bond's first novel.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_114",
+      "question": "Who wrote 'Five Point Someone'?",
+      "options": [
+        "Durjoy Datta",
+        "Amish Tripathi",
+        "Ravinder Singh",
+        "Chetan Bhagat"
+      ],
+      "answer": 3,
+      "explanation": "It inspired the film 3 Idiots.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_115",
+      "question": "Who wrote 'The Immortals of Meluha'?",
+      "options": [
+        "Amish Tripathi",
+        "Chetan Bhagat",
+        "Devdutt Pattanaik",
+        "Ashwin Sanghi"
+      ],
+      "answer": 0,
+      "explanation": "It is the first book of the Shiva Trilogy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_116",
+      "question": "Who wrote the Bengali novel 'Devdas'?",
+      "options": [
+        "Rabindranath Tagore",
+        "Bibhutibhushan Bandyopadhyay",
+        "Bankim Chandra Chattopadhyay",
+        "Sarat Chandra Chattopadhyay"
+      ],
+      "answer": 3,
+      "explanation": "Devdas was published in 1917.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_117",
+      "question": "Who wrote the novel 'Pather Panchali'?",
+      "options": [
+        "Rabindranath Tagore",
+        "Sarat Chandra Chattopadhyay",
+        "Bibhutibhushan Bandyopadhyay",
+        "Satyajit Ray"
+      ],
+      "answer": 2,
+      "explanation": "Satyajit Ray later adapted it into a film.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_118",
+      "question": "Who wrote 'Tamas', a novel on the Partition riots?",
+      "options": [
+        "Premchand",
+        "Yashpal",
+        "Bhisham Sahni",
+        "Kamleshwar"
+      ],
+      "answer": 2,
+      "explanation": "Tamas won the Sahitya Akademi Award in 1975.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_authors_119",
+      "question": "Who wrote the Hindi novel 'Gaban'?",
+      "options": [
+        "Phanishwar Nath Renu",
+        "Premchand",
+        "Yashpal",
+        "Jainendra Kumar"
+      ],
+      "answer": 1,
+      "explanation": "Gaban was published in 1931.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_120",
+      "question": "Who wrote 'Maila Anchal'?",
+      "options": [
+        "Premchand",
+        "Agyeya",
+        "Phanishwar Nath Renu",
+        "Bhisham Sahni"
+      ],
+      "answer": 2,
+      "explanation": "Maila Anchal (1954) is a classic regional Hindi novel.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,658 @@
+{
+  "id": "cs_networks",
+  "name": "Computer Networks",
+  "icon": "🌐",
+  "color": "#1E88E5",
+  "questions": [
+    {
+      "id": "cs_networks_001",
+      "question": "A network that covers a single building or campus is a:",
+      "options": [
+        "MAN",
+        "LAN",
+        "WAN",
+        "PAN"
+      ],
+      "answer": 1,
+      "explanation": "A Local Area Network connects devices over a small area such as an office or school.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_002",
+      "question": "A network that spans a city is a:",
+      "options": [
+        "MAN",
+        "LAN",
+        "PAN",
+        "WAN"
+      ],
+      "answer": 0,
+      "explanation": "A Metropolitan Area Network covers a town or city.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_003",
+      "question": "The internet is the largest example of a:",
+      "options": [
+        "MAN",
+        "WAN",
+        "PAN",
+        "LAN"
+      ],
+      "answer": 1,
+      "explanation": "A Wide Area Network spans countries and continents.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_004",
+      "question": "Bluetooth between your phone and earbuds forms a:",
+      "options": [
+        "LAN",
+        "MAN",
+        "PAN",
+        "WAN"
+      ],
+      "answer": 2,
+      "explanation": "A Personal Area Network connects devices around one person.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_005",
+      "question": "Which LAN technology is defined by IEEE 802.3?",
+      "options": [
+        "Bluetooth",
+        "Ethernet",
+        "Token Ring",
+        "Wi-Fi"
+      ],
+      "answer": 1,
+      "explanation": "IEEE 802.3 is Ethernet; Wi-Fi is IEEE 802.11.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_006",
+      "question": "In which topology are all devices connected to one central hub or switch?",
+      "options": [
+        "Mesh",
+        "Bus",
+        "Star",
+        "Ring"
+      ],
+      "answer": 2,
+      "explanation": "In a star topology every node links to a central device; one cable failure affects only one node.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_007",
+      "question": "In which topology does every device connect to every other device?",
+      "options": [
+        "Tree",
+        "Mesh",
+        "Bus",
+        "Star"
+      ],
+      "answer": 1,
+      "explanation": "A full mesh gives many paths and high reliability but needs lots of cables.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_008",
+      "question": "In a bus topology, all devices share:",
+      "options": [
+        "A ring of cables",
+        "Wireless only",
+        "A single backbone cable",
+        "A central switch"
+      ],
+      "answer": 2,
+      "explanation": "Devices tap into one main cable; a break in it can stop the whole network.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_009",
+      "question": "How many layers does the OSI model have?",
+      "options": [
+        "9",
+        "5",
+        "4",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "Physical, Data Link, Network, Transport, Session, Presentation, Application.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_010",
+      "question": "How many layers does the TCP/IP model have (commonly)?",
+      "options": [
+        "7",
+        "4",
+        "6",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Commonly: Link (Network Access), Internet, Transport and Application.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_011",
+      "question": "Which OSI layer is responsible for routing packets between networks?",
+      "options": [
+        "Network",
+        "Session",
+        "Data Link",
+        "Transport"
+      ],
+      "answer": 0,
+      "explanation": "The Network layer handles logical (IP) addressing and routing.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_012",
+      "question": "Which OSI layer provides reliable end-to-end delivery?",
+      "options": [
+        "Transport",
+        "Network",
+        "Physical",
+        "Presentation"
+      ],
+      "answer": 0,
+      "explanation": "The Transport layer (TCP/UDP) handles end-to-end delivery, ports and error control.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_013",
+      "question": "Which OSI layer handles encryption, compression and data format conversion?",
+      "options": [
+        "Presentation",
+        "Application",
+        "Transport",
+        "Session"
+      ],
+      "answer": 0,
+      "explanation": "The Presentation layer translates, encrypts and compresses data.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_014",
+      "question": "Which device blocks unauthorised traffic between a private network and the internet?",
+      "options": [
+        "Firewall",
+        "Modem",
+        "Hub",
+        "Repeater"
+      ],
+      "answer": 0,
+      "explanation": "A firewall filters traffic using security rules.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_015",
+      "question": "Changing digital data into analog signals is called:",
+      "options": [
+        "Encoding",
+        "Multiplexing",
+        "Modulation",
+        "Routing"
+      ],
+      "answer": 2,
+      "explanation": "Modulation (ASK, FSK, PSK) puts digital data on an analog carrier wave.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_016",
+      "question": "Which encoding represents 1 and 0 by transitions in the middle of each bit?",
+      "options": [
+        "Manchester",
+        "AMI",
+        "NRZ",
+        "RZ"
+      ],
+      "answer": 0,
+      "explanation": "Manchester encoding has a transition in every bit, which also helps synchronisation.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_017",
+      "question": "Varying the amplitude of a carrier to send data is:",
+      "options": [
+        "FSK",
+        "PSK",
+        "QAM",
+        "ASK"
+      ],
+      "answer": 3,
+      "explanation": "Amplitude Shift Keying changes the carrier's amplitude to represent bits.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_018",
+      "question": "Which cable uses light to carry data?",
+      "options": [
+        "Coaxial",
+        "Twisted pair",
+        "Power line",
+        "Optical fibre"
+      ],
+      "answer": 3,
+      "explanation": "Optical fibre carries light pulses, giving high speed and immunity to electrical noise.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_019",
+      "question": "Which guided medium is commonly used for Ethernet with RJ-45 connectors?",
+      "options": [
+        "Coaxial cable",
+        "Optical fibre",
+        "Microwave",
+        "Twisted pair cable"
+      ],
+      "answer": 3,
+      "explanation": "Twisted pair (e.g. Cat5e, Cat6) is the usual LAN cable.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_020",
+      "question": "Which wireless transmission needs a clear line of sight between antennas?",
+      "options": [
+        "Long-wave radio",
+        "AM radio waves",
+        "FM radio broadcasts",
+        "Terrestrial microwaves"
+      ],
+      "answer": 3,
+      "explanation": "Microwave links are line-of-sight, so dishes are placed on tall towers; radio waves bend and pass through walls.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_021",
+      "question": "Combining several signals to share one link is called:",
+      "options": [
+        "Switching",
+        "Multiplexing",
+        "Routing",
+        "Modulation"
+      ],
+      "answer": 1,
+      "explanation": "Multiplexing (FDM, TDM, WDM) lets many signals share one channel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_022",
+      "question": "Which multiplexing gives each signal its own time slot?",
+      "options": [
+        "WDM",
+        "CDM",
+        "FDM",
+        "TDM"
+      ],
+      "answer": 3,
+      "explanation": "Time Division Multiplexing gives each source a turn on the shared link.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_023",
+      "question": "Wavelength Division Multiplexing is used in:",
+      "options": [
+        "Bluetooth",
+        "Optical fibre",
+        "Twisted pair",
+        "Coaxial cable"
+      ],
+      "answer": 1,
+      "explanation": "WDM sends several light wavelengths (colours) down one fibre.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_024",
+      "question": "Which switching sets up a dedicated path for the whole call?",
+      "options": [
+        "Message switching",
+        "Cell switching",
+        "Circuit switching",
+        "Packet switching"
+      ],
+      "answer": 2,
+      "explanation": "Traditional telephone networks use circuit switching.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_025",
+      "question": "The internet mainly uses:",
+      "options": [
+        "Packet switching",
+        "Circuit switching",
+        "Message switching only",
+        "No switching"
+      ],
+      "answer": 0,
+      "explanation": "Data is split into packets that are routed independently.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_026",
+      "question": "Which error detection method adds one extra bit so the number of 1s is even or odd?",
+      "options": [
+        "CRC",
+        "Checksum",
+        "Parity check",
+        "Hamming code"
+      ],
+      "answer": 2,
+      "explanation": "A parity bit detects single-bit errors.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_027",
+      "question": "Which code can both detect and correct single-bit errors?",
+      "options": [
+        "Parity bit",
+        "CRC",
+        "Hamming code",
+        "Checksum"
+      ],
+      "answer": 2,
+      "explanation": "Hamming code places redundant bits so the position of a single error can be found.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_028",
+      "question": "Cyclic Redundancy Check (CRC) uses:",
+      "options": [
+        "Encryption",
+        "Addition of bytes",
+        "A single parity bit",
+        "Polynomial (binary) division"
+      ],
+      "answer": 3,
+      "explanation": "The sender divides data by a generator polynomial and sends the remainder.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_029",
+      "question": "In Stop-and-Wait ARQ, the sender:",
+      "options": [
+        "Waits for an acknowledgement after each frame",
+        "Never retransmits",
+        "Sends many frames without waiting",
+        "Sends only acknowledgements"
+      ],
+      "answer": 0,
+      "explanation": "After each frame the sender waits for an ACK, or retransmits after a timeout.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_030",
+      "question": "Go-Back-N and Selective Repeat are examples of:",
+      "options": [
+        "Sliding window protocols",
+        "Encoding schemes",
+        "Topologies",
+        "Routing protocols"
+      ],
+      "answer": 0,
+      "explanation": "Sliding window protocols allow several frames in flight before acknowledgement.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_031",
+      "question": "A MAC address is how many bits long?",
+      "options": [
+        "32",
+        "48",
+        "64",
+        "128"
+      ],
+      "answer": 1,
+      "explanation": "MAC addresses are 48-bit hardware addresses, written as 12 hex digits.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_032",
+      "question": "An IPv4 address is how many bits long?",
+      "options": [
+        "16",
+        "128",
+        "32",
+        "64"
+      ],
+      "answer": 2,
+      "explanation": "IPv4 addresses are 32 bits, written as four decimal numbers like 192.168.1.1.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_033",
+      "question": "An IPv6 address is how many bits long?",
+      "options": [
+        "64",
+        "256",
+        "32",
+        "128"
+      ],
+      "answer": 3,
+      "explanation": "IPv6 uses 128-bit addresses to provide vastly more addresses than IPv4.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_034",
+      "question": "Which address range is reserved for private networks?",
+      "options": [
+        "192.168.0.0/16",
+        "1.1.1.0/24",
+        "8.8.8.0/24",
+        "200.0.0.0/8"
+      ],
+      "answer": 0,
+      "explanation": "10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16 are private ranges.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_035",
+      "question": "Which device forwards packets between different networks?",
+      "options": [
+        "Router",
+        "Switch",
+        "Hub",
+        "Repeater"
+      ],
+      "answer": 0,
+      "explanation": "Routers read IP addresses and choose the path to the destination network.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_036",
+      "question": "OSPF is an example of which kind of routing protocol?",
+      "options": [
+        "Static routing",
+        "Path vector",
+        "Link state",
+        "Distance vector"
+      ],
+      "answer": 2,
+      "explanation": "OSPF floods link-state information and runs Dijkstra's shortest path algorithm.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_037",
+      "question": "RIP chooses routes based on:",
+      "options": [
+        "Cost in money",
+        "Bandwidth",
+        "Hop count",
+        "Delay"
+      ],
+      "answer": 2,
+      "explanation": "RIP is a distance-vector protocol with a maximum of 15 hops.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_038",
+      "question": "Which protocol finds the MAC address for a known IP address?",
+      "options": [
+        "DHCP",
+        "DNS",
+        "ICMP",
+        "ARP"
+      ],
+      "answer": 3,
+      "explanation": "ARP (Address Resolution Protocol) maps IP addresses to MAC addresses on a LAN.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_039",
+      "question": "The ping command uses which protocol?",
+      "options": [
+        "TCP",
+        "FTP",
+        "UDP",
+        "ICMP"
+      ],
+      "answer": 3,
+      "explanation": "Ping sends ICMP Echo Request messages and waits for Echo Replies.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_040",
+      "question": "Which device connects networks that use different protocols?",
+      "options": [
+        "Bridge",
+        "Gateway",
+        "Hub",
+        "Repeater"
+      ],
+      "answer": 1,
+      "explanation": "A gateway translates between different protocols or network architectures.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_041",
+      "question": "TCP is described as:",
+      "options": [
+        "A routing protocol",
+        "Connectionless and unreliable",
+        "Connection-oriented and reliable",
+        "Used only for video"
+      ],
+      "answer": 2,
+      "explanation": "TCP sets up a connection and guarantees ordered, error-checked delivery.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_042",
+      "question": "TCP sets up a connection using a:",
+      "options": [
+        "Single packet",
+        "Four-way handshake",
+        "Three-way handshake",
+        "Two-way handshake"
+      ],
+      "answer": 2,
+      "explanation": "SYN, SYN-ACK and ACK establish a TCP connection.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_043",
+      "question": "UDP is preferred for:",
+      "options": [
+        "File downloads that must be perfect",
+        "Banking",
+        "Email",
+        "Live video calls and online games"
+      ],
+      "answer": 3,
+      "explanation": "UDP is connectionless and fast, good when speed matters more than resending lost data.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_044",
+      "question": "A port number identifies a:",
+      "options": [
+        "Router",
+        "Specific process or service on a host",
+        "MAC address",
+        "Network"
+      ],
+      "answer": 1,
+      "explanation": "IP finds the host; the port finds the application, e.g. port 443 for HTTPS.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_045",
+      "question": "In the client-server model, the server:",
+      "options": [
+        "Requests services",
+        "Provides services to clients",
+        "Is always a laptop",
+        "Only stores cables"
+      ],
+      "answer": 1,
+      "explanation": "Clients send requests; servers respond, e.g. a web server sending pages.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_046",
+      "question": "Which protocol translates domain names like google.com into IP addresses?",
+      "options": [
+        "SMTP",
+        "DNS",
+        "FTP",
+        "DHCP"
+      ],
+      "answer": 1,
+      "explanation": "DNS (Domain Name System) is the internet's phone book.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_047",
+      "question": "Which protocol automatically gives IP addresses to devices on a network?",
+      "options": [
+        "DNS",
+        "ARP",
+        "HTTP",
+        "DHCP"
+      ],
+      "answer": 3,
+      "explanation": "DHCP hands out IP address, subnet mask, gateway and DNS settings.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_048",
+      "question": "Which protocol is used to send email?",
+      "options": [
+        "FTP",
+        "SMTP",
+        "POP3",
+        "IMAP"
+      ],
+      "answer": 1,
+      "explanation": "SMTP sends mail; POP3 and IMAP are used to receive it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_049",
+      "question": "Which port does HTTPS use by default?",
+      "options": [
+        "80",
+        "25",
+        "21",
+        "443"
+      ],
+      "answer": 3,
+      "explanation": "HTTP uses port 80; HTTPS (HTTP over TLS) uses 443.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_050",
+      "question": "Which protocol is used to transfer files between computers?",
+      "options": [
+        "ARP",
+        "FTP",
+        "SNMP",
+        "SMTP"
+      ],
+      "answer": 1,
+      "explanation": "FTP (File Transfer Protocol) uploads and downloads files, by default on ports 20 and 21.",
+      "difficulty": "easy"
+    }
+  ]
+}

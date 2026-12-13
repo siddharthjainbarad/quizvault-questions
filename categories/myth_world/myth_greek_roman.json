@@ -1,0 +1,658 @@
+{
+  "id": "myth_greek_roman",
+  "name": "Greek & Roman",
+  "icon": "🏛️",
+  "color": "#8D6E63",
+  "questions": [
+    {
+      "id": "myth_greek_roman_101",
+      "question": "Who is the king of the Greek gods?",
+      "options": [
+        "Poseidon",
+        "Apollo",
+        "Hades",
+        "Zeus"
+      ],
+      "answer": 3,
+      "explanation": "He rules from Mount Olympus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_102",
+      "question": "What is Zeus's Roman name?",
+      "options": [
+        "Neptune",
+        "Saturn",
+        "Jupiter",
+        "Mars"
+      ],
+      "answer": 2,
+      "explanation": "The planet Jupiter is named after him.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_103",
+      "question": "Who is the Greek god of the sea?",
+      "options": [
+        "Hermes",
+        "Apollo",
+        "Poseidon",
+        "Zeus"
+      ],
+      "answer": 2,
+      "explanation": "He carries a trident.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_104",
+      "question": "What is Poseidon's Roman name?",
+      "options": [
+        "Vulcan",
+        "Mercury",
+        "Neptune",
+        "Pluto"
+      ],
+      "answer": 2,
+      "explanation": "The eighth planet bears his name.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_105",
+      "question": "Who is the Greek god of the underworld?",
+      "options": [
+        "Dionysus",
+        "Ares",
+        "Hephaestus",
+        "Hades"
+      ],
+      "answer": 3,
+      "explanation": "His Roman name is Pluto.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_106",
+      "question": "Who is the Greek goddess of wisdom?",
+      "options": [
+        "Demeter",
+        "Hera",
+        "Artemis",
+        "Athena"
+      ],
+      "answer": 3,
+      "explanation": "Athens is named after her.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_107",
+      "question": "Who is the Greek goddess of love and beauty?",
+      "options": [
+        "Aphrodite",
+        "Hera",
+        "Athena",
+        "Persephone"
+      ],
+      "answer": 0,
+      "explanation": "Her Roman name is Venus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_108",
+      "question": "Who is the messenger of the Greek gods?",
+      "options": [
+        "Apollo",
+        "Hermes",
+        "Ares",
+        "Hephaestus"
+      ],
+      "answer": 1,
+      "explanation": "He wears winged sandals.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_109",
+      "question": "What is the Roman name of Ares, the god of war?",
+      "options": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Vulcan"
+      ],
+      "answer": 0,
+      "explanation": "March is named after him.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_110",
+      "question": "Which hero performed the Twelve Labours?",
+      "options": [
+        "Heracles",
+        "Achilles",
+        "Theseus",
+        "Perseus"
+      ],
+      "answer": 0,
+      "explanation": "The Romans called him Hercules.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_111",
+      "question": "Who killed Medusa?",
+      "options": [
+        "Theseus",
+        "Heracles",
+        "Perseus",
+        "Jason"
+      ],
+      "answer": 2,
+      "explanation": "He used a mirrored shield.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_112",
+      "question": "What was Achilles' only weak spot?",
+      "options": [
+        "His eye",
+        "His neck",
+        "His back",
+        "His heel"
+      ],
+      "answer": 3,
+      "explanation": "His mother held him there when dipping him in the Styx.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_113",
+      "question": "Who wrote the epic poems the 'Iliad' and the 'Odyssey'?",
+      "options": [
+        "Sophocles",
+        "Virgil",
+        "Homer",
+        "Hesiod"
+      ],
+      "answer": 2,
+      "explanation": "They are among the oldest Western literature.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_114",
+      "question": "Who is the hero of the 'Odyssey'?",
+      "options": [
+        "Aeneas",
+        "Hector",
+        "Odysseus",
+        "Achilles"
+      ],
+      "answer": 2,
+      "explanation": "He takes ten years to get home.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_115",
+      "question": "What did Pandora release when she opened the jar?",
+      "options": [
+        "All the evils of the world",
+        "Fire",
+        "Gold",
+        "The gods"
+      ],
+      "answer": 0,
+      "explanation": "Only hope remained inside.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_116",
+      "question": "Icarus fell after flying too close to what?",
+      "options": [
+        "The sea",
+        "The Sun",
+        "The Moon",
+        "Mount Olympus"
+      ],
+      "answer": 1,
+      "explanation": "The wax on his wings melted.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_117",
+      "question": "The Minotaur was half man and half what?",
+      "options": [
+        "Horse",
+        "Lion",
+        "Bull",
+        "Goat"
+      ],
+      "answer": 2,
+      "explanation": "It lived in the Labyrinth on Crete.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_118",
+      "question": "Who killed the Minotaur?",
+      "options": [
+        "Theseus",
+        "Perseus",
+        "Jason",
+        "Odysseus"
+      ],
+      "answer": 0,
+      "explanation": "Ariadne's thread helped him escape.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_119",
+      "question": "Which Titan stole fire from the gods for humans?",
+      "options": [
+        "Cronus",
+        "Atlas",
+        "Hyperion",
+        "Prometheus"
+      ],
+      "answer": 3,
+      "explanation": "He was chained to a rock as punishment.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_120",
+      "question": "Which Titan was condemned to hold up the sky?",
+      "options": [
+        "Prometheus",
+        "Atlas",
+        "Cronus",
+        "Oceanus"
+      ],
+      "answer": 1,
+      "explanation": "Map books are named after him.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_121",
+      "question": "Who led the Argonauts to find the Golden Fleece?",
+      "options": [
+        "Perseus",
+        "Heracles",
+        "Jason",
+        "Theseus"
+      ],
+      "answer": 2,
+      "explanation": "Their ship was the Argo.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_122",
+      "question": "On which mountain did the Greek gods live?",
+      "options": [
+        "Mount Ida",
+        "Mount Parnassus",
+        "Mount Etna",
+        "Mount Olympus"
+      ],
+      "answer": 3,
+      "explanation": "It is Greece's highest mountain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_123",
+      "question": "Who is the Greek goddess of the harvest?",
+      "options": [
+        "Hestia",
+        "Hera",
+        "Persephone",
+        "Demeter"
+      ],
+      "answer": 3,
+      "explanation": "Her daughter is Persephone.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_124",
+      "question": "Who is Apollo's twin sister?",
+      "options": [
+        "Athena",
+        "Artemis",
+        "Hera",
+        "Aphrodite"
+      ],
+      "answer": 1,
+      "explanation": "She is goddess of the hunt.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_125",
+      "question": "In Roman legend, which animal raised Romulus and Remus?",
+      "options": [
+        "A she-wolf",
+        "A lioness",
+        "An eagle",
+        "A bear"
+      ],
+      "answer": 0,
+      "explanation": "Romulus later founded Rome.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_126",
+      "question": "Who ferries the souls of the dead across the river Styx?",
+      "options": [
+        "Thanatos",
+        "Hermes",
+        "Charon",
+        "Cerberus"
+      ],
+      "answer": 2,
+      "explanation": "He must be paid a coin.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_127",
+      "question": "What is the name of the three-headed dog guarding the underworld?",
+      "options": [
+        "Chimera",
+        "Hydra",
+        "Cerberus",
+        "Orthrus"
+      ],
+      "answer": 2,
+      "explanation": "It belongs to Hades.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_128",
+      "question": "What was the Trojan Horse used for?",
+      "options": [
+        "Racing in the Olympics",
+        "Pulling Apollo's chariot",
+        "Hiding Greek soldiers to enter Troy",
+        "Carrying gifts to Sparta"
+      ],
+      "answer": 2,
+      "explanation": "It ended the Trojan War.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_129",
+      "question": "Who is the Greek god of wine and festivity?",
+      "options": [
+        "Apollo",
+        "Pan",
+        "Hermes",
+        "Dionysus"
+      ],
+      "answer": 3,
+      "explanation": "His Roman name is Bacchus.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_130",
+      "question": "Which monster had many heads that grew back when cut off?",
+      "options": [
+        "Cyclops",
+        "Sphinx",
+        "Hydra",
+        "Chimera"
+      ],
+      "answer": 2,
+      "explanation": "Heracles defeated it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_131",
+      "question": "Who is the Greek god of the forge and fire?",
+      "options": [
+        "Hephaestus",
+        "Ares",
+        "Apollo",
+        "Helios"
+      ],
+      "answer": 0,
+      "explanation": "His Roman name is Vulcan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_132",
+      "question": "Who was the queen of the Greek gods?",
+      "options": [
+        "Rhea",
+        "Athena",
+        "Demeter",
+        "Hera"
+      ],
+      "answer": 3,
+      "explanation": "She was Zeus's wife.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_133",
+      "question": "In Greek myth, who solved the riddle of the Sphinx?",
+      "options": [
+        "Perseus",
+        "Theseus",
+        "Jason",
+        "Oedipus"
+      ],
+      "answer": 3,
+      "explanation": "He answered 'man', who crawls, walks and then uses a cane.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_134",
+      "question": "Which Greek goddess of the harvest was the mother of Persephone?",
+      "options": [
+        "Demeter",
+        "Hestia",
+        "Artemis",
+        "Hera"
+      ],
+      "answer": 0,
+      "explanation": "Her grief while Persephone is in the underworld explains winter.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_135",
+      "question": "Which Greek goddess of the rainbow carried Hera's messages?",
+      "options": [
+        "Iris",
+        "Nike",
+        "Eos",
+        "Hebe"
+      ],
+      "answer": 0,
+      "explanation": "The coloured part of the eye is named after her.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_136",
+      "question": "What was the name of the ship Jason sailed to find the Golden Fleece?",
+      "options": [
+        "Nautilus",
+        "Endeavour",
+        "Calypso",
+        "Argo"
+      ],
+      "answer": 3,
+      "explanation": "Its crew, the Argonauts, took their name from the ship.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_137",
+      "question": "Which two-faced Roman god watched over doorways and beginnings?",
+      "options": [
+        "Saturn",
+        "Janus",
+        "Mercury",
+        "Vulcan"
+      ],
+      "answer": 1,
+      "explanation": "The month of January is named after him.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_138",
+      "question": "Which mortal weaver was turned into a spider after challenging Athena?",
+      "options": [
+        "Arachne",
+        "Echo",
+        "Daphne",
+        "Io"
+      ],
+      "answer": 0,
+      "explanation": "Athena turned Arachne into a spider, which is why spiders are called arachnids.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_139",
+      "question": "Which handsome youth fell in love with his own reflection in a pool?",
+      "options": [
+        "Adonis",
+        "Narcissus",
+        "Ganymede",
+        "Hyacinthus"
+      ],
+      "answer": 1,
+      "explanation": "Narcissus wasted away gazing at himself and became the flower that bears his name.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_140",
+      "question": "What is the Roman name of Hermes, the messenger god?",
+      "options": [
+        "Vulcan",
+        "Saturn",
+        "Mercury",
+        "Apollo"
+      ],
+      "answer": 2,
+      "explanation": "The Romans identified Hermes with their god Mercury.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_141",
+      "question": "Which Trojan princess could see the future but was cursed so that no one believed her?",
+      "options": [
+        "Andromache",
+        "Hecuba",
+        "Polyxena",
+        "Cassandra"
+      ],
+      "answer": 3,
+      "explanation": "Apollo gave Cassandra the gift of prophecy, then cursed her never to be believed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_142",
+      "question": "Which winged Greek goddess personified victory?",
+      "options": [
+        "Nike",
+        "Nemesis",
+        "Eos",
+        "Hebe"
+      ],
+      "answer": 0,
+      "explanation": "Nike was the goddess of victory, often shown with wings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_143",
+      "question": "Which Greek hero rode Pegasus to slay the fire-breathing Chimera?",
+      "options": [
+        "Perseus",
+        "Bellerophon",
+        "Theseus",
+        "Meleager"
+      ],
+      "answer": 1,
+      "explanation": "Bellerophon tamed Pegasus and killed the Chimera from the air.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_144",
+      "question": "Which Cretan princess gave Theseus a ball of thread to escape the Labyrinth?",
+      "options": [
+        "Phaedra",
+        "Medea",
+        "Ariadne",
+        "Andromeda"
+      ],
+      "answer": 2,
+      "explanation": "Ariadne, daughter of King Minos, gave Theseus the thread.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_145",
+      "question": "Which master craftsman built the Labyrinth for King Minos of Crete?",
+      "options": [
+        "Talos",
+        "Pygmalion",
+        "Icarus",
+        "Daedalus"
+      ],
+      "answer": 3,
+      "explanation": "Daedalus designed the Labyrinth to hold the Minotaur.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_146",
+      "question": "Which king was punished by standing in water that receded whenever he tried to drink?",
+      "options": [
+        "Tantalus",
+        "Sisyphus",
+        "Ixion",
+        "Tityus"
+      ],
+      "answer": 0,
+      "explanation": "The word tantalise comes from Tantalus and his endless torment.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_147",
+      "question": "Drinking from which river of the underworld made the dead forget their past?",
+      "options": [
+        "Styx",
+        "Lethe",
+        "Acheron",
+        "Cocytus"
+      ],
+      "answer": 1,
+      "explanation": "Lethe was the river of forgetfulness in Hades.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_148",
+      "question": "Which of the nine Muses presided over epic poetry?",
+      "options": [
+        "Clio",
+        "Thalia",
+        "Calliope",
+        "Erato"
+      ],
+      "answer": 2,
+      "explanation": "Calliope was the Muse of epic poetry; Clio was the Muse of history.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_149",
+      "question": "In the Odyssey, what is the name of Odysseus's loyal old dog?",
+      "options": [
+        "Laelaps",
+        "Orthrus",
+        "Maera",
+        "Argos"
+      ],
+      "answer": 3,
+      "explanation": "Argos recognised Odysseus after twenty years and then died.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_150",
+      "question": "Which goddess of discord threw the golden apple marked 'to the fairest'?",
+      "options": [
+        "Eris",
+        "Nemesis",
+        "Hera",
+        "Athena"
+      ],
+      "answer": 0,
+      "explanation": "Eris threw the apple at the wedding of Peleus and Thetis, leading to the Trojan War.",
+      "difficulty": "hard"
+    }
+  ]
+}

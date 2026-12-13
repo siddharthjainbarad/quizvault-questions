@@ -1,0 +1,728 @@
+{
+  "id": "maps_asia",
+  "name": "Asia",
+  "icon": "🌏",
+  "color": "#388E3C",
+  "questions": [
+    {
+      "id": "map_asia_002",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Japan",
+        "South Korea",
+        "Indonesia",
+        "Philippines"
+      ],
+      "answer": 0,
+      "explanation": "An arc-shaped archipelago of four main islands and Hokkaido to the north identifies Japan.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "jp"
+    },
+    {
+      "id": "map_asia_003",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Russia",
+        "Kazakhstan",
+        "China",
+        "Mongolia"
+      ],
+      "answer": 2,
+      "explanation": "A vast outline with a pronounced northeastern extension toward the Korean Peninsula marks China.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "cn"
+    },
+    {
+      "id": "map_asia_004",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Iraq",
+        "Iran",
+        "Saudi Arabia",
+        "Yemen"
+      ],
+      "answer": 2,
+      "explanation": "The large, roughly rectangular landmass occupying most of the Arabian Peninsula is Saudi Arabia.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "sa"
+    },
+    {
+      "id": "map_asia_005",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Malaysia",
+        "Vietnam",
+        "Philippines",
+        "Indonesia"
+      ],
+      "answer": 3,
+      "explanation": "A sprawling equatorial archipelago crossing both sides of the equator identifies Indonesia.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "id"
+    },
+    {
+      "id": "map_asia_006",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Pakistan",
+        "India",
+        "Iran",
+        "Afghanistan"
+      ],
+      "answer": 0,
+      "explanation": "A west–east diagonal outline on the subcontinent’s northwest with a narrow coastal south marks Pakistan.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "pk"
+    },
+    {
+      "id": "map_asia_007",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Nepal",
+        "Bhutan",
+        "Bangladesh",
+        "Myanmar"
+      ],
+      "answer": 2,
+      "explanation": "A deltaic outline on the Bay of Bengal east of India indicates Bangladesh.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "bd"
+    },
+    {
+      "id": "map_asia_008",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Sri Lanka",
+        "Maldives",
+        "India",
+        "Bangladesh"
+      ],
+      "answer": 0,
+      "explanation": "A teardrop-shaped island off India’s southeast coast is Sri Lanka.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "lk"
+    },
+    {
+      "id": "map_asia_009",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Nepal",
+        "Laos",
+        "Mongolia",
+        "Bhutan"
+      ],
+      "answer": 0,
+      "explanation": "A long, narrow east–west stretch nestled along the Himalayas identifies Nepal.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "np"
+    },
+    {
+      "id": "map_asia_010",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Bhutan",
+        "Nepal",
+        "Cambodia",
+        "Laos"
+      ],
+      "answer": 0,
+      "explanation": "A small, landlocked Himalayan outline east of Nepal marks Bhutan.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "bt"
+    },
+    {
+      "id": "map_asia_011",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Sri Lanka",
+        "Maldives",
+        "Qatar",
+        "Bahrain"
+      ],
+      "answer": 1,
+      "explanation": "A scattered chain of tiny atolls in the Indian Ocean southwest of India is the Maldives.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "mv"
+    },
+    {
+      "id": "map_asia_012",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Iran",
+        "Afghanistan",
+        "Pakistan",
+        "Tajikistan"
+      ],
+      "answer": 1,
+      "explanation": "A landlocked outline with a narrow Wakhan Corridor pointing east identifies Afghanistan.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "af"
+    },
+    {
+      "id": "map_asia_013",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Iraq",
+        "Syria",
+        "Turkey",
+        "Iran"
+      ],
+      "answer": 3,
+      "explanation": "A large, roughly oval country on the Iranian plateau with Persian Gulf and Caspian exposure marks Iran.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ir"
+    },
+    {
+      "id": "map_asia_014",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Syria",
+        "Iran",
+        "Iraq",
+        "Jordan"
+      ],
+      "answer": 2,
+      "explanation": "A Mesopotamian outline between the Tigris and Euphrates with a small Persian Gulf coast indicates Iraq.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "iq"
+    },
+    {
+      "id": "map_asia_015",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Iraq",
+        "Lebanon",
+        "Syria",
+        "Jordan"
+      ],
+      "answer": 2,
+      "explanation": "A Levantine outline with Mediterranean frontage north of Lebanon marks Syria.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "sy"
+    },
+    {
+      "id": "map_asia_016",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Egypt",
+        "Lebanon",
+        "Israel",
+        "Jordan"
+      ],
+      "answer": 3,
+      "explanation": "An inland Levantine outline bordering the Dead Sea and Red Sea via Aqaba identifies Jordan.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "jo"
+    },
+    {
+      "id": "map_asia_017",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Israel",
+        "Cyprus",
+        "Jordan",
+        "Lebanon"
+      ],
+      "answer": 0,
+      "explanation": "A narrow coastal outline along the eastern Mediterranean with a southern Negev wedge marks Israel.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "il"
+    },
+    {
+      "id": "map_asia_018",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Cyprus",
+        "Lebanon",
+        "Israel",
+        "Syria"
+      ],
+      "answer": 1,
+      "explanation": "A small, compact Mediterranean coastline north of Israel indicates Lebanon.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "lb"
+    },
+    {
+      "id": "map_asia_019",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Georgia",
+        "Turkey",
+        "Armenia",
+        "Azerbaijan"
+      ],
+      "answer": 1,
+      "explanation": "A transcontinental bridge with a broad Anatolian peninsula and a European tip marks Turkey.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "tr"
+    },
+    {
+      "id": "map_asia_020",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Lebanon",
+        "Greece",
+        "Cyprus",
+        "Malta"
+      ],
+      "answer": 2,
+      "explanation": "An oval-shaped island in the eastern Mediterranean south of Turkey identifies Cyprus.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "cy"
+    },
+    {
+      "id": "map_asia_021",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Azerbaijan",
+        "Georgia",
+        "Turkey",
+        "Armenia"
+      ],
+      "answer": 1,
+      "explanation": "A Caucasus outline along the Black Sea’s eastern coast with a western bulge marks Georgia.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ge"
+    },
+    {
+      "id": "map_asia_022",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Georgia",
+        "Azerbaijan",
+        "Iran",
+        "Armenia"
+      ],
+      "answer": 3,
+      "explanation": "A small, landlocked Caucasus outline between Georgia, Azerbaijan, Turkey, and Iran indicates Armenia.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "am"
+    },
+    {
+      "id": "map_asia_023",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Azerbaijan",
+        "Armenia",
+        "Georgia",
+        "Iran"
+      ],
+      "answer": 0,
+      "explanation": "A Caspian-facing outline with a separated Nakhchivan exclave identifies Azerbaijan.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "az"
+    },
+    {
+      "id": "map_asia_024",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Uzbekistan",
+        "Mongolia",
+        "Russia",
+        "Kazakhstan"
+      ],
+      "answer": 3,
+      "explanation": "A vast, landlocked steppe outline with a long Caspian coast and a bite-shaped east marks Kazakhstan.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "kz"
+    },
+    {
+      "id": "map_asia_025",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Uzbekistan",
+        "Turkmenistan",
+        "Tajikistan",
+        "Kyrgyzstan"
+      ],
+      "answer": 3,
+      "explanation": "A mountainous, compact outline with a central lake (Issyk-Kul) region identifies Kyrgyzstan.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "kg"
+    },
+    {
+      "id": "map_asia_026",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Kyrgyzstan",
+        "Tajikistan",
+        "Afghanistan",
+        "Uzbekistan"
+      ],
+      "answer": 1,
+      "explanation": "A jagged, elongated outline with a southeast Pamir ‘hook’ distinguishes Tajikistan.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "tj"
+    },
+    {
+      "id": "map_asia_027",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Tajikistan",
+        "Turkmenistan",
+        "Kazakhstan",
+        "Uzbekistan"
+      ],
+      "answer": 3,
+      "explanation": "A double-landlocked outline with multiple enclaves/exclaves on its eastern side marks Uzbekistan.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "uz"
+    },
+    {
+      "id": "map_asia_028",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Uzbekistan",
+        "Kazakhstan",
+        "Turkmenistan",
+        "Iran"
+      ],
+      "answer": 2,
+      "explanation": "A Caspian-facing desert outline with a pronounced southwest projection identifies Turkmenistan.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "tm"
+    },
+    {
+      "id": "map_asia_029",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "China",
+        "Kazakhstan",
+        "Russia",
+        "Mongolia"
+      ],
+      "answer": 3,
+      "explanation": "A large, landlocked steppe outline between Russia and China indicates Mongolia.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "mn"
+    },
+    {
+      "id": "map_asia_030",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "China",
+        "North Korea",
+        "South Korea",
+        "Japan"
+      ],
+      "answer": 1,
+      "explanation": "The northern half of the Korean Peninsula with a straighter northern border is North Korea.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "kp"
+    },
+    {
+      "id": "map_asia_031",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Japan",
+        "South Korea",
+        "Taiwan",
+        "North Korea"
+      ],
+      "answer": 1,
+      "explanation": "The southern half of the Korean Peninsula with a more indented southern coastline marks South Korea.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "kr"
+    },
+    {
+      "id": "map_asia_032",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Philippines",
+        "Japan",
+        "Malaysia",
+        "Indonesia"
+      ],
+      "answer": 0,
+      "explanation": "An archipelago of many mid-sized islands in the western Pacific identifies the Philippines.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "ph"
+    },
+    {
+      "id": "map_asia_033",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Indonesia",
+        "Thailand",
+        "Brunei",
+        "Malaysia"
+      ],
+      "answer": 3,
+      "explanation": "A split outline on the Malay Peninsula and northern Borneo identifies Malaysia.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "my"
+    },
+    {
+      "id": "map_asia_034",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Singapore",
+        "Brunei",
+        "Maldives",
+        "Malaysia"
+      ],
+      "answer": 0,
+      "explanation": "A small island-city state at the tip of the Malay Peninsula is Singapore.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "sg"
+    },
+    {
+      "id": "map_asia_035",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Brunei",
+        "Indonesia",
+        "Singapore",
+        "Malaysia"
+      ],
+      "answer": 0,
+      "explanation": "A small, two-part territory on the north coast of Borneo identifies Brunei.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "bn"
+    },
+    {
+      "id": "map_asia_036",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Cambodia",
+        "Myanmar",
+        "Laos",
+        "Thailand"
+      ],
+      "answer": 3,
+      "explanation": "A central Indochina outline with a distinct ‘elephant head’ shape marks Thailand.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "th"
+    },
+    {
+      "id": "map_asia_037",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Laos",
+        "Cambodia",
+        "Vietnam",
+        "Thailand"
+      ],
+      "answer": 2,
+      "explanation": "A long S-shaped coastline along the South China Sea identifies Vietnam.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "vn"
+    },
+    {
+      "id": "map_asia_038",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Laos",
+        "Thailand",
+        "Cambodia",
+        "Vietnam"
+      ],
+      "answer": 2,
+      "explanation": "A compact outline in the lower Mekong Basin with Tonlé Sap marks Cambodia.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "kh"
+    },
+    {
+      "id": "map_asia_039",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Cambodia",
+        "Thailand",
+        "Vietnam",
+        "Laos"
+      ],
+      "answer": 3,
+      "explanation": "A landlocked Indochina outline stretched north–south along the Mekong indicates Laos.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "la"
+    },
+    {
+      "id": "map_asia_040",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Laos",
+        "Bangladesh",
+        "Myanmar",
+        "Thailand"
+      ],
+      "answer": 2,
+      "explanation": "A broad Indochina outline with a long arc down the Andaman coast identifies Myanmar.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "mm"
+    },
+    {
+      "id": "map_asia_041",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Indonesia",
+        "Philippines",
+        "Papua New Guinea",
+        "Timor-Leste"
+      ],
+      "answer": 3,
+      "explanation": "The eastern half of Timor island with a small Oecusse exclave is Timor-Leste.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "tl"
+    },
+    {
+      "id": "map_asia_042",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Bahrain",
+        "Malaysia",
+        "United Arab Emirates",
+        "Qatar"
+      ],
+      "answer": 0,
+      "explanation": "A small island nation off Saudi Arabia’s east coast in the Persian Gulf is Bahrain.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "bh"
+    },
+    {
+      "id": "map_asia_043",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Bahrain",
+        "Qatar",
+        "UAE",
+        "Kuwait"
+      ],
+      "answer": 1,
+      "explanation": "A small peninsula jutting into the Persian Gulf from Arabia identifies Qatar.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "qa"
+    },
+    {
+      "id": "map_asia_044",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Oman",
+        "Qatar",
+        "United Arab Emirates",
+        "Bahrain"
+      ],
+      "answer": 2,
+      "explanation": "A federation with an irregular Gulf coastline and an Omani enclave nearby marks the UAE.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ae"
+    },
+    {
+      "id": "map_asia_045",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Kuwait",
+        "Saudi Arabia",
+        "Qatar",
+        "Bahrain"
+      ],
+      "answer": 0,
+      "explanation": "A small rectangle at the head of the Persian Gulf between Iraq and Saudi Arabia is Kuwait.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "kw"
+    },
+    {
+      "id": "map_asia_046",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Yemen",
+        "Oman",
+        "UAE",
+        "Saudi Arabia"
+      ],
+      "answer": 1,
+      "explanation": "A southeastern Arabian outline with a Musandam exclave on the Strait of Hormuz identifies Oman.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "om"
+    },
+    {
+      "id": "map_asia_047",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Saudi Arabia",
+        "Jordan",
+        "Oman",
+        "Yemen"
+      ],
+      "answer": 3,
+      "explanation": "A southwestern Arabian outline with a long Red Sea and Gulf of Aden coastline marks Yemen.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ye"
+    },
+    {
+      "id": "map_asia_048",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Russia",
+        "China",
+        "Kazakhstan",
+        "Mongolia"
+      ],
+      "answer": 0,
+      "explanation": "A transcontinental giant spanning Eastern Europe and Northern Asia is Russia.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ru"
+    },
+    {
+      "id": "map_asia_049",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "China",
+        "Philippines",
+        "Japan",
+        "Taiwan"
+      ],
+      "answer": 3,
+      "explanation": "An oval-shaped island off China’s southeast coast is Taiwan.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "tw"
+    }
+  ]
+}

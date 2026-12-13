@@ -1,0 +1,567 @@
+{
+  "id": "tech_brands",
+  "name": "Tech Companies & Apps",
+  "icon": "📱",
+  "color": "#607D8B",
+  "questions": [
+    {
+      "id": "tech_brands_101",
+      "question": "In which year was the first iPhone released?",
+      "options": [
+        "2008",
+        "2010",
+        "2007",
+        "2005"
+      ],
+      "answer": 2,
+      "explanation": "Steve Jobs unveiled it in January 2007.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_102",
+      "question": "Which company owns the Android operating system?",
+      "options": [
+        "Samsung",
+        "Google",
+        "Microsoft",
+        "Apple"
+      ],
+      "answer": 1,
+      "explanation": "Google bought Android in 2005.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_103",
+      "question": "In which year was YouTube founded?",
+      "options": [
+        "2003",
+        "2009",
+        "2005",
+        "2007"
+      ],
+      "answer": 2,
+      "explanation": "Google bought it in 2006.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_104",
+      "question": "Twitter was rebranded to what name in 2023?",
+      "options": [
+        "X",
+        "Bluesky",
+        "Threads",
+        "Meta"
+      ],
+      "answer": 0,
+      "explanation": "Elon Musk bought it in 2022.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_105",
+      "question": "Which company owns Instagram and WhatsApp?",
+      "options": [
+        "Google",
+        "Meta",
+        "Amazon",
+        "Microsoft"
+      ],
+      "answer": 1,
+      "explanation": "Meta was formerly Facebook Inc.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_106",
+      "question": "What is Amazon's voice assistant called?",
+      "options": [
+        "Alexa",
+        "Bixby",
+        "Siri",
+        "Cortana"
+      ],
+      "answer": 0,
+      "explanation": "It runs on Echo devices.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_107",
+      "question": "What is Apple's voice assistant called?",
+      "options": [
+        "Bixby",
+        "Google Assistant",
+        "Siri",
+        "Alexa"
+      ],
+      "answer": 2,
+      "explanation": "It launched on the iPhone 4S.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_108",
+      "question": "Which company created ChatGPT?",
+      "options": [
+        "Meta",
+        "OpenAI",
+        "Google",
+        "Microsoft"
+      ],
+      "answer": 1,
+      "explanation": "It launched in November 2022.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_109",
+      "question": "Nvidia is best known for making what?",
+      "options": [
+        "Search engines",
+        "Graphics processing units (GPUs)",
+        "Social networks",
+        "Smartphones"
+      ],
+      "answer": 1,
+      "explanation": "Its GPUs power gaming and AI.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_110",
+      "question": "Samsung is headquartered in which country?",
+      "options": [
+        "Japan",
+        "South Korea",
+        "China",
+        "Taiwan"
+      ],
+      "answer": 1,
+      "explanation": "It was founded in 1938.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_111",
+      "question": "Nokia is a company from which country?",
+      "options": [
+        "Denmark",
+        "Norway",
+        "Finland",
+        "Sweden"
+      ],
+      "answer": 2,
+      "explanation": "It once led the mobile phone market.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_112",
+      "question": "Spotify was founded in which country?",
+      "options": [
+        "Sweden",
+        "UK",
+        "USA",
+        "Finland"
+      ],
+      "answer": 0,
+      "explanation": "It launched in 2008.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_113",
+      "question": "Which company owns TikTok?",
+      "options": [
+        "ByteDance",
+        "Tencent",
+        "Baidu",
+        "Alibaba"
+      ],
+      "answer": 0,
+      "explanation": "ByteDance is from China.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_114",
+      "question": "How did Netflix start its business?",
+      "options": [
+        "Streaming music",
+        "Selling TVs",
+        "Renting DVDs by mail",
+        "Making video games"
+      ],
+      "answer": 2,
+      "explanation": "It was founded in 1997.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_115",
+      "question": "What was Google's original name?",
+      "options": [
+        "Googol",
+        "PageRank",
+        "SearchIt",
+        "BackRub"
+      ],
+      "answer": 3,
+      "explanation": "Page and Brin called it BackRub in 1996.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_116",
+      "question": "In which year was Wikipedia launched?",
+      "options": [
+        "2001",
+        "2006",
+        "1998",
+        "2004"
+      ],
+      "answer": 0,
+      "explanation": "Jimmy Wales and Larry Sanger founded it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_117",
+      "question": "Bluetooth is named after a king from which country?",
+      "options": [
+        "Norway",
+        "England",
+        "Sweden",
+        "Denmark"
+      ],
+      "answer": 3,
+      "explanation": "King Harald 'Bluetooth' united Danish tribes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_118",
+      "question": "Which company makes the PlayStation and Walkman?",
+      "options": [
+        "Panasonic",
+        "Nintendo",
+        "Sony",
+        "Toshiba"
+      ],
+      "answer": 2,
+      "explanation": "Sony is from Japan.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_119",
+      "question": "Which company makes the Galaxy smartphone series?",
+      "options": [
+        "Xiaomi",
+        "Huawei",
+        "LG",
+        "Samsung"
+      ],
+      "answer": 3,
+      "explanation": "The first Galaxy S launched in 2010.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_120",
+      "question": "Gmail was launched in which year?",
+      "options": [
+        "2000",
+        "2008",
+        "2006",
+        "2004"
+      ],
+      "answer": 3,
+      "explanation": "It launched on 1 April 2004.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_121",
+      "question": "Which company makes Windows?",
+      "options": [
+        "IBM",
+        "Microsoft",
+        "Apple",
+        "Google"
+      ],
+      "answer": 1,
+      "explanation": "Windows 1.0 launched in 1985.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_122",
+      "question": "Amazon Web Services (AWS) is mainly a?",
+      "options": [
+        "Cloud computing platform",
+        "Video streaming site",
+        "Online bookstore",
+        "Payment app"
+      ],
+      "answer": 0,
+      "explanation": "It is the largest cloud provider.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_123",
+      "question": "Tesla is best known for making what?",
+      "options": [
+        "Electric cars",
+        "Aircraft",
+        "Video games",
+        "Smartphones"
+      ],
+      "answer": 0,
+      "explanation": "It was founded in 2003.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_124",
+      "question": "Which company's logo is an apple with a bite taken out?",
+      "options": [
+        "Acer",
+        "Xiaomi",
+        "BlackBerry",
+        "Apple"
+      ],
+      "answer": 3,
+      "explanation": "It was designed by Rob Janoff.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_125",
+      "question": "Which messaging app was founded by Pavel Durov?",
+      "options": [
+        "Viber",
+        "Signal",
+        "Telegram",
+        "WhatsApp"
+      ],
+      "answer": 2,
+      "explanation": "Telegram launched in 2013.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_126",
+      "question": "What is the name of Microsoft's AI assistant?",
+      "options": [
+        "Copilot",
+        "Siri",
+        "Gemini",
+        "Alexa"
+      ],
+      "answer": 0,
+      "explanation": "It is built into Windows and Office.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_127",
+      "question": "What is the name of Google's AI model family launched in 2023?",
+      "options": [
+        "GPT",
+        "Claude",
+        "Gemini",
+        "Llama"
+      ],
+      "answer": 2,
+      "explanation": "It replaced Bard.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_128",
+      "question": "Which company first developed the Java programming language?",
+      "options": [
+        "Oracle",
+        "IBM",
+        "Microsoft",
+        "Sun Microsystems"
+      ],
+      "answer": 3,
+      "explanation": "Oracle bought Sun Microsystems in 2010.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_129",
+      "question": "What was Google's search engine called when it started in 1996?",
+      "options": [
+        "Googol",
+        "PageRank",
+        "WebCrawler",
+        "BackRub"
+      ],
+      "answer": 3,
+      "explanation": "It was named for the way it analysed links pointing back to pages.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_130",
+      "question": "Which company made the first commercial single-chip microprocessor, the 4004?",
+      "options": [
+        "Motorola",
+        "IBM",
+        "Intel",
+        "Texas Instruments"
+      ],
+      "answer": 2,
+      "explanation": "The Intel 4004 came out in 1971 for a Japanese calculator.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_131",
+      "question": "Which company built the Android operating system before Google bought it in 2005?",
+      "options": [
+        "Android Inc.",
+        "Danger Inc.",
+        "Palm",
+        "Symbian Ltd"
+      ],
+      "answer": 0,
+      "explanation": "Andy Rubin co-founded Android Inc. in 2003.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_132",
+      "question": "Who co-founded Microsoft with Bill Gates in 1975?",
+      "options": [
+        "Paul Allen",
+        "Steve Ballmer",
+        "Steve Wozniak",
+        "Larry Ellison"
+      ],
+      "answer": 0,
+      "explanation": "Paul Allen and Bill Gates founded Microsoft in Albuquerque in 1975.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_133",
+      "question": "Which company launched the Kindle e-reader in 2007?",
+      "options": [
+        "Sony",
+        "Amazon",
+        "Barnes & Noble",
+        "Google"
+      ],
+      "answer": 1,
+      "explanation": "Amazon released the first Kindle in November 2007.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_134",
+      "question": "In 2005, IBM's PC business, including the ThinkPad line, was taken over by which company?",
+      "options": [
+        "Dell",
+        "HP",
+        "Lenovo",
+        "Acer"
+      ],
+      "answer": 2,
+      "explanation": "Lenovo completed its purchase of IBM's PC division in 2005.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_135",
+      "question": "In which year was Microsoft's first Xbox console released?",
+      "options": [
+        "1998",
+        "2004",
+        "2005",
+        "2001"
+      ],
+      "answer": 3,
+      "explanation": "The original Xbox launched in North America in November 2001.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_136",
+      "question": "Google was co-founded by Larry Page and which other Stanford student?",
+      "options": [
+        "Sergey Brin",
+        "Eric Schmidt",
+        "Sundar Pichai",
+        "Jerry Yang"
+      ],
+      "answer": 0,
+      "explanation": "Larry Page and Sergey Brin founded Google in 1998.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_137",
+      "question": "Facebook was first launched in 2004 for students at which university?",
+      "options": [
+        "Stanford",
+        "Harvard",
+        "Yale",
+        "MIT"
+      ],
+      "answer": 1,
+      "explanation": "Mark Zuckerberg launched TheFacebook for Harvard students in February 2004.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_138",
+      "question": "When Nintendo was founded in 1889, what did it make?",
+      "options": [
+        "Toys",
+        "Radios",
+        "Playing cards",
+        "Sewing machines"
+      ],
+      "answer": 2,
+      "explanation": "Nintendo began by making hanafuda playing cards in Kyoto.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_139",
+      "question": "Which company developed the compact disc together with Sony?",
+      "options": [
+        "Panasonic",
+        "Toshiba",
+        "Hitachi",
+        "Philips"
+      ],
+      "answer": 3,
+      "explanation": "Philips and Sony jointly developed the audio CD, launched in 1982.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_140",
+      "question": "What was Amazon's original company name in 1994?",
+      "options": [
+        "Cadabra",
+        "Bookstar",
+        "Bookworld",
+        "Nile"
+      ],
+      "answer": 0,
+      "explanation": "Jeff Bezos first named the company Cadabra before renaming it Amazon.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_141",
+      "question": "Which company's research center built the Alto, an early computer with a graphical interface and mouse?",
+      "options": [
+        "IBM",
+        "Xerox",
+        "Hewlett-Packard",
+        "AT&T"
+      ],
+      "answer": 1,
+      "explanation": "The Alto was built at Xerox PARC in 1973.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_142",
+      "question": "Facebook bought Instagram in 2012 for about how much?",
+      "options": [
+        "100 million dollars",
+        "5 billion dollars",
+        "1 billion dollars",
+        "19 billion dollars"
+      ],
+      "answer": 2,
+      "explanation": "Facebook paid about 1 billion dollars in cash and stock for Instagram.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_143",
+      "question": "Google bought YouTube in 2006 for about how much?",
+      "options": [
+        "500 million dollars",
+        "3.2 billion dollars",
+        "10 billion dollars",
+        "1.65 billion dollars"
+      ],
+      "answer": 3,
+      "explanation": "Google bought YouTube for 1.65 billion dollars in stock.",
+      "difficulty": "hard"
+    }
+  ]
+}

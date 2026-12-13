@@ -1,0 +1,606 @@
+{
+  "id": "flag_asia",
+  "name": "Asia",
+  "icon": "🌏",
+  "color": "#FF9800",
+  "questions": [
+    {
+      "id": "flag_asia_001",
+      "question": "🇮🇳",
+      "options": [
+        "India",
+        "Sri Lanka",
+        "Bangladesh",
+        "Pakistan"
+      ],
+      "answer": 0,
+      "explanation": "Orange, white, and green with the Ashoka Chakra — India.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_asia_002",
+      "question": "🇯🇵",
+      "options": [
+        "South Korea",
+        "Japan",
+        "China",
+        "Thailand"
+      ],
+      "answer": 1,
+      "explanation": "White with a red circle — Japan.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_asia_003",
+      "question": "🇨🇳",
+      "options": [
+        "North Korea",
+        "Singapore",
+        "Vietnam",
+        "China"
+      ],
+      "answer": 3,
+      "explanation": "Red with five yellow stars — China.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_asia_004",
+      "question": "🇰🇷",
+      "options": [
+        "Taiwan",
+        "South Korea",
+        "North Korea",
+        "Japan"
+      ],
+      "answer": 1,
+      "explanation": "White with yin-yang and trigrams — South Korea.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_asia_005",
+      "question": "🇵🇰",
+      "options": [
+        "Bangladesh",
+        "Pakistan",
+        "Malaysia",
+        "Afghanistan"
+      ],
+      "answer": 1,
+      "explanation": "Green with crescent moon and star — Pakistan.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_asia_006",
+      "question": "🇹🇭",
+      "options": [
+        "Myanmar",
+        "Laos",
+        "Cambodia",
+        "Thailand"
+      ],
+      "answer": 3,
+      "explanation": "Red, white, and blue horizontal stripes — Thailand.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_007",
+      "question": "🇸🇦",
+      "options": [
+        "Iran",
+        "Pakistan",
+        "UAE",
+        "Saudi Arabia"
+      ],
+      "answer": 3,
+      "explanation": "Green with Arabic script and sword — Saudi Arabia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_008",
+      "question": "🇦🇫",
+      "options": [
+        "Pakistan",
+        "Iraq",
+        "Iran",
+        "Afghanistan"
+      ],
+      "answer": 3,
+      "explanation": "Black, red, and green with mosque emblem — Afghanistan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_009",
+      "question": "🇮🇩",
+      "options": [
+        "Singapore",
+        "Indonesia",
+        "Malaysia",
+        "Monaco"
+      ],
+      "answer": 1,
+      "explanation": "Red over white — Indonesia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_010",
+      "question": "🇮🇷",
+      "options": [
+        "Iran",
+        "Lebanon",
+        "Iraq",
+        "Syria"
+      ],
+      "answer": 0,
+      "explanation": "Green, white, red with emblem and script — Iran.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_011",
+      "question": "🇵🇭",
+      "options": [
+        "Thailand",
+        "Philippines",
+        "Vietnam",
+        "Malaysia"
+      ],
+      "answer": 1,
+      "explanation": "Blue, red, white triangle with sun and stars — Philippines.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_012",
+      "question": "🇻🇳",
+      "options": [
+        "China",
+        "Vietnam",
+        "Cambodia",
+        "Laos"
+      ],
+      "answer": 1,
+      "explanation": "Red with large yellow star — Vietnam.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_asia_013",
+      "question": "🇧🇩",
+      "options": [
+        "Palau",
+        "Japan",
+        "Brazil",
+        "Bangladesh"
+      ],
+      "answer": 3,
+      "explanation": "Green field with a red disc representing the sun rising over Bengal — Bangladesh.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_asia_014",
+      "question": "🇲🇾",
+      "options": [
+        "Liberia",
+        "Malaysia",
+        "Singapore",
+        "USA"
+      ],
+      "answer": 1,
+      "explanation": "Stripes of Glory with a blue canton bearing a crescent and star — Malaysia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_015",
+      "question": "🇸🇬",
+      "options": [
+        "Monaco",
+        "Singapore",
+        "Poland",
+        "Indonesia"
+      ],
+      "answer": 1,
+      "explanation": "Red and white with a white crescent moon and five stars — Singapore.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_016",
+      "question": "🇱🇰",
+      "options": [
+        "Sri Lanka",
+        "India",
+        "Nepal",
+        "Bhutan"
+      ],
+      "answer": 0,
+      "explanation": "Yellow field with a lion holding a sword, and two vertical stripes — Sri Lanka.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_017",
+      "question": "🇳🇵",
+      "options": [
+        "India",
+        "Bhutan",
+        "Switzerland",
+        "Nepal"
+      ],
+      "answer": 3,
+      "explanation": "The world's only non-quadrilateral national flag — Nepal.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_asia_018",
+      "question": "🇲🇲",
+      "options": [
+        "Ethiopia",
+        "Ghana",
+        "Myanmar",
+        "Lithuania"
+      ],
+      "answer": 2,
+      "explanation": "Yellow, green, and red horizontal stripes with a large white star — Myanmar.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_019",
+      "question": "🇰🇵",
+      "options": [
+        "Costa Rica",
+        "Thailand",
+        "South Korea",
+        "North Korea"
+      ],
+      "answer": 3,
+      "explanation": "Red, white, and blue with a red star in a white disc — North Korea.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_020",
+      "question": "🇰🇭",
+      "options": [
+        "Thailand",
+        "Cambodia",
+        "Afghanistan",
+        "Laos"
+      ],
+      "answer": 1,
+      "explanation": "Blue and red with a depiction of Angkor Wat in the center — Cambodia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_021",
+      "question": "🇮🇶",
+      "options": [
+        "Syria",
+        "Egypt",
+        "Yemen",
+        "Iraq"
+      ],
+      "answer": 3,
+      "explanation": "Red, white, and black stripes with 'Allahu Akbar' in Kufic script — Iraq.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_022",
+      "question": "🇦🇪",
+      "options": [
+        "Sudan",
+        "United Arab Emirates",
+        "Kuwait",
+        "Jordan"
+      ],
+      "answer": 1,
+      "explanation": "Pan-Arab colors of red, green, white, and black — United Arab Emirates.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_023",
+      "question": "🇶🇦",
+      "options": [
+        "Saudi Arabia",
+        "Qatar",
+        "Bahrain",
+        "Oman"
+      ],
+      "answer": 1,
+      "explanation": "Maroon with a white serrated band; the world's widest flag — Qatar.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_024",
+      "question": "🇮🇱",
+      "options": [
+        "Israel",
+        "Somalia",
+        "Argentina",
+        "Greece"
+      ],
+      "answer": 0,
+      "explanation": "White with two horizontal blue stripes and a Star of David — Israel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_asia_025",
+      "question": "🇹🇷",
+      "options": [
+        "Tunisia",
+        "Turkey",
+        "Azerbaijan",
+        "Algeria"
+      ],
+      "answer": 1,
+      "explanation": "Red with a white star and crescent — Turkey.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_asia_026",
+      "question": "🇰🇿",
+      "options": [
+        "Uzbekistan",
+        "Kazakhstan",
+        "Mongolia",
+        "Kyrgyzstan"
+      ],
+      "answer": 1,
+      "explanation": "Sky blue field with a steppe eagle below a golden sun and a national ornamental pattern — Kazakhstan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_027",
+      "question": "🇺🇿",
+      "options": [
+        "Kazakhstan",
+        "Uzbekistan",
+        "Azerbaijan",
+        "Turkmenistan"
+      ],
+      "answer": 1,
+      "explanation": "Blue, white, and green stripes with a crescent and 12 stars — Uzbekistan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_028",
+      "question": "🇹🇼",
+      "options": [
+        "Taiwan",
+        "China",
+        "Samoa",
+        "Myanmar"
+      ],
+      "answer": 0,
+      "explanation": "Red field with a blue canton bearing a white sun — Taiwan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_029",
+      "question": "🇦🇲",
+      "options": [
+        "Ecuador",
+        "Colombia",
+        "Venezuela",
+        "Armenia"
+      ],
+      "answer": 3,
+      "explanation": "Red, blue, and orange horizontal stripes — Armenia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_030",
+      "question": "🇦🇿",
+      "options": [
+        "Pakistan",
+        "Turkey",
+        "Azerbaijan",
+        "Uzbekistan"
+      ],
+      "answer": 2,
+      "explanation": "Blue, red, and green stripes with a white crescent and an eight-pointed star — Azerbaijan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_031",
+      "question": "🇧🇭",
+      "options": [
+        "UAE",
+        "Oman",
+        "Bahrain",
+        "Qatar"
+      ],
+      "answer": 2,
+      "explanation": "White band separated from a red area by five white triangles — Bahrain.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_032",
+      "question": "🇧🇹",
+      "options": [
+        "China",
+        "Bhutan",
+        "Sri Lanka",
+        "Wales"
+      ],
+      "answer": 1,
+      "explanation": "Yellow and orange with a white dragon in the center — Bhutan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_033",
+      "question": "🇧🇳",
+      "options": [
+        "Thailand",
+        "Malaysia",
+        "Brunei",
+        "Singapore"
+      ],
+      "answer": 2,
+      "explanation": "Yellow field with black and white diagonal stripes and the coat of arms — Brunei.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_034",
+      "question": "🇯🇴",
+      "options": [
+        "Kuwait",
+        "Palestine",
+        "Sudan",
+        "Jordan"
+      ],
+      "answer": 3,
+      "explanation": "Black, white, and green stripes with a red triangle and a seven-pointed star — Jordan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_035",
+      "question": "🇰🇼",
+      "options": [
+        "Jordan",
+        "Kuwait",
+        "UAE",
+        "Iraq"
+      ],
+      "answer": 1,
+      "explanation": "Green, white, and red horizontal stripes with a black trapezoid — Kuwait.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_036",
+      "question": "🇰🇬",
+      "options": [
+        "North Macedonia",
+        "Kazakhstan",
+        "Japan",
+        "Kyrgyzstan"
+      ],
+      "answer": 3,
+      "explanation": "Red field with a yellow sun in the center — Kyrgyzstan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_037",
+      "question": "🇱🇦",
+      "options": [
+        "North Korea",
+        "Cambodia",
+        "Laos",
+        "Thailand"
+      ],
+      "answer": 2,
+      "explanation": "Red and blue horizontal stripes with a white disc in the center — Laos.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_038",
+      "question": "🇱🇧",
+      "options": [
+        "Lebanon",
+        "Peru",
+        "Canada",
+        "Austria"
+      ],
+      "answer": 0,
+      "explanation": "Red and white horizontal stripes with a green cedar tree — Lebanon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_asia_039",
+      "question": "🇲🇻",
+      "options": [
+        "Turkey",
+        "Tunisia",
+        "Bangladesh",
+        "Maldives"
+      ],
+      "answer": 3,
+      "explanation": "Red field with a green rectangle and a white crescent moon — Maldives.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_040",
+      "question": "🇲🇳",
+      "options": [
+        "Romania",
+        "Mongolia",
+        "Kazakhstan",
+        "China"
+      ],
+      "answer": 1,
+      "explanation": "Red and blue vertical stripes with the Soyombo symbol — Mongolia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_041",
+      "question": "🇴🇲",
+      "options": [
+        "Egypt",
+        "Oman",
+        "Yemen",
+        "Saudi Arabia"
+      ],
+      "answer": 1,
+      "explanation": "White, red, and green horizontal stripes with a red vertical stripe and the national emblem — Oman.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_042",
+      "question": "🇸🇾",
+      "options": [
+        "Syria",
+        "Egypt",
+        "Iraq",
+        "Yemen"
+      ],
+      "answer": 0,
+      "explanation": "Red, white, and black stripes with two green stars — Syria.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_asia_043",
+      "question": "🇹🇯",
+      "options": [
+        "Hungary",
+        "Uzbekistan",
+        "Iran",
+        "Tajikistan"
+      ],
+      "answer": 3,
+      "explanation": "Red, white, and green stripes with a crown and seven stars — Tajikistan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_044",
+      "question": "🇹🇱",
+      "options": [
+        "Timor-Leste",
+        "Guyana",
+        "Cuba",
+        "South Africa"
+      ],
+      "answer": 0,
+      "explanation": "Red field with a black triangle over a yellow triangle and a white star — Timor-Leste.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_045",
+      "question": "🇹🇲",
+      "options": [
+        "Turkmenistan",
+        "Iran",
+        "Kazakhstan",
+        "Belarus"
+      ],
+      "answer": 0,
+      "explanation": "Green field with a vertical red stripe containing five carpet guls, and a crescent with five stars — Turkmenistan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_asia_046",
+      "question": "🇾🇪",
+      "options": [
+        "Germany",
+        "Yemen",
+        "Egypt",
+        "Syria"
+      ],
+      "answer": 1,
+      "explanation": "Red, white, and black horizontal stripes — Yemen.",
+      "difficulty": "easy"
+    }
+  ]
+}

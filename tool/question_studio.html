@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QuizVault Question Studio</title>
+<style>
+@font-face{font-family:Fredoka;src:url(../../assets/fonts/Fredoka-Medium.ttf);font-weight:500}
+@font-face{font-family:Fredoka;src:url(../../assets/fonts/Fredoka-Bold.ttf);font-weight:700 800}
+:root{--bg:#f6f1fb;--card:#fff;--ink:#231b33;--sub:#6b6280;--line:#e8e0f2;--violet:#6c4bd8;--teal:#12a07a;--red:#d64545;--amber:#c98500}
+@media (prefers-color-scheme:dark){:root{--bg:#16121f;--card:#221c30;--ink:#f1ecfa;--sub:#a99fbf;--line:#352c47}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 15px/1.5 Fredoka,system-ui,sans-serif;display:grid;grid-template-columns:290px 1fr;height:100vh}
+aside{border-right:1px solid var(--line);overflow:auto;padding:16px}
+main{overflow:auto;padding:16px 22px 60px}
+h1{font-size:22px;font-weight:800;margin:0 0 4px;letter-spacing:-.4px}
+.sub{color:var(--sub);font-size:13px}
+.label{text-transform:uppercase;font-size:11.5px;font-weight:800;letter-spacing:1.1px;color:var(--sub);margin:18px 0 6px}
+.btn{border:0;border-radius:14px;padding:9px 14px;font:800 14px Fredoka,sans-serif;color:#fff;background:var(--a,var(--violet));
+box-shadow:0 4px 0 color-mix(in srgb,var(--a,var(--violet)) 70%,#000);cursor:pointer}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--a,var(--violet)) 70%,#000)}
+.btn.ghost{--a:#8d84a3}.btn.sm{padding:6px 10px;font-size:13px;border-radius:11px}
+.btn:disabled{opacity:.45;cursor:default}
+.cat{padding:7px 10px;border-radius:12px;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
+.cat:hover{background:color-mix(in srgb,var(--violet) 8%,transparent)}
+.cat.on{background:color-mix(in srgb,var(--violet) 16%,transparent);color:var(--violet);font-weight:700}
+.cat.subc{padding-left:26px;font-size:14px}
+.count{color:var(--sub);font-size:12.5px}
+.bad{color:var(--red);font-weight:700}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0 14px;position:sticky;top:-16px;background:var(--bg);padding:8px 0;z-index:2}
+input[type=search],input[type=text],textarea,select{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:8px 10px}
+input[type=search]{flex:1;min-width:200px}
+.q{background:var(--card);border-radius:18px;padding:12px 14px;margin:10px 0;box-shadow:0 3px 0 var(--line)}
+.q.err{box-shadow:0 3px 0 color-mix(in srgb,var(--red) 50%,transparent);outline:1.5px solid color-mix(in srgb,var(--red) 40%,transparent)}
+.q.dirty{outline:1.5px dashed var(--amber)}
+.qh{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--sub)}
+.qh .sp{margin-left:auto;display:flex;gap:6px}
+.pill{border-radius:999px;padding:2px 9px;font-size:12px;font-weight:800}
+.easy{background:color-mix(in srgb,var(--teal) 16%,transparent);color:var(--teal)}
+.medium{background:color-mix(in srgb,var(--amber) 18%,transparent);color:var(--amber)}
+.hard{background:color-mix(in srgb,var(--red) 16%,transparent);color:var(--red)}
+.qt{font-weight:700;font-size:16px;margin:6px 0}
+.opt{display:inline-block;margin:3px 4px 0 0;padding:4px 10px;border-radius:10px;background:color-mix(in srgb,var(--ink) 6%,transparent);font-size:14px}
+.opt.ok{background:color-mix(in srgb,var(--teal) 20%,transparent);color:var(--teal);font-weight:700}
+.ex{color:var(--sub);font-size:13.5px;margin-top:6px}
+.issues{color:var(--red);font-size:13px;margin-top:6px}
+.edit{display:grid;gap:8px;margin-top:8px}
+.edit .o{display:flex;gap:8px;align-items:center}
+.edit .o input[type=text]{flex:1}
+.empty{text-align:center;color:var(--sub);margin-top:18vh}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:14px;display:none;font-weight:700}
+@media(max-width:760px){body{grid-template-columns:1fr;height:auto}aside{border-right:0;border-bottom:1px solid var(--line)}main{overflow:visible}}
+.map{width:54px;height:40px;object-fit:contain;vertical-align:middle;background:color-mix(in srgb,var(--ink) 5%,transparent);border-radius:8px}
+</style>
+</head>
+<body>
+<aside>
+  <h1>🧠 Question Studio</h1>
+  <div class="sub">QuizVault question bank editor. Works offline.</div>
+  <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+    <button class="btn" id="openBtn">Open bank folder</button>
+    <label class="btn ghost" style="display:inline-block" title="Read-only fallback for browsers without folder access">Read only<input id="dirInput" type="file" webkitdirectory hidden></label>
+  </div>
+  <div class="sub" style="margin-top:8px" id="status">Pick the <b>question_bank</b> folder (Chrome or Edge can save edits).</div>
+  <div class="label">Categories</div>
+  <div id="cats"></div>
+</aside>
+<main>
+  <div class="bar">
+    <input type="search" id="search" placeholder="Search questions, options, explanations, ids">
+    <select id="diff"><option value="">All difficulties</option><option>easy</option><option>medium</option><option>hard</option></select>
+    <label class="sub"><input type="checkbox" id="onlyIssues"> Issues only</label>
+    <button class="btn sm" id="addBtn" disabled>+ Add question</button>
+    <button class="btn sm" id="saveBtn" style="--a:var(--teal)" disabled>Save changes</button>
+  </div>
+  <div id="summary" class="sub"></div>
+  <div id="list"><div class="empty">Open the bank folder to start.</div></div>
+</main>
+<div id="toast"></div>
+<script>
+// Mirrors question_bank/lib/bank.dart rules (keep in sync; bank.dart is the source of truth).
+const RULES={maxQuestion:250,maxOption:100,maxExplanation:400,difficulties:['easy','medium','hard'],
+  id:/^[a-z0-9]+(_[a-z0-9]+)*$/,junk:/\[(?:web|cite|source)?:?\s*\d+(?:\s*,\s*\d+)*\]|https?:\/\/|\*\*|__|\[[^\]]*\]\(/i};
+const S={root:null,readOnly:true,cats:[],sel:null,editing:null,dirty:new Set(),maps:null};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const toast=m=>{const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',2600)};
+
+function normalize(t){const l=t.toLowerCase().trim();const s=l.replace(/[^\p{L}\p{N}\s]/gu,'');return (s.trim()?s:l).replace(/\s+/g,' ').trim()}
+function dupKey(q){if(q.type==='map'&&q.map)return 'map:'+q.map;return normalize(q.question||'')+'|'+[...(q.options||[])].map(o=>o.trim().toLowerCase()).sort().join('|')}
+
+function issuesFor(q,cat,ctx){
+  const e=[],o=q.options||[],n=cat.meta.optionsPerQuestion||4;
+  if(!q.id)e.push('missing id');else if(!RULES.id.test(q.id))e.push('id must be snake_case');
+  if(ctx.ids.get(q.id)>1)e.push('id used more than once');
+  if(!(q.question||'').trim())e.push('question is empty');
+  if((q.question||'').length>RULES.maxQuestion)e.push('question too long');
+  if(o.length!==n)e.push(`needs ${n} options, has ${o.length}`);
+  const low=o.map(x=>x.trim().toLowerCase());if(new Set(low).size!==low.length)e.push('options not distinct');
+  if(o.some(x=>!x.trim()))e.push('empty option');
+  if(o.some(x=>x.length>RULES.maxOption))e.push('option too long');
+  if(!Number.isInteger(q.answer)||q.answer<0||q.answer>=o.length)e.push('answer index out of range');
+  if(!(q.explanation||'').trim())e.push('explanation is empty');
+  if((q.explanation||'').length>RULES.maxExplanation)e.push('explanation too long');
+  if(!RULES.difficulties.includes(q.difficulty))e.push('bad difficulty');
+  if([q.question,q.explanation,...o].some(t=>RULES.junk.test(t||'')))e.push('citation, link or markdown');
+  if(ctx.dups.get(dupKey(q))>1)e.push('duplicate question');
+  if(q.type==='map'&&S.maps&&!S.maps.has(q.map))e.push(`map ${q.map}.svg not found`);
+  return e;
+}
+function context(){const ids=new Map(),dups=new Map();
+  for(const c of S.cats)for(const s of c.subs)for(const q of s.data.questions){ids.set(q.id,(ids.get(q.id)||0)+1);const k=dupKey(q);dups.set(k,(dups.get(k)||0)+1)}
+  return{ids,dups}}
+
+// ── Loading ─────────────────────────────────────────────
+$('openBtn').onclick=async()=>{
+  if(!window.showDirectoryPicker){toast('This browser can\'t save. Use "Read only" or open in Chrome/Edge.');return}
+  try{const dir=await showDirectoryPicker({mode:'readwrite'});await loadFromHandle(dir)}catch(e){if(e.name!=='AbortError')toast(e.message)}
+};
+async function loadFromHandle(dir){
+  let catsDir;try{catsDir=await dir.getDirectoryHandle('categories')}catch{toast('No categories/ folder here. Pick the question_bank folder.');return}
+  const cats=[];
+  for await(const [name,h] of catsDir.entries()){
+    if(h.kind!=='directory')continue;
+    let meta;try{meta=JSON.parse(await (await (await h.getFileHandle('_category.json')).getFile()).text())}catch{continue}
+    const subs=[];
+    for await(const [fn,fh] of h.entries()){
+      if(fh.kind!=='file'||!fn.endsWith('.json')||fn.startsWith('_'))continue;
+      try{subs.push({file:fn,handle:fh,data:JSON.parse(await (await fh.getFile()).text())})}catch{toast('Bad JSON in '+name+'/'+fn)}
+    }
+    subs.sort((a,b)=>a.file.localeCompare(b.file));cats.push({id:meta.id,dir:name,meta,subs});
+  }
+  S.maps=await loadMaps(dir);
+  finishLoad(cats,dir,false);
+}
+async function loadMaps(dir){
+  // Map SVGs live in maps/ in the bank repo, or ../assets/data/allmaps in the app repo (not reachable from here).
+  try{const m=await dir.getDirectoryHandle('maps');const set=new Set();for await(const [n] of m.entries())if(n.endsWith('.svg'))set.add(n.slice(0,-4));return set}catch{return null}
+}
+$('dirInput').onchange=async e=>{
+  const files=[...e.target.files];const byCat={};
+  for(const f of files){const p=f.webkitRelativePath.split('/');const i=p.indexOf('categories');if(i<0||p.length!==i+3||!p[i+2].endsWith('.json'))continue;
+    (byCat[p[i+1]]??={subs:[]});const j=JSON.parse(await f.text());
+    if(p[i+2]==='_category.json')byCat[p[i+1]].meta=j;else byCat[p[i+1]].subs.push({file:p[i+2],data:j})}
+  const cats=Object.entries(byCat).filter(([,v])=>v.meta).map(([d,v])=>({id:v.meta.id,dir:d,meta:v.meta,subs:v.subs.sort((a,b)=>a.file.localeCompare(b.file))}));
+  finishLoad(cats,null,true);
+};
+function finishLoad(cats,root,readOnly){
+  cats.sort((a,b)=>(a.meta.order??0)-(b.meta.order??0));
+  Object.assign(S,{cats,root,readOnly,sel:cats[0]?{c:0,s:null}:null,editing:null});S.dirty.clear();
+  const n=cats.reduce((a,c)=>a+c.subs.reduce((b,s)=>b+s.data.questions.length,0),0);
+  $('status').innerHTML=`${cats.length} categories · ${n} questions${readOnly?' · <b>read only</b>':''}`;
+  render();
+}
+
+// ── Rendering ───────────────────────────────────────────
+function render(){renderCats();renderList();$('saveBtn').disabled=S.readOnly||!S.dirty.size;$('addBtn').disabled=S.readOnly||!S.sel||S.sel.s===null}
+function renderCats(){
+  const ctx=context();
+  $('cats').innerHTML=S.cats.map((c,ci)=>{
+    const qs=c.subs.flatMap(s=>s.data.questions);const bad=qs.filter(q=>issuesFor(q,c,ctx).length).length;
+    const on=S.sel&&S.sel.c===ci;
+    return `<div class="cat ${on&&S.sel.s===null?'on':''}" data-c="${ci}"><span>${esc(c.meta.icon)} ${esc(c.meta.name)}</span><span class="count">${qs.length}${bad?` <span class="bad">· ${bad}⚠</span>`:''}</span></div>`+
+      (on?c.subs.map((s,si)=>`<div class="cat subc ${S.sel.s===si?'on':''}" data-c="${ci}" data-s="${si}"><span>${esc(s.data.icon||'')} ${esc(s.data.name)}</span><span class="count">${s.data.questions.length}${S.dirty.has(s)?' ●':''}</span></div>`).join(''):'');
+  }).join('');
+  $('cats').querySelectorAll('.cat').forEach(el=>el.onclick=()=>{S.sel={c:+el.dataset.c,s:el.dataset.s===undefined?null:+el.dataset.s};S.editing=null;render()});
+}
+function visible(){
+  if(!S.sel)return[];const c=S.cats[S.sel.c];const subs=S.sel.s===null?c.subs:[c.subs[S.sel.s]];
+  const term=$('search').value.trim().toLowerCase(),d=$('diff').value,only=$('onlyIssues').checked,ctx=context();
+  const out=[];
+  for(const s of subs)for(const q of s.data.questions){
+    const iss=issuesFor(q,c,ctx);
+    if(d&&q.difficulty!==d)continue;if(only&&!iss.length)continue;
+    if(term&&![q.id,q.question,q.explanation,...(q.options||[])].some(t=>(t||'').toLowerCase().includes(term)))continue;
+    out.push({c,s,q,iss});
+  }
+  return out;
+}
+function renderList(){
+  if(!S.sel){$('list').innerHTML='<div class="empty">Open the bank folder to start.</div>';$('summary').textContent='';return}
+  const rows=visible(),c=S.cats[S.sel.c];
+  const counts={easy:0,medium:0,hard:0};for(const r of rows)counts[r.q.difficulty]=(counts[r.q.difficulty]||0)+1;
+  $('summary').innerHTML=`<b>${esc(c.meta.name)}</b>${S.sel.s!==null?' › '+esc(c.subs[S.sel.s].data.name):''} · ${rows.length} shown · easy ${counts.easy} · medium ${counts.medium} · hard ${counts.hard}${S.sel.s===null&&!S.readOnly?' · pick a subcategory to add questions':''}`;
+  $('list').innerHTML=rows.slice(0,400).map(r=>S.editing===r.q?editor(r):card(r)).join('')+(rows.length>400?`<div class="sub">Showing 400 of ${rows.length}. Narrow the search.</div>`:'');
+  $('list').querySelectorAll('[data-act]').forEach(b=>b.onclick=()=>act(b.dataset.act,b.dataset.id));
+}
+function card({s,q,iss}){
+  const map=q.type==='map'?` <span class="sub">map: ${esc(q.map)}</span>`:'';
+  return `<div class="q ${iss.length?'err':''} ${S.dirty.has(s)&&q._dirty?'dirty':''}"><div class="qh"><span class="pill ${esc(q.difficulty)}">${esc(q.difficulty)}</span><span>${esc(q.id)}</span><span>${esc(s.data.name)}</span>${map}
+  ${S.readOnly?'':`<span class="sp"><button class="btn sm ghost" data-act="edit" data-id="${esc(q.id)}">Edit</button></span>`}</div>
+  <div class="qt">${esc(q.question)}</div>${(q.options||[]).map((o,i)=>`<span class="opt ${i===q.answer?'ok':''}">${i===q.answer?'✓ ':''}${esc(o)}</span>`).join('')}
+  <div class="ex">${esc(q.explanation)}</div>${iss.length?`<div class="issues">⚠ ${iss.map(esc).join(' · ')}</div>`:''}</div>`;
+}
+function editor({c,q}){
+  const n=c.meta.optionsPerQuestion||4;const opts=[...(q.options||[])];while(opts.length<n)opts.push('');
+  return `<div class="q dirty"><div class="qh"><b>Editing ${esc(q.id)}</b></div><div class="edit">
+  <textarea id="eQ" rows="2" placeholder="Question">${esc(q.question)}</textarea>
+  ${opts.slice(0,n).map((o,i)=>`<div class="o"><input type="radio" name="eA" value="${i}" ${i===q.answer?'checked':''} title="Correct answer"><input type="text" class="eO" value="${esc(o)}" placeholder="Option ${i+1}"></div>`).join('')}
+  <textarea id="eE" rows="2" placeholder="Explanation: one fact, no citations">${esc(q.explanation)}</textarea>
+  <div style="display:flex;gap:8px;align-items:center"><select id="eD">${RULES.difficulties.map(d=>`<option ${d===q.difficulty?'selected':''}>${d}</option>`).join('')}</select>
+  <span style="margin-left:auto;display:flex;gap:8px"><button class="btn sm ghost" data-act="cancel" data-id="${esc(q.id)}">Cancel</button><button class="btn sm" style="--a:var(--teal)" data-act="apply" data-id="${esc(q.id)}">Done</button></span></div></div></div>`;
+}
+function find(id){for(const c of S.cats)for(const s of c.subs){const q=s.data.questions.find(x=>x.id===id);if(q)return{c,s,q}}return null}
+function act(a,id){
+  const r=find(id);if(!r)return;
+  if(a==='edit'){S.editing=r.q}
+  else if(a==='cancel'){if(r.q._new&&!r.q.question){r.s.data.questions.splice(r.s.data.questions.indexOf(r.q),1)}S.editing=null}
+  else if(a==='apply'){
+    r.q.question=$('eQ').value.trim();r.q.options=[...document.querySelectorAll('.eO')].map(i=>i.value.trim());
+    const a2=document.querySelector('input[name=eA]:checked');r.q.answer=a2?+a2.value:-1;
+    r.q.explanation=$('eE').value.trim();r.q.difficulty=$('eD').value;r.q._dirty=true;delete r.q._new;
+    S.dirty.add(r.s);S.editing=null;
+  }
+  render();
+}
+$('addBtn').onclick=()=>{
+  const c=S.cats[S.sel.c],s=c.subs[S.sel.s];const all=new Set(S.cats.flatMap(x=>x.subs.flatMap(y=>y.data.questions.map(q=>q.id))));
+  const re=new RegExp('^'+s.data.id+'_(\\d+)$');let max=0;for(const id of all){const m=id.match(re);if(m)max=Math.max(max,+m[1])}
+  let n=max+1,id;do{id=`${s.data.id}_${String(n++).padStart(3,'0')}`}while(all.has(id));
+  const q={id,question:'',options:Array(c.meta.optionsPerQuestion||4).fill(''),answer:0,explanation:'',difficulty:'easy',_new:true};
+  s.data.questions.push(q);S.editing=q;$('search').value='';$('diff').value='';$('onlyIssues').checked=false;render();
+  $('eQ')?.scrollIntoView({block:'center'});$('eQ')?.focus();
+};
+$('saveBtn').onclick=async()=>{
+  let saved=0;
+  for(const s of [...S.dirty]){
+    const clean={...s.data,questions:s.data.questions.map(({_dirty,_new,...q})=>q)};
+    try{const w=await s.handle.createWritable();await w.write(JSON.stringify(clean,null,2)+'\n');await w.close();
+      s.data.questions.forEach(q=>delete q._dirty);S.dirty.delete(s);saved++}catch(e){toast('Save failed: '+e.message);break}
+  }
+  if(saved)toast(`Saved ${saved} file${saved>1?'s':''}. Run "dart run tool/bank.dart validate" before committing.`);render();
+};
+['search','diff','onlyIssues'].forEach(id=>$(id).addEventListener('input',()=>{S.editing=null;renderList()}));
+window.addEventListener('beforeunload',e=>{if(S.dirty.size){e.preventDefault();e.returnValue=''}});
+</script>
+</body>
+</html>

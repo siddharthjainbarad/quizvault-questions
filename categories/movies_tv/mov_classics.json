@@ -1,0 +1,2322 @@
+{
+  "id": "mov_classics",
+  "name": "Hollywood Classics",
+  "icon": "🎞️",
+  "color": "#EF5350",
+  "questions": [
+    {
+      "id": "mov_classics_101",
+      "question": "Who directed 'Jaws' (1975)?",
+      "options": [
+        "Ridley Scott",
+        "Steven Spielberg",
+        "George Lucas",
+        "Martin Scorsese"
+      ],
+      "answer": 1,
+      "explanation": "Jaws is considered the first summer blockbuster.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_102",
+      "question": "Who directed 'The Godfather' (1972)?",
+      "options": [
+        "Brian De Palma",
+        "Martin Scorsese",
+        "Francis Ford Coppola",
+        "Sergio Leone"
+      ],
+      "answer": 2,
+      "explanation": "It won the Oscar for Best Picture.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_103",
+      "question": "Who played Vito Corleone in 'The Godfather'?",
+      "options": [
+        "James Caan",
+        "Marlon Brando",
+        "Robert De Niro",
+        "Al Pacino"
+      ],
+      "answer": 1,
+      "explanation": "Brando won Best Actor for the role.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_104",
+      "question": "Who played Rick Blaine in 'Casablanca'?",
+      "options": [
+        "Clark Gable",
+        "Humphrey Bogart",
+        "Cary Grant",
+        "James Stewart"
+      ],
+      "answer": 1,
+      "explanation": "Casablanca was released in 1942.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_105",
+      "question": "Who directed 'Psycho' (1960)?",
+      "options": [
+        "Orson Welles",
+        "Alfred Hitchcock",
+        "Stanley Kubrick",
+        "Billy Wilder"
+      ],
+      "answer": 1,
+      "explanation": "Its shower scene is iconic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_106",
+      "question": "'Gone with the Wind' is set during which war?",
+      "options": [
+        "War of Independence",
+        "World War II",
+        "World War I",
+        "American Civil War"
+      ],
+      "answer": 3,
+      "explanation": "It follows Scarlett O'Hara in Georgia.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_107",
+      "question": "Who directed 'Titanic' (1997)?",
+      "options": [
+        "Peter Jackson",
+        "Ron Howard",
+        "James Cameron",
+        "Steven Spielberg"
+      ],
+      "answer": 2,
+      "explanation": "Cameron also directed Avatar.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_108",
+      "question": "Who played Jack Dawson in 'Titanic'?",
+      "options": [
+        "Brad Pitt",
+        "Matt Damon",
+        "Leonardo DiCaprio",
+        "Johnny Depp"
+      ],
+      "answer": 2,
+      "explanation": "Kate Winslet played Rose.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_109",
+      "question": "Who played Dorothy in 'The Wizard of Oz' (1939)?",
+      "options": [
+        "Bette Davis",
+        "Shirley Temple",
+        "Vivien Leigh",
+        "Judy Garland"
+      ],
+      "answer": 3,
+      "explanation": "She sang 'Over the Rainbow'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_110",
+      "question": "Who created the 'Star Wars' franchise?",
+      "options": [
+        "Steven Spielberg",
+        "George Lucas",
+        "J.J. Abrams",
+        "James Cameron"
+      ],
+      "answer": 1,
+      "explanation": "The first film released in 1977.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_111",
+      "question": "In 'Star Wars', Darth Vader is the father of which character?",
+      "options": [
+        "Obi-Wan Kenobi",
+        "Han Solo",
+        "Yoda",
+        "Luke Skywalker"
+      ],
+      "answer": 3,
+      "explanation": "Revealed in The Empire Strikes Back.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_112",
+      "question": "Which car is the time machine in 'Back to the Future'?",
+      "options": [
+        "Porsche 911",
+        "Chevrolet Camaro",
+        "DeLorean",
+        "Ford Mustang"
+      ],
+      "answer": 2,
+      "explanation": "It needs 88 mph to time travel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_113",
+      "question": "'Jurassic Park' is based on a novel by whom?",
+      "options": [
+        "Dan Brown",
+        "Stephen King",
+        "Michael Crichton",
+        "Tom Clancy"
+      ],
+      "answer": 2,
+      "explanation": "The novel was published in 1990.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_114",
+      "question": "Who played the title role in 'Forrest Gump'?",
+      "options": [
+        "Robin Williams",
+        "Tom Cruise",
+        "Kevin Costner",
+        "Tom Hanks"
+      ],
+      "answer": 3,
+      "explanation": "Hanks won Best Actor for it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_115",
+      "question": "'The Shawshank Redemption' is based on a story by whom?",
+      "options": [
+        "John Grisham",
+        "Mario Puzo",
+        "Michael Crichton",
+        "Stephen King"
+      ],
+      "answer": 3,
+      "explanation": "It adapts the novella Rita Hayworth and Shawshank Redemption.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_116",
+      "question": "Who wrote and starred in 'Rocky' (1976)?",
+      "options": [
+        "Sylvester Stallone",
+        "Bruce Willis",
+        "Robert De Niro",
+        "Arnold Schwarzenegger"
+      ],
+      "answer": 0,
+      "explanation": "Rocky won Best Picture.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_117",
+      "question": "Who directed 'Pulp Fiction'?",
+      "options": [
+        "David Fincher",
+        "Quentin Tarantino",
+        "Guy Ritchie",
+        "Coen brothers"
+      ],
+      "answer": 1,
+      "explanation": "It won the Palme d'Or in 1994.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_118",
+      "question": "Who played Neo in 'The Matrix'?",
+      "options": [
+        "Will Smith",
+        "Tom Cruise",
+        "Keanu Reeves",
+        "Brad Pitt"
+      ],
+      "answer": 2,
+      "explanation": "The Matrix was released in 1999.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_119",
+      "question": "Which film features a choice between a red pill and a blue pill?",
+      "options": [
+        "Blade Runner",
+        "Inception",
+        "The Matrix",
+        "Total Recall"
+      ],
+      "answer": 2,
+      "explanation": "Morpheus offers Neo the choice.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_120",
+      "question": "'Schindler's List' is set during which historical event?",
+      "options": [
+        "The Holocaust",
+        "The Cold War",
+        "The Great Depression",
+        "The Vietnam War"
+      ],
+      "answer": 0,
+      "explanation": "Spielberg won Best Director for it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_121",
+      "question": "What is the famous last word spoken in 'Citizen Kane'?",
+      "options": [
+        "Mother",
+        "Xanadu",
+        "Rosebud",
+        "Goodbye"
+      ],
+      "answer": 2,
+      "explanation": "Rosebud drives the film's mystery.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_122",
+      "question": "Who starred in and co-directed 'Singin' in the Rain' (1952)?",
+      "options": [
+        "Dean Martin",
+        "Frank Sinatra",
+        "Gene Kelly",
+        "Fred Astaire"
+      ],
+      "answer": 2,
+      "explanation": "He co-directed it with Stanley Donen.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_123",
+      "question": "Who directed 'Lawrence of Arabia'?",
+      "options": [
+        "Stanley Kubrick",
+        "John Ford",
+        "David Lean",
+        "Billy Wilder"
+      ],
+      "answer": 2,
+      "explanation": "It won seven Oscars.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_124",
+      "question": "Which 1942 film is set in a nightclub run by Rick Blaine?",
+      "options": [
+        "Citizen Kane",
+        "Gone with the Wind",
+        "Casablanca",
+        "The Maltese Falcon"
+      ],
+      "answer": 2,
+      "explanation": "Humphrey Bogart played Rick opposite Ingrid Bergman.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_125",
+      "question": "Who directed '2001: A Space Odyssey'?",
+      "options": [
+        "Steven Spielberg",
+        "Stanley Kubrick",
+        "George Lucas",
+        "Ridley Scott"
+      ],
+      "answer": 1,
+      "explanation": "It was released in 1968.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_126",
+      "question": "The computer HAL 9000 appears in which film?",
+      "options": [
+        "The Terminator",
+        "2001: A Space Odyssey",
+        "Blade Runner",
+        "Alien"
+      ],
+      "answer": 1,
+      "explanation": "HAL refuses to open the pod bay doors.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_127",
+      "question": "Who played Hannibal Lecter in 'The Silence of the Lambs'?",
+      "options": [
+        "Jack Nicholson",
+        "Christopher Walken",
+        "Anthony Hopkins",
+        "Gary Oldman"
+      ],
+      "answer": 2,
+      "explanation": "He won Best Actor with about 16 minutes on screen.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_128",
+      "question": "What was Charlie Chaplin's most famous character?",
+      "options": [
+        "The Tramp",
+        "The Kid",
+        "Mr. Bean",
+        "The Great Dictator"
+      ],
+      "answer": 0,
+      "explanation": "The Tramp had a bowler hat and cane.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_129",
+      "question": "Who starred as Holly Golightly in 'Breakfast at Tiffany's'?",
+      "options": [
+        "Audrey Hepburn",
+        "Elizabeth Taylor",
+        "Marilyn Monroe",
+        "Grace Kelly"
+      ],
+      "answer": 0,
+      "explanation": "The film was released in 1961.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_130",
+      "question": "Who directed 'E.T. the Extra-Terrestrial'?",
+      "options": [
+        "Robert Zemeckis",
+        "Ron Howard",
+        "George Lucas",
+        "Steven Spielberg"
+      ],
+      "answer": 3,
+      "explanation": "E.T. was released in 1982.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_131",
+      "question": "Who directed 'Back to the Future'?",
+      "options": [
+        "Steven Spielberg",
+        "Robert Zemeckis",
+        "Ivan Reitman",
+        "John Hughes"
+      ],
+      "answer": 1,
+      "explanation": "Zemeckis also directed Forrest Gump.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_132",
+      "question": "Who directed 'Alien' (1979) and 'Blade Runner' (1982)?",
+      "options": [
+        "James Cameron",
+        "David Lynch",
+        "John Carpenter",
+        "Ridley Scott"
+      ],
+      "answer": 3,
+      "explanation": "Ridley Scott later directed Gladiator.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_133",
+      "question": "Which 1939 film was the first colour film to win Best Picture?",
+      "options": [
+        "The Wizard of Oz",
+        "Gone with the Wind",
+        "Casablanca",
+        "Ben-Hur"
+      ],
+      "answer": 1,
+      "explanation": "It was shot in Technicolor.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_134",
+      "question": "In 'The Terminator', who played the Terminator?",
+      "options": [
+        "Arnold Schwarzenegger",
+        "Jean-Claude Van Damme",
+        "Sylvester Stallone",
+        "Dolph Lundgren"
+      ],
+      "answer": 0,
+      "explanation": "The film was released in 1984.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_135",
+      "question": "'Some Like It Hot' (1959) starred which actress?",
+      "options": [
+        "Grace Kelly",
+        "Audrey Hepburn",
+        "Marilyn Monroe",
+        "Doris Day"
+      ],
+      "answer": 2,
+      "explanation": "It was directed by Billy Wilder.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_136",
+      "question": "Which actor played police chief Martin Brody in 'Jaws'?",
+      "options": [
+        "Gene Hackman",
+        "Robert Shaw",
+        "Roy Scheider",
+        "Richard Dreyfuss"
+      ],
+      "answer": 2,
+      "explanation": "Roy Scheider starred as Chief Brody alongside Richard Dreyfuss and Robert Shaw.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_137",
+      "question": "What is the name of the shark hunter's boat in 'Jaws'?",
+      "options": [
+        "Orca",
+        "Sea Wolf",
+        "Neptune",
+        "Pequod"
+      ],
+      "answer": 0,
+      "explanation": "Quint's fishing boat is named the Orca, after the killer whale.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_138",
+      "question": "Which actor played Michael Corleone in 'The Godfather' (1972)?",
+      "options": [
+        "Robert De Niro",
+        "Al Pacino",
+        "James Caan",
+        "John Cazale"
+      ],
+      "answer": 1,
+      "explanation": "Al Pacino played Michael, the youngest Corleone son who becomes the new Don.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_139",
+      "question": "Who wrote the novel 'The Godfather'?",
+      "options": [
+        "Mario Puzo",
+        "Gay Talese",
+        "Francis Ford Coppola",
+        "Nicholas Pileggi"
+      ],
+      "answer": 0,
+      "explanation": "Mario Puzo wrote the 1969 novel and co-wrote the screenplay with Coppola.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_140",
+      "question": "Which actor played the young Vito Corleone in 'The Godfather Part II' (1974)?",
+      "options": [
+        "Al Pacino",
+        "Ray Liotta",
+        "Robert De Niro",
+        "Joe Pesci"
+      ],
+      "answer": 2,
+      "explanation": "Robert De Niro played Vito as a young man in the flashback scenes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_141",
+      "question": "In which city is 'Casablanca' (1942) set?",
+      "options": [
+        "Casablanca, Morocco",
+        "Algiers, Algeria",
+        "Tunis, Tunisia",
+        "Tangier, Morocco"
+      ],
+      "answer": 0,
+      "explanation": "The film is set in Vichy-controlled Casablanca in French Morocco during World War II.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_142",
+      "question": "What is the name of Rick's nightclub in 'Casablanca'?",
+      "options": [
+        "The Blue Parrot",
+        "Rick's Café Américain",
+        "Café de Paris",
+        "The Moroccan Room"
+      ],
+      "answer": 1,
+      "explanation": "Rick Blaine runs Rick's Café Américain, while the Blue Parrot is Ferrari's rival establishment.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_143",
+      "question": "Who directed 'Casablanca' (1942)?",
+      "options": [
+        "Howard Hawks",
+        "William Wyler",
+        "Michael Curtiz",
+        "John Huston"
+      ],
+      "answer": 2,
+      "explanation": "Hungarian-born Michael Curtiz directed the wartime classic for Warner Bros.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_144",
+      "question": "Which song does pianist Sam play for Ilsa in 'Casablanca', to Rick's displeasure?",
+      "options": [
+        "As Time Goes By",
+        "Over the Rainbow",
+        "Moonlight Serenade",
+        "La Vie en Rose"
+      ],
+      "answer": 0,
+      "explanation": "'As Time Goes By' reminds Rick and Ilsa of their romance in Paris.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_145",
+      "question": "Which actress played Marion Crane, the victim of the famous shower scene in 'Psycho'?",
+      "options": [
+        "Vera Miles",
+        "Tippi Hedren",
+        "Janet Leigh",
+        "Grace Kelly"
+      ],
+      "answer": 2,
+      "explanation": "Janet Leigh played Marion Crane, killed in the iconic shower scene.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_146",
+      "question": "What is the name of the O'Hara family plantation in 'Gone with the Wind'?",
+      "options": [
+        "Tara",
+        "Magnolia Hall",
+        "Oakwood",
+        "Twelve Oaks"
+      ],
+      "answer": 0,
+      "explanation": "Tara is the O'Hara plantation in Georgia, while Twelve Oaks belongs to the Wilkes family.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_147",
+      "question": "Which actor played Rhett Butler in 'Gone with the Wind'?",
+      "options": [
+        "Clark Gable",
+        "Gary Cooper",
+        "Errol Flynn",
+        "Cary Grant"
+      ],
+      "answer": 0,
+      "explanation": "Clark Gable played the dashing blockade runner Rhett Butler.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_148",
+      "question": "In 'Gone with the Wind', who is Scarlett's gentle sister-in-law, married to Ashley Wilkes?",
+      "options": [
+        "Suellen O'Hara",
+        "Melanie Hamilton",
+        "India Wilkes",
+        "Belle Watling"
+      ],
+      "answer": 1,
+      "explanation": "Olivia de Havilland played the kind-hearted Melanie Hamilton Wilkes.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_149",
+      "question": "Which actress played Rose DeWitt Bukater in 'Titanic' (1997)?",
+      "options": [
+        "Kate Winslet",
+        "Helena Bonham Carter",
+        "Gwyneth Paltrow",
+        "Claire Danes"
+      ],
+      "answer": 0,
+      "explanation": "Kate Winslet played young Rose opposite Leonardo DiCaprio.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_150",
+      "question": "In 'Titanic' (1997), what is the name of the blue diamond necklace at the centre of the story?",
+      "options": [
+        "Heart of the Ocean",
+        "Blue Empress",
+        "Eye of the Sea",
+        "Star of India"
+      ],
+      "answer": 0,
+      "explanation": "Old Rose reveals she kept the Heart of the Ocean and drops it into the sea.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_151",
+      "question": "In 'The Wizard of Oz' (1939), what colour are Dorothy's magic slippers?",
+      "options": [
+        "Gold",
+        "Silver",
+        "Ruby red",
+        "Emerald green"
+      ],
+      "answer": 2,
+      "explanation": "The film changed the silver shoes of L. Frank Baum's book to ruby slippers to show off Technicolor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_152",
+      "question": "What is the name of Dorothy's dog in 'The Wizard of Oz'?",
+      "options": [
+        "Benji",
+        "Toto",
+        "Spot",
+        "Rex"
+      ],
+      "answer": 1,
+      "explanation": "Dorothy's little terrier is called Toto.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_153",
+      "question": "Which character in 'The Wizard of Oz' wants a heart?",
+      "options": [
+        "The Tin Man",
+        "The Scarecrow",
+        "The Wizard",
+        "The Cowardly Lion"
+      ],
+      "answer": 0,
+      "explanation": "The Tin Man seeks a heart, the Scarecrow a brain and the Lion courage.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_154",
+      "question": "Which actor played the Scarecrow in 'The Wizard of Oz' (1939)?",
+      "options": [
+        "Ray Bolger",
+        "Bert Lahr",
+        "Frank Morgan",
+        "Jack Haley"
+      ],
+      "answer": 0,
+      "explanation": "Ray Bolger played the Scarecrow, Jack Haley the Tin Man and Bert Lahr the Cowardly Lion.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_155",
+      "question": "Which actress played the Wicked Witch of the West in 'The Wizard of Oz' (1939)?",
+      "options": [
+        "Billie Burke",
+        "Clara Blandick",
+        "Judy Garland",
+        "Margaret Hamilton"
+      ],
+      "answer": 3,
+      "explanation": "Margaret Hamilton played the witch, while Billie Burke played Glinda.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_156",
+      "question": "On which desert planet does Luke Skywalker grow up in 'Star Wars' (1977)?",
+      "options": [
+        "Tatooine",
+        "Endor",
+        "Hoth",
+        "Dagobah"
+      ],
+      "answer": 0,
+      "explanation": "Luke lives with his aunt and uncle on a moisture farm on Tatooine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_157",
+      "question": "In 'Return of the Jedi' (1983), which small furry creatures help the Rebels on the forest moon of Endor?",
+      "options": [
+        "Ewoks",
+        "Gungans",
+        "Jawas",
+        "Wookiees"
+      ],
+      "answer": 0,
+      "explanation": "The Ewoks help the Rebel Alliance defeat Imperial forces on Endor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_158",
+      "question": "In 'Back to the Future' (1985), what speed must the DeLorean reach to travel through time?",
+      "options": [
+        "100 mph",
+        "66 mph",
+        "88 mph",
+        "121 mph"
+      ],
+      "answer": 2,
+      "explanation": "Doc Brown's time machine activates when the DeLorean hits 88 miles per hour.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_159",
+      "question": "In 'Back to the Future', what fuel does Doc Brown originally use to power the DeLorean time machine?",
+      "options": [
+        "Gasoline",
+        "Plutonium",
+        "Uranium",
+        "Hydrogen"
+      ],
+      "answer": 1,
+      "explanation": "Doc obtained plutonium from Libyan terrorists, forcing Marty to use a lightning strike in 1955.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_160",
+      "question": "Which actor played paleontologist Alan Grant in 'Jurassic Park' (1993)?",
+      "options": [
+        "Bob Peck",
+        "Richard Attenborough",
+        "Jeff Goldblum",
+        "Sam Neill"
+      ],
+      "answer": 3,
+      "explanation": "Sam Neill played Dr Alan Grant, while Jeff Goldblum played mathematician Ian Malcolm.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_161",
+      "question": "What is the name of the fictional island where 'Jurassic Park' is located?",
+      "options": [
+        "Isla Sorna",
+        "Isla Mira",
+        "Isla Nublar",
+        "Skull Island"
+      ],
+      "answer": 2,
+      "explanation": "The park is on Isla Nublar off the coast of Costa Rica, while Isla Sorna is Site B in the sequel.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_162",
+      "question": "Which actor played John Hammond, the creator of Jurassic Park?",
+      "options": [
+        "Anthony Hopkins",
+        "Sean Connery",
+        "Richard Attenborough",
+        "Peter O'Toole"
+      ],
+      "answer": 2,
+      "explanation": "Richard Attenborough played the wealthy park founder John Hammond.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_163",
+      "question": "In 'Forrest Gump' (1994), what is the name of the shrimping company Forrest starts?",
+      "options": [
+        "Gump and Dan Shrimp Co.",
+        "Alabama Shrimp Company",
+        "Jenny's Shrimp Co.",
+        "Bubba Gump Shrimp Company"
+      ],
+      "answer": 3,
+      "explanation": "Forrest names the business after his late friend Bubba Blue.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_164",
+      "question": "Which actor played Lieutenant Dan in 'Forrest Gump'?",
+      "options": [
+        "Ed Harris",
+        "Bill Paxton",
+        "Gary Sinise",
+        "Kevin Bacon"
+      ],
+      "answer": 2,
+      "explanation": "Gary Sinise played Forrest's commanding officer Lieutenant Dan Taylor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_165",
+      "question": "Which actor played Ellis 'Red' Redding in 'The Shawshank Redemption'?",
+      "options": [
+        "Samuel L. Jackson",
+        "Morgan Freeman",
+        "Danny Glover",
+        "Denzel Washington"
+      ],
+      "answer": 1,
+      "explanation": "Morgan Freeman played Red, the narrator and Andy's closest friend.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_166",
+      "question": "Where do Andy and Red reunite at the end of 'The Shawshank Redemption'?",
+      "options": [
+        "Rio de Janeiro, Brazil",
+        "Havana, Cuba",
+        "Acapulco, Mexico",
+        "Zihuatanejo, Mexico"
+      ],
+      "answer": 3,
+      "explanation": "The film ends on a Pacific beach at Zihuatanejo, Mexico.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_167",
+      "question": "What is the name of the champion Rocky fights in the original 'Rocky'?",
+      "options": [
+        "Apollo Creed",
+        "Clubber Lang",
+        "Tommy Gunn",
+        "Ivan Drago"
+      ],
+      "answer": 0,
+      "explanation": "Apollo Creed is the heavyweight champion who gives Rocky his title shot.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_168",
+      "question": "In 'Pulp Fiction', what do Vincent and Mia win at Jack Rabbit Slim's?",
+      "options": [
+        "A dance contest trophy",
+        "A karaoke contest",
+        "A milkshake-drinking contest",
+        "A car"
+      ],
+      "answer": 0,
+      "explanation": "Vincent and Mia win the twist contest at the 1950s-themed restaurant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_169",
+      "question": "Which Quentin Tarantino film from 1992 is about a jewel heist gone wrong?",
+      "options": [
+        "Pulp Fiction",
+        "True Romance",
+        "Reservoir Dogs",
+        "Jackie Brown"
+      ],
+      "answer": 2,
+      "explanation": "'Reservoir Dogs' was Tarantino's feature directing debut.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_170",
+      "question": "Which actor played Morpheus in 'The Matrix' (1999)?",
+      "options": [
+        "Wesley Snipes",
+        "Laurence Fishburne",
+        "Hugo Weaving",
+        "Samuel L. Jackson"
+      ],
+      "answer": 1,
+      "explanation": "Laurence Fishburne played Morpheus, while Hugo Weaving played Agent Smith.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_171",
+      "question": "Who directed 'The Matrix' (1999)?",
+      "options": [
+        "The Wachowskis",
+        "Alex Proyas",
+        "James Cameron",
+        "The Coen brothers"
+      ],
+      "answer": 0,
+      "explanation": "The film was written and directed by the Wachowskis.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_172",
+      "question": "Which actor played the sadistic camp commandant Amon Goeth in 'Schindler's List'?",
+      "options": [
+        "Embeth Davidtz",
+        "Ralph Fiennes",
+        "Ben Kingsley",
+        "Liam Neeson"
+      ],
+      "answer": 1,
+      "explanation": "Ralph Fiennes played Amon Goeth, commandant of the Plaszow camp.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_173",
+      "question": "Who directed and starred in 'Citizen Kane' (1941)?",
+      "options": [
+        "Charles Laughton",
+        "Orson Welles",
+        "Joseph Cotten",
+        "John Huston"
+      ],
+      "answer": 1,
+      "explanation": "Orson Welles co-wrote, directed and starred in his debut feature.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_174",
+      "question": "Which actress played Kathy Selden in 'Singin' in the Rain'?",
+      "options": [
+        "Judy Garland",
+        "Leslie Caron",
+        "Cyd Charisse",
+        "Debbie Reynolds"
+      ],
+      "answer": 3,
+      "explanation": "A 19-year-old Debbie Reynolds starred opposite Gene Kelly and Donald O'Connor.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_175",
+      "question": "Which actor played Sherif Ali in 'Lawrence of Arabia'?",
+      "options": [
+        "José Ferrer",
+        "Alec Guinness",
+        "Anthony Quinn",
+        "Omar Sharif"
+      ],
+      "answer": 3,
+      "explanation": "Egyptian actor Omar Sharif played Sherif Ali, making a memorable entrance out of a mirage.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_176",
+      "question": "Which 1965 David Lean epic stars Omar Sharif as a doctor-poet during the Russian Revolution?",
+      "options": [
+        "Doctor Zhivago",
+        "Ryan's Daughter",
+        "The Bridge on the River Kwai",
+        "A Passage to India"
+      ],
+      "answer": 0,
+      "explanation": "'Doctor Zhivago' is based on Boris Pasternak's novel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_177",
+      "question": "In David Lean's 'The Bridge on the River Kwai' (1957), which actor played Colonel Nicholson?",
+      "options": [
+        "William Holden",
+        "Alec Guinness",
+        "Jack Hawkins",
+        "Sessue Hayakawa"
+      ],
+      "answer": 1,
+      "explanation": "Alec Guinness played the British officer obsessed with building the bridge.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_178",
+      "question": "In '2001: A Space Odyssey' (1968), which planet is the Discovery One mission headed for?",
+      "options": [
+        "Saturn",
+        "Jupiter",
+        "Neptune",
+        "Mars"
+      ],
+      "answer": 1,
+      "explanation": "In the film, Discovery One travels to Jupiter, whereas Clarke's novel uses Saturn.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_179",
+      "question": "Which author co-wrote the screenplay of '2001: A Space Odyssey' with Stanley Kubrick?",
+      "options": [
+        "Ray Bradbury",
+        "Isaac Asimov",
+        "Arthur C. Clarke",
+        "Robert A. Heinlein"
+      ],
+      "answer": 2,
+      "explanation": "Arthur C. Clarke developed the story with Kubrick, partly from his short story 'The Sentinel'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_180",
+      "question": "Which Stanley Kubrick film follows the violent youth Alex DeLarge?",
+      "options": [
+        "A Clockwork Orange",
+        "Barry Lyndon",
+        "Full Metal Jacket",
+        "Eyes Wide Shut"
+      ],
+      "answer": 0,
+      "explanation": "The 1971 film is based on Anthony Burgess's novel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_181",
+      "question": "In Kubrick's 'The Shining' (1980), what is the name of the isolated hotel?",
+      "options": [
+        "The Bates Hotel",
+        "The Overlook Hotel",
+        "The Stanley Hotel",
+        "The Timberline Inn"
+      ],
+      "answer": 1,
+      "explanation": "Jack Torrance becomes winter caretaker of the Overlook Hotel in the Colorado Rockies.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_182",
+      "question": "In 'The Shining', what is the number of the haunted hotel room that Danny is warned about?",
+      "options": [
+        "217",
+        "237",
+        "101",
+        "1408"
+      ],
+      "answer": 1,
+      "explanation": "Kubrick's film uses Room 237, changed from Room 217 in Stephen King's novel.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_183",
+      "question": "Which Stanley Kubrick black comedy features the character General Jack D. Ripper?",
+      "options": [
+        "Spartacus",
+        "Lolita",
+        "Dr. Strangelove",
+        "Paths of Glory"
+      ],
+      "answer": 2,
+      "explanation": "'Dr. Strangelove' (1964) satirizes Cold War nuclear panic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_184",
+      "question": "Which actor played three different roles, including the US President, in 'Dr. Strangelove'?",
+      "options": [
+        "Slim Pickens",
+        "Peter Sellers",
+        "Sterling Hayden",
+        "George C. Scott"
+      ],
+      "answer": 1,
+      "explanation": "Peter Sellers played Group Captain Mandrake, President Muffley and Dr Strangelove.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_185",
+      "question": "In 'The Silence of the Lambs', what is the nickname of the serial killer Clarice is hunting?",
+      "options": [
+        "Buffalo Bill",
+        "The Tooth Fairy",
+        "The Red Dragon",
+        "Jack the Ripper"
+      ],
+      "answer": 0,
+      "explanation": "Buffalo Bill is the killer Jame Gumb.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_186",
+      "question": "In which 1936 film does Charlie Chaplin's Tramp get caught in the gears of a giant machine?",
+      "options": [
+        "The Gold Rush",
+        "The Kid",
+        "City Lights",
+        "Modern Times"
+      ],
+      "answer": 3,
+      "explanation": "'Modern Times' satirizes industrial life and the assembly line.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_187",
+      "question": "In Chaplin's 'The Gold Rush' (1925), what does the starving Tramp cook and eat?",
+      "options": [
+        "His boot",
+        "A rope",
+        "A candle",
+        "His hat"
+      ],
+      "answer": 0,
+      "explanation": "In a famous scene the Tramp boils his shoe and eats the laces like spaghetti.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_188",
+      "question": "Which 1940 Charlie Chaplin film satirizes Adolf Hitler?",
+      "options": [
+        "Modern Times",
+        "Limelight",
+        "The Great Dictator",
+        "Monsieur Verdoux"
+      ],
+      "answer": 2,
+      "explanation": "Chaplin played both a Jewish barber and the dictator Adenoid Hynkel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_189",
+      "question": "Which silent comedian dangles from a clock face high above the street in 'Safety Last!' (1923)?",
+      "options": [
+        "Buster Keaton",
+        "Stan Laurel",
+        "Harold Lloyd",
+        "Charlie Chaplin"
+      ],
+      "answer": 2,
+      "explanation": "Harold Lloyd's dangling-from-the-clock image is one of silent cinema's most iconic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_190",
+      "question": "Which silent star directed and starred in 'The General' (1926), about a Civil War locomotive chase?",
+      "options": [
+        "Charlie Chaplin",
+        "Harold Lloyd",
+        "Buster Keaton",
+        "Douglas Fairbanks"
+      ],
+      "answer": 2,
+      "explanation": "Buster Keaton played train engineer Johnnie Gray in 'The General'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_191",
+      "question": "In 'Breakfast at Tiffany's' (1961), what is the name of Holly Golightly's pet?",
+      "options": [
+        "Cat",
+        "Tiffany",
+        "Lulu",
+        "Fred"
+      ],
+      "answer": 0,
+      "explanation": "Holly's unnamed ginger cat is simply called Cat.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_192",
+      "question": "'Breakfast at Tiffany's' is based on a novella by which author?",
+      "options": [
+        "F. Scott Fitzgerald",
+        "Truman Capote",
+        "Tennessee Williams",
+        "J. D. Salinger"
+      ],
+      "answer": 1,
+      "explanation": "Truman Capote published the novella in 1958.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_193",
+      "question": "In 'My Fair Lady' (1964), which character does Audrey Hepburn play?",
+      "options": [
+        "Sabrina Fairchild",
+        "Maria von Trapp",
+        "Holly Golightly",
+        "Eliza Doolittle"
+      ],
+      "answer": 3,
+      "explanation": "Hepburn played the Cockney flower girl Eliza Doolittle.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_194",
+      "question": "In 'E.T. the Extra-Terrestrial' (1982), what candy does Elliott use to lure E.T.?",
+      "options": [
+        "M&Ms",
+        "Jelly beans",
+        "Reese's Pieces",
+        "Skittles"
+      ],
+      "answer": 2,
+      "explanation": "Elliott leaves a trail of Reese's Pieces to lure the alien.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_195",
+      "question": "Which actress played Ellen Ripley in 'Alien' (1979)?",
+      "options": [
+        "Linda Hamilton",
+        "Sigourney Weaver",
+        "Jamie Lee Curtis",
+        "Karen Allen"
+      ],
+      "answer": 1,
+      "explanation": "Sigourney Weaver became an action icon as Ripley.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_196",
+      "question": "In 'Blade Runner' (1982), what are the bioengineered humanoids called?",
+      "options": [
+        "Replicants",
+        "Cylons",
+        "Synths",
+        "Androids"
+      ],
+      "answer": 0,
+      "explanation": "Rick Deckard hunts rogue replicants in a future Los Angeles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_197",
+      "question": "'Blade Runner' is based on a novel by which author?",
+      "options": [
+        "Philip K. Dick",
+        "Ray Bradbury",
+        "William Gibson",
+        "Isaac Asimov"
+      ],
+      "answer": 0,
+      "explanation": "It adapts 'Do Androids Dream of Electric Sheep?' by Philip K. Dick.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_198",
+      "question": "Which actor played replicant leader Roy Batty in 'Blade Runner'?",
+      "options": [
+        "Brion James",
+        "Edward James Olmos",
+        "Rutger Hauer",
+        "Harrison Ford"
+      ],
+      "answer": 2,
+      "explanation": "Dutch actor Rutger Hauer played Roy Batty.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_199",
+      "question": "In 'The Terminator' (1984), who is the Terminator sent back in time to kill?",
+      "options": [
+        "Sarah Connor",
+        "Kyle Reese",
+        "John Connor",
+        "Miles Dyson"
+      ],
+      "answer": 0,
+      "explanation": "The Terminator targets Sarah Connor, the future mother of resistance leader John.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_200",
+      "question": "In 'Some Like It Hot' (1959), after witnessing which event do the two musicians disguise themselves as women?",
+      "options": [
+        "The St. Valentine's Day Massacre",
+        "The Hindenburg disaster",
+        "A jailbreak",
+        "A bank robbery"
+      ],
+      "answer": 0,
+      "explanation": "Joe and Jerry flee Chicago gangsters after witnessing the 1929 massacre.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_201",
+      "question": "Who directed both 'Some Like It Hot' and 'The Apartment'?",
+      "options": [
+        "George Cukor",
+        "Preston Sturges",
+        "Billy Wilder",
+        "Frank Capra"
+      ],
+      "answer": 2,
+      "explanation": "Billy Wilder directed both comedies with Jack Lemmon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_202",
+      "question": "In 'Sunset Boulevard' (1950), what is the name of the faded silent film star played by Gloria Swanson?",
+      "options": [
+        "Baby Jane Hudson",
+        "Norma Desmond",
+        "Margo Channing",
+        "Blanche DuBois"
+      ],
+      "answer": 1,
+      "explanation": "Gloria Swanson played Norma Desmond, a forgotten star living in a decaying mansion.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_203",
+      "question": "In 'Sunset Boulevard', where is the dead body of the narrator Joe Gillis seen at the start?",
+      "options": [
+        "On a film set",
+        "Floating in a swimming pool",
+        "In a parked car",
+        "At the foot of a staircase"
+      ],
+      "answer": 1,
+      "explanation": "The film opens with Joe Gillis's body floating face down in Norma Desmond's pool.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_204",
+      "question": "In 'All About Eve' (1950), which actress played the ageing Broadway star Margo Channing?",
+      "options": [
+        "Barbara Stanwyck",
+        "Bette Davis",
+        "Joan Crawford",
+        "Gloria Swanson"
+      ],
+      "answer": 1,
+      "explanation": "Bette Davis starred as Margo Channing, whose career is threatened by Eve Harrington.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_205",
+      "question": "In 'Double Indemnity' (1944), what kind of salesman is Walter Neff?",
+      "options": [
+        "Car salesman",
+        "Vacuum cleaner salesman",
+        "Encyclopedia salesman",
+        "Insurance salesman"
+      ],
+      "answer": 3,
+      "explanation": "Insurance salesman Walter Neff helps Phyllis Dietrichson murder her husband for the payout.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_206",
+      "question": "In 'It's a Wonderful Life' (1946), what is the name of the town where George Bailey lives?",
+      "options": [
+        "Pottersville",
+        "Grover's Corners",
+        "Mayberry",
+        "Bedford Falls"
+      ],
+      "answer": 3,
+      "explanation": "George Bailey lives in Bedford Falls, which becomes Pottersville in the alternate reality.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_207",
+      "question": "In 'It's a Wonderful Life', what is the name of George Bailey's guardian angel?",
+      "options": [
+        "Gabriel",
+        "Harry",
+        "Clarence",
+        "Henry"
+      ],
+      "answer": 2,
+      "explanation": "Clarence Odbody, an angel second class, is trying to earn his wings.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_208",
+      "question": "Which actor played George Bailey in 'It's a Wonderful Life'?",
+      "options": [
+        "Henry Fonda",
+        "Gary Cooper",
+        "James Stewart",
+        "Gregory Peck"
+      ],
+      "answer": 2,
+      "explanation": "James Stewart starred in Frank Capra's Christmas classic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_209",
+      "question": "In Hitchcock's 'North by Northwest' (1959), at which national monument does the climax take place?",
+      "options": [
+        "The Lincoln Memorial",
+        "The Statue of Liberty",
+        "The Hoover Dam",
+        "Mount Rushmore"
+      ],
+      "answer": 3,
+      "explanation": "Cary Grant and Eva Marie Saint scramble across the presidential faces of Mount Rushmore.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_210",
+      "question": "In 'North by Northwest', what attacks Cary Grant's character in an open cornfield?",
+      "options": [
+        "A crop-duster plane",
+        "A tractor",
+        "A pack of dogs",
+        "A swarm of bees"
+      ],
+      "answer": 0,
+      "explanation": "The crop-duster chase is one of Hitchcock's most famous sequences.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_211",
+      "question": "Which actress starred in Hitchcock's 'The Birds' (1963)?",
+      "options": [
+        "Kim Novak",
+        "Eva Marie Saint",
+        "Grace Kelly",
+        "Tippi Hedren"
+      ],
+      "answer": 3,
+      "explanation": "Tippi Hedren played Melanie Daniels in her film debut.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_212",
+      "question": "In which California town is Hitchcock's 'The Birds' set?",
+      "options": [
+        "Monterey",
+        "Bodega Bay",
+        "Half Moon Bay",
+        "Santa Rosa"
+      ],
+      "answer": 1,
+      "explanation": "The bird attacks take place in the coastal town of Bodega Bay.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_213",
+      "question": "Which Daphne du Maurier novel did Hitchcock adapt in 1940, featuring the mansion Manderley?",
+      "options": [
+        "Rebecca",
+        "Jamaica Inn",
+        "Frenchman's Creek",
+        "My Cousin Rachel"
+      ],
+      "answer": 0,
+      "explanation": "'Rebecca' starred Laurence Olivier and Joan Fontaine.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_214",
+      "question": "In 'The Graduate' (1967), which actor played Benjamin Braddock?",
+      "options": [
+        "Warren Beatty",
+        "Jon Voight",
+        "Robert Redford",
+        "Dustin Hoffman"
+      ],
+      "answer": 3,
+      "explanation": "Dustin Hoffman starred as the aimless college graduate.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_215",
+      "question": "Which musical duo provided the songs for 'The Graduate'?",
+      "options": [
+        "The Righteous Brothers",
+        "The Everly Brothers",
+        "Simon and Garfunkel",
+        "Sonny and Cher"
+      ],
+      "answer": 2,
+      "explanation": "The soundtrack features 'Mrs. Robinson' and 'The Sound of Silence'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_216",
+      "question": "In 'Butch Cassidy and the Sundance Kid' (1969), which actor played the Sundance Kid?",
+      "options": [
+        "Robert Redford",
+        "Steve McQueen",
+        "Warren Beatty",
+        "Paul Newman"
+      ],
+      "answer": 0,
+      "explanation": "Robert Redford played Sundance and Paul Newman played Butch.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_217",
+      "question": "Which 1973 film reunited Paul Newman and Robert Redford as Depression-era con men?",
+      "options": [
+        "The Hustler",
+        "Three Days of the Condor",
+        "Cool Hand Luke",
+        "The Sting"
+      ],
+      "answer": 3,
+      "explanation": "George Roy Hill directed both 'The Sting' and 'Butch Cassidy'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_218",
+      "question": "In 'Taxi Driver' (1976), what is the name of Robert De Niro's character?",
+      "options": [
+        "Travis Bickle",
+        "Johnny Boy",
+        "Jake LaMotta",
+        "Rupert Pupkin"
+      ],
+      "answer": 0,
+      "explanation": "De Niro played Vietnam veteran and cab driver Travis Bickle.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_219",
+      "question": "In 'Goodfellas' (1990), which actor played real-life gangster Henry Hill?",
+      "options": [
+        "Joe Pesci",
+        "Ray Liotta",
+        "Paul Sorvino",
+        "Robert De Niro"
+      ],
+      "answer": 1,
+      "explanation": "Ray Liotta played Henry Hill, whose story was told in Nicholas Pileggi's book 'Wiseguy'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_220",
+      "question": "'Apocalypse Now' updates which Joseph Conrad novella to the Vietnam War?",
+      "options": [
+        "The Secret Agent",
+        "Heart of Darkness",
+        "Nostromo",
+        "Lord Jim"
+      ],
+      "answer": 1,
+      "explanation": "Conrad's 'Heart of Darkness' follows a journey upriver to find the ivory trader Kurtz.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_221",
+      "question": "In 'The Deer Hunter' (1978), which deadly game are captured soldiers forced to play?",
+      "options": [
+        "Chess",
+        "Knife throwing",
+        "Poker",
+        "Russian roulette"
+      ],
+      "answer": 3,
+      "explanation": "The Viet Cong force prisoners to play Russian roulette in the film's harrowing scenes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_222",
+      "question": "Which Oliver Stone film set in Vietnam stars Charlie Sheen as Private Chris Taylor?",
+      "options": [
+        "Hamburger Hill",
+        "Full Metal Jacket",
+        "Platoon",
+        "Born on the Fourth of July"
+      ],
+      "answer": 2,
+      "explanation": "'Platoon' (1986) drew on Oliver Stone's own service in Vietnam.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_223",
+      "question": "How many von Trapp children does Maria look after in 'The Sound of Music'?",
+      "options": [
+        "Seven",
+        "Five",
+        "Eight",
+        "Six"
+      ],
+      "answer": 0,
+      "explanation": "Captain von Trapp has seven children, from Liesl to Gretl.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_224",
+      "question": "'West Side Story' is a modern retelling of which Shakespeare play?",
+      "options": [
+        "The Taming of the Shrew",
+        "Othello",
+        "Romeo and Juliet",
+        "Hamlet"
+      ],
+      "answer": 2,
+      "explanation": "Tony and Maria are star-crossed lovers modelled on Romeo and Juliet.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_225",
+      "question": "In 'Grease' (1978), what is the name of the high school?",
+      "options": [
+        "Shermer High",
+        "Rydell High",
+        "Ridgemont High",
+        "Riverdale High"
+      ],
+      "answer": 1,
+      "explanation": "Danny and Sandy attend Rydell High School.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_226",
+      "question": "In 'Grease', what is the name of Danny Zuko's gang?",
+      "options": [
+        "The Jets",
+        "The T-Birds",
+        "The Scorpions",
+        "The Greasers"
+      ],
+      "answer": 1,
+      "explanation": "Danny leads the T-Birds, while the girls form the Pink Ladies.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_227",
+      "question": "In 'Saturday Night Fever' (1977), in which New York borough does Tony Manero live?",
+      "options": [
+        "The Bronx",
+        "Staten Island",
+        "Queens",
+        "Brooklyn"
+      ],
+      "answer": 3,
+      "explanation": "Tony is a Brooklyn paint-store clerk who shines on the disco floor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_228",
+      "question": "In 'Ghostbusters' (1984), what giant creature attacks New York at the climax?",
+      "options": [
+        "The Stay Puft Marshmallow Man",
+        "A giant slime monster",
+        "King Kong",
+        "A giant Twinkie"
+      ],
+      "answer": 0,
+      "explanation": "Ray accidentally summons Gozer in the form of the Stay Puft Marshmallow Man.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_229",
+      "question": "In 'Raiders of the Lost Ark' (1981), which creature does Indiana Jones fear the most?",
+      "options": [
+        "Spiders",
+        "Snakes",
+        "Rats",
+        "Scorpions"
+      ],
+      "answer": 1,
+      "explanation": "Indy famously hates snakes, which fill the Well of Souls.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_230",
+      "question": "Which legendary artefact is Indiana Jones searching for in 'Indiana Jones and the Last Crusade' (1989)?",
+      "options": [
+        "The Sankara Stones",
+        "The Holy Grail",
+        "The Crystal Skull",
+        "The Ark of the Covenant"
+      ],
+      "answer": 1,
+      "explanation": "Indy and his father search for the Holy Grail.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_231",
+      "question": "In 'The Exorcist' (1973), what is the name of the possessed girl?",
+      "options": [
+        "Rosemary Woodhouse",
+        "Regan MacNeil",
+        "Laurie Strode",
+        "Carrie White"
+      ],
+      "answer": 1,
+      "explanation": "Linda Blair played twelve-year-old Regan MacNeil.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_232",
+      "question": "Who wrote the novel 'Carrie', adapted into Brian De Palma's 1976 film?",
+      "options": [
+        "Anne Rice",
+        "Dean Koontz",
+        "Stephen King",
+        "Peter Straub"
+      ],
+      "answer": 2,
+      "explanation": "'Carrie' was Stephen King's first published novel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_233",
+      "question": "In 'A Nightmare on Elm Street' (1984), which future star made his film debut as Glen?",
+      "options": [
+        "Charlie Sheen",
+        "Johnny Depp",
+        "Brad Pitt",
+        "Tom Cruise"
+      ],
+      "answer": 1,
+      "explanation": "Johnny Depp made his feature debut in Wes Craven's horror film.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_234",
+      "question": "Which actress played Ann Darrow in 'King Kong' (1933)?",
+      "options": [
+        "Fay Wray",
+        "Clara Bow",
+        "Mae West",
+        "Jean Harlow"
+      ],
+      "answer": 0,
+      "explanation": "Fay Wray became known as the original scream queen.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_235",
+      "question": "Which actor played Count Dracula in Universal's 'Dracula' (1931)?",
+      "options": [
+        "Boris Karloff",
+        "Bela Lugosi",
+        "Christopher Lee",
+        "Lon Chaney"
+      ],
+      "answer": 1,
+      "explanation": "Hungarian actor Bela Lugosi defined the screen image of Dracula.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_236",
+      "question": "In 'The Adventures of Robin Hood' (1938), which actor played Robin Hood?",
+      "options": [
+        "Basil Rathbone",
+        "Tyrone Power",
+        "Errol Flynn",
+        "Douglas Fairbanks"
+      ],
+      "answer": 2,
+      "explanation": "Errol Flynn starred in the Technicolor swashbuckler opposite Olivia de Havilland.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_237",
+      "question": "Which actor played the title role in Stanley Kubrick's 'Spartacus' (1960)?",
+      "options": [
+        "Tony Curtis",
+        "Laurence Olivier",
+        "Charlton Heston",
+        "Kirk Douglas"
+      ],
+      "answer": 3,
+      "explanation": "Kirk Douglas also served as the film's executive producer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_238",
+      "question": "In 'Planet of the Apes' (1968), which landmark is discovered half-buried on the beach in the final scene?",
+      "options": [
+        "Big Ben",
+        "The Statue of Liberty",
+        "The Golden Gate Bridge",
+        "The Eiffel Tower"
+      ],
+      "answer": 1,
+      "explanation": "The ruined Statue of Liberty reveals the planet is a future Earth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_239",
+      "question": "Which actor played the Man with No Name in Sergio Leone's Dollars trilogy?",
+      "options": [
+        "Charles Bronson",
+        "Eli Wallach",
+        "Clint Eastwood",
+        "Lee Van Cleef"
+      ],
+      "answer": 2,
+      "explanation": "Clint Eastwood played the laconic gunslinger in all three films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_240",
+      "question": "In 'The Good, the Bad and the Ugly' (1966), which actor played Tuco, the Ugly?",
+      "options": [
+        "Lee Van Cleef",
+        "Gian Maria Volonté",
+        "Jason Robards",
+        "Eli Wallach"
+      ],
+      "answer": 3,
+      "explanation": "Eli Wallach played the bandit Tuco, while Lee Van Cleef played Angel Eyes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_241",
+      "question": "In 'High Noon' (1952), which actor played Marshal Will Kane?",
+      "options": [
+        "Henry Fonda",
+        "James Stewart",
+        "John Wayne",
+        "Gary Cooper"
+      ],
+      "answer": 3,
+      "explanation": "Gary Cooper played the marshal facing outlaws alone.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_242",
+      "question": "In 'Stagecoach' (1939), which actor played the Ringo Kid in his breakthrough role?",
+      "options": [
+        "James Stewart",
+        "Gary Cooper",
+        "John Wayne",
+        "Henry Fonda"
+      ],
+      "answer": 2,
+      "explanation": "John Ford's 'Stagecoach' made John Wayne a star.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_243",
+      "question": "In 'The African Queen' (1951), what is the African Queen?",
+      "options": [
+        "A plantation house",
+        "A river boat",
+        "A diamond",
+        "A steam train"
+      ],
+      "answer": 1,
+      "explanation": "Bogart and Katharine Hepburn travel downriver aboard the boat The African Queen.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_244",
+      "question": "Which actor played Atticus Finch in 'To Kill a Mockingbird' (1962)?",
+      "options": [
+        "Spencer Tracy",
+        "Henry Fonda",
+        "Gregory Peck",
+        "James Stewart"
+      ],
+      "answer": 2,
+      "explanation": "Gregory Peck played the principled Alabama lawyer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_245",
+      "question": "In 'To Kill a Mockingbird', which reclusive neighbour is played by Robert Duvall in his film debut?",
+      "options": [
+        "Tom Robinson",
+        "Jem Finch",
+        "Bob Ewell",
+        "Boo Radley"
+      ],
+      "answer": 3,
+      "explanation": "Robert Duvall appears near the end as the mysterious Boo Radley.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_246",
+      "question": "In '12 Angry Men' (1957), how many jurors initially vote not guilty?",
+      "options": [
+        "Six",
+        "Three",
+        "One",
+        "Two"
+      ],
+      "answer": 2,
+      "explanation": "Henry Fonda's Juror 8 is the lone holdout in the first vote.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_247",
+      "question": "In 'Chinatown' (1974), which actor played private detective J. J. Gittes?",
+      "options": [
+        "Robert Redford",
+        "Jack Nicholson",
+        "Warren Beatty",
+        "Gene Hackman"
+      ],
+      "answer": 1,
+      "explanation": "Jack Nicholson played Jake Gittes opposite Faye Dunaway.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_248",
+      "question": "The plot of 'Chinatown' (1974) revolves around a scandal over which resource in Los Angeles?",
+      "options": [
+        "Electricity",
+        "Water",
+        "Oil",
+        "Gold"
+      ],
+      "answer": 1,
+      "explanation": "The story is inspired by the real California water wars.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_249",
+      "question": "In 'The French Connection' (1971), what is the nickname of Gene Hackman's detective Jimmy Doyle?",
+      "options": [
+        "Dirty Harry",
+        "Cloudy",
+        "Popeye",
+        "Bullitt"
+      ],
+      "answer": 2,
+      "explanation": "Gene Hackman played detective Jimmy 'Popeye' Doyle.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_250",
+      "question": "In 'Bullitt' (1968), the famous car chase takes place in the streets of which city?",
+      "options": [
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "San Francisco"
+      ],
+      "answer": 3,
+      "explanation": "Steve McQueen's Mustang chase through San Francisco's hills is legendary.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_251",
+      "question": "In 'Top Gun' (1986), what is the call sign of Tom Cruise's character?",
+      "options": [
+        "Goose",
+        "Viper",
+        "Maverick",
+        "Iceman"
+      ],
+      "answer": 2,
+      "explanation": "Tom Cruise played Lt Pete 'Maverick' Mitchell.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_252",
+      "question": "In 'Ferris Bueller's Day Off' (1986), whose father's car do Ferris and his friends borrow?",
+      "options": [
+        "Sloane's",
+        "Ferris's",
+        "Principal Rooney's",
+        "Cameron's"
+      ],
+      "answer": 3,
+      "explanation": "They take Cameron's father's prized red Ferrari.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_253",
+      "question": "In 'Groundhog Day' (1993), in which Pennsylvania town is weatherman Phil Connors stuck reliving the same day?",
+      "options": [
+        "Gettysburg",
+        "Punxsutawney",
+        "Harrisburg",
+        "Scranton"
+      ],
+      "answer": 1,
+      "explanation": "Phil is trapped repeating February 2nd in Punxsutawney.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_254",
+      "question": "In 'Big' (1988), which oversized toy do Tom Hanks and Robert Loggia famously play with their feet?",
+      "options": [
+        "A pinball machine",
+        "A drum kit",
+        "A dance mat",
+        "A floor piano"
+      ],
+      "answer": 3,
+      "explanation": "The pair play 'Heart and Soul' and 'Chopsticks' on a giant floor piano at FAO Schwarz.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_255",
+      "question": "In 'Pretty Woman' (1990), on which famous Beverly Hills street do shop assistants snub Vivian?",
+      "options": [
+        "Melrose Avenue",
+        "Hollywood Boulevard",
+        "Sunset Boulevard",
+        "Rodeo Drive"
+      ],
+      "answer": 3,
+      "explanation": "Vivian is snubbed in a Rodeo Drive boutique before her shopping triumph.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_256",
+      "question": "In 'When Harry Met Sally...' (1989), in which New York delicatessen is the famous restaurant scene filmed?",
+      "options": [
+        "Katz's Delicatessen",
+        "Second Avenue Deli",
+        "Carnegie Deli",
+        "Barney Greengrass"
+      ],
+      "answer": 0,
+      "explanation": "The scene was shot at Katz's on New York's Lower East Side.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_257",
+      "question": "In 'The Sixth Sense' (1999), which actor played child psychologist Malcolm Crowe?",
+      "options": [
+        "Harrison Ford",
+        "Bruce Willis",
+        "Kevin Costner",
+        "Mel Gibson"
+      ],
+      "answer": 1,
+      "explanation": "Bruce Willis starred opposite Haley Joel Osment.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_258",
+      "question": "In 'Fight Club' (1999), which actor played Tyler Durden?",
+      "options": [
+        "Jared Leto",
+        "Edward Norton",
+        "Matt Damon",
+        "Brad Pitt"
+      ],
+      "answer": 3,
+      "explanation": "Brad Pitt played Tyler Durden, the alter ego of Edward Norton's narrator.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_259",
+      "question": "In 'The Usual Suspects' (1995), what is the name of the mysterious crime lord everyone fears?",
+      "options": [
+        "Dean Keaton",
+        "Kobayashi",
+        "Verbal Kint",
+        "Keyser Söze"
+      ],
+      "answer": 3,
+      "explanation": "The film hinges on the true identity of Keyser Söze.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_260",
+      "question": "In 'The Big Lebowski' (1998), what is the nickname of Jeff Bridges' character?",
+      "options": [
+        "The Stranger",
+        "The Big Man",
+        "The Kid",
+        "The Dude"
+      ],
+      "answer": 3,
+      "explanation": "Jeffrey Lebowski prefers to be called The Dude.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_261",
+      "question": "In 'Braveheart' (1995), which Scottish hero does Mel Gibson play?",
+      "options": [
+        "Bonnie Prince Charlie",
+        "Robert the Bruce",
+        "William Wallace",
+        "Rob Roy MacGregor"
+      ],
+      "answer": 2,
+      "explanation": "Mel Gibson played William Wallace in the First War of Scottish Independence.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_262",
+      "question": "In 'Good Will Hunting' (1997), at which university does Will Hunting work as a janitor?",
+      "options": [
+        "MIT",
+        "Harvard",
+        "Boston University",
+        "Yale"
+      ],
+      "answer": 0,
+      "explanation": "Will solves a difficult maths problem left on a blackboard at MIT.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_263",
+      "question": "In 'Jerry Maguire' (1996), what is Jerry Maguire's profession?",
+      "options": [
+        "Lawyer",
+        "Stockbroker",
+        "Sports agent",
+        "Football coach"
+      ],
+      "answer": 2,
+      "explanation": "Tom Cruise plays a sports agent who starts over with one loyal client.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_264",
+      "question": "In 'Speed' (1994), the bus will explode if its speed drops below what?",
+      "options": [
+        "40 mph",
+        "60 mph",
+        "50 mph",
+        "55 mph"
+      ],
+      "answer": 2,
+      "explanation": "The bomb arms at 50 mph and detonates if the bus then drops below it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_265",
+      "question": "Which 1927 Warner Bros. film is famous as the first feature with synchronized dialogue sequences?",
+      "options": [
+        "Lights of New York",
+        "Wings",
+        "Sunrise",
+        "The Jazz Singer"
+      ],
+      "answer": 3,
+      "explanation": "Al Jolson starred in 'The Jazz Singer', which ushered in the talkie era.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_266",
+      "question": "Which silent film star was nicknamed 'America's Sweetheart'?",
+      "options": [
+        "Lillian Gish",
+        "Gloria Swanson",
+        "Mary Pickford",
+        "Clara Bow"
+      ],
+      "answer": 2,
+      "explanation": "Mary Pickford earned the nickname and co-founded United Artists.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_267",
+      "question": "Which actress became known as the 'It Girl' of the 1920s?",
+      "options": [
+        "Theda Bara",
+        "Mary Pickford",
+        "Louise Brooks",
+        "Clara Bow"
+      ],
+      "answer": 3,
+      "explanation": "Clara Bow starred in the 1927 film 'It' and became the 'It Girl'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_268",
+      "question": "Which four film figures founded the United Artists studio in 1919?",
+      "options": [
+        "Warner, Mayer, Zukor and Fox",
+        "Chaplin, Keaton, Lloyd and Sennett",
+        "Pickford, Gish, Swanson and Bow",
+        "Chaplin, Pickford, Fairbanks and Griffith"
+      ],
+      "answer": 3,
+      "explanation": "Charlie Chaplin, Mary Pickford, Douglas Fairbanks and D. W. Griffith formed United Artists.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_269",
+      "question": "Which comedy duo starred in 'Sons of the Desert' (1933) and 'Way Out West' (1937)?",
+      "options": [
+        "Laurel and Hardy",
+        "Abbott and Costello",
+        "Martin and Lewis",
+        "The Marx Brothers"
+      ],
+      "answer": 0,
+      "explanation": "Stan Laurel and Oliver Hardy starred in both comedies.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_270",
+      "question": "Which Marx Brothers film is set in the fictional country of Freedonia?",
+      "options": [
+        "Horse Feathers",
+        "A Night at the Opera",
+        "Duck Soup",
+        "Animal Crackers"
+      ],
+      "answer": 2,
+      "explanation": "In 'Duck Soup' (1933), Groucho plays Rufus T. Firefly, leader of Freedonia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_271",
+      "question": "In 'The Philadelphia Story' (1940), which actress plays socialite Tracy Lord?",
+      "options": [
+        "Grace Kelly",
+        "Carole Lombard",
+        "Katharine Hepburn",
+        "Rosalind Russell"
+      ],
+      "answer": 2,
+      "explanation": "Katharine Hepburn starred, and Grace Kelly played the role in the 1956 remake 'High Society'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_272",
+      "question": "In 'Cool Hand Luke' (1967), how many hard-boiled eggs does Luke bet he can eat in an hour?",
+      "options": [
+        "40",
+        "100",
+        "50",
+        "25"
+      ],
+      "answer": 2,
+      "explanation": "Paul Newman's Luke wins the bet by eating 50 eggs.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_273",
+      "question": "At which Wyoming landmark do the aliens land in 'Close Encounters of the Third Kind'?",
+      "options": [
+        "Grand Teton",
+        "Mount Rushmore",
+        "Devils Tower",
+        "Old Faithful"
+      ],
+      "answer": 2,
+      "explanation": "Roy Neary is drawn to Devils Tower, which he sculpts in mashed potatoes.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_274",
+      "question": "In 'The Godfather', which Corleone son is gunned down at a highway toll booth?",
+      "options": [
+        "Sonny",
+        "Fredo",
+        "Michael",
+        "Tom"
+      ],
+      "answer": 0,
+      "explanation": "James Caan's hot-headed Sonny is ambushed at the causeway toll booth.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_275",
+      "question": "Which 1951 MGM epic features Peter Ustinov as the Emperor Nero?",
+      "options": [
+        "Quo Vadis",
+        "The Robe",
+        "Ben-Hur",
+        "Spartacus"
+      ],
+      "answer": 0,
+      "explanation": "Peter Ustinov played Nero in MGM's 'Quo Vadis'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_276",
+      "question": "In 'Mutiny on the Bounty' (1935), which actor played Captain Bligh?",
+      "options": [
+        "Clark Gable",
+        "Charles Laughton",
+        "Trevor Howard",
+        "Anthony Hopkins"
+      ],
+      "answer": 1,
+      "explanation": "Charles Laughton played Bligh opposite Clark Gable's Fletcher Christian.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_277",
+      "question": "In 'Dead Poets Society' (1989), what do the students stand on to salute their teacher John Keating?",
+      "options": [
+        "The stage",
+        "Their chairs",
+        "Their desks",
+        "The windowsill"
+      ],
+      "answer": 2,
+      "explanation": "The boys stand on their desks in tribute to Keating at the end of the film.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_278",
+      "question": "In 'The Wizard of Oz' (1939), which parts of the film are shown in sepia rather than Technicolor?",
+      "options": [
+        "The witch's castle scenes",
+        "The Emerald City scenes",
+        "The Kansas scenes",
+        "The Munchkinland scenes"
+      ],
+      "answer": 2,
+      "explanation": "The Kansas sequences are in sepia, while Oz bursts into Technicolor.",
+      "difficulty": "medium"
+    }
+  ]
+}

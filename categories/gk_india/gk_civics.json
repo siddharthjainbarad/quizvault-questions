@@ -1,0 +1,606 @@
+{
+  "id": "gk_civics",
+  "name": "Indian Polity & Civics",
+  "icon": "⚖️",
+  "color": "#CCE5FF",
+  "questions": [
+    {
+      "id": "gk_civics_001",
+      "question": "Which part of the Indian Constitution deals with Fundamental Rights?",
+      "options": [
+        "Part IVA",
+        "Part III",
+        "Part II",
+        "Part IV"
+      ],
+      "answer": 1,
+      "explanation": "Fundamental Rights are enshrined in Part III (Articles 12–35).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_002",
+      "question": "The Directive Principles of State Policy are borrowed from the constitution of which country?",
+      "options": [
+        "USA",
+        "Ireland",
+        "Canada",
+        "UK"
+      ],
+      "answer": 1,
+      "explanation": "DPSPs were inspired by the Irish Constitution.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_003",
+      "question": "How many schedules are there currently in the Indian Constitution?",
+      "options": [
+        "14",
+        "8",
+        "12",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "There are 12 schedules after successive amendments.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_004",
+      "question": "Who appoints the Chief Justice of India?",
+      "options": [
+        "Prime Minister",
+        "President of India",
+        "Supreme Court Collegium",
+        "Parliament"
+      ],
+      "answer": 1,
+      "explanation": "The President appoints the CJI, typically following the collegium's recommendation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_005",
+      "question": "What is the minimum age to be a member of the Rajya Sabha?",
+      "options": [
+        "21 years",
+        "25 years",
+        "30 years",
+        "35 years"
+      ],
+      "answer": 2,
+      "explanation": "Minimum age is 30 years for Rajya Sabha membership.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_006",
+      "question": "The Constitution of India was adopted on?",
+      "options": [
+        "26 November 1949",
+        "26 January 1950",
+        "15 August 1947",
+        "26 January 1949"
+      ],
+      "answer": 0,
+      "explanation": "The Constitution was adopted on 26 November 1949 and came into effect on 26 January 1950.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_007",
+      "question": "Who is known as the 'Father of Indian Constitution'?",
+      "options": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Sardar Patel",
+        "Dr. B.R. Ambedkar"
+      ],
+      "answer": 3,
+      "explanation": "Dr. B.R. Ambedkar is known as the Father of Indian Constitution.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_008",
+      "question": "The maximum strength of Lok Sabha is?",
+      "options": [
+        "552",
+        "550",
+        "545",
+        "543"
+      ],
+      "answer": 0,
+      "explanation": "Maximum strength of Lok Sabha is 552 (530 states + 20 UTs + 2 Anglo-Indian).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_009",
+      "question": "The President of India can be impeached on grounds of?",
+      "options": [
+        "All of the above",
+        "Corruption",
+        "Violation of Constitution",
+        "Inefficiency"
+      ],
+      "answer": 2,
+      "explanation": "The President can be impeached only for 'violation of the Constitution'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_010",
+      "question": "Which Article deals with the abolition of Untouchability?",
+      "options": [
+        "Article 16",
+        "Article 18",
+        "Article 17",
+        "Article 15"
+      ],
+      "answer": 2,
+      "explanation": "Article 17 abolishes untouchability and its practice in any form.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_011",
+      "question": "The Preamble declares India to be?",
+      "options": [
+        "Sovereign, Democratic, Republic",
+        "Sovereign, Secular, Democratic, Republic",
+        "Sovereign, Socialist, Secular, Democratic, Republic",
+        "Sovereign, Socialist, Democratic, Republic"
+      ],
+      "answer": 2,
+      "explanation": "The Preamble declares India as a Sovereign, Socialist, Secular, Democratic, Republic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_012",
+      "question": "Who has the power to declare a National Emergency?",
+      "options": [
+        "Prime Minister",
+        "President",
+        "Supreme Court",
+        "Parliament"
+      ],
+      "answer": 1,
+      "explanation": "The President can declare National Emergency under Article 352.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_013",
+      "question": "The Right to Information Act was passed in which year?",
+      "options": [
+        "2007",
+        "2000",
+        "2003",
+        "2005"
+      ],
+      "answer": 3,
+      "explanation": "The RTI Act was passed in 2005 to promote transparency in governance.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_014",
+      "question": "The minimum age for becoming the Prime Minister of India is?",
+      "options": [
+        "25 years",
+        "No minimum age",
+        "30 years",
+        "35 years"
+      ],
+      "answer": 0,
+      "explanation": "PM must be a member of Lok Sabha (min age 25) or Rajya Sabha (min age 30).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_015",
+      "question": "How many Fundamental Rights are there in the Indian Constitution?",
+      "options": [
+        "5",
+        "8",
+        "7",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "There are 6 Fundamental Rights after the 44th Amendment removed Right to Property.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_016",
+      "question": "The concept of 'Basic Structure' of the Constitution was given in which case?",
+      "options": [
+        "Golaknath Case",
+        "Minerva Mills Case",
+        "Kesavananda Bharati Case",
+        "Maneka Gandhi Case"
+      ],
+      "answer": 2,
+      "explanation": "The Kesavananda Bharati Case (1973) established the Basic Structure doctrine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_017",
+      "question": "The 73rd Amendment Act deals with?",
+      "options": [
+        "Municipalities",
+        "Panchayati Raj",
+        "GST",
+        "Right to Education"
+      ],
+      "answer": 1,
+      "explanation": "The 73rd Amendment (1992) provides constitutional status to Panchayati Raj institutions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_019",
+      "question": "The Union List contains how many subjects?",
+      "options": [
+        "97",
+        "99",
+        "100",
+        "98"
+      ],
+      "answer": 3,
+      "explanation": "The Union List currently contains 98 subjects (originally 97).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_020",
+      "question": "Which Article provides for freedom of speech and expression?",
+      "options": [
+        "Article 22",
+        "Article 19",
+        "Article 21",
+        "Article 20"
+      ],
+      "answer": 1,
+      "explanation": "Article 19(1)(a) provides for freedom of speech and expression.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_101",
+      "question": "Article 21 of the Constitution protects which right?",
+      "options": [
+        "Equality before law",
+        "Freedom of religion",
+        "Life and personal liberty",
+        "Right to property"
+      ],
+      "answer": 2,
+      "explanation": "Article 21 guarantees protection of life and personal liberty.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_102",
+      "question": "Which Article did Ambedkar call the 'heart and soul' of the Constitution?",
+      "options": [
+        "Article 21",
+        "Article 32",
+        "Article 14",
+        "Article 19"
+      ],
+      "answer": 1,
+      "explanation": "Article 32 is the Right to Constitutional Remedies.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_103",
+      "question": "Article 356 deals with what?",
+      "options": [
+        "Financial Emergency",
+        "President's Rule in states",
+        "National Emergency",
+        "Amendment of the Constitution"
+      ],
+      "answer": 1,
+      "explanation": "It allows President's Rule when state machinery fails.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_104",
+      "question": "Article 360 deals with which type of emergency?",
+      "options": [
+        "National Emergency",
+        "State Emergency",
+        "Financial Emergency",
+        "Constitutional Emergency"
+      ],
+      "answer": 2,
+      "explanation": "A Financial Emergency has never been declared.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_105",
+      "question": "Who is the ex-officio Chairman of the Rajya Sabha?",
+      "options": [
+        "Vice President",
+        "President",
+        "Speaker",
+        "Prime Minister"
+      ],
+      "answer": 0,
+      "explanation": "The Vice President presides over the Rajya Sabha.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_106",
+      "question": "What is the maximum strength of the Rajya Sabha?",
+      "options": [
+        "250",
+        "238",
+        "245",
+        "552"
+      ],
+      "answer": 0,
+      "explanation": "Up to 238 elected and 12 nominated members.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_107",
+      "question": "What is the term of a Rajya Sabha member?",
+      "options": [
+        "6 years",
+        "7 years",
+        "4 years",
+        "5 years"
+      ],
+      "answer": 0,
+      "explanation": "One-third of members retire every two years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_108",
+      "question": "Who was the first Chief Election Commissioner of India?",
+      "options": [
+        "T.N. Seshan",
+        "Sukumar Sen",
+        "K.V.K. Sundaram",
+        "S.P. Sen Verma"
+      ],
+      "answer": 1,
+      "explanation": "Sukumar Sen conducted the first general elections.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_109",
+      "question": "Fundamental Duties were added by which Amendment?",
+      "options": [
+        "44th Amendment",
+        "86th Amendment",
+        "42nd Amendment",
+        "73rd Amendment"
+      ],
+      "answer": 2,
+      "explanation": "The 42nd Amendment (1976) added Article 51A.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_110",
+      "question": "The idea of Fundamental Duties was borrowed from which country?",
+      "options": [
+        "USSR",
+        "USA",
+        "UK",
+        "Ireland"
+      ],
+      "answer": 0,
+      "explanation": "It was inspired by the Soviet constitution.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_111",
+      "question": "Who was the President of the Constituent Assembly?",
+      "options": [
+        "Dr. Rajendra Prasad",
+        "Jawaharlal Nehru",
+        "Sachchidananda Sinha",
+        "B.R. Ambedkar"
+      ],
+      "answer": 0,
+      "explanation": "Rajendra Prasad was its permanent President.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_112",
+      "question": "Which Article provides the Right to Education?",
+      "options": [
+        "Article 19",
+        "Article 45",
+        "Article 29",
+        "Article 21A"
+      ],
+      "answer": 3,
+      "explanation": "Article 21A was added by the 86th Amendment.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_113",
+      "question": "Which Amendment lowered the voting age from 21 to 18?",
+      "options": [
+        "52nd Amendment",
+        "73rd Amendment",
+        "42nd Amendment",
+        "61st Amendment"
+      ],
+      "answer": 3,
+      "explanation": "The 61st Amendment came in 1988.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_114",
+      "question": "Who appoints the Governor of a state?",
+      "options": [
+        "Chief Justice",
+        "Prime Minister",
+        "President",
+        "Chief Minister"
+      ],
+      "answer": 2,
+      "explanation": "Governors are appointed by the President.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_115",
+      "question": "A Money Bill can be introduced only in which house?",
+      "options": [
+        "Rajya Sabha",
+        "Lok Sabha",
+        "Either house",
+        "Joint sitting"
+      ],
+      "answer": 1,
+      "explanation": "Money Bills originate only in the Lok Sabha.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_116",
+      "question": "Who presides over a joint sitting of Parliament?",
+      "options": [
+        "President",
+        "Prime Minister",
+        "Speaker of Lok Sabha",
+        "Vice President"
+      ],
+      "answer": 2,
+      "explanation": "The Lok Sabha Speaker presides over joint sittings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_117",
+      "question": "GST was introduced through which Constitutional Amendment?",
+      "options": [
+        "99th Amendment",
+        "101st Amendment",
+        "100th Amendment",
+        "103rd Amendment"
+      ],
+      "answer": 1,
+      "explanation": "The 101st Amendment Act was passed in 2016.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_118",
+      "question": "Panchayati Raj was first introduced in which state in 1959?",
+      "options": [
+        "Bihar",
+        "Andhra Pradesh",
+        "Gujarat",
+        "Rajasthan"
+      ],
+      "answer": 3,
+      "explanation": "Nehru inaugurated it at Nagaur, Rajasthan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_119",
+      "question": "Who is the Supreme Commander of India's armed forces?",
+      "options": [
+        "Prime Minister",
+        "Chief of Defence Staff",
+        "President",
+        "Defence Minister"
+      ],
+      "answer": 2,
+      "explanation": "The President is the supreme commander.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_120",
+      "question": "How many members can the President nominate to the Rajya Sabha?",
+      "options": [
+        "10",
+        "14",
+        "2",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "They come from art, literature, science and social service.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_121",
+      "question": "What is the minimum age to become President of India?",
+      "options": [
+        "40 years",
+        "30 years",
+        "25 years",
+        "35 years"
+      ],
+      "answer": 3,
+      "explanation": "Article 58 sets 35 years as the minimum age.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_122",
+      "question": "The Constitution of India came into force on which date?",
+      "options": [
+        "26 January 1950",
+        "26 January 1949",
+        "15 August 1947",
+        "26 November 1949"
+      ],
+      "answer": 0,
+      "explanation": "This day is celebrated as Republic Day.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_123",
+      "question": "Which writ literally means 'to have the body'?",
+      "options": [
+        "Quo Warranto",
+        "Mandamus",
+        "Habeas Corpus",
+        "Certiorari"
+      ],
+      "answer": 2,
+      "explanation": "It protects against unlawful detention.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_124",
+      "question": "Which writ means 'we command'?",
+      "options": [
+        "Habeas Corpus",
+        "Certiorari",
+        "Prohibition",
+        "Mandamus"
+      ],
+      "answer": 3,
+      "explanation": "Mandamus orders a public official to do a duty.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_125",
+      "question": "Who appoints the Comptroller and Auditor General of India?",
+      "options": [
+        "Chief Justice",
+        "Prime Minister",
+        "President",
+        "Parliament"
+      ],
+      "answer": 2,
+      "explanation": "The CAG is appointed under Article 148.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_126",
+      "question": "The Finance Commission is constituted under which Article?",
+      "options": [
+        "Article 324",
+        "Article 280",
+        "Article 148",
+        "Article 300"
+      ],
+      "answer": 1,
+      "explanation": "It is set up every five years.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_127",
+      "question": "The Election Commission of India is provided for under which Article?",
+      "options": [
+        "Article 370",
+        "Article 280",
+        "Article 324",
+        "Article 356"
+      ],
+      "answer": 2,
+      "explanation": "Article 324 vests elections in the Election Commission.",
+      "difficulty": "medium"
+    }
+  ]
+}

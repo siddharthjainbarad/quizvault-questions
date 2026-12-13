@@ -1,0 +1,645 @@
+{
+  "id": "animals_kingdom",
+  "name": "Animal Kingdom",
+  "icon": "🐾",
+  "color": "#7CB342",
+  "questions": [
+    {
+      "id": "animals_kingdom_101",
+      "question": "What is the fastest land animal?",
+      "options": [
+        "Pronghorn",
+        "Greyhound",
+        "Lion",
+        "Cheetah"
+      ],
+      "answer": 3,
+      "explanation": "It can reach about 110 km/h.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_102",
+      "question": "What is the tallest animal?",
+      "options": [
+        "Moose",
+        "Giraffe",
+        "Ostrich",
+        "Elephant"
+      ],
+      "answer": 1,
+      "explanation": "Giraffes can be 5.5 m tall.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_103",
+      "question": "What is the largest land animal?",
+      "options": [
+        "Rhinoceros",
+        "Giraffe",
+        "African elephant",
+        "Hippopotamus"
+      ],
+      "answer": 2,
+      "explanation": "Males can weigh 6 tonnes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_104",
+      "question": "Which is the fastest animal in a dive?",
+      "options": [
+        "Swift",
+        "Peregrine falcon",
+        "Albatross",
+        "Golden eagle"
+      ],
+      "answer": 1,
+      "explanation": "It exceeds 320 km/h when diving.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_105",
+      "question": "Which is the largest living reptile?",
+      "options": [
+        "Komodo dragon",
+        "Green anaconda",
+        "Saltwater crocodile",
+        "Leatherback turtle"
+      ],
+      "answer": 2,
+      "explanation": "Males can exceed 6 m.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_106",
+      "question": "What is the largest fish?",
+      "options": [
+        "Basking shark",
+        "Whale shark",
+        "Blue marlin",
+        "Great white shark"
+      ],
+      "answer": 1,
+      "explanation": "It is a filter feeder.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_107",
+      "question": "Which vertebrate is known to live the longest?",
+      "options": [
+        "Bowhead whale",
+        "Greenland shark",
+        "Giant tortoise",
+        "Koi carp"
+      ],
+      "answer": 1,
+      "explanation": "It may live over 270 years.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_108",
+      "question": "A group of lions is called a?",
+      "options": [
+        "Herd",
+        "Troop",
+        "Pack",
+        "Pride"
+      ],
+      "answer": 3,
+      "explanation": "A pride is led by females.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_109",
+      "question": "A group of crows is called a?",
+      "options": [
+        "Parliament",
+        "Colony",
+        "Flock",
+        "Murder"
+      ],
+      "answer": 3,
+      "explanation": "A group of owls is a parliament.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_110",
+      "question": "A baby kangaroo is called a?",
+      "options": [
+        "Joey",
+        "Kit",
+        "Cub",
+        "Calf"
+      ],
+      "answer": 0,
+      "explanation": "It lives in its mother's pouch.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_111",
+      "question": "What is a male bee called?",
+      "options": [
+        "Drone",
+        "Soldier",
+        "Worker",
+        "Queen"
+      ],
+      "answer": 0,
+      "explanation": "Drones mate with the queen.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_112",
+      "question": "What does a giant panda mostly eat?",
+      "options": [
+        "Fruit",
+        "Bamboo",
+        "Fish",
+        "Insects"
+      ],
+      "answer": 1,
+      "explanation": "Bamboo makes up 99% of its diet.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_113",
+      "question": "What do koalas mostly eat?",
+      "options": [
+        "Bamboo",
+        "Grass",
+        "Insects",
+        "Eucalyptus leaves"
+      ],
+      "answer": 3,
+      "explanation": "Koalas are native to Australia.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_114",
+      "question": "Which mammal has the densest fur?",
+      "options": [
+        "Arctic fox",
+        "Polar bear",
+        "Chinchilla",
+        "Sea otter"
+      ],
+      "answer": 3,
+      "explanation": "It has up to a million hairs per square inch.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_115",
+      "question": "Which is the largest species of cat?",
+      "options": [
+        "Tiger",
+        "Leopard",
+        "Lion",
+        "Jaguar"
+      ],
+      "answer": 0,
+      "explanation": "Siberian tigers are the largest.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_116",
+      "question": "What colour is a polar bear's skin?",
+      "options": [
+        "Black",
+        "Grey",
+        "Pink",
+        "White"
+      ],
+      "answer": 0,
+      "explanation": "Its fur is actually transparent.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_117",
+      "question": "The axolotl is native to which country?",
+      "options": [
+        "Brazil",
+        "Mexico",
+        "China",
+        "Australia"
+      ],
+      "answer": 1,
+      "explanation": "It can regrow lost limbs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_118",
+      "question": "The Komodo dragon is native to which country?",
+      "options": [
+        "Philippines",
+        "Malaysia",
+        "Indonesia",
+        "Australia"
+      ],
+      "answer": 2,
+      "explanation": "It is the largest lizard.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_119",
+      "question": "The kiwi bird is native to which country?",
+      "options": [
+        "New Zealand",
+        "Chile",
+        "Australia",
+        "South Africa"
+      ],
+      "answer": 0,
+      "explanation": "It cannot fly.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_120",
+      "question": "The extinct dodo lived on which island?",
+      "options": [
+        "Sri Lanka",
+        "Galapagos",
+        "Mauritius",
+        "Madagascar"
+      ],
+      "answer": 2,
+      "explanation": "It died out in the 17th century.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_121",
+      "question": "Lemurs are found in the wild only on which island?",
+      "options": [
+        "Sumatra",
+        "Madagascar",
+        "Borneo",
+        "New Guinea"
+      ],
+      "answer": 1,
+      "explanation": "There are over 100 lemur species.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_122",
+      "question": "How long is an elephant's pregnancy?",
+      "options": [
+        "About 6 months",
+        "About 9 months",
+        "About 22 months",
+        "About 12 months"
+      ],
+      "answer": 2,
+      "explanation": "It is the longest of any mammal.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_123",
+      "question": "What colour is an octopus's blood?",
+      "options": [
+        "Green",
+        "Clear",
+        "Blue",
+        "Red"
+      ],
+      "answer": 2,
+      "explanation": "It uses copper-based haemocyanin.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_124",
+      "question": "Bats find their way in the dark using?",
+      "options": [
+        "Infrared vision",
+        "Magnetism",
+        "Echolocation",
+        "Smell only"
+      ],
+      "answer": 2,
+      "explanation": "They listen for echoes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_125",
+      "question": "Which is the heaviest snake in the world?",
+      "options": [
+        "King cobra",
+        "Burmese python",
+        "Reticulated python",
+        "Green anaconda"
+      ],
+      "answer": 3,
+      "explanation": "It can weigh over 200 kg.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_126",
+      "question": "Which is the longest snake in the world?",
+      "options": [
+        "Black mamba",
+        "Reticulated python",
+        "King cobra",
+        "Green anaconda"
+      ],
+      "answer": 1,
+      "explanation": "It can exceed 6 m.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_127",
+      "question": "Why are flamingos pink?",
+      "options": [
+        "Sunburn",
+        "Genetics only",
+        "Blood colour",
+        "Pigments in their diet"
+      ],
+      "answer": 3,
+      "explanation": "They eat shrimp and algae with carotenoids.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_128",
+      "question": "Scorpions belong to which group?",
+      "options": [
+        "Insects",
+        "Crustaceans",
+        "Reptiles",
+        "Arachnids"
+      ],
+      "answer": 3,
+      "explanation": "Like spiders, they have eight legs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_129",
+      "question": "Which is the most venomous snake by venom strength?",
+      "options": [
+        "Black mamba",
+        "Rattlesnake",
+        "Inland taipan",
+        "King cobra"
+      ],
+      "answer": 2,
+      "explanation": "It lives in Australia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_130",
+      "question": "Which bird is a universal symbol of peace?",
+      "options": [
+        "Owl",
+        "Eagle",
+        "Dove",
+        "Swan"
+      ],
+      "answer": 2,
+      "explanation": "It often holds an olive branch.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_131",
+      "question": "How many hearts does an earthworm have?",
+      "options": [
+        "5",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "They are pairs of aortic arches.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_132",
+      "question": "Which animal has the largest eyes?",
+      "options": [
+        "Colossal squid",
+        "Owl",
+        "Blue whale",
+        "Ostrich"
+      ],
+      "answer": 0,
+      "explanation": "Its eyes are about 27 cm wide.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_133",
+      "question": "Which big cat cannot fully retract its claws?",
+      "options": [
+        "Cheetah",
+        "Leopard",
+        "Tiger",
+        "Lion"
+      ],
+      "answer": 0,
+      "explanation": "This helps it grip when running.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_134",
+      "question": "A zebra's stripes are unique like what in humans?",
+      "options": [
+        "Hair colour",
+        "Fingerprints",
+        "Teeth",
+        "Voice"
+      ],
+      "answer": 1,
+      "explanation": "No two zebras have the same pattern.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_135",
+      "question": "Besides echidnas, which is the only mammal that lays eggs?",
+      "options": [
+        "Aardvark",
+        "Platypus",
+        "Pangolin",
+        "Armadillo"
+      ],
+      "answer": 1,
+      "explanation": "Egg-laying mammals are called monotremes.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_136",
+      "question": "Which bird is the only one able to fly backwards?",
+      "options": [
+        "Hummingbird",
+        "Kingfisher",
+        "Swift",
+        "Sunbird"
+      ],
+      "answer": 0,
+      "explanation": "Its wings rotate at the shoulder, letting it hover and reverse.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_137",
+      "question": "A group of owls is called a?",
+      "options": [
+        "Parliament",
+        "Pod",
+        "Gaggle",
+        "Colony"
+      ],
+      "answer": 0,
+      "explanation": "A group of owls is traditionally called a parliament.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_138",
+      "question": "How many compartments does a cow's stomach have?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "A cow's stomach has four compartments: rumen, reticulum, omasum and abomasum.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_139",
+      "question": "A narwhal's long tusk is actually what?",
+      "options": [
+        "A horn",
+        "A bone of the skull",
+        "A tooth",
+        "Hardened hair"
+      ],
+      "answer": 2,
+      "explanation": "The narwhal's tusk is an elongated canine tooth that grows through its upper lip.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_140",
+      "question": "What is a baby swan called?",
+      "options": [
+        "Gosling",
+        "Eaglet",
+        "Cria",
+        "Cygnet"
+      ],
+      "answer": 3,
+      "explanation": "Young swans are called cygnets.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_141",
+      "question": "A shark's skeleton is made mostly of what?",
+      "options": [
+        "Bone",
+        "Cartilage",
+        "Chitin",
+        "Keratin"
+      ],
+      "answer": 1,
+      "explanation": "Sharks are cartilaginous fish with skeletons made of cartilage, not bone.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_142",
+      "question": "Which animal has the largest brain of any living animal?",
+      "options": [
+        "Blue whale",
+        "African elephant",
+        "Sperm whale",
+        "Orca"
+      ],
+      "answer": 2,
+      "explanation": "The sperm whale's brain can weigh about 8 kg, the largest of any animal.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_143",
+      "question": "Male platypuses have venomous spurs on which part of the body?",
+      "options": [
+        "Front legs",
+        "Tail",
+        "Snout",
+        "Hind legs"
+      ],
+      "answer": 3,
+      "explanation": "Male platypuses carry a venomous spur on the ankle of each hind leg.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_144",
+      "question": "Which is the world's only flightless parrot?",
+      "options": [
+        "Kakapo",
+        "Kea",
+        "Cockatoo",
+        "Macaw"
+      ],
+      "answer": 0,
+      "explanation": "The kakapo of New Zealand is the only parrot that cannot fly.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_145",
+      "question": "Which animal has fingerprints so similar to humans that they are hard to tell apart?",
+      "options": [
+        "Sloth",
+        "Raccoon",
+        "Koala",
+        "Kangaroo"
+      ],
+      "answer": 2,
+      "explanation": "Koala fingerprints closely resemble human fingerprints, even under a microscope.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_146",
+      "question": "Which living bird has the largest wingspan?",
+      "options": [
+        "Andean condor",
+        "Marabou stork",
+        "Great white pelican",
+        "Wandering albatross"
+      ],
+      "answer": 3,
+      "explanation": "The wandering albatross has a wingspan that can exceed 3 metres.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_147",
+      "question": "Which animals are the closest living relatives of the hippopotamus?",
+      "options": [
+        "Whales and dolphins",
+        "Pigs",
+        "Elephants",
+        "Rhinoceroses"
+      ],
+      "answer": 0,
+      "explanation": "Genetic studies show cetaceans are the hippo's closest living relatives.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_148",
+      "question": "Which is the only known venomous primate?",
+      "options": [
+        "Aye-aye",
+        "Slow loris",
+        "Tarsier",
+        "Marmoset"
+      ],
+      "answer": 1,
+      "explanation": "Slow lorises produce venom from a gland on their upper arm.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_149",
+      "question": "Which is the longest venomous snake in the world?",
+      "options": [
+        "Black mamba",
+        "Inland taipan",
+        "Eastern brown snake",
+        "King cobra"
+      ],
+      "answer": 3,
+      "explanation": "King cobras can grow to over 5 metres long.",
+      "difficulty": "hard"
+    }
+  ]
+}

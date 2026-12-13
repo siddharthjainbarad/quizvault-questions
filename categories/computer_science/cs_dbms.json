@@ -1,0 +1,658 @@
+{
+  "id": "cs_dbms",
+  "name": "Databases (DBMS)",
+  "icon": "🗄️",
+  "color": "#43A047",
+  "questions": [
+    {
+      "id": "cs_dbms_001",
+      "question": "What does DBMS stand for?",
+      "options": [
+        "Digital Base Memory System",
+        "Database Management System",
+        "Data Binary Model System",
+        "Data Backup Management System"
+      ],
+      "answer": 1,
+      "explanation": "A DBMS is software for storing, managing and querying databases.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_002",
+      "question": "Which of these is a relational database management system?",
+      "options": [
+        "MongoDB",
+        "Neo4j",
+        "Redis",
+        "MySQL"
+      ],
+      "answer": 3,
+      "explanation": "MySQL stores data in tables with rows and columns, so it is relational.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_003",
+      "question": "In a 3-tier DBMS architecture, the middle tier is the:",
+      "options": [
+        "Application server",
+        "Database server",
+        "Hard disk",
+        "User's browser"
+      ],
+      "answer": 0,
+      "explanation": "The application (business logic) tier sits between the user interface and the database.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_004",
+      "question": "Which data model organises data in tables?",
+      "options": [
+        "Hierarchical model",
+        "Network model",
+        "Object model",
+        "Relational model"
+      ],
+      "answer": 3,
+      "explanation": "The relational model, proposed by E. F. Codd, stores data in relations (tables).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_005",
+      "question": "Which data model arranges records in a tree-like parent-child structure?",
+      "options": [
+        "Network",
+        "Hierarchical",
+        "Relational",
+        "Flat"
+      ],
+      "answer": 1,
+      "explanation": "The hierarchical model uses a tree: each child has exactly one parent.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_006",
+      "question": "The overall logical design of a database is called its:",
+      "options": [
+        "Domain",
+        "Schema",
+        "Instance",
+        "Tuple"
+      ],
+      "answer": 1,
+      "explanation": "A schema is the database's structure; an instance is the data in it at a moment in time.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_007",
+      "question": "The data stored in a database at a particular moment is called an:",
+      "options": [
+        "Index",
+        "Schema",
+        "Attribute",
+        "Instance"
+      ],
+      "answer": 3,
+      "explanation": "An instance (or state) is a snapshot of the data at one time.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_008",
+      "question": "Changing the conceptual schema without changing application programs is called:",
+      "options": [
+        "Data redundancy",
+        "Logical data independence",
+        "Normalization",
+        "Physical data independence"
+      ],
+      "answer": 1,
+      "explanation": "Logical data independence protects user views from changes to the logical schema.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_009",
+      "question": "Changing how data is physically stored without affecting the logical schema is:",
+      "options": [
+        "Data isolation",
+        "Physical data independence",
+        "Logical data independence",
+        "Data integrity"
+      ],
+      "answer": 1,
+      "explanation": "Physical data independence hides storage changes, such as new indexes or disks.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_010",
+      "question": "In an ER diagram, an entity is drawn as a:",
+      "options": [
+        "Rectangle",
+        "Ellipse",
+        "Line",
+        "Diamond"
+      ],
+      "answer": 0,
+      "explanation": "Rectangles are entities, ellipses are attributes and diamonds are relationships.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_011",
+      "question": "In an ER diagram, a relationship is drawn as a:",
+      "options": [
+        "Ellipse",
+        "Double line",
+        "Rectangle",
+        "Diamond"
+      ],
+      "answer": 3,
+      "explanation": "Diamonds show relationships between entities.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_012",
+      "question": "An attribute that can be divided into smaller parts, like a full name, is:",
+      "options": [
+        "Derived attribute",
+        "Key attribute",
+        "Composite attribute",
+        "Simple attribute"
+      ],
+      "answer": 2,
+      "explanation": "A composite attribute splits into sub-parts, e.g. first name and last name.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_013",
+      "question": "An attribute such as age that can be calculated from date of birth is a:",
+      "options": [
+        "Key attribute",
+        "Multivalued attribute",
+        "Derived attribute",
+        "Composite attribute"
+      ],
+      "answer": 2,
+      "explanation": "Derived attributes are computed from other stored attributes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_014",
+      "question": "Combining lower-level entities into a higher-level entity is called:",
+      "options": [
+        "Specialization",
+        "Aggregation",
+        "Generalization",
+        "Normalization"
+      ],
+      "answer": 2,
+      "explanation": "Generalization is bottom-up: e.g. Car and Bike generalised into Vehicle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_015",
+      "question": "Who proposed the 12 rules (Codd's rules) for relational databases?",
+      "options": [
+        "Peter Chen",
+        "Dennis Ritchie",
+        "Charles Babbage",
+        "E. F. Codd"
+      ],
+      "answer": 3,
+      "explanation": "Edgar F. Codd defined the relational model and the rules a relational DBMS should follow.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_016",
+      "question": "In the relational model, a row of a table is called a:",
+      "options": [
+        "Attribute",
+        "Tuple",
+        "Domain",
+        "Relation"
+      ],
+      "answer": 1,
+      "explanation": "A tuple is a row; an attribute is a column; a relation is the table.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_017",
+      "question": "In the relational model, a column of a table is called an:",
+      "options": [
+        "Tuple",
+        "Attribute",
+        "Index",
+        "Instance"
+      ],
+      "answer": 1,
+      "explanation": "Each attribute (column) has a name and a domain of allowed values.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_018",
+      "question": "The set of allowed values for an attribute is its:",
+      "options": [
+        "Cardinality",
+        "Domain",
+        "Degree",
+        "Key"
+      ],
+      "answer": 1,
+      "explanation": "A domain defines the valid values, e.g. ages from 0 to 150.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_019",
+      "question": "A key that uniquely identifies each row in a table is the:",
+      "options": [
+        "Candidate key only",
+        "Composite index",
+        "Primary key",
+        "Foreign key"
+      ],
+      "answer": 2,
+      "explanation": "A primary key is unique and not null for every row.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_020",
+      "question": "A field in one table that refers to the primary key of another table is a:",
+      "options": [
+        "Primary key",
+        "Foreign key",
+        "Alternate key",
+        "Super key"
+      ],
+      "answer": 1,
+      "explanation": "Foreign keys link tables and enforce referential integrity.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_021",
+      "question": "Which relational algebra operation selects rows that satisfy a condition?",
+      "options": [
+        "Projection (π)",
+        "Cartesian product (×)",
+        "Union (∪)",
+        "Selection (σ)"
+      ],
+      "answer": 3,
+      "explanation": "Selection σ picks tuples (rows) matching a predicate.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_022",
+      "question": "Which relational algebra operation picks certain columns?",
+      "options": [
+        "Join (⋈)",
+        "Difference (−)",
+        "Selection (σ)",
+        "Projection (π)"
+      ],
+      "answer": 3,
+      "explanation": "Projection π keeps only the listed attributes (columns).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_023",
+      "question": "When converting an ER model, an entity set usually becomes a:",
+      "options": [
+        "Table",
+        "View",
+        "Column",
+        "Index"
+      ],
+      "answer": 0,
+      "explanation": "Each entity set maps to a table; its attributes become columns.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_024",
+      "question": "Which SQL command retrieves data from a table?",
+      "options": [
+        "CREATE",
+        "INSERT",
+        "SELECT",
+        "UPDATE"
+      ],
+      "answer": 2,
+      "explanation": "SELECT reads data; INSERT, UPDATE and DELETE change it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_025",
+      "question": "Which SQL command is part of DDL (Data Definition Language)?",
+      "options": [
+        "CREATE",
+        "SELECT",
+        "INSERT",
+        "UPDATE"
+      ],
+      "answer": 0,
+      "explanation": "DDL defines structure: CREATE, ALTER, DROP, TRUNCATE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_026",
+      "question": "Which SQL clause filters rows?",
+      "options": [
+        "HAVING",
+        "GROUP BY",
+        "ORDER BY",
+        "WHERE"
+      ],
+      "answer": 3,
+      "explanation": "WHERE filters rows before grouping; HAVING filters groups after grouping.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_027",
+      "question": "Which SQL clause filters groups created by GROUP BY?",
+      "options": [
+        "WHERE",
+        "HAVING",
+        "LIMIT",
+        "ORDER BY"
+      ],
+      "answer": 1,
+      "explanation": "HAVING applies conditions to aggregated groups.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_028",
+      "question": "Which SQL command removes a table completely, including its structure?",
+      "options": [
+        "DELETE",
+        "DROP",
+        "TRUNCATE",
+        "REMOVE"
+      ],
+      "answer": 1,
+      "explanation": "DROP deletes the table definition and data; TRUNCATE empties it but keeps the table.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_029",
+      "question": "Which SQL commands belong to DCL (Data Control Language)?",
+      "options": [
+        "COMMIT and ROLLBACK",
+        "SELECT and INSERT",
+        "GRANT and REVOKE",
+        "CREATE and DROP"
+      ],
+      "answer": 2,
+      "explanation": "DCL controls permissions with GRANT and REVOKE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_030",
+      "question": "The main goal of normalization is to reduce:",
+      "options": [
+        "Security",
+        "Data redundancy",
+        "Speed",
+        "Number of users"
+      ],
+      "answer": 1,
+      "explanation": "Normalization splits tables to remove duplicate data and update anomalies.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_031",
+      "question": "A table is in 1NF if all its attributes contain:",
+      "options": [
+        "Only numbers",
+        "Derived values",
+        "Atomic (single) values",
+        "Foreign keys"
+      ],
+      "answer": 2,
+      "explanation": "First normal form forbids repeating groups and multi-valued cells.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_032",
+      "question": "A table in 2NF must be in 1NF and have no:",
+      "options": [
+        "Atomic values",
+        "Transitive dependency",
+        "Partial dependency",
+        "Primary key"
+      ],
+      "answer": 2,
+      "explanation": "2NF removes partial dependency of non-key attributes on part of a composite key.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_033",
+      "question": "A table in 3NF must be in 2NF and have no:",
+      "options": [
+        "Null values",
+        "Composite key",
+        "Partial dependency",
+        "Transitive dependency"
+      ],
+      "answer": 3,
+      "explanation": "3NF removes transitive dependency: non-key attributes depending on other non-key attributes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_034",
+      "question": "BCNF requires that for every functional dependency X → Y, X is a:",
+      "options": [
+        "Foreign key",
+        "Super key",
+        "Non-key attribute",
+        "Derived attribute"
+      ],
+      "answer": 1,
+      "explanation": "Boyce-Codd Normal Form is a stricter 3NF: every determinant must be a super key.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_035",
+      "question": "Which join returns only rows with matching values in both tables?",
+      "options": [
+        "Left join",
+        "Cross join",
+        "Inner join",
+        "Full outer join"
+      ],
+      "answer": 2,
+      "explanation": "An inner join keeps only rows where the join condition matches in both tables.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_036",
+      "question": "Which join returns all rows from the left table and matching rows from the right?",
+      "options": [
+        "Left outer join",
+        "Inner join",
+        "Right outer join",
+        "Natural join"
+      ],
+      "answer": 0,
+      "explanation": "Unmatched rows from the left table get NULLs for the right table's columns.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_037",
+      "question": "Which join returns every combination of rows from two tables?",
+      "options": [
+        "Inner join",
+        "Self join",
+        "Cross join",
+        "Equi join"
+      ],
+      "answer": 2,
+      "explanation": "A cross join (Cartesian product) pairs each row of A with each row of B.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_038",
+      "question": "A database index is used mainly to:",
+      "options": [
+        "Speed up data retrieval",
+        "Store backups",
+        "Encrypt data",
+        "Normalize tables"
+      ],
+      "answer": 0,
+      "explanation": "An index lets the DBMS find rows without scanning the whole table.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_039",
+      "question": "An index whose order matches the physical order of the data is a:",
+      "options": [
+        "Dense index",
+        "Clustered index",
+        "Secondary index",
+        "Hash index"
+      ],
+      "answer": 1,
+      "explanation": "A clustered (primary) index stores data rows in the order of the index key.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_040",
+      "question": "Which tree structure is widely used for database indexes?",
+      "options": [
+        "Binary tree",
+        "Trie",
+        "B+ tree",
+        "AVL tree"
+      ],
+      "answer": 2,
+      "explanation": "B+ trees are balanced, shallow and keep all records in linked leaves for range queries.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_041",
+      "question": "A hash function in a database maps a search key to a:",
+      "options": [
+        "View",
+        "Table name",
+        "Bucket address",
+        "Transaction"
+      ],
+      "answer": 2,
+      "explanation": "Hashing computes the bucket where a record is stored, giving fast direct access.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_042",
+      "question": "A transaction is:",
+      "options": [
+        "A type of index",
+        "A single SQL keyword",
+        "A backup file",
+        "A logical unit of work that must be completed fully or not at all"
+      ],
+      "answer": 3,
+      "explanation": "A transaction groups operations that succeed or fail together.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_043",
+      "question": "ACID stands for:",
+      "options": [
+        "Accuracy, Control, Integrity, Data",
+        "Access, Commit, Insert, Delete",
+        "Atomicity, Consistency, Isolation, Durability",
+        "Atomicity, Concurrency, Index, Durability"
+      ],
+      "answer": 2,
+      "explanation": "These four properties keep transactions reliable.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_044",
+      "question": "Which ACID property ensures committed changes survive a system crash?",
+      "options": [
+        "Isolation",
+        "Atomicity",
+        "Durability",
+        "Consistency"
+      ],
+      "answer": 2,
+      "explanation": "Durability means once committed, data is saved permanently, e.g. via logs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_045",
+      "question": "Which command permanently saves the changes made by a transaction?",
+      "options": [
+        "ROLLBACK",
+        "SAVEPOINT",
+        "COMMIT",
+        "GRANT"
+      ],
+      "answer": 2,
+      "explanation": "COMMIT ends a transaction and makes its changes permanent; ROLLBACK undoes them.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_046",
+      "question": "Two-Phase Locking (2PL) is a protocol for:",
+      "options": [
+        "Concurrency control",
+        "Backup",
+        "Indexing",
+        "Normalization"
+      ],
+      "answer": 0,
+      "explanation": "2PL has a growing phase (acquire locks) and a shrinking phase (release locks) to keep schedules serializable.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_047",
+      "question": "A shared lock on a data item allows a transaction to:",
+      "options": [
+        "Write only",
+        "Delete it",
+        "Read only",
+        "Read and write"
+      ],
+      "answer": 2,
+      "explanation": "Many transactions can hold shared (read) locks; an exclusive lock is needed to write.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_048",
+      "question": "A situation where two transactions wait forever for each other's locks is a:",
+      "options": [
+        "Rollback",
+        "Checkpoint",
+        "Deadlock",
+        "Commit"
+      ],
+      "answer": 2,
+      "explanation": "Deadlocks are detected with wait-for graphs or prevented with schemes like wait-die.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_049",
+      "question": "A log of all changes made to the database is mainly used for:",
+      "options": [
+        "Query writing",
+        "Recovery",
+        "Normalization",
+        "Indexing"
+      ],
+      "answer": 1,
+      "explanation": "Logs let the DBMS undo or redo transactions after a failure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_050",
+      "question": "A checkpoint in database recovery:",
+      "options": [
+        "Deletes old data",
+        "Marks a point where all changes have been saved, reducing recovery work",
+        "Creates a new table",
+        "Locks the database"
+      ],
+      "answer": 1,
+      "explanation": "After a crash, recovery only needs to look at the log from the last checkpoint.",
+      "difficulty": "hard"
+    }
+  ]
+}

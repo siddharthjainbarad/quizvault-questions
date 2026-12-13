@@ -1,0 +1,541 @@
+{
+  "id": "games_classics",
+  "name": "Retro & Classics",
+  "icon": "👾",
+  "color": "#26C6DA",
+  "questions": [
+    {
+      "id": "games_classics_101",
+      "question": "What is the name of Mario's brother?",
+      "options": [
+        "Wario",
+        "Luigi",
+        "Toad",
+        "Yoshi"
+      ],
+      "answer": 1,
+      "explanation": "Luigi wears green.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_102",
+      "question": "What was Mario called in the original 'Donkey Kong' (1981)?",
+      "options": [
+        "Red",
+        "Mr. Video",
+        "Jumpman",
+        "Plumber Man"
+      ],
+      "answer": 2,
+      "explanation": "He was renamed Mario later.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_103",
+      "question": "Who created Super Mario and The Legend of Zelda?",
+      "options": [
+        "Hideo Kojima",
+        "Shigeru Miyamoto",
+        "Yuji Naka",
+        "Satoru Iwata"
+      ],
+      "answer": 1,
+      "explanation": "He is Nintendo's legendary designer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_104",
+      "question": "Which company created Sonic the Hedgehog?",
+      "options": [
+        "Atari",
+        "Nintendo",
+        "Sony",
+        "Sega"
+      ],
+      "answer": 3,
+      "explanation": "Sonic debuted in 1991.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_105",
+      "question": "How many ghosts chase Pac-Man in the original game?",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Blinky, Pinky, Inky and Clyde.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_106",
+      "question": "Tetris was created in which country?",
+      "options": [
+        "Finland",
+        "Soviet Union",
+        "Japan",
+        "USA"
+      ],
+      "answer": 1,
+      "explanation": "Alexey Pajitnov made it in 1984.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_107",
+      "question": "What type of Pokemon is Pikachu?",
+      "options": [
+        "Electric",
+        "Normal",
+        "Psychic",
+        "Fire"
+      ],
+      "answer": 0,
+      "explanation": "It is Pokemon's mascot.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_108",
+      "question": "What is the name of the hero in 'The Legend of Zelda'?",
+      "options": [
+        "Zelda",
+        "Epona",
+        "Ganon",
+        "Link"
+      ],
+      "answer": 3,
+      "explanation": "Zelda is the princess.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_109",
+      "question": "What is the kingdom in 'The Legend of Zelda' called?",
+      "options": [
+        "Termina",
+        "Hyrule",
+        "Dreamland",
+        "Mushroom Kingdom"
+      ],
+      "answer": 1,
+      "explanation": "Ganon often threatens it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_110",
+      "question": "Which company made the arcade game 'Pong'?",
+      "options": [
+        "Sega",
+        "Nintendo",
+        "Atari",
+        "Taito"
+      ],
+      "answer": 2,
+      "explanation": "It was released in 1972.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_111",
+      "question": "What is the best-selling video game console of all time?",
+      "options": [
+        "PlayStation 2",
+        "Nintendo DS",
+        "Nintendo Switch",
+        "Game Boy"
+      ],
+      "answer": 0,
+      "explanation": "It sold over 155 million units.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_112",
+      "question": "Master Chief is the hero of which game series?",
+      "options": [
+        "Halo",
+        "Doom",
+        "Destiny",
+        "Gears of War"
+      ],
+      "answer": 0,
+      "explanation": "Halo debuted on Xbox in 2001.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_113",
+      "question": "Lara Croft is the hero of which series?",
+      "options": [
+        "Uncharted",
+        "Tomb Raider",
+        "Assassin's Creed",
+        "Resident Evil"
+      ],
+      "answer": 1,
+      "explanation": "She debuted in 1996.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_114",
+      "question": "What kind of animal is Donkey Kong?",
+      "options": [
+        "Bear",
+        "Monkey",
+        "Donkey",
+        "Gorilla"
+      ],
+      "answer": 3,
+      "explanation": "He first appeared in 1981.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_115",
+      "question": "Kratos is the main character of which series?",
+      "options": [
+        "Devil May Cry",
+        "Bayonetta",
+        "God of War",
+        "Dark Souls"
+      ],
+      "answer": 2,
+      "explanation": "He is a Spartan warrior.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_116",
+      "question": "Which 'Street Fighter' character is famous for the Hadouken?",
+      "options": [
+        "Blanka",
+        "Ryu",
+        "Chun-Li",
+        "Guile"
+      ],
+      "answer": 1,
+      "explanation": "Ken also uses it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_117",
+      "question": "What is the name of the finishing moves in 'Mortal Kombat'?",
+      "options": [
+        "Combo Breaker",
+        "Finisher",
+        "Knockout",
+        "Fatality"
+      ],
+      "answer": 3,
+      "explanation": "'Finish him!'",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_118",
+      "question": "Which studio developed 'Doom' (1993)?",
+      "options": [
+        "Epic Games",
+        "Bethesda",
+        "id Software",
+        "Valve"
+      ],
+      "answer": 2,
+      "explanation": "It popularised first-person shooters.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_119",
+      "question": "Which company develops the 'Final Fantasy' series?",
+      "options": [
+        "Bandai Namco",
+        "Konami",
+        "Capcom",
+        "Square Enix"
+      ],
+      "answer": 3,
+      "explanation": "The first game came out in 1987.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_120",
+      "question": "Who is the main hero of the 'Metal Gear' series?",
+      "options": [
+        "Revolver Ocelot",
+        "Raiden",
+        "Solid Snake",
+        "Big Boss"
+      ],
+      "answer": 2,
+      "explanation": "It was created by Hideo Kojima.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_121",
+      "question": "Which company released the Game Boy in 1989?",
+      "options": [
+        "Sega",
+        "Sony",
+        "Atari",
+        "Nintendo"
+      ],
+      "answer": 3,
+      "explanation": "Tetris came bundled with it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_122",
+      "question": "Which Japanese company made 'Space Invaders' (1978)?",
+      "options": [
+        "Namco",
+        "Nintendo",
+        "Sega",
+        "Taito"
+      ],
+      "answer": 3,
+      "explanation": "It was created by Tomohiro Nishikado.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_123",
+      "question": "In 'Pokemon Red and Blue', which is NOT a starter Pokemon?",
+      "options": [
+        "Pikachu",
+        "Squirtle",
+        "Charmander",
+        "Bulbasaur"
+      ],
+      "answer": 0,
+      "explanation": "Pikachu was the starter in Pokemon Yellow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_124",
+      "question": "What colour is Sonic the Hedgehog?",
+      "options": [
+        "Green",
+        "Yellow",
+        "Blue",
+        "Red"
+      ],
+      "answer": 2,
+      "explanation": "His friend Tails is orange.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_125",
+      "question": "Which Nintendo character is a pink puffball?",
+      "options": [
+        "Toad",
+        "Yoshi",
+        "Kirby",
+        "Jigglypuff"
+      ],
+      "answer": 2,
+      "explanation": "Kirby can copy enemies' abilities.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_126",
+      "question": "What is the name of Mario's dinosaur companion?",
+      "options": [
+        "Rex",
+        "Birdo",
+        "Bowser",
+        "Yoshi"
+      ],
+      "answer": 3,
+      "explanation": "Yoshi first appeared in 1990.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_127",
+      "question": "In which year did Atari release the arcade game 'Pong'?",
+      "options": [
+        "1965",
+        "1983",
+        "1972",
+        "1978"
+      ],
+      "answer": 2,
+      "explanation": "Its success helped launch the whole video game industry.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_128",
+      "question": "Which company created 'Pac-Man'?",
+      "options": [
+        "Sega",
+        "Taito",
+        "Namco",
+        "Atari"
+      ],
+      "answer": 2,
+      "explanation": "Toru Iwatani designed it to appeal to players beyond shooting games.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_129",
+      "question": "Which was Sega's last home video game console, released in 1998?",
+      "options": [
+        "Master System",
+        "Dreamcast",
+        "Saturn",
+        "Mega Drive"
+      ],
+      "answer": 1,
+      "explanation": "Sega became a software-only company after the Dreamcast.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_130",
+      "question": "In the original 'Pac-Man', what is the name of the red ghost?",
+      "options": [
+        "Blinky",
+        "Pinky",
+        "Inky",
+        "Clyde"
+      ],
+      "answer": 0,
+      "explanation": "Blinky is the red ghost who chases Pac-Man most directly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_131",
+      "question": "In 'Street Fighter II', which character comes from India?",
+      "options": [
+        "Zangief",
+        "Dhalsim",
+        "Blanka",
+        "Vega"
+      ],
+      "answer": 1,
+      "explanation": "Dhalsim is a yoga master from India who can stretch his limbs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_132",
+      "question": "Which studio developed the 1997 Nintendo 64 shooter 'GoldenEye 007'?",
+      "options": [
+        "Retro Studios",
+        "HAL Laboratory",
+        "Rare",
+        "Factor 5"
+      ],
+      "answer": 2,
+      "explanation": "British studio Rare developed GoldenEye 007.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_133",
+      "question": "What was the original NES called in Japan?",
+      "options": [
+        "Super Famicom",
+        "Game & Watch",
+        "Color TV-Game",
+        "Family Computer"
+      ],
+      "answer": 3,
+      "explanation": "The Famicom, short for Family Computer, launched in Japan in 1983.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_134",
+      "question": "What was 'Pac-Man' originally called when it launched in Japan in 1980?",
+      "options": [
+        "Puck Man",
+        "Chomp Man",
+        "Gobble Man",
+        "Dot Man"
+      ],
+      "answer": 0,
+      "explanation": "Namco released it in Japan as Puck Man before renaming it.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_135",
+      "question": "Who composed the music for the 1985 game 'Super Mario Bros.'?",
+      "options": [
+        "Nobuo Uematsu",
+        "Koji Kondo",
+        "Yuzo Koshiro",
+        "Koichi Sugiyama"
+      ],
+      "answer": 1,
+      "explanation": "Koji Kondo wrote the famous Super Mario Bros. theme.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_136",
+      "question": "Who created the original 'Tetris' in 1984?",
+      "options": [
+        "Henk Rogers",
+        "Vladimir Pokhilko",
+        "Alexey Pajitnov",
+        "Dmitry Pavlovsky"
+      ],
+      "answer": 2,
+      "explanation": "Alexey Pajitnov made Tetris at the Soviet Academy of Sciences.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_137",
+      "question": "Which 1982 Atari 2600 game had cartridges famously buried in a New Mexico landfill?",
+      "options": [
+        "Pac-Man",
+        "Pitfall!",
+        "Adventure",
+        "E.T. the Extra-Terrestrial"
+      ],
+      "answer": 3,
+      "explanation": "Unsold E.T. cartridges were buried near Alamogordo in 1983.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_138",
+      "question": "In North America, the PC Engine console was sold under what name?",
+      "options": [
+        "TurboGrafx-16",
+        "Neo Geo",
+        "Atari Jaguar",
+        "Sega Genesis"
+      ],
+      "answer": 0,
+      "explanation": "NEC sold the PC Engine in North America as the TurboGrafx-16.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_139",
+      "question": "Which 1995 Nintendo console displayed its games in red on a black background?",
+      "options": [
+        "Game Boy Color",
+        "Virtual Boy",
+        "Nintendo 64",
+        "Game Boy Pocket"
+      ],
+      "answer": 1,
+      "explanation": "The Virtual Boy used red LED displays to create a 3D effect.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_140",
+      "question": "Who composed the music for most of the early 'Final Fantasy' games?",
+      "options": [
+        "Koji Kondo",
+        "Yoko Shimomura",
+        "Nobuo Uematsu",
+        "Hiroki Kikuta"
+      ],
+      "answer": 2,
+      "explanation": "Nobuo Uematsu scored the main Final Fantasy games through FFIX.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_141",
+      "question": "In the 'Metroid' series, what is the name of the winged, dragon-like Space Pirate commander?",
+      "options": [
+        "Kraid",
+        "Phantoon",
+        "Crocomire",
+        "Ridley"
+      ],
+      "answer": 3,
+      "explanation": "Ridley is Samus Aran's recurring winged nemesis.",
+      "difficulty": "hard"
+    }
+  ]
+}

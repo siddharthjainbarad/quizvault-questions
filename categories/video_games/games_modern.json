@@ -1,0 +1,645 @@
+{
+  "id": "games_modern",
+  "name": "Modern Gaming",
+  "icon": "🕹️",
+  "color": "#00838F",
+  "questions": [
+    {
+      "id": "games_modern_101",
+      "question": "What is the best-selling video game of all time?",
+      "options": [
+        "Tetris",
+        "Minecraft",
+        "Wii Sports",
+        "Grand Theft Auto V"
+      ],
+      "answer": 1,
+      "explanation": "It has sold over 300 million copies.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_102",
+      "question": "Which studio created Minecraft?",
+      "options": [
+        "Rockstar Games",
+        "Valve",
+        "Epic Games",
+        "Mojang"
+      ],
+      "answer": 3,
+      "explanation": "Microsoft bought Mojang in 2014.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_103",
+      "question": "Which company developed 'Fortnite'?",
+      "options": [
+        "Epic Games",
+        "Riot Games",
+        "EA",
+        "Activision"
+      ],
+      "answer": 0,
+      "explanation": "Its Battle Royale mode launched in 2017.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_104",
+      "question": "Which company develops the 'Grand Theft Auto' series?",
+      "options": [
+        "Rockstar Games",
+        "Bethesda",
+        "Ubisoft",
+        "EA"
+      ],
+      "answer": 0,
+      "explanation": "Rockstar is owned by Take-Two.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_105",
+      "question": "In which fictional city is GTA V set?",
+      "options": [
+        "San Fierro",
+        "Vice City",
+        "Los Santos",
+        "Liberty City"
+      ],
+      "answer": 2,
+      "explanation": "It is based on Los Angeles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_106",
+      "question": "Which company developed 'League of Legends'?",
+      "options": [
+        "Blizzard Entertainment",
+        "Riot Games",
+        "Valve",
+        "Epic Games"
+      ],
+      "answer": 1,
+      "explanation": "It was released in 2009.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_107",
+      "question": "Which studio developed 'The Witcher 3: Wild Hunt'?",
+      "options": [
+        "Ubisoft",
+        "BioWare",
+        "Bethesda",
+        "CD Projekt Red"
+      ],
+      "answer": 3,
+      "explanation": "CD Projekt is from Poland.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_108",
+      "question": "Which studio developed 'Elden Ring'?",
+      "options": [
+        "FromSoftware",
+        "Capcom",
+        "Square Enix",
+        "Bandai Namco"
+      ],
+      "answer": 0,
+      "explanation": "George R.R. Martin helped with its world-building.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_109",
+      "question": "What is Roblox's virtual currency called?",
+      "options": [
+        "Gems",
+        "Robux",
+        "V-Bucks",
+        "Coins"
+      ],
+      "answer": 1,
+      "explanation": "V-Bucks are used in Fortnite.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_110",
+      "question": "What does PUBG stand for?",
+      "options": [
+        "Pro Ultimate Battle Game",
+        "PlayerUnknown's Battlegrounds",
+        "Players United Battle Game",
+        "Public Battle Grounds"
+      ],
+      "answer": 1,
+      "explanation": "It popularised battle royale games.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_111",
+      "question": "In which year was the original Nintendo Switch released?",
+      "options": [
+        "2017",
+        "2015",
+        "2019",
+        "2020"
+      ],
+      "answer": 0,
+      "explanation": "It is a hybrid console.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_112",
+      "question": "In which year was the Nintendo Switch 2 released?",
+      "options": [
+        "2025",
+        "2026",
+        "2024",
+        "2023"
+      ],
+      "answer": 0,
+      "explanation": "It launched in June 2025.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_113",
+      "question": "Which company makes the Xbox?",
+      "options": [
+        "Microsoft",
+        "Sony",
+        "Valve",
+        "Nintendo"
+      ],
+      "answer": 0,
+      "explanation": "The first Xbox launched in 2001.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_114",
+      "question": "Which company runs the Steam gaming platform?",
+      "options": [
+        "EA",
+        "Valve",
+        "Epic Games",
+        "Microsoft"
+      ],
+      "answer": 1,
+      "explanation": "Steam launched in 2003.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_115",
+      "question": "Who is the silent hero of 'Half-Life'?",
+      "options": [
+        "Doomguy",
+        "Isaac Clarke",
+        "Gordon Freeman",
+        "Master Chief"
+      ],
+      "answer": 2,
+      "explanation": "He is a theoretical physicist.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_116",
+      "question": "Which raccoon runs the shop in 'Animal Crossing'?",
+      "options": [
+        "K.K. Slider",
+        "Tom Nook",
+        "Blathers",
+        "Isabelle"
+      ],
+      "answer": 1,
+      "explanation": "He is known for home loans.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_117",
+      "question": "Which company developed 'Overwatch' and 'World of Warcraft'?",
+      "options": [
+        "Riot Games",
+        "Blizzard Entertainment",
+        "Valve",
+        "Bungie"
+      ],
+      "answer": 1,
+      "explanation": "Blizzard is now owned by Microsoft.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_118",
+      "question": "Who is the main character of 'Red Dead Redemption 2'?",
+      "options": [
+        "John Marston",
+        "Micah Bell",
+        "Dutch van der Linde",
+        "Arthur Morgan"
+      ],
+      "answer": 3,
+      "explanation": "He is part of the Van der Linde gang.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_119",
+      "question": "Which studio developed 'The Last of Us'?",
+      "options": [
+        "Santa Monica Studio",
+        "Guerrilla Games",
+        "Insomniac Games",
+        "Naughty Dog"
+      ],
+      "answer": 3,
+      "explanation": "It released in 2013.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_120",
+      "question": "Which company created 'Angry Birds'?",
+      "options": [
+        "Rovio",
+        "Zynga",
+        "King",
+        "Supercell"
+      ],
+      "answer": 0,
+      "explanation": "Rovio is from Finland.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_121",
+      "question": "Which company developed 'Candy Crush Saga'?",
+      "options": [
+        "Zynga",
+        "Supercell",
+        "Rovio",
+        "King"
+      ],
+      "answer": 3,
+      "explanation": "It was released in 2012.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_122",
+      "question": "Which company developed 'Pokemon GO'?",
+      "options": [
+        "Game Freak",
+        "The Pokemon Company",
+        "Nintendo",
+        "Niantic"
+      ],
+      "answer": 3,
+      "explanation": "It launched in 2016.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_123",
+      "question": "Which company publishes 'Call of Duty'?",
+      "options": [
+        "Activision",
+        "Ubisoft",
+        "EA",
+        "Bethesda"
+      ],
+      "answer": 0,
+      "explanation": "The series began in 2003.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_124",
+      "question": "In which year did Microsoft complete its purchase of Activision Blizzard?",
+      "options": [
+        "2021",
+        "2024",
+        "2023",
+        "2022"
+      ],
+      "answer": 2,
+      "explanation": "The deal was worth about $69 billion.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_125",
+      "question": "Which company developed 'Genshin Impact'?",
+      "options": [
+        "Nexon",
+        "Tencent",
+        "miHoYo (HoYoverse)",
+        "NetEase"
+      ],
+      "answer": 2,
+      "explanation": "It is a Chinese studio.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_126",
+      "question": "EA's FIFA game series was renamed to what in 2023?",
+      "options": [
+        "FIFA Ultimate",
+        "Football World",
+        "EA Sports FC",
+        "EA Soccer"
+      ],
+      "answer": 2,
+      "explanation": "EA's licence with FIFA ended.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_127",
+      "question": "Who created 'Stardew Valley' almost entirely alone?",
+      "options": [
+        "Markus Persson",
+        "Jonathan Blow",
+        "Toby Fox",
+        "Eric Barone"
+      ],
+      "answer": 3,
+      "explanation": "He goes by ConcernedApe.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_128",
+      "question": "In 'Among Us', what are the saboteurs called?",
+      "options": [
+        "Impostors",
+        "Spies",
+        "Traitors",
+        "Aliens"
+      ],
+      "answer": 0,
+      "explanation": "The others are crewmates.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_129",
+      "question": "Which company developed 'Clash of Clans'?",
+      "options": [
+        "Supercell",
+        "King",
+        "Zynga",
+        "Rovio"
+      ],
+      "answer": 0,
+      "explanation": "Supercell is from Finland.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_130",
+      "question": "Who created Minecraft?",
+      "options": [
+        "Toby Fox",
+        "Gabe Newell",
+        "Jens Bergensten",
+        "Markus Persson"
+      ],
+      "answer": 3,
+      "explanation": "He is known as 'Notch'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_131",
+      "question": "Which Sony studio developed 'Marvel's Spider-Man' (2018)?",
+      "options": [
+        "Sucker Punch",
+        "Insomniac Games",
+        "Naughty Dog",
+        "Bend Studio"
+      ],
+      "answer": 1,
+      "explanation": "Insomniac also made Ratchet & Clank.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_132",
+      "question": "Which 2015 role-playing game did Toby Fox create almost entirely by himself?",
+      "options": [
+        "Stardew Valley",
+        "Cuphead",
+        "Terraria",
+        "Undertale"
+      ],
+      "answer": 3,
+      "explanation": "Players can finish it without killing a single monster.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_133",
+      "question": "Which game engine powers 'Fortnite'?",
+      "options": [
+        "Unity",
+        "CryEngine",
+        "Frostbite",
+        "Unreal Engine"
+      ],
+      "answer": 3,
+      "explanation": "Epic Games makes both Fortnite and the Unreal Engine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_134",
+      "question": "Which 2017 game is set in the ruined bug kingdom of Hallownest?",
+      "options": [
+        "Celeste",
+        "Dead Cells",
+        "Hollow Knight",
+        "Ori and the Blind Forest"
+      ],
+      "answer": 2,
+      "explanation": "It was made by Team Cherry, a three-person studio in Australia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_135",
+      "question": "Which company developed the 'Dark Souls' series?",
+      "options": [
+        "PlatinumGames",
+        "FromSoftware",
+        "Capcom",
+        "Square Enix"
+      ],
+      "answer": 1,
+      "explanation": "FromSoftware later also made 'Elden Ring'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_136",
+      "question": "In 'Minecraft', which block do you need to build a Nether portal frame?",
+      "options": [
+        "Obsidian",
+        "Bedrock",
+        "Netherrack",
+        "Cobblestone"
+      ],
+      "answer": 0,
+      "explanation": "Obsidian forms when flowing water meets a lava source.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_137",
+      "question": "In 'Portal', what is the name of the AI that runs the Aperture Science test chambers?",
+      "options": [
+        "GLaDOS",
+        "SHODAN",
+        "EDI",
+        "Durandal"
+      ],
+      "answer": 0,
+      "explanation": "GLaDOS guides and taunts the player through Portal's tests.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_138",
+      "question": "What is the name of the underwater city in the original 'BioShock'?",
+      "options": [
+        "Columbia",
+        "Rapture",
+        "Atlantis",
+        "Elysium"
+      ],
+      "answer": 1,
+      "explanation": "Rapture was built on the ocean floor by Andrew Ryan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_139",
+      "question": "In the 2018 game 'God of War', what is the name of Kratos's son?",
+      "options": [
+        "Baldur",
+        "Magni",
+        "Atreus",
+        "Mimir"
+      ],
+      "answer": 2,
+      "explanation": "Atreus travels with Kratos across the Norse realms.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_140",
+      "question": "Who leads the outlaw gang in 'Red Dead Redemption 2'?",
+      "options": [
+        "Micah Bell",
+        "Hosea Matthews",
+        "John Marston",
+        "Dutch van der Linde"
+      ],
+      "answer": 3,
+      "explanation": "Dutch van der Linde is the leader of Arthur Morgan's gang.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_141",
+      "question": "Which studio developed 'Baldur's Gate 3'?",
+      "options": [
+        "Larian Studios",
+        "BioWare",
+        "Obsidian Entertainment",
+        "Owlcat Games"
+      ],
+      "answer": 0,
+      "explanation": "Belgian studio Larian released Baldur's Gate 3 in 2023.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_142",
+      "question": "Which AI companion accompanies Master Chief in the 'Halo' series?",
+      "options": [
+        "SHODAN",
+        "Cortana",
+        "EDI",
+        "Durandal"
+      ],
+      "answer": 1,
+      "explanation": "Cortana is the AI stored in Master Chief's armour.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_143",
+      "question": "In 'The Elder Scrolls V: Skyrim', what is the name of the dragon known as the World-Eater?",
+      "options": [
+        "Paarthurnax",
+        "Odahviing",
+        "Alduin",
+        "Mirmulnir"
+      ],
+      "answer": 2,
+      "explanation": "Alduin is the World-Eater and main villain of Skyrim.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_144",
+      "question": "Which studio developed the 2020 roguelike 'Hades'?",
+      "options": [
+        "Motion Twin",
+        "Team Cherry",
+        "Klei Entertainment",
+        "Supergiant Games"
+      ],
+      "answer": 3,
+      "explanation": "Supergiant Games also made Bastion and Transistor.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_145",
+      "question": "Which studio developed 'Cuphead'?",
+      "options": [
+        "Studio MDHR",
+        "Team Cherry",
+        "Supergiant Games",
+        "Klei Entertainment"
+      ],
+      "answer": 0,
+      "explanation": "Studio MDHR was founded by brothers Chad and Jared Moldenhauer.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_146",
+      "question": "Which game engine did Valve build for 'Half-Life 2'?",
+      "options": [
+        "GoldSrc",
+        "Source",
+        "id Tech 4",
+        "CryEngine"
+      ],
+      "answer": 1,
+      "explanation": "Half-Life 2 debuted Valve's Source engine in 2004.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_147",
+      "question": "Which studio developed the 2019 role-playing game 'Disco Elysium'?",
+      "options": [
+        "Obsidian Entertainment",
+        "inXile Entertainment",
+        "ZA/UM",
+        "Larian Studios"
+      ],
+      "answer": 2,
+      "explanation": "Disco Elysium was made by the Estonian studio ZA/UM.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_148",
+      "question": "In 'The Witcher 3: Wild Hunt', what name does Geralt give to his horses?",
+      "options": [
+        "Pegasus",
+        "Kelpie",
+        "Shadowfax",
+        "Roach"
+      ],
+      "answer": 3,
+      "explanation": "Geralt calls every horse he rides Roach.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_149",
+      "question": "How many shrines are in the base game of 'The Legend of Zelda: Breath of the Wild'?",
+      "options": [
+        "120",
+        "100",
+        "108",
+        "150"
+      ],
+      "answer": 0,
+      "explanation": "The base game has 120 shrines, each rewarding a Spirit Orb.",
+      "difficulty": "hard"
+    }
+  ]
+}

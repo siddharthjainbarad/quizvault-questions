@@ -1,0 +1,567 @@
+{
+  "id": "gk_modern_scientists",
+  "name": "Modern Indian Scientists",
+  "icon": "🔬",
+  "color": "#4169E1",
+  "questions": [
+    {
+      "id": "gk_mod_sci_001",
+      "question": "Who discovered the Raman Effect?",
+      "options": [
+        "Jagadish Chandra Bose",
+        "Satyendra Nath Bose",
+        "Meghnad Saha",
+        "C.V. Raman"
+      ],
+      "answer": 3,
+      "explanation": "C.V. Raman discovered the Raman Effect in 1928 and won the Nobel Prize in Physics.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_mod_sci_002",
+      "question": "The Bose-Einstein statistics was co-developed by?",
+      "options": [
+        "Jagadish Chandra Bose",
+        "Satyendra Nath Bose",
+        "Meghnad Saha",
+        "C.V. Raman"
+      ],
+      "answer": 1,
+      "explanation": "Satyendra Nath Bose collaborated with Einstein to develop Bose-Einstein statistics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_003",
+      "question": "Who is known as the father of Indian nuclear program?",
+      "options": [
+        "Homi Bhabha",
+        "Raja Ramanna",
+        "Vikram Sarabhai",
+        "A.P.J. Abdul Kalam"
+      ],
+      "answer": 0,
+      "explanation": "Homi Jehangir Bhabha is considered the father of India's nuclear program.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_mod_sci_004",
+      "question": "The first radio waves were transmitted by?",
+      "options": [
+        "Jagadish Chandra Bose",
+        "Meghnad Saha",
+        "Prafulla Chandra Ray",
+        "C.V. Raman"
+      ],
+      "answer": 0,
+      "explanation": "J.C. Bose demonstrated radio transmission before Marconi, though he didn't patent it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_005",
+      "question": "Who founded the Indian Statistical Institute?",
+      "options": [
+        "S.N. Roy",
+        "K.R. Parthasarathy",
+        "P.C. Mahalanobis",
+        "C.R. Rao"
+      ],
+      "answer": 2,
+      "explanation": "Prasanta Chandra Mahalanobis founded the Indian Statistical Institute in 1931.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_006",
+      "question": "Who developed the Saha ionization equation?",
+      "options": [
+        "S.N. Bose",
+        "C.V. Raman",
+        "J.C. Bose",
+        "Meghnad Saha"
+      ],
+      "answer": 3,
+      "explanation": "Meghnad Saha developed the Saha ionization equation used in astrophysics.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_mod_sci_007",
+      "question": "Who synthesized the first artificial gene?",
+      "options": [
+        "Raghunath Anant Mashelkar",
+        "Har Gobind Khorana",
+        "Venkatraman Ramakrishnan",
+        "Azim Premji"
+      ],
+      "answer": 1,
+      "explanation": "Har Gobind Khorana synthesized the first artificial gene and won the Nobel Prize.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_008",
+      "question": "The Green Revolution in India was led by?",
+      "options": [
+        "Verghese Kurien",
+        "M.S. Swaminathan",
+        "Norman Borlaug",
+        "APJ Abdul Kalam"
+      ],
+      "answer": 1,
+      "explanation": "M.S. Swaminathan is known as the Father of Green Revolution in India.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_mod_sci_009",
+      "question": "Who developed the White Revolution (Operation Flood)?",
+      "options": [
+        "Verghese Kurien",
+        "M.S. Swaminathan",
+        "Lal Bahadur Shastri",
+        "C. Subramaniam"
+      ],
+      "answer": 0,
+      "explanation": "Verghese Kurien led Operation Flood, making India the world's largest milk producer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_mod_sci_010",
+      "question": "The structure of ribosome was discovered by?",
+      "options": [
+        "Har Gobind Khorana",
+        "Ada Yonath",
+        "Thomas Steitz",
+        "Venkatraman Ramakrishnan"
+      ],
+      "answer": 3,
+      "explanation": "Venkatraman Ramakrishnan shared the 2009 Nobel Prize for ribosome structure studies.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_011",
+      "question": "Who is known as the Missile Man of India?",
+      "options": [
+        "Homi Bhabha",
+        "Vikram Sarabhai",
+        "A.P.J. Abdul Kalam",
+        "Satish Dhawan"
+      ],
+      "answer": 2,
+      "explanation": "A.P.J. Abdul Kalam developed India's ballistic missile program and became President.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_mod_sci_012",
+      "question": "The founder of ISRO was?",
+      "options": [
+        "Vikram Sarabhai",
+        "A.P.J. Abdul Kalam",
+        "Satish Dhawan",
+        "U.R. Rao"
+      ],
+      "answer": 0,
+      "explanation": "Vikram Sarabhai founded ISRO and is called the Father of Indian Space Program.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_mod_sci_013",
+      "question": "Who developed the Pentium chip?",
+      "options": [
+        "Vinod Dham",
+        "Vinod Khosla",
+        "Sabeer Bhatia",
+        "Rajeev Motwani"
+      ],
+      "answer": 0,
+      "explanation": "Vinod Dham led the development of Intel's Pentium processor chip.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_014",
+      "question": "Who discovered the Chandrasekhar limit?",
+      "options": [
+        "C.V. Raman",
+        "Meghnad Saha",
+        "J.C. Bose",
+        "Subrahmanyan Chandrasekhar"
+      ],
+      "answer": 3,
+      "explanation": "S. Chandrasekhar discovered the mass limit for white dwarf stars, winning the Nobel Prize.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_015",
+      "question": "Who invented the crescograph?",
+      "options": [
+        "C.V. Raman",
+        "Meghnad Saha",
+        "P.C. Ray",
+        "J.C. Bose"
+      ],
+      "answer": 3,
+      "explanation": "J.C. Bose invented the crescograph to measure plant growth.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_016",
+      "question": "The theory of black holes was advanced by?",
+      "options": [
+        "C.V. Vishveshwara",
+        "S. Chandrasekhar",
+        "Jayant Narlikar",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "All three scientists made significant contributions to black hole theory.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_mod_sci_017",
+      "question": "Who discovered the triple helical structure of collagen?",
+      "options": [
+        "Venkatraman Ramakrishnan",
+        "Har Gobind Khorana",
+        "G.N. Ramachandran",
+        "C.N.R. Rao"
+      ],
+      "answer": 2,
+      "explanation": "G.N. Ramachandran discovered the triple helical structure of collagen protein.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_mod_sci_018",
+      "question": "Who is known as the father of Indian chemistry?",
+      "options": [
+        "Prafulla Chandra Ray",
+        "Shanti Swarup Bhatnagar",
+        "T.R. Seshadri",
+        "C.N.R. Rao"
+      ],
+      "answer": 0,
+      "explanation": "Prafulla Chandra Ray founded the first Indian research school in chemistry.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_019",
+      "question": "Who developed India's first indigenous supercomputer?",
+      "options": [
+        "N.R. Narayana Murthy",
+        "Vijay Bhatkar",
+        "Azim Premji",
+        "Sam Pitroda"
+      ],
+      "answer": 1,
+      "explanation": "Vijay Bhatkar led the development of PARAM supercomputers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_020",
+      "question": "The Ramachandran plot was developed by?",
+      "options": [
+        "C.V. Raman",
+        "G.N. Ramachandran",
+        "S. Chandrasekhar",
+        "Har Gobind Khorana"
+      ],
+      "answer": 1,
+      "explanation": "G.N. Ramachandran developed the plot used to analyze protein structures.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_mod_sci_021",
+      "question": "Who founded the Tata Institute of Fundamental Research?",
+      "options": [
+        "Dorabji Tata",
+        "Vikram Sarabhai",
+        "Homi Bhabha",
+        "J.R.D. Tata"
+      ],
+      "answer": 2,
+      "explanation": "Homi Bhabha founded TIFR in 1945 with support from the Tata Trust.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_023",
+      "question": "Who is known as the 'Birdman of India'?",
+      "options": [
+        "J.B.S. Haldane",
+        "M.S. Swaminathan",
+        "Salim Ali",
+        "R.C. Mehta"
+      ],
+      "answer": 2,
+      "explanation": "Salim Ali was India's pioneering ornithologist and naturalist.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_mod_sci_024",
+      "question": "The C.R. Rao theorem is used in?",
+      "options": [
+        "Statistics",
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "answer": 0,
+      "explanation": "C.R. Rao made fundamental contributions to statistical theory and multivariate analysis.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_025",
+      "question": "Who developed the fiber optics technology in India?",
+      "options": [
+        "Arogyaswami Paulraj",
+        "C.K. Prahalad",
+        "Raj Reddy",
+        "Narinder Singh Kapany"
+      ],
+      "answer": 3,
+      "explanation": "Narinder Singh Kapany is considered the father of fiber optics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_mod_sci_026",
+      "question": "Who invented the wireless technology MIMO?",
+      "options": [
+        "Vinod Dham",
+        "Arogyaswami Paulraj",
+        "Raj Reddy",
+        "Ajay Bhatt"
+      ],
+      "answer": 1,
+      "explanation": "Arogyaswami Paulraj invented MIMO wireless technology used in WiFi and 4G.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_mod_sci_027",
+      "question": "Who is the father of Indian Pharmacy education?",
+      "options": [
+        "Prof. M.L. Schroff",
+        "T.R. Seshadri",
+        "Homi Bhabha",
+        "P.C. Ray"
+      ],
+      "answer": 0,
+      "explanation": "Prof. M.L. Schroff established pharmacy education in India.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_mod_sci_028",
+      "question": "Who discovered the production of methane in paddy fields?",
+      "options": [
+        "K.R. Ramanathan",
+        "B.P. Pal",
+        "M.S. Swaminathan",
+        "C. Subramaniam"
+      ],
+      "answer": 0,
+      "explanation": "K.R. Ramanathan discovered methane emissions from rice paddies.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_mod_sci_029",
+      "question": "Who developed India's first anti-leprosy vaccine?",
+      "options": [
+        "Dr. V. Ramalingaswami",
+        "Dr. G.P. Talwar",
+        "Dr. M.G. Deo",
+        "Dr. P.N. Tandon"
+      ],
+      "answer": 1,
+      "explanation": "Dr. G.P. Talwar developed the world's first anti-leprosy vaccine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_mod_sci_030",
+      "question": "Who established India's first DNA fingerprinting facility?",
+      "options": [
+        "Obaid Siddiqi",
+        "Lalji Singh",
+        "P.M. Bhargava",
+        "G. Padmanabhan"
+      ],
+      "answer": 1,
+      "explanation": "Lalji Singh established DNA fingerprinting in India and is called the 'Father of Indian DNA fingerprinting'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_101",
+      "question": "Which number is called the Hardy-Ramanujan number?",
+      "options": [
+        "6174",
+        "1001",
+        "1089",
+        "1729"
+      ],
+      "answer": 3,
+      "explanation": "1729 is the smallest number expressible as a sum of two cubes in two ways.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_scientists_102",
+      "question": "Har Gobind Khorana won the Nobel Prize for work on what?",
+      "options": [
+        "Genetic code",
+        "Raman effect",
+        "Ribosome structure",
+        "Stellar evolution"
+      ],
+      "answer": 0,
+      "explanation": "He shared the 1968 Nobel Prize in Medicine.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_103",
+      "question": "Who founded the Indian Institute of Science in Bengaluru?",
+      "options": [
+        "Jamsetji Tata",
+        "M. Visvesvaraya",
+        "C.V. Raman",
+        "Homi Bhabha"
+      ],
+      "answer": 0,
+      "explanation": "It opened in 1909 based on Tata's vision.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_104",
+      "question": "Anna Mani is known for her contribution to which field?",
+      "options": [
+        "Mathematics",
+        "Nuclear physics",
+        "Meteorological instruments",
+        "Genetics"
+      ],
+      "answer": 2,
+      "explanation": "She was a pioneer of Indian meteorology.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_105",
+      "question": "E.K. Janaki Ammal was a pioneering scientist in which field?",
+      "options": [
+        "Chemistry",
+        "Astronomy",
+        "Botany",
+        "Physics"
+      ],
+      "answer": 2,
+      "explanation": "She worked on plant cytogenetics and sugarcane.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_106",
+      "question": "Asima Chatterjee is known for developing which drugs?",
+      "options": [
+        "Polio vaccine",
+        "Insulin",
+        "Anti-epileptic and anti-malarial drugs",
+        "Antibiotics"
+      ],
+      "answer": 2,
+      "explanation": "She was a leading organic chemist.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_scientists_107",
+      "question": "Birbal Sahni is famous for research in which field?",
+      "options": [
+        "Statistics",
+        "Paleobotany",
+        "Astrophysics",
+        "Zoology"
+      ],
+      "answer": 1,
+      "explanation": "The Birbal Sahni Institute of Palaeosciences is in Lucknow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_108",
+      "question": "Shanti Swarup Bhatnagar was the first Director-General of which body?",
+      "options": [
+        "CSIR",
+        "ICMR",
+        "DRDO",
+        "ISRO"
+      ],
+      "answer": 0,
+      "explanation": "He founded many CSIR labs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_109",
+      "question": "Ashoke Sen is famous for research in which field?",
+      "options": [
+        "Climate science",
+        "Robotics",
+        "String theory",
+        "Genetics"
+      ],
+      "answer": 2,
+      "explanation": "He won the Breakthrough Prize in Physics in 2012.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_scientists_110",
+      "question": "Manjul Bhargava won which award in 2014?",
+      "options": [
+        "Nobel Prize",
+        "Turing Award",
+        "Abel Prize",
+        "Fields Medal"
+      ],
+      "answer": 3,
+      "explanation": "It is mathematics' highest honour.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_111",
+      "question": "Raj Reddy became the first Asian to win which award in 1994?",
+      "options": [
+        "Fields Medal",
+        "Turing Award",
+        "Wolf Prize",
+        "Nobel Prize"
+      ],
+      "answer": 1,
+      "explanation": "He was honoured for work in artificial intelligence.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_scientists_112",
+      "question": "Who is known as the 'Missile Woman of India'?",
+      "options": [
+        "Tessy Thomas",
+        "Ritu Karidhal",
+        "Anna Mani",
+        "Kalpana Chawla"
+      ],
+      "answer": 0,
+      "explanation": "She led the Agni-IV and Agni-V projects.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_scientists_113",
+      "question": "Who discovered the role of ATP as the energy source in cells?",
+      "options": [
+        "C.V. Raman",
+        "Yellapragada Subbarow",
+        "Har Gobind Khorana",
+        "J.C. Bose"
+      ],
+      "answer": 1,
+      "explanation": "Subbarow co-discovered ATP's function in muscle.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_scientists_114",
+      "question": "Who led ISRO's Chandrayaan-3 mission as Chairman?",
+      "options": [
+        "A.S. Kiran Kumar",
+        "G. Madhavan Nair",
+        "K. Sivan",
+        "S. Somanath"
+      ],
+      "answer": 3,
+      "explanation": "S. Somanath was ISRO Chairman in 2023.",
+      "difficulty": "medium"
+    }
+  ]
+}

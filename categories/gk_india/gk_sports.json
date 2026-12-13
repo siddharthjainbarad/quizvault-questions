@@ -1,0 +1,372 @@
+{
+  "id": "gk_sports",
+  "name": "Indian Sports",
+  "icon": "🏏",
+  "color": "#95E1D3",
+  "questions": [
+    {
+      "id": "gk_sports_001",
+      "question": "India won its first Cricket World Cup in which year?",
+      "options": [
+        "1983",
+        "1979",
+        "2011",
+        "1987"
+      ],
+      "answer": 0,
+      "explanation": "India won its first Cricket World Cup in 1983 under Kapil Dev's captaincy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_002",
+      "question": "Who is known as the 'Flying Sikh' of India?",
+      "options": [
+        "Kapil Dev",
+        "Dhyan Chand",
+        "P.T. Usha",
+        "Milkha Singh"
+      ],
+      "answer": 3,
+      "explanation": "Milkha Singh was nicknamed the 'Flying Sikh' for his achievements in athletics.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_003",
+      "question": "Which Indian badminton player won the Olympic silver medal in 2016?",
+      "options": [
+        "Jwala Gutta",
+        "Saina Nehwal",
+        "P.V. Sindhu",
+        "Ashwini Ponnappa"
+      ],
+      "answer": 2,
+      "explanation": "P.V. Sindhu won silver at the 2016 Rio Olympics in women's singles badminton.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_004",
+      "question": "The national game of India is?",
+      "options": [
+        "Hockey",
+        "Cricket",
+        "No official national game",
+        "Kabaddi"
+      ],
+      "answer": 2,
+      "explanation": "India has no officially declared national game, though hockey is often considered as one.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_005",
+      "question": "Who was the first Indian to win an individual Olympic gold medal?",
+      "options": [
+        "Rajyavardhan Singh Rathore",
+        "Leander Paes",
+        "Neeraj Chopra",
+        "Abhinav Bindra"
+      ],
+      "answer": 3,
+      "explanation": "Abhinav Bindra won India's first individual Olympic gold in 2008 Beijing (10m Air Rifle).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_006",
+      "question": "Which Indian cricketer is known as 'The Wall'?",
+      "options": [
+        "Sachin Tendulkar",
+        "VVS Laxman",
+        "Sourav Ganguly",
+        "Rahul Dravid"
+      ],
+      "answer": 3,
+      "explanation": "Rahul Dravid is nicknamed 'The Wall' for his solid defensive batting technique.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_007",
+      "question": "India hosted the Commonwealth Games in which year?",
+      "options": [
+        "1998",
+        "1982",
+        "2014",
+        "2010"
+      ],
+      "answer": 3,
+      "explanation": "India hosted the Commonwealth Games in 2010 in New Delhi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_008",
+      "question": "Who is the first Indian woman to win an Olympic medal?",
+      "options": [
+        "Karnam Malleswari",
+        "P.T. Usha",
+        "Mary Kom",
+        "Saina Nehwal"
+      ],
+      "answer": 0,
+      "explanation": "Karnam Malleswari won bronze in weightlifting at the 2000 Sydney Olympics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_009",
+      "question": "Sachin Tendulkar scored his 100th international century against which team?",
+      "options": [
+        "Pakistan",
+        "Sri Lanka",
+        "Bangladesh",
+        "Australia"
+      ],
+      "answer": 2,
+      "explanation": "Sachin scored his 100th international century against Bangladesh in 2012.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_sports_010",
+      "question": "Which Indian athlete won gold in javelin at the 2021 Tokyo Olympics?",
+      "options": [
+        "Mirabai Chanu",
+        "Bajrang Punia",
+        "Ravi Kumar Dahiya",
+        "Neeraj Chopra"
+      ],
+      "answer": 3,
+      "explanation": "Neeraj Chopra won India's first Olympic gold in athletics at Tokyo 2020.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_101",
+      "question": "Who won independent India's first individual Olympic medal, in wrestling in 1952?",
+      "options": [
+        "Bajrang Punia",
+        "Sushil Kumar",
+        "K.D. Jadhav",
+        "Yogeshwar Dutt"
+      ],
+      "answer": 2,
+      "explanation": "Khashaba Dadasaheb Jadhav won bronze at Helsinki 1952.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_sports_102",
+      "question": "Major Dhyan Chand is associated with which sport?",
+      "options": [
+        "Hockey",
+        "Cricket",
+        "Football",
+        "Wrestling"
+      ],
+      "answer": 0,
+      "explanation": "Dhyan Chand is a hockey legend.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_103",
+      "question": "Who captained India to the 1983 Cricket World Cup title?",
+      "options": [
+        "Ravi Shastri",
+        "Mohinder Amarnath",
+        "Kapil Dev",
+        "Sunil Gavaskar"
+      ],
+      "answer": 2,
+      "explanation": "Kapil Dev led India to victory at Lord's.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_104",
+      "question": "Which city hosted the first Asian Games in 1951?",
+      "options": [
+        "Kolkata",
+        "Chennai",
+        "Mumbai",
+        "New Delhi"
+      ],
+      "answer": 3,
+      "explanation": "The first Asian Games were held in New Delhi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_105",
+      "question": "Who was India's first World Chess Champion?",
+      "options": [
+        "D. Gukesh",
+        "Viswanathan Anand",
+        "Pentala Harikrishna",
+        "Koneru Humpy"
+      ],
+      "answer": 1,
+      "explanation": "Anand first won the world title in 2000.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_106",
+      "question": "Mary Kom is associated with which sport?",
+      "options": [
+        "Boxing",
+        "Judo",
+        "Wrestling",
+        "Weightlifting"
+      ],
+      "answer": 0,
+      "explanation": "Mary Kom is a six-time world boxing champion.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_107",
+      "question": "Who won India's first Olympic medal in weightlifting at Sydney 2000?",
+      "options": [
+        "Sakshi Malik",
+        "Karnam Malleswari",
+        "Mirabai Chanu",
+        "Kunjarani Devi"
+      ],
+      "answer": 1,
+      "explanation": "Malleswari won bronze, the first Olympic medal by an Indian woman.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_108",
+      "question": "India won its first ICC T20 World Cup in which year?",
+      "options": [
+        "2011",
+        "2007",
+        "2024",
+        "2014"
+      ],
+      "answer": 1,
+      "explanation": "India won the inaugural T20 World Cup in 2007.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_109",
+      "question": "Who holds the highest individual ODI score of 264 runs?",
+      "options": [
+        "Rohit Sharma",
+        "Sachin Tendulkar",
+        "Virender Sehwag",
+        "Virat Kohli"
+      ],
+      "answer": 0,
+      "explanation": "Rohit Sharma scored 264 against Sri Lanka in 2014.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_110",
+      "question": "The Rajiv Gandhi Khel Ratna award was renamed after whom?",
+      "options": [
+        "Milkha Singh",
+        "P.T. Usha",
+        "Major Dhyan Chand",
+        "Sachin Tendulkar"
+      ],
+      "answer": 2,
+      "explanation": "It became the Major Dhyan Chand Khel Ratna in 2021.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_111",
+      "question": "Who is known as the 'Payyoli Express'?",
+      "options": [
+        "Anju Bobby George",
+        "Dutee Chand",
+        "P.T. Usha",
+        "Hima Das"
+      ],
+      "answer": 2,
+      "explanation": "P.T. Usha is from Payyoli, Kerala.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_112",
+      "question": "Which Indian won the BWF World Championships women's singles title in 2019?",
+      "options": [
+        "Jwala Gutta",
+        "Saina Nehwal",
+        "P.V. Sindhu",
+        "Ashwini Ponnappa"
+      ],
+      "answer": 2,
+      "explanation": "Sindhu became India's first badminton world champion.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_113",
+      "question": "The Durand Cup is associated with which sport?",
+      "options": [
+        "Polo",
+        "Hockey",
+        "Football",
+        "Cricket"
+      ],
+      "answer": 2,
+      "explanation": "The Durand Cup is one of the oldest football tournaments.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_114",
+      "question": "The Ranji Trophy is associated with which sport?",
+      "options": [
+        "Kabaddi",
+        "Hockey",
+        "Football",
+        "Cricket"
+      ],
+      "answer": 3,
+      "explanation": "It is India's premier domestic first-class cricket tournament.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_115",
+      "question": "Who won India's first medal at Tokyo 2020, a silver in weightlifting?",
+      "options": [
+        "Lovlina Borgohain",
+        "Mirabai Chanu",
+        "Karnam Malleswari",
+        "Sakshi Malik"
+      ],
+      "answer": 1,
+      "explanation": "Mirabai Chanu won silver in the 49 kg category.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_116",
+      "question": "Who became the youngest undisputed World Chess Champion in 2024?",
+      "options": [
+        "Arjun Erigaisi",
+        "Viswanathan Anand",
+        "D. Gukesh",
+        "R. Praggnanandhaa"
+      ],
+      "answer": 2,
+      "explanation": "Gukesh defeated Ding Liren at age 18.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_117",
+      "question": "The Pro Kabaddi League began in which year?",
+      "options": [
+        "2014",
+        "2010",
+        "2012",
+        "2016"
+      ],
+      "answer": 0,
+      "explanation": "The first season was held in 2014.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_118",
+      "question": "Who was India's first Test cricket captain?",
+      "options": [
+        "Vijay Hazare",
+        "Lala Amarnath",
+        "C.K. Nayudu",
+        "Nawab of Pataudi"
+      ],
+      "answer": 2,
+      "explanation": "Nayudu led India in its first Test in 1932.",
+      "difficulty": "medium"
+    }
+  ]
+}

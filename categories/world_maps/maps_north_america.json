@@ -1,0 +1,353 @@
+{
+  "id": "maps_north_america",
+  "name": "North America",
+  "icon": "🌎",
+  "color": "#00695C",
+  "questions": [
+    {
+      "id": "map_namerica_001",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Mexico",
+        "United States",
+        "Canada",
+        "Brazil"
+      ],
+      "answer": 1,
+      "explanation": "The third-largest country by land area with 50 states spanning from the Atlantic to Pacific Ocean.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "us"
+    },
+    {
+      "id": "map_namerica_002",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "United States",
+        "Canada",
+        "Russia",
+        "Greenland"
+      ],
+      "answer": 1,
+      "explanation": "The second-largest country in the world by total area, known for its vast wilderness and Arctic territories.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "ca"
+    },
+    {
+      "id": "map_namerica_003",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "United States",
+        "Colombia",
+        "Mexico",
+        "Guatemala"
+      ],
+      "answer": 2,
+      "explanation": "A country connecting North and Central America, with distinctive peninsulas including Baja California and Yucatan.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "mx"
+    },
+    {
+      "id": "map_namerica_004",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Honduras",
+        "Guatemala",
+        "Mexico",
+        "El Salvador"
+      ],
+      "answer": 1,
+      "explanation": "A Central American country south of Mexico, known for Mayan ruins and volcanic mountains.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "gt"
+    },
+    {
+      "id": "map_namerica_005",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Haiti",
+        "Cuba",
+        "Jamaica",
+        "Puerto Rico"
+      ],
+      "answer": 1,
+      "explanation": "The largest island in the Caribbean, with a distinctive elongated crocodile-like shape.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "cu"
+    },
+    {
+      "id": "map_namerica_006",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "El Salvador",
+        "Honduras",
+        "Guatemala",
+        "Nicaragua"
+      ],
+      "answer": 1,
+      "explanation": "A Central American country with Caribbean and Pacific coastlines and a distinctive triangular shape.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "hn"
+    },
+    {
+      "id": "map_namerica_007",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Panama",
+        "Costa Rica",
+        "Nicaragua",
+        "Honduras"
+      ],
+      "answer": 2,
+      "explanation": "The largest Central American country by area, with two large lakes and both Pacific and Caribbean coasts.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ni"
+    },
+    {
+      "id": "map_namerica_008",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Panama",
+        "Colombia",
+        "Nicaragua",
+        "Costa Rica"
+      ],
+      "answer": 3,
+      "explanation": "A small Central American nation between Nicaragua and Panama, known for its S-shaped coastline.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "cr"
+    },
+    {
+      "id": "map_namerica_009",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Costa Rica",
+        "Panama",
+        "Nicaragua",
+        "Colombia"
+      ],
+      "answer": 1,
+      "explanation": "A narrow S-shaped country connecting Central and South America, famous for its canal.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "pa"
+    },
+    {
+      "id": "map_namerica_010",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Guatemala",
+        "Honduras",
+        "Mexico",
+        "Belize"
+      ],
+      "answer": 3,
+      "explanation": "A small country on the Caribbean coast of Central America, east of Guatemala.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "bz"
+    },
+    {
+      "id": "map_namerica_011",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Honduras",
+        "Nicaragua",
+        "Guatemala",
+        "El Salvador"
+      ],
+      "answer": 3,
+      "explanation": "The smallest and most densely populated country in Central America, on the Pacific coast.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "sv"
+    },
+    {
+      "id": "map_namerica_012",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Cuba",
+        "Dominican Republic",
+        "Jamaica",
+        "Haiti"
+      ],
+      "answer": 2,
+      "explanation": "An island nation south of Cuba with a distinctive elongated oval shape.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "jm"
+    },
+    {
+      "id": "map_namerica_013",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Jamaica",
+        "Haiti",
+        "Dominican Republic",
+        "Cuba"
+      ],
+      "answer": 1,
+      "explanation": "A country occupying the western third of the island of Hispaniola.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ht"
+    },
+    {
+      "id": "map_namerica_014",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Puerto Rico",
+        "Haiti",
+        "Cuba",
+        "Dominican Republic"
+      ],
+      "answer": 3,
+      "explanation": "A country occupying the eastern two-thirds of the island of Hispaniola.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "do"
+    },
+    {
+      "id": "map_namerica_015",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Cuba",
+        "Jamaica",
+        "Turks and Caicos",
+        "Bahamas"
+      ],
+      "answer": 3,
+      "explanation": "An archipelago nation consisting of over 700 islands and cays in the Atlantic Ocean.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "bs"
+    },
+    {
+      "id": "map_namerica_016",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Barbados",
+        "Grenada",
+        "Trinidad and Tobago",
+        "Saint Lucia"
+      ],
+      "answer": 2,
+      "explanation": "A two-island Caribbean nation located just off the coast of Venezuela.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "tt"
+    },
+    {
+      "id": "map_namerica_017",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Saint Lucia",
+        "Grenada",
+        "Trinidad",
+        "Barbados"
+      ],
+      "answer": 3,
+      "explanation": "A small eastern Caribbean island nation shaped like a teardrop or pear.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "bb"
+    },
+    {
+      "id": "map_namerica_018",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Grenada",
+        "Barbados",
+        "Saint Vincent and the Grenadines",
+        "Trinidad"
+      ],
+      "answer": 0,
+      "explanation": "A small Caribbean island nation at the southern end of the Grenadines.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "gd"
+    },
+    {
+      "id": "map_namerica_019",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Martinique",
+        "Dominica",
+        "Saint Lucia",
+        "Barbados"
+      ],
+      "answer": 2,
+      "explanation": "A small Caribbean island known for its distinctive volcanic Pitons.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "lc"
+    },
+    {
+      "id": "map_namerica_020",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Martinique",
+        "Dominica",
+        "Guadeloupe",
+        "Saint Lucia"
+      ],
+      "answer": 1,
+      "explanation": "A mountainous Caribbean island nation between the French islands of Guadeloupe and Martinique.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "dm"
+    },
+    {
+      "id": "map_namerica_021",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Saint Lucia",
+        "Grenada",
+        "Barbados",
+        "Saint Vincent and the Grenadines"
+      ],
+      "answer": 3,
+      "explanation": "A Caribbean nation consisting of the main island of Saint Vincent and a chain of smaller islands.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "vc"
+    },
+    {
+      "id": "map_namerica_022",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Barbados",
+        "Dominica",
+        "Antigua and Barbuda",
+        "Saint Kitts and Nevis"
+      ],
+      "answer": 2,
+      "explanation": "A two-island Caribbean nation consisting of the islands of Antigua and Barbuda.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ag"
+    },
+    {
+      "id": "map_namerica_023",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Montserrat",
+        "Antigua and Barbuda",
+        "Dominica",
+        "Saint Kitts and Nevis"
+      ],
+      "answer": 3,
+      "explanation": "A two-island nation in the Caribbean, the smallest sovereign state in the Western Hemisphere.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "kn"
+    }
+  ]
+}

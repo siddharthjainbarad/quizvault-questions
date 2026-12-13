@@ -1,0 +1,638 @@
+{
+  "id": "maps_europe",
+  "name": "Europe",
+  "icon": "🏰",
+  "color": "#1565C0",
+  "questions": [
+    {
+      "id": "map_europe_001",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "France",
+        "Greece",
+        "Spain",
+        "Italy"
+      ],
+      "answer": 3,
+      "explanation": "The distinctive boot shape with a spur and the island of Sicily nearby identifies Italy.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "it"
+    },
+    {
+      "id": "map_europe_002",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Belgium",
+        "France",
+        "Germany",
+        "Poland"
+      ],
+      "answer": 1,
+      "explanation": "The hexagon-like outline is known as the Hexagone, referring to France’s shape.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "fr"
+    },
+    {
+      "id": "map_europe_003",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Finland",
+        "Norway",
+        "Sweden",
+        "Denmark"
+      ],
+      "answer": 1,
+      "explanation": "A long, narrow coastline hugging the North Atlantic fjords indicates Norway.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "no"
+    },
+    {
+      "id": "map_europe_004",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Portugal",
+        "Spain",
+        "Andorra",
+        "Morocco"
+      ],
+      "answer": 1,
+      "explanation": "This map shows the majority of the Iberian Peninsula with its characteristic squarish shape.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "es"
+    },
+    {
+      "id": "map_europe_005",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Ireland",
+        "France",
+        "United Kingdom",
+        "Iceland"
+      ],
+      "answer": 2,
+      "explanation": "This map shows the island of Great Britain and Northern Ireland, which make up the United Kingdom.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "gb"
+    },
+    {
+      "id": "map_europe_006",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Netherlands",
+        "Austria",
+        "Poland",
+        "Germany"
+      ],
+      "answer": 3,
+      "explanation": "A large central European country with a northern coastline on the North and Baltic Seas.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "de"
+    },
+    {
+      "id": "map_europe_007",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Greece",
+        "Italy",
+        "Albania",
+        "Turkey"
+      ],
+      "answer": 0,
+      "explanation": "The mainland peninsula and thousands of islands in the Aegean and Ionian seas are iconic of Greece.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "gr"
+    },
+    {
+      "id": "map_europe_008",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Norway",
+        "Estonia",
+        "Finland",
+        "Sweden"
+      ],
+      "answer": 3,
+      "explanation": "A long Scandinavian country east of Norway, with a large southern population center.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "se"
+    },
+    {
+      "id": "map_europe_009",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Belarus",
+        "Ukraine",
+        "Germany",
+        "Poland"
+      ],
+      "answer": 3,
+      "explanation": "A large, roughly circular country in Central Europe with a northern coastline on the Baltic Sea.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "pl"
+    },
+    {
+      "id": "map_europe_010",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Ireland",
+        "Morocco",
+        "Spain",
+        "Portugal"
+      ],
+      "answer": 3,
+      "explanation": "A rectangular country on the western coast of the Iberian Peninsula, bordering Spain.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "pt"
+    },
+    {
+      "id": "map_europe_011",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Denmark",
+        "Iceland",
+        "United Kingdom",
+        "Ireland"
+      ],
+      "answer": 3,
+      "explanation": "An island to the west of Great Britain, often called the 'Emerald Isle'.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "ie"
+    },
+    {
+      "id": "map_europe_012",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Estonia",
+        "Sweden",
+        "Finland",
+        "Russia"
+      ],
+      "answer": 2,
+      "explanation": "A Nordic country bordered by Sweden and Russia, known as the 'land of a thousand lakes'.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "fi"
+    },
+    {
+      "id": "map_europe_013",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Slovenia",
+        "Czech Republic",
+        "Switzerland",
+        "Austria"
+      ],
+      "answer": 2,
+      "explanation": "A small, mountainous, landlocked country in Central Europe with a somewhat square shape.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ch"
+    },
+    {
+      "id": "map_europe_014",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Germany",
+        "Netherlands",
+        "Sweden",
+        "Denmark"
+      ],
+      "answer": 3,
+      "explanation": "A peninsula (Jutland) and numerous islands separating the North and Baltic Seas.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "dk"
+    },
+    {
+      "id": "map_europe_015",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Belgium",
+        "Netherlands",
+        "Denmark",
+        "Luxembourg"
+      ],
+      "answer": 1,
+      "explanation": "A low-lying country in Western Europe with a distinctive coastline on the North Sea.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "nl"
+    },
+    {
+      "id": "map_europe_016",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Hungary",
+        "Switzerland",
+        "Slovakia",
+        "Austria"
+      ],
+      "answer": 3,
+      "explanation": "A landlocked country in Central Europe, east of Switzerland, with a shape resembling a schnitzel.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "at"
+    },
+    {
+      "id": "map_europe_017",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Ukraine",
+        "Poland",
+        "Belarus",
+        "Romania"
+      ],
+      "answer": 0,
+      "explanation": "A large country in Eastern Europe, bordering the Black Sea, with a shape resembling a rough triangle.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ua"
+    },
+    {
+      "id": "map_europe_018",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Hungary",
+        "Ukraine",
+        "Bulgaria",
+        "Romania"
+      ],
+      "answer": 3,
+      "explanation": "This country on the Black Sea has a shape often compared to a fish.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ro"
+    },
+    {
+      "id": "map_europe_019",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Bosnia and Herzegovina",
+        "Hungary",
+        "Slovenia",
+        "Croatia"
+      ],
+      "answer": 3,
+      "explanation": "Known for its distinctive crescent or boomerang shape along the Adriatic coast.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "hr"
+    },
+    {
+      "id": "map_europe_020",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Iceland",
+        "Faroe Islands",
+        "Greenland",
+        "Ireland"
+      ],
+      "answer": 0,
+      "explanation": "An island nation in the North Atlantic Ocean known for its volcanoes, geysers, and glaciers.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "is"
+    },
+    {
+      "id": "map_europe_021",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Slovakia",
+        "Hungary",
+        "Czech Republic",
+        "Austria"
+      ],
+      "answer": 2,
+      "explanation": "A landlocked country in Central Europe, with a shape that's somewhat elongated from west to east.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "cz"
+    },
+    {
+      "id": "map_europe_023",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Belarus",
+        "Lithuania",
+        "Poland",
+        "Ukraine"
+      ],
+      "answer": 0,
+      "explanation": "A landlocked country in Eastern Europe with a relatively uniform, rounded shape.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "by"
+    },
+    {
+      "id": "map_europe_024",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Serbia",
+        "Romania",
+        "Hungary",
+        "Slovakia"
+      ],
+      "answer": 2,
+      "explanation": "A landlocked country in the Carpathian Basin of Central Europe with a bowl-like shape.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "hu"
+    },
+    {
+      "id": "map_europe_025",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Bulgaria",
+        "North Macedonia",
+        "Serbia",
+        "Romania"
+      ],
+      "answer": 0,
+      "explanation": "A Balkan nation on the Black Sea, south of Romania, with a roughly rectangular shape.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "bg"
+    },
+    {
+      "id": "map_europe_026",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Latvia",
+        "Belarus",
+        "Estonia",
+        "Lithuania"
+      ],
+      "answer": 3,
+      "explanation": "The southernmost of the three Baltic states, with a compact, rounded shape.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "lt"
+    },
+    {
+      "id": "map_europe_027",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Estonia",
+        "Latvia",
+        "Finland",
+        "Lithuania"
+      ],
+      "answer": 1,
+      "explanation": "The central Baltic state, situated on the Gulf of Riga, with an indented coastline.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "lv"
+    },
+    {
+      "id": "map_europe_028",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Lithuania",
+        "Latvia",
+        "Finland",
+        "Estonia"
+      ],
+      "answer": 3,
+      "explanation": "The northernmost Baltic state, with over 1,500 islands in the Baltic Sea.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ee"
+    },
+    {
+      "id": "map_europe_029",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Switzerland",
+        "Belgium",
+        "Netherlands",
+        "Luxembourg"
+      ],
+      "answer": 1,
+      "explanation": "A small country in Western Europe, located between France and Germany.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "be"
+    },
+    {
+      "id": "map_europe_031",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Andorra",
+        "Malta",
+        "Liechtenstein",
+        "Luxembourg"
+      ],
+      "answer": 3,
+      "explanation": "This is a tiny, landlocked country bordered by Belgium, France, and Germany.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "lu"
+    },
+    {
+      "id": "map_europe_032",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Croatia",
+        "Slovenia",
+        "Austria",
+        "Slovakia"
+      ],
+      "answer": 1,
+      "explanation": "A small, mountainous country at the crossroads of Central and Southeast Europe, with a small coastline on the Adriatic Sea.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "si"
+    },
+    {
+      "id": "map_europe_033",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Slovakia",
+        "Austria",
+        "Czech Republic",
+        "Hungary"
+      ],
+      "answer": 0,
+      "explanation": "A landlocked country in Central Europe, known for its elongated shape from west to east.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "sk"
+    },
+    {
+      "id": "map_europe_034",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Serbia",
+        "Hungary",
+        "Bulgaria",
+        "Bosnia and Herzegovina"
+      ],
+      "answer": 0,
+      "explanation": "A landlocked country in the heart of the Balkans, located at the crossroads of Central and Southeast Europe.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "rs"
+    },
+    {
+      "id": "map_europe_035",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Albania",
+        "Croatia",
+        "Montenegro",
+        "North Macedonia"
+      ],
+      "answer": 2,
+      "explanation": "A small, mountainous Balkan country with a rugged coastline on the Adriatic Sea.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "me"
+    },
+    {
+      "id": "map_europe_036",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Serbia",
+        "Montenegro",
+        "Croatia",
+        "Bosnia and Herzegovina"
+      ],
+      "answer": 3,
+      "explanation": "A Balkan country with a triangular or heart-like shape and a very small coastline on the Adriatic Sea.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ba"
+    },
+    {
+      "id": "map_europe_037",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "North Macedonia",
+        "Albania",
+        "Montenegro",
+        "Greece"
+      ],
+      "answer": 1,
+      "explanation": "A small Balkan country with a coast on the Adriatic and Ionian Seas, located north of Greece.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "al"
+    },
+    {
+      "id": "map_europe_038",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Bulgaria",
+        "Serbia",
+        "North Macedonia",
+        "Albania"
+      ],
+      "answer": 2,
+      "explanation": "A landlocked Balkan nation known for its mountains and lakes, with a somewhat circular shape.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "mk"
+    },
+    {
+      "id": "map_europe_039",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Ukraine",
+        "Romania",
+        "Moldova",
+        "Hungary"
+      ],
+      "answer": 2,
+      "explanation": "A landlocked country in Eastern Europe located between Romania and Ukraine.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "md"
+    },
+    {
+      "id": "map_europe_040",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Rhodes",
+        "Crete",
+        "Cyprus",
+        "Malta"
+      ],
+      "answer": 3,
+      "explanation": "An archipelago in the central Mediterranean between Sicily and the North African coast.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "mt"
+    },
+    {
+      "id": "map_europe_041",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Monaco",
+        "Liechtenstein",
+        "San Marino",
+        "Andorra"
+      ],
+      "answer": 3,
+      "explanation": "A tiny, independent principality situated between France and Spain in the Pyrenees mountains.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ad"
+    },
+    {
+      "id": "map_europe_042",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Luxembourg",
+        "Andorra",
+        "Liechtenstein",
+        "Monaco"
+      ],
+      "answer": 2,
+      "explanation": "A German-speaking microstate situated in the Alps between Austria and Switzerland.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "li"
+    },
+    {
+      "id": "map_europe_043",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Andorra",
+        "Vatican City",
+        "Monaco",
+        "San Marino"
+      ],
+      "answer": 3,
+      "explanation": "A mountainous microstate surrounded by north-central Italy.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "sm"
+    },
+    {
+      "id": "map_europe_044",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Vatican City",
+        "San Marino",
+        "Malta",
+        "Monaco"
+      ],
+      "answer": 3,
+      "explanation": "A tiny, independent city-state on France’s Mediterranean coastline known for its casinos and Grand Prix.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "mc"
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+{
+  "id": "food_facts",
+  "name": "Food Facts",
+  "icon": "🧀",
+  "color": "#EF6C00",
+  "questions": [
+    {
+      "id": "food_facts_101",
+      "question": "Saffron comes from which flower?",
+      "options": [
+        "Crocus",
+        "Rose",
+        "Lotus",
+        "Marigold"
+      ],
+      "answer": 0,
+      "explanation": "Each flower gives only three stigmas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_102",
+      "question": "Which is the most expensive spice by weight?",
+      "options": [
+        "Vanilla",
+        "Black pepper",
+        "Saffron",
+        "Cardamom"
+      ],
+      "answer": 2,
+      "explanation": "It is harvested by hand.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_103",
+      "question": "Tofu is made from which beans?",
+      "options": [
+        "Chickpeas",
+        "Soybeans",
+        "Kidney beans",
+        "Black beans"
+      ],
+      "answer": 1,
+      "explanation": "Soy milk is curdled and pressed.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_104",
+      "question": "What is the main ingredient of traditional pesto?",
+      "options": [
+        "Spinach",
+        "Basil",
+        "Mint",
+        "Parsley"
+      ],
+      "answer": 1,
+      "explanation": "It also has pine nuts and garlic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_105",
+      "question": "Coffee is believed to have originated in which country?",
+      "options": [
+        "Ethiopia",
+        "Yemen",
+        "Colombia",
+        "Brazil"
+      ],
+      "answer": 0,
+      "explanation": "Legend credits a goatherd named Kaldi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_106",
+      "question": "Which country produces the most coffee?",
+      "options": [
+        "Ethiopia",
+        "Colombia",
+        "Brazil",
+        "Vietnam"
+      ],
+      "answer": 2,
+      "explanation": "Brazil grows about a third of the world's coffee.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_107",
+      "question": "Chocolate is made from which beans?",
+      "options": [
+        "Carob beans",
+        "Cacao beans",
+        "Coffee beans",
+        "Vanilla beans"
+      ],
+      "answer": 1,
+      "explanation": "Cacao was used by the Maya and Aztecs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_108",
+      "question": "Which country is the largest producer of cocoa?",
+      "options": [
+        "Indonesia",
+        "Ghana",
+        "Brazil",
+        "Ivory Coast"
+      ],
+      "answer": 3,
+      "explanation": "It produces about 40% of the world's cocoa.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_109",
+      "question": "Vanilla comes from which type of plant?",
+      "options": [
+        "Fern",
+        "Orchid",
+        "Cactus",
+        "Palm"
+      ],
+      "answer": 1,
+      "explanation": "It is the seed pod of a vanilla orchid.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_110",
+      "question": "Which food can last for thousands of years without spoiling?",
+      "options": [
+        "Cheese",
+        "Rice",
+        "Honey",
+        "Salt crackers"
+      ],
+      "answer": 2,
+      "explanation": "Edible honey has been found in Egyptian tombs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_111",
+      "question": "Caviar is the roe (eggs) of which fish?",
+      "options": [
+        "Sturgeon",
+        "Salmon",
+        "Cod",
+        "Tuna"
+      ],
+      "answer": 0,
+      "explanation": "True caviar comes from sturgeon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_112",
+      "question": "Traditional mozzarella is made from the milk of which animal?",
+      "options": [
+        "Camel",
+        "Goat",
+        "Sheep",
+        "Water buffalo"
+      ],
+      "answer": 3,
+      "explanation": "Mozzarella di bufala comes from Campania.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_113",
+      "question": "Parmigiano-Reggiano cheese comes from which country?",
+      "options": [
+        "Switzerland",
+        "France",
+        "Italy",
+        "Spain"
+      ],
+      "answer": 2,
+      "explanation": "It is aged for at least 12 months.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_114",
+      "question": "True Champagne must come from which country?",
+      "options": [
+        "Spain",
+        "Italy",
+        "Germany",
+        "France"
+      ],
+      "answer": 3,
+      "explanation": "It is named after the Champagne region.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_115",
+      "question": "Sake is made by fermenting what?",
+      "options": [
+        "Rice",
+        "Barley",
+        "Potatoes",
+        "Grapes"
+      ],
+      "answer": 0,
+      "explanation": "It is a traditional Japanese drink.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_116",
+      "question": "Tequila is made from which plant?",
+      "options": [
+        "Cactus",
+        "Sugarcane",
+        "Corn",
+        "Blue agave"
+      ],
+      "answer": 3,
+      "explanation": "It is made around Tequila, Mexico.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_117",
+      "question": "Rum is made from which crop?",
+      "options": [
+        "Sugarcane",
+        "Rice",
+        "Grapes",
+        "Barley"
+      ],
+      "answer": 0,
+      "explanation": "It is made from molasses or cane juice.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_118",
+      "question": "What makes bread dough rise?",
+      "options": [
+        "Oxygen from flour",
+        "Carbon dioxide from yeast",
+        "Salt",
+        "Steam from milk"
+      ],
+      "answer": 1,
+      "explanation": "Yeast ferments sugars.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_119",
+      "question": "What does the Scoville scale measure?",
+      "options": [
+        "Spiciness of peppers",
+        "Saltiness",
+        "Sweetness",
+        "Acidity"
+      ],
+      "answer": 0,
+      "explanation": "It measures capsaicin heat.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_120",
+      "question": "Why does popcorn pop?",
+      "options": [
+        "Water inside turns to steam",
+        "Oil explodes",
+        "Sugar caramelises",
+        "Air expands"
+      ],
+      "answer": 0,
+      "explanation": "Pressure bursts the hull.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_121",
+      "question": "Botanically, a tomato is a?",
+      "options": [
+        "Vegetable",
+        "Legume",
+        "Fruit",
+        "Root"
+      ],
+      "answer": 2,
+      "explanation": "It develops from a flower and has seeds.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_122",
+      "question": "Marzipan is made mainly from which nut?",
+      "options": [
+        "Hazelnuts",
+        "Cashews",
+        "Walnuts",
+        "Almonds"
+      ],
+      "answer": 3,
+      "explanation": "It is mixed with sugar or honey.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_123",
+      "question": "Wasabi is made from the root of which plant family?",
+      "options": [
+        "Mint family",
+        "Ginger family",
+        "Onion family",
+        "Brassicaceae (mustard family)"
+      ],
+      "answer": 3,
+      "explanation": "Most cheap wasabi is actually horseradish.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_124",
+      "question": "Which scientist identified umami as the fifth basic taste?",
+      "options": [
+        "Kikunae Ikeda",
+        "Justus von Liebig",
+        "Louis Pasteur",
+        "Antoine Lavoisier"
+      ],
+      "answer": 0,
+      "explanation": "He identified glutamate in 1908.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_125",
+      "question": "Which is the most consumed drink in the world after water?",
+      "options": [
+        "Coffee",
+        "Tea",
+        "Milk",
+        "Beer"
+      ],
+      "answer": 1,
+      "explanation": "Billions of cups are drunk every day.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_126",
+      "question": "Which fruit is known as the 'king of fruits' in Southeast Asia for its strong smell?",
+      "options": [
+        "Rambutan",
+        "Mango",
+        "Jackfruit",
+        "Durian"
+      ],
+      "answer": 3,
+      "explanation": "It is banned on some public transport.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_127",
+      "question": "Which grain is used to make traditional Japanese mochi?",
+      "options": [
+        "Millet",
+        "Barley",
+        "Wheat",
+        "Glutinous rice"
+      ],
+      "answer": 3,
+      "explanation": "The rice is pounded into a paste.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_128",
+      "question": "Guacamole, chocolate and popcorn all come from foods first grown in which region?",
+      "options": [
+        "Africa",
+        "Europe",
+        "The Americas",
+        "Asia"
+      ],
+      "answer": 2,
+      "explanation": "Avocado, cacao and maize are native to the Americas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_129",
+      "question": "Which country is the world's largest producer of olive oil?",
+      "options": [
+        "Spain",
+        "Greece",
+        "Turkey",
+        "Italy"
+      ],
+      "answer": 0,
+      "explanation": "Spain produces about 40% of it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_130",
+      "question": "Which spice comes from the lacy red covering of the nutmeg seed?",
+      "options": [
+        "Allspice",
+        "Mace",
+        "Clove",
+        "Cardamom"
+      ],
+      "answer": 1,
+      "explanation": "One fruit gives two spices: nutmeg is the seed, mace its covering.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_131",
+      "question": "Which nut is ground with sugar to make marzipan?",
+      "options": [
+        "Almond",
+        "Cashew",
+        "Hazelnut",
+        "Pistachio"
+      ],
+      "answer": 0,
+      "explanation": "Lubeck in Germany is famous for its marzipan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_132",
+      "question": "Which chilli held the Guinness record as the world's hottest from 2013 to 2023?",
+      "options": [
+        "Habanero",
+        "Carolina Reaper",
+        "Ghost pepper",
+        "Trinidad Scorpion"
+      ],
+      "answer": 1,
+      "explanation": "It was bred in South Carolina and overtaken by Pepper X in 2023.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_133",
+      "question": "Which type of pastry is used to make eclairs and profiteroles?",
+      "options": [
+        "Puff pastry",
+        "Choux pastry",
+        "Shortcrust pastry",
+        "Filo pastry"
+      ],
+      "answer": 1,
+      "explanation": "Choux pastry puffs up from steam, leaving a hollow to fill.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_134",
+      "question": "Gianduja is chocolate blended with a paste of which nut?",
+      "options": [
+        "Almond",
+        "Pistachio",
+        "Hazelnut",
+        "Walnut"
+      ],
+      "answer": 2,
+      "explanation": "Gianduja, from Turin, combines chocolate with hazelnut paste.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_135",
+      "question": "Halloumi, a firm cheese that can be grilled without melting, traditionally comes from which island?",
+      "options": [
+        "Sicily",
+        "Crete",
+        "Malta",
+        "Cyprus"
+      ],
+      "answer": 3,
+      "explanation": "Halloumi has been made on Cyprus for centuries.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_136",
+      "question": "Ghee, widely used in Indian cooking, is a clarified form of what?",
+      "options": [
+        "Butter",
+        "Cream",
+        "Coconut oil",
+        "Yoghurt"
+      ],
+      "answer": 0,
+      "explanation": "Ghee is butter simmered to remove its water and milk solids.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_137",
+      "question": "Kopi luwak coffee is made from beans that have passed through the gut of which animal?",
+      "options": [
+        "Fruit bat",
+        "Asian palm civet",
+        "Sun bear",
+        "Macaque"
+      ],
+      "answer": 1,
+      "explanation": "The beans are collected from the droppings of the Asian palm civet.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_138",
+      "question": "Roquefort cheese is traditionally made from the milk of which animal?",
+      "options": [
+        "Cow",
+        "Goat",
+        "Sheep",
+        "Water buffalo"
+      ],
+      "answer": 2,
+      "explanation": "Roquefort is made from the milk of Lacaune sheep.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_139",
+      "question": "Which mould, known as koji, is used to make sake, miso and soy sauce?",
+      "options": [
+        "Penicillium roqueforti",
+        "Botrytis cinerea",
+        "Rhizopus oryzae",
+        "Aspergillus oryzae"
+      ],
+      "answer": 3,
+      "explanation": "Aspergillus oryzae breaks down starch and protein for fermentation.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_140",
+      "question": "Which compound gives black pepper its pungent bite?",
+      "options": [
+        "Piperine",
+        "Capsaicin",
+        "Allicin",
+        "Gingerol"
+      ],
+      "answer": 0,
+      "explanation": "Piperine is the main pungent compound in black pepper.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_141",
+      "question": "The Maillard reaction, which browns seared meat and toast, occurs between sugars and what?",
+      "options": [
+        "Fats",
+        "Amino acids",
+        "Starches",
+        "Acids"
+      ],
+      "answer": 1,
+      "explanation": "It is a reaction between reducing sugars and amino acids.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_142",
+      "question": "The spice cloves are which part of the plant?",
+      "options": [
+        "Seeds",
+        "Bark",
+        "Dried flower buds",
+        "Roots"
+      ],
+      "answer": 2,
+      "explanation": "Cloves are the dried flower buds of the clove tree.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_143",
+      "question": "Which part of the crocus flower is harvested to make saffron?",
+      "options": [
+        "Petals",
+        "Pollen",
+        "Leaves",
+        "Stigmas"
+      ],
+      "answer": 3,
+      "explanation": "Each saffron thread is a dried stigma of the saffron crocus.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_144",
+      "question": "Traditional balsamic vinegar of Modena is made from what?",
+      "options": [
+        "Cooked grape must",
+        "Apple cider",
+        "Fermented rice",
+        "Malted barley"
+      ],
+      "answer": 0,
+      "explanation": "It is made from cooked grape must aged in wooden barrels.",
+      "difficulty": "hard"
+    }
+  ]
+}

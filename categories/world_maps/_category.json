@@ -1,0 +1,13 @@
+{
+  "id": "world_maps",
+  "name": "World Maps",
+  "description": "Identify countries by their shape and test your geography knowledge",
+  "icon": "🗺️",
+  "color": "#2E7D32",
+  "requiredLevel": 10,
+  "questionTimerSeconds": 15,
+  "pointsPerQuestion": 15,
+  "order": 3,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

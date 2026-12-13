@@ -1,0 +1,372 @@
+{
+  "id": "gk_computing_digital",
+  "name": "Computing & Digital Age",
+  "icon": "💻",
+  "color": "#9370DB",
+  "questions": [
+    {
+      "id": "gk_comp_001",
+      "question": "Who is considered the father of the computer?",
+      "options": [
+        "Charles Babbage",
+        "John von Neumann",
+        "Ada Lovelace",
+        "Alan Turing"
+      ],
+      "answer": 0,
+      "explanation": "Charles Babbage designed the Analytical Engine, considered the first general-purpose computer design.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_comp_002",
+      "question": "Who wrote the first computer program?",
+      "options": [
+        "Ada Lovelace",
+        "Kathleen Olsen",
+        "Betty Holberton",
+        "Grace Hopper"
+      ],
+      "answer": 0,
+      "explanation": "Ada Lovelace wrote the first computer algorithm for Babbage's Analytical Engine in 1843.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_comp_003",
+      "question": "Who invented the first electronic computer?",
+      "options": [
+        "All contributed",
+        "John Atanasoff",
+        "J. Presper Eckert",
+        "John Mauchly"
+      ],
+      "answer": 0,
+      "explanation": "Multiple inventors contributed to early electronic computers, including ENIAC and Atanasoff-Berry Computer.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_comp_005",
+      "question": "Who founded Apple Computer?",
+      "options": [
+        "Steve Jobs",
+        "Ronald Wayne",
+        "Steve Wozniak",
+        "All three"
+      ],
+      "answer": 3,
+      "explanation": "Steve Jobs, Steve Wozniak, and Ronald Wayne co-founded Apple Computer in 1976.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_comp_006",
+      "question": "Who invented the computer compiler?",
+      "options": [
+        "Alick Glennie",
+        "John Backus",
+        "Kathleen Booth",
+        "Grace Hopper"
+      ],
+      "answer": 3,
+      "explanation": "Grace Hopper created the first compiler, A-0 System, in 1951.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_comp_007",
+      "question": "Who invented the programming language C?",
+      "options": [
+        "Ken Thompson",
+        "Brian Kernighan",
+        "Bjarne Stroustrup",
+        "Dennis Ritchie"
+      ],
+      "answer": 3,
+      "explanation": "Dennis Ritchie developed the C programming language at Bell Labs between 1969-1973.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_comp_009",
+      "question": "Who founded Facebook?",
+      "options": [
+        "Eduardo Saverin",
+        "Mark Zuckerberg",
+        "Dustin Moskovitz",
+        "All contributed"
+      ],
+      "answer": 3,
+      "explanation": "Facebook was co-founded by Zuckerberg, Saverin, Moskovitz, and Chris Hughes at Harvard.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_comp_010",
+      "question": "Who invented the computer graphics chip (GPU)?",
+      "options": [
+        "Curtis Priem",
+        "Chris Malachowsky",
+        "All three",
+        "Jensen Huang"
+      ],
+      "answer": 2,
+      "explanation": "Huang, Malachowsky, and Priem co-founded NVIDIA and pioneered modern GPU technology.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_comp_011",
+      "question": "Who invented email?",
+      "options": [
+        "Dave Crocker",
+        "Ray Tomlinson",
+        "Jon Postel",
+        "Shiva Ayyadurai"
+      ],
+      "answer": 1,
+      "explanation": "Ray Tomlinson sent the first network email and introduced the @ symbol for addresses in 1971.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_comp_012",
+      "question": "Who created the Linux operating system?",
+      "options": [
+        "Linus Torvalds",
+        "Andrew Tanenbaum",
+        "Ken Thompson",
+        "Richard Stallman"
+      ],
+      "answer": 0,
+      "explanation": "Linus Torvalds created the Linux kernel in 1991 while studying at University of Helsinki.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_computing_digital_101",
+      "question": "Who co-founded Microsoft with Paul Allen?",
+      "options": [
+        "Steve Jobs",
+        "Larry Ellison",
+        "Steve Wozniak",
+        "Bill Gates"
+      ],
+      "answer": 3,
+      "explanation": "Microsoft was founded in 1975.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_computing_digital_102",
+      "question": "Who created the Python programming language?",
+      "options": [
+        "James Gosling",
+        "Dennis Ritchie",
+        "Guido van Rossum",
+        "Bjarne Stroustrup"
+      ],
+      "answer": 2,
+      "explanation": "Python was first released in 1991.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_computing_digital_103",
+      "question": "Who created the Java programming language?",
+      "options": [
+        "James Gosling",
+        "Guido van Rossum",
+        "Bjarne Stroustrup",
+        "Brendan Eich"
+      ],
+      "answer": 0,
+      "explanation": "Gosling created Java at Sun Microsystems.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_computing_digital_104",
+      "question": "Who created the C++ programming language?",
+      "options": [
+        "James Gosling",
+        "Bjarne Stroustrup",
+        "Ken Thompson",
+        "Dennis Ritchie"
+      ],
+      "answer": 1,
+      "explanation": "Stroustrup developed C++ at Bell Labs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_computing_digital_105",
+      "question": "Who created JavaScript?",
+      "options": [
+        "Tim Berners-Lee",
+        "Brendan Eich",
+        "Anders Hejlsberg",
+        "James Gosling"
+      ],
+      "answer": 1,
+      "explanation": "Eich created it at Netscape in 1995.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_computing_digital_106",
+      "question": "Who co-founded Google with Larry Page?",
+      "options": [
+        "Sundar Pichai",
+        "Eric Schmidt",
+        "Mark Zuckerberg",
+        "Sergey Brin"
+      ],
+      "answer": 3,
+      "explanation": "Google was founded in 1998.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_computing_digital_107",
+      "question": "Who coined the term artificial intelligence?",
+      "options": [
+        "John McCarthy",
+        "Marvin Minsky",
+        "Alan Turing",
+        "Herbert Simon"
+      ],
+      "answer": 0,
+      "explanation": "McCarthy coined it for the 1956 Dartmouth conference.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_computing_digital_108",
+      "question": "Who proposed the famous test for machine intelligence?",
+      "options": [
+        "Alan Turing",
+        "Charles Babbage",
+        "Claude Shannon",
+        "John von Neumann"
+      ],
+      "answer": 0,
+      "explanation": "The Turing test was proposed in 1950.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_computing_digital_109",
+      "question": "Who is known as the father of information theory?",
+      "options": [
+        "John von Neumann",
+        "Claude Shannon",
+        "Norbert Wiener",
+        "Alan Turing"
+      ],
+      "answer": 1,
+      "explanation": "Shannon published his theory in 1948.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_computing_digital_110",
+      "question": "Who co-designed the TCP/IP protocols with Robert Kahn?",
+      "options": [
+        "Larry Roberts",
+        "Tim Berners-Lee",
+        "Ray Tomlinson",
+        "Vint Cerf"
+      ],
+      "answer": 3,
+      "explanation": "Cerf and Kahn are called fathers of the Internet.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_computing_digital_111",
+      "question": "Who created the UNIX operating system with Dennis Ritchie?",
+      "options": [
+        "Richard Stallman",
+        "Bill Joy",
+        "Linus Torvalds",
+        "Ken Thompson"
+      ],
+      "answer": 3,
+      "explanation": "Thompson and Ritchie built UNIX at Bell Labs.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_computing_digital_112",
+      "question": "Who founded the GNU Project and the free software movement?",
+      "options": [
+        "Linus Torvalds",
+        "Richard Stallman",
+        "Eric Raymond",
+        "Ken Thompson"
+      ],
+      "answer": 1,
+      "explanation": "Stallman launched GNU in 1983.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_computing_digital_113",
+      "question": "Bitcoin was created by someone using which pseudonym?",
+      "options": [
+        "Satoshi Nakamoto",
+        "Hal Finney",
+        "Vitalik Buterin",
+        "Nick Szabo"
+      ],
+      "answer": 0,
+      "explanation": "Satoshi Nakamoto published the Bitcoin paper in 2008.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_computing_digital_114",
+      "question": "Who proposed the Ethereum blockchain?",
+      "options": [
+        "Vitalik Buterin",
+        "Jack Dorsey",
+        "Satoshi Nakamoto",
+        "Elon Musk"
+      ],
+      "answer": 0,
+      "explanation": "Buterin proposed Ethereum in 2013.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_computing_digital_115",
+      "question": "Who founded Amazon?",
+      "options": [
+        "Larry Page",
+        "Bill Gates",
+        "Elon Musk",
+        "Jeff Bezos"
+      ],
+      "answer": 3,
+      "explanation": "Bezos founded Amazon in 1994.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_computing_digital_116",
+      "question": "Moore's Law was proposed by a co-founder of which company?",
+      "options": [
+        "Apple",
+        "IBM",
+        "Intel",
+        "AMD"
+      ],
+      "answer": 2,
+      "explanation": "Gordon Moore co-founded Intel.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_computing_digital_117",
+      "question": "Who built the first integrated circuit at Texas Instruments?",
+      "options": [
+        "Gordon Moore",
+        "William Shockley",
+        "Jack Kilby",
+        "John Bardeen"
+      ],
+      "answer": 2,
+      "explanation": "Kilby demonstrated it in 1958 and won the 2000 Nobel Prize.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_computing_digital_118",
+      "question": "Who invented the transistor at Bell Labs in 1947?",
+      "options": [
+        "Robert Noyce",
+        "Jack Kilby",
+        "Thomas Edison",
+        "Bardeen, Brattain and Shockley"
+      ],
+      "answer": 3,
+      "explanation": "They shared the 1956 Nobel Prize in Physics.",
+      "difficulty": "medium"
+    }
+  ]
+}

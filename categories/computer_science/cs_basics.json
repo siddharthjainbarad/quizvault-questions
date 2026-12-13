@@ -1,0 +1,658 @@
+{
+  "id": "cs_basics",
+  "name": "Computer Basics",
+  "icon": "🖥️",
+  "color": "#FF5722",
+  "questions": [
+    {
+      "id": "cs_basics_001",
+      "question": "Which of these is the \"brain\" of a computer?",
+      "options": [
+        "Hard disk",
+        "CPU",
+        "RAM",
+        "Monitor"
+      ],
+      "answer": 1,
+      "explanation": "The CPU (Central Processing Unit) carries out instructions and controls the other parts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_002",
+      "question": "What are the three basic steps every computer performs on data?",
+      "options": [
+        "Copy, paste, delete",
+        "Print, scan, save",
+        "Boot, run, shut down",
+        "Input, process, output"
+      ],
+      "answer": 3,
+      "explanation": "A computer takes input, processes it, and produces output (and can store results).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_003",
+      "question": "Which generation of computers used vacuum tubes?",
+      "options": [
+        "Second",
+        "Fourth",
+        "First",
+        "Third"
+      ],
+      "answer": 2,
+      "explanation": "First-generation computers (1940s–1950s) used vacuum tubes and were huge and power hungry.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_004",
+      "question": "Transistors replaced vacuum tubes in which generation of computers?",
+      "options": [
+        "Second",
+        "Third",
+        "First",
+        "Fifth"
+      ],
+      "answer": 0,
+      "explanation": "Second-generation computers used transistors, which were smaller, faster and more reliable.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_005",
+      "question": "Integrated circuits (ICs) are the main feature of which computer generation?",
+      "options": [
+        "Second",
+        "First",
+        "Fifth",
+        "Third"
+      ],
+      "answer": 3,
+      "explanation": "Third-generation computers packed many transistors onto integrated circuits.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_006",
+      "question": "Microprocessors (VLSI chips) define which generation of computers?",
+      "options": [
+        "Third",
+        "Second",
+        "First",
+        "Fourth"
+      ],
+      "answer": 3,
+      "explanation": "Fourth-generation computers put an entire CPU on one microprocessor chip using VLSI.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_007",
+      "question": "Artificial intelligence is most associated with which generation of computers?",
+      "options": [
+        "Third",
+        "Fourth",
+        "Second",
+        "Fifth"
+      ],
+      "answer": 3,
+      "explanation": "The fifth generation aims at AI, natural language and parallel processing.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_008",
+      "question": "Which type of computer is the most powerful and is used for weather forecasting?",
+      "options": [
+        "Microcomputer",
+        "Laptop",
+        "Supercomputer",
+        "Minicomputer"
+      ],
+      "answer": 2,
+      "explanation": "Supercomputers do huge numbers of calculations for tasks like weather and climate models.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_009",
+      "question": "A computer that works with continuously changing physical quantities is called:",
+      "options": [
+        "Analog computer",
+        "Digital computer",
+        "Microcomputer",
+        "Hybrid computer"
+      ],
+      "answer": 0,
+      "explanation": "Analog computers measure continuous values such as voltage, temperature or speed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_010",
+      "question": "A computer that combines analog and digital features is called:",
+      "options": [
+        "Mainframe",
+        "Supercomputer",
+        "Embedded computer",
+        "Hybrid computer"
+      ],
+      "answer": 3,
+      "explanation": "Hybrid computers combine analog measurement with digital processing, e.g. in hospital ICUs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_011",
+      "question": "Large organisations such as banks use which type of computer to serve many users at once?",
+      "options": [
+        "Mainframe",
+        "Tablet",
+        "Analog computer",
+        "Microcomputer"
+      ],
+      "answer": 0,
+      "explanation": "Mainframes handle bulk data and thousands of simultaneous users reliably.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_012",
+      "question": "Which part of the CPU performs arithmetic and logical operations?",
+      "options": [
+        "Cache",
+        "Register",
+        "ALU",
+        "Control Unit"
+      ],
+      "answer": 2,
+      "explanation": "The Arithmetic Logic Unit (ALU) does calculations and comparisons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_013",
+      "question": "Which part of the CPU directs the flow of data and instructions?",
+      "options": [
+        "Control Unit",
+        "ALU",
+        "Memory Unit",
+        "Bus"
+      ],
+      "answer": 0,
+      "explanation": "The Control Unit fetches and decodes instructions and tells other parts what to do.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_014",
+      "question": "Small, very fast storage locations inside the CPU are called:",
+      "options": [
+        "Pages",
+        "Ports",
+        "Registers",
+        "Sectors"
+      ],
+      "answer": 2,
+      "explanation": "Registers hold the data and instructions the CPU is working on right now.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_015",
+      "question": "Which of these is an input device?",
+      "options": [
+        "Monitor",
+        "Speaker",
+        "Keyboard",
+        "Printer"
+      ],
+      "answer": 2,
+      "explanation": "A keyboard sends data into the computer, so it is an input device.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_016",
+      "question": "Which of these is an output device?",
+      "options": [
+        "Scanner",
+        "Mouse",
+        "Printer",
+        "Microphone"
+      ],
+      "answer": 2,
+      "explanation": "A printer produces a hard copy of data, so it is an output device.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_017",
+      "question": "Which input device reads the special magnetic ink on bank cheques?",
+      "options": [
+        "OCR",
+        "MICR",
+        "Barcode reader",
+        "OMR"
+      ],
+      "answer": 1,
+      "explanation": "MICR (Magnetic Ink Character Recognition) reads cheque numbers printed in magnetic ink.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_018",
+      "question": "Which device is used to read marks filled in on answer sheets?",
+      "options": [
+        "Plotter",
+        "Light pen",
+        "MICR",
+        "OMR"
+      ],
+      "answer": 3,
+      "explanation": "OMR (Optical Mark Reader) detects pencil or pen marks on forms and answer sheets.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_019",
+      "question": "Which output device draws large, precise drawings with pens?",
+      "options": [
+        "Monitor",
+        "Projector",
+        "Plotter",
+        "Speaker"
+      ],
+      "answer": 2,
+      "explanation": "Plotters are used for engineering drawings, maps and large designs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_020",
+      "question": "Which memory loses its contents when the power is switched off?",
+      "options": [
+        "RAM",
+        "Flash drive",
+        "ROM",
+        "Hard disk"
+      ],
+      "answer": 0,
+      "explanation": "RAM is volatile: it keeps data only while the computer is powered on.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_021",
+      "question": "Which memory holds the start-up (boot) instructions permanently?",
+      "options": [
+        "Cache",
+        "RAM",
+        "ROM",
+        "Register"
+      ],
+      "answer": 2,
+      "explanation": "ROM is non-volatile and stores firmware such as the BIOS start-up instructions.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_022",
+      "question": "Which type of RAM needs to be refreshed thousands of times per second?",
+      "options": [
+        "PROM",
+        "EEPROM",
+        "SRAM",
+        "DRAM"
+      ],
+      "answer": 3,
+      "explanation": "DRAM stores bits in capacitors that leak, so it must be refreshed constantly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_023",
+      "question": "Which type of RAM is faster and is used for cache memory?",
+      "options": [
+        "DRAM",
+        "SRAM",
+        "ROM",
+        "SDRAM"
+      ],
+      "answer": 1,
+      "explanation": "SRAM uses flip-flops, needs no refresh and is faster, so it is used for cache.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_024",
+      "question": "Which ROM can be erased with ultraviolet light and reprogrammed?",
+      "options": [
+        "EPROM",
+        "EEPROM",
+        "PROM",
+        "Mask ROM"
+      ],
+      "answer": 0,
+      "explanation": "EPROM chips have a window; UV light erases them so they can be rewritten.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_025",
+      "question": "Which ROM can be erased and rewritten electrically?",
+      "options": [
+        "EEPROM",
+        "Mask ROM",
+        "EPROM",
+        "PROM"
+      ],
+      "answer": 0,
+      "explanation": "EEPROM can be erased electrically; flash memory is a type of EEPROM.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_026",
+      "question": "Which memory sits between the CPU and RAM to speed things up?",
+      "options": [
+        "Secondary memory",
+        "Virtual memory",
+        "Cache memory",
+        "ROM"
+      ],
+      "answer": 2,
+      "explanation": "Cache keeps frequently used data close to the CPU so it is fetched faster.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_027",
+      "question": "Hard disks, SSDs and pen drives are examples of:",
+      "options": [
+        "Secondary storage",
+        "Primary memory",
+        "Registers",
+        "Cache memory"
+      ],
+      "answer": 0,
+      "explanation": "Secondary storage keeps data permanently, even without power.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_028",
+      "question": "The main circuit board that connects all the parts of a computer is the:",
+      "options": [
+        "Motherboard",
+        "Graphics card",
+        "Hard disk",
+        "Power supply"
+      ],
+      "answer": 0,
+      "explanation": "The motherboard holds the CPU, memory and connects every component together.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_029",
+      "question": "How many bits make one byte?",
+      "options": [
+        "1024",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "A byte is 8 bits; it can store one character in ASCII.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_030",
+      "question": "Half a byte (4 bits) is called a:",
+      "options": [
+        "Word",
+        "Nibble",
+        "Kilobyte",
+        "Bit pair"
+      ],
+      "answer": 1,
+      "explanation": "A nibble is 4 bits, half of a byte.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_031",
+      "question": "1 kilobyte (KB) is equal to:",
+      "options": [
+        "1024 bits",
+        "8 bytes",
+        "1000 bits",
+        "1024 bytes"
+      ],
+      "answer": 3,
+      "explanation": "In computing, 1 KB = 1024 bytes (2 to the power 10).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_032",
+      "question": "Which is the largest of these units?",
+      "options": [
+        "Gigabyte",
+        "Megabyte",
+        "Kilobyte",
+        "Terabyte"
+      ],
+      "answer": 3,
+      "explanation": "1 TB = 1024 GB, 1 GB = 1024 MB, 1 MB = 1024 KB.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_033",
+      "question": "Which port is now the most common way to connect mice, keyboards and pen drives?",
+      "options": [
+        "Parallel port",
+        "Serial port",
+        "PS/2 port",
+        "USB port"
+      ],
+      "answer": 3,
+      "explanation": "USB (Universal Serial Bus) connects most peripherals and also supplies power.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_034",
+      "question": "Which port carries both high-definition video and audio to a TV or monitor?",
+      "options": [
+        "RJ-45",
+        "PS/2",
+        "HDMI",
+        "VGA"
+      ],
+      "answer": 2,
+      "explanation": "HDMI sends digital video and audio over one cable.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_035",
+      "question": "The physical parts of a computer that you can touch are called:",
+      "options": [
+        "Data",
+        "Firmware",
+        "Hardware",
+        "Software"
+      ],
+      "answer": 2,
+      "explanation": "Hardware is the physical equipment: CPU, keyboard, monitor and so on.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_036",
+      "question": "Programs that manage the computer itself, such as an operating system, are:",
+      "options": [
+        "Application software",
+        "Shareware",
+        "Malware",
+        "System software"
+      ],
+      "answer": 3,
+      "explanation": "System software runs and manages the hardware; application software does user tasks.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_037",
+      "question": "Which of these is application software?",
+      "options": [
+        "Windows",
+        "Word processor",
+        "BIOS",
+        "Device driver"
+      ],
+      "answer": 1,
+      "explanation": "A word processor helps users do a task, so it is application software.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_038",
+      "question": "Software that is permanently stored in hardware, like the BIOS, is called:",
+      "options": [
+        "Shareware",
+        "Freeware",
+        "Firmware",
+        "Middleware"
+      ],
+      "answer": 2,
+      "explanation": "Firmware is software built into hardware chips such as ROM.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_039",
+      "question": "The binary number system uses which base?",
+      "options": [
+        "2",
+        "8",
+        "16",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "Binary uses only 0 and 1, so it is base 2.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_040",
+      "question": "The hexadecimal number system uses which base?",
+      "options": [
+        "2",
+        "16",
+        "8",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "Hexadecimal uses 0–9 and A–F, so it is base 16.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_041",
+      "question": "What is the decimal value of binary 1010?",
+      "options": [
+        "10",
+        "5",
+        "8",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "1010 = 1×8 + 0×4 + 1×2 + 0×1 = 10.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_042",
+      "question": "What is the binary form of decimal 13?",
+      "options": [
+        "1001",
+        "1110",
+        "1011",
+        "1101"
+      ],
+      "answer": 3,
+      "explanation": "13 = 8 + 4 + 1, so it is 1101 in binary.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_043",
+      "question": "What is the decimal value of hexadecimal F?",
+      "options": [
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "answer": 1,
+      "explanation": "In hexadecimal, A=10, B=11 … F=15.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_044",
+      "question": "What is the octal number 17 in decimal?",
+      "options": [
+        "15",
+        "9",
+        "17",
+        "13"
+      ],
+      "answer": 0,
+      "explanation": "Octal 17 = 1×8 + 7 = 15.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_045",
+      "question": "Raw facts and figures that have not been processed are called:",
+      "options": [
+        "Output",
+        "Knowledge",
+        "Data",
+        "Information"
+      ],
+      "answer": 2,
+      "explanation": "Data is raw facts; processed, meaningful data becomes information.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_046",
+      "question": "Two or more computers connected to share resources form a:",
+      "options": [
+        "Port",
+        "Network",
+        "Database",
+        "Bus"
+      ],
+      "answer": 1,
+      "explanation": "A computer network links devices so they can share files, printers and internet.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_047",
+      "question": "Which software manages hardware and provides a platform for other programs?",
+      "options": [
+        "Spreadsheet",
+        "Antivirus",
+        "Operating system",
+        "Compiler"
+      ],
+      "answer": 2,
+      "explanation": "The operating system (e.g. Windows, Linux, Android) manages hardware and runs applications.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_048",
+      "question": "Running more than one program at the same time is called:",
+      "options": [
+        "Formatting",
+        "Multitasking",
+        "Compiling",
+        "Booting"
+      ],
+      "answer": 1,
+      "explanation": "Multitasking lets the OS share the CPU between several programs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_049",
+      "question": "A private network that uses internet technology inside an organisation is an:",
+      "options": [
+        "Internet",
+        "Ethernet",
+        "Extranet",
+        "Intranet"
+      ],
+      "answer": 3,
+      "explanation": "An intranet is a private network for an organisation's own staff.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_050",
+      "question": "Which device converts digital signals to analog for telephone lines and back?",
+      "options": [
+        "Router",
+        "Hub",
+        "Modem",
+        "Switch"
+      ],
+      "answer": 2,
+      "explanation": "A modem modulates and demodulates signals so computers can communicate over phone lines.",
+      "difficulty": "medium"
+    }
+  ]
+}

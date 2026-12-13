@@ -1,0 +1,13 @@
+{
+  "id": "music_world",
+  "name": "Music",
+  "description": "Pop, rock, classical music and instruments from around the world",
+  "icon": "🎵",
+  "color": "#8E24AA",
+  "requiredLevel": 12,
+  "questionTimerSeconds": 10,
+  "pointsPerQuestion": 10,
+  "order": 8,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

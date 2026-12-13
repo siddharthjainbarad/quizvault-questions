@@ -1,0 +1,424 @@
+{
+  "id": "sports_football",
+  "name": "Football",
+  "icon": "⚽",
+  "color": "#43A047",
+  "questions": [
+    {
+      "id": "sports_football_101",
+      "question": "Which country won the 2022 FIFA World Cup?",
+      "options": [
+        "France",
+        "Brazil",
+        "Argentina",
+        "Croatia"
+      ],
+      "answer": 2,
+      "explanation": "They beat France on penalties.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_102",
+      "question": "Which country hosted the 2022 FIFA World Cup?",
+      "options": [
+        "Russia",
+        "Saudi Arabia",
+        "Qatar",
+        "UAE"
+      ],
+      "answer": 2,
+      "explanation": "It was the first World Cup in the Middle East.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_103",
+      "question": "Which country won the 2018 FIFA World Cup?",
+      "options": [
+        "Croatia",
+        "Belgium",
+        "France",
+        "Germany"
+      ],
+      "answer": 2,
+      "explanation": "They beat Croatia 4-2.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_104",
+      "question": "Which country has won the most men's FIFA World Cups?",
+      "options": [
+        "Italy",
+        "Argentina",
+        "Germany",
+        "Brazil"
+      ],
+      "answer": 3,
+      "explanation": "Brazil has won five titles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_105",
+      "question": "Which countries will co-host the 2026 FIFA World Cup?",
+      "options": [
+        "USA only",
+        "USA, Canada and Mexico",
+        "Spain and Portugal",
+        "Morocco and Spain"
+      ],
+      "answer": 1,
+      "explanation": "It will feature 48 teams.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_106",
+      "question": "Which country hosted and won the first FIFA World Cup in 1930?",
+      "options": [
+        "Argentina",
+        "Brazil",
+        "Italy",
+        "Uruguay"
+      ],
+      "answer": 3,
+      "explanation": "They beat Argentina 4-2.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_107",
+      "question": "Who has won the most Ballon d'Or awards?",
+      "options": [
+        "Cristiano Ronaldo",
+        "Lionel Messi",
+        "Johan Cruyff",
+        "Michel Platini"
+      ],
+      "answer": 1,
+      "explanation": "Messi has won eight.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_108",
+      "question": "Cristiano Ronaldo plays for which national team?",
+      "options": [
+        "Italy",
+        "Spain",
+        "Brazil",
+        "Portugal"
+      ],
+      "answer": 3,
+      "explanation": "He is their all-time top scorer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_109",
+      "question": "'El Clasico' is played between which two clubs?",
+      "options": [
+        "Real Madrid and Barcelona",
+        "Manchester United and Liverpool",
+        "Celtic and Rangers",
+        "AC Milan and Inter Milan"
+      ],
+      "answer": 0,
+      "explanation": "It is Spain's biggest rivalry.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_110",
+      "question": "Which club has won the most UEFA Champions League titles?",
+      "options": [
+        "Liverpool",
+        "Real Madrid",
+        "Bayern Munich",
+        "AC Milan"
+      ],
+      "answer": 1,
+      "explanation": "Real Madrid has won 15.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_111",
+      "question": "Who won the Golden Boot at the 2022 FIFA World Cup?",
+      "options": [
+        "Julian Alvarez",
+        "Kylian Mbappe",
+        "Lionel Messi",
+        "Olivier Giroud"
+      ],
+      "answer": 1,
+      "explanation": "He scored eight goals, including a hat-trick in the final.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_112",
+      "question": "How many players does each team have on the field in football?",
+      "options": [
+        "11",
+        "9",
+        "10",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Including the goalkeeper.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_113",
+      "question": "How long is a standard football match, excluding stoppage time?",
+      "options": [
+        "90 minutes",
+        "100 minutes",
+        "60 minutes",
+        "80 minutes"
+      ],
+      "answer": 0,
+      "explanation": "Two halves of 45 minutes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_114",
+      "question": "Which player scored the 'Hand of God' goal in 1986?",
+      "options": [
+        "Lionel Messi",
+        "Zinedine Zidane",
+        "Pele",
+        "Diego Maradona"
+      ],
+      "answer": 3,
+      "explanation": "It was against England.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_115",
+      "question": "Which country won UEFA Euro 2024?",
+      "options": [
+        "France",
+        "England",
+        "Spain",
+        "Germany"
+      ],
+      "answer": 2,
+      "explanation": "They beat England 2-1 in the final.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_116",
+      "question": "Which English club is nicknamed 'The Red Devils'?",
+      "options": [
+        "Liverpool",
+        "Chelsea",
+        "Arsenal",
+        "Manchester United"
+      ],
+      "answer": 3,
+      "explanation": "They play at Old Trafford.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_117",
+      "question": "Which club plays at Anfield?",
+      "options": [
+        "Liverpool",
+        "Everton",
+        "Manchester City",
+        "Tottenham Hotspur"
+      ],
+      "answer": 0,
+      "explanation": "Their anthem is 'You'll Never Walk Alone'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_118",
+      "question": "Who is the all-time top scorer in men's World Cup history?",
+      "options": [
+        "Miroslav Klose",
+        "Lionel Messi",
+        "Ronaldo Nazario",
+        "Pele"
+      ],
+      "answer": 0,
+      "explanation": "He scored 16 goals.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_119",
+      "question": "What colour card means a player is sent off?",
+      "options": [
+        "Yellow",
+        "Red",
+        "Green",
+        "Blue"
+      ],
+      "answer": 1,
+      "explanation": "Two yellows also make a red.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_120",
+      "question": "Which country won the first FIFA Women's World Cup in 1991?",
+      "options": [
+        "Norway",
+        "Germany",
+        "USA",
+        "China"
+      ],
+      "answer": 2,
+      "explanation": "It was held in China.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_121",
+      "question": "Which Argentine club did Diego Maradona famously start his professional career with?",
+      "options": [
+        "Boca Juniors",
+        "River Plate",
+        "Argentinos Juniors",
+        "Newell's Old Boys"
+      ],
+      "answer": 2,
+      "explanation": "He debuted there in 1976.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_122",
+      "question": "Which is the only country to play at every men's FIFA World Cup?",
+      "options": [
+        "Brazil",
+        "Germany",
+        "Italy",
+        "Argentina"
+      ],
+      "answer": 0,
+      "explanation": "Brazil has also won the tournament a record five times.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_123",
+      "question": "Which club won the first five European Cups, from 1956 to 1960?",
+      "options": [
+        "Real Madrid",
+        "Benfica",
+        "AC Milan",
+        "Ajax"
+      ],
+      "answer": 0,
+      "explanation": "Alfredo Di Stefano starred in all five of those finals.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_124",
+      "question": "Which English player scored a hat-trick in the 1966 FIFA World Cup final?",
+      "options": [
+        "Geoff Hurst",
+        "Bobby Charlton",
+        "Jimmy Greaves",
+        "Roger Hunt"
+      ],
+      "answer": 0,
+      "explanation": "Hurst scored three times as England beat West Germany 4-2 at Wembley.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_125",
+      "question": "How many FIFA World Cups did Pele win with Brazil?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Pele won the World Cup in 1958, 1962 and 1970.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_126",
+      "question": "Which country were the surprise winners of UEFA Euro 2004 in Portugal?",
+      "options": [
+        "Czech Republic",
+        "Denmark",
+        "Greece",
+        "Turkey"
+      ],
+      "answer": 2,
+      "explanation": "Greece beat hosts Portugal 1-0 in the final in Lisbon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_127",
+      "question": "Which country won the first UEFA European Championship, in 1960?",
+      "options": [
+        "Yugoslavia",
+        "Spain",
+        "France",
+        "Soviet Union"
+      ],
+      "answer": 3,
+      "explanation": "The Soviet Union beat Yugoslavia 2-1 in the final in Paris.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_128",
+      "question": "Which country beat Brazil in the decisive 1950 World Cup match known as the Maracanazo?",
+      "options": [
+        "Uruguay",
+        "Argentina",
+        "Sweden",
+        "Spain"
+      ],
+      "answer": 0,
+      "explanation": "Uruguay won 2-1 at the Maracana in Rio de Janeiro.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_129",
+      "question": "Which was the first British club to win the European Cup, in 1967?",
+      "options": [
+        "Manchester United",
+        "Celtic",
+        "Liverpool",
+        "Rangers"
+      ],
+      "answer": 1,
+      "explanation": "Celtic, the Lisbon Lions, beat Inter Milan 2-1 in the final.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_130",
+      "question": "Which country won UEFA Euro 1992 after replacing Yugoslavia at late notice?",
+      "options": [
+        "Sweden",
+        "Netherlands",
+        "Denmark",
+        "Germany"
+      ],
+      "answer": 2,
+      "explanation": "Denmark beat Germany 2-0 in the final in Gothenburg.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_131",
+      "question": "Which country hosted the 1954 FIFA World Cup?",
+      "options": [
+        "Sweden",
+        "France",
+        "Italy",
+        "Switzerland"
+      ],
+      "answer": 3,
+      "explanation": "West Germany won the 1954 tournament held in Switzerland.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_132",
+      "question": "Who won the first Ballon d'Or, in 1956?",
+      "options": [
+        "Stanley Matthews",
+        "Alfredo Di Stefano",
+        "Raymond Kopa",
+        "Ferenc Puskas"
+      ],
+      "answer": 0,
+      "explanation": "England winger Stanley Matthews won the first award, aged 41.",
+      "difficulty": "hard"
+    }
+  ]
+}

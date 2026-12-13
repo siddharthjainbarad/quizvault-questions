@@ -1,0 +1,645 @@
+{
+  "id": "food_cuisines",
+  "name": "World Cuisines",
+  "icon": "🍜",
+  "color": "#FFA726",
+  "questions": [
+    {
+      "id": "food_cuisines_101",
+      "question": "Sushi originated in which country?",
+      "options": [
+        "Japan",
+        "China",
+        "Korea",
+        "Thailand"
+      ],
+      "answer": 0,
+      "explanation": "Sushi pairs vinegared rice with fish or vegetables.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_102",
+      "question": "Paella is a traditional dish from which country?",
+      "options": [
+        "Portugal",
+        "Italy",
+        "Mexico",
+        "Spain"
+      ],
+      "answer": 3,
+      "explanation": "It comes from Valencia.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_103",
+      "question": "Pizza Margherita originated in which Italian city?",
+      "options": [
+        "Naples",
+        "Venice",
+        "Milan",
+        "Rome"
+      ],
+      "answer": 0,
+      "explanation": "It was named after Queen Margherita in 1889.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_104",
+      "question": "Kimchi is a fermented dish from which country?",
+      "options": [
+        "China",
+        "Japan",
+        "Vietnam",
+        "South Korea"
+      ],
+      "answer": 3,
+      "explanation": "It is usually made from cabbage.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_105",
+      "question": "Tacos come from which country's cuisine?",
+      "options": [
+        "Spain",
+        "Peru",
+        "Mexico",
+        "Argentina"
+      ],
+      "answer": 2,
+      "explanation": "They are tortillas with fillings.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_106",
+      "question": "Pho is a noodle soup from which country?",
+      "options": [
+        "Laos",
+        "Vietnam",
+        "Cambodia",
+        "Thailand"
+      ],
+      "answer": 1,
+      "explanation": "It is usually made with beef or chicken.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_107",
+      "question": "Goulash is a traditional stew from which country?",
+      "options": [
+        "Russia",
+        "Poland",
+        "Hungary",
+        "Austria"
+      ],
+      "answer": 2,
+      "explanation": "It is flavoured with paprika.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_108",
+      "question": "Feijoada is the national dish of which country?",
+      "options": [
+        "Portugal",
+        "Brazil",
+        "Argentina",
+        "Cuba"
+      ],
+      "answer": 1,
+      "explanation": "It is a black bean and pork stew.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_109",
+      "question": "What is the main ingredient of hummus?",
+      "options": [
+        "Chickpeas",
+        "Fava beans",
+        "Lentils",
+        "Peanuts"
+      ],
+      "answer": 0,
+      "explanation": "It is blended with tahini and lemon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_110",
+      "question": "What is the main ingredient of guacamole?",
+      "options": [
+        "Green chilli",
+        "Avocado",
+        "Lime",
+        "Tomato"
+      ],
+      "answer": 1,
+      "explanation": "It originates from Mexico.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_111",
+      "question": "Cheese fondue is a famous dish from which country?",
+      "options": [
+        "Switzerland",
+        "France",
+        "Belgium",
+        "Netherlands"
+      ],
+      "answer": 0,
+      "explanation": "Bread is dipped into melted cheese.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_112",
+      "question": "Pad Thai is a stir-fried noodle dish from which country?",
+      "options": [
+        "Malaysia",
+        "Vietnam",
+        "Indonesia",
+        "Thailand"
+      ],
+      "answer": 3,
+      "explanation": "It often includes peanuts and tamarind.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_113",
+      "question": "Moussaka is a layered dish from which country?",
+      "options": [
+        "Italy",
+        "Cyprus",
+        "Greece",
+        "Turkey"
+      ],
+      "answer": 2,
+      "explanation": "It has aubergine, meat and bechamel.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_114",
+      "question": "Haggis is the national dish of which country?",
+      "options": [
+        "Scotland",
+        "England",
+        "Wales",
+        "Ireland"
+      ],
+      "answer": 0,
+      "explanation": "It is traditionally eaten on Burns Night.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_115",
+      "question": "Poutine, fries with cheese curds and gravy, comes from which country?",
+      "options": [
+        "Canada",
+        "France",
+        "Belgium",
+        "USA"
+      ],
+      "answer": 0,
+      "explanation": "It originated in Quebec.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_116",
+      "question": "What is the main vegetable in borscht?",
+      "options": [
+        "Carrot",
+        "Potato",
+        "Cabbage",
+        "Beetroot"
+      ],
+      "answer": 3,
+      "explanation": "It gives the soup its red colour.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_117",
+      "question": "In ceviche, raw fish is cured in what?",
+      "options": [
+        "Citrus juice",
+        "Salt water",
+        "Vinegar only",
+        "Soy sauce"
+      ],
+      "answer": 0,
+      "explanation": "It is popular in Peru.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_118",
+      "question": "Tiramisu is a dessert from which country?",
+      "options": [
+        "Italy",
+        "France",
+        "Austria",
+        "Spain"
+      ],
+      "answer": 0,
+      "explanation": "It contains coffee and mascarpone.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_119",
+      "question": "Dim sum originates from which cuisine?",
+      "options": [
+        "Japanese",
+        "Cantonese (Chinese)",
+        "Korean",
+        "Thai"
+      ],
+      "answer": 1,
+      "explanation": "It is served in small portions with tea.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_120",
+      "question": "Wiener schnitzel is a famous dish from which country?",
+      "options": [
+        "Germany",
+        "Hungary",
+        "Switzerland",
+        "Austria"
+      ],
+      "answer": 3,
+      "explanation": "It is a breaded veal cutlet.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_121",
+      "question": "Couscous is a staple of which region?",
+      "options": [
+        "South America",
+        "East Asia",
+        "Scandinavia",
+        "North Africa"
+      ],
+      "answer": 3,
+      "explanation": "It is made from semolina.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_122",
+      "question": "Jollof rice is popular in which region?",
+      "options": [
+        "Middle East",
+        "East Asia",
+        "West Africa",
+        "Caribbean"
+      ],
+      "answer": 2,
+      "explanation": "Nigeria and Ghana debate whose is best.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_123",
+      "question": "Peking duck is a famous dish from which country?",
+      "options": [
+        "China",
+        "Vietnam",
+        "Korea",
+        "Japan"
+      ],
+      "answer": 0,
+      "explanation": "Peking is the old name of Beijing.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_124",
+      "question": "Bratwurst is a type of sausage from which country?",
+      "options": [
+        "Czech Republic",
+        "Germany",
+        "Austria",
+        "Poland"
+      ],
+      "answer": 1,
+      "explanation": "It is often grilled.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_125",
+      "question": "Fish and chips is a classic dish of which country?",
+      "options": [
+        "Australia",
+        "Ireland",
+        "United Kingdom",
+        "USA"
+      ],
+      "answer": 2,
+      "explanation": "It became popular in the 1860s.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_126",
+      "question": "Pierogi are dumplings from which country?",
+      "options": [
+        "Poland",
+        "Ukraine",
+        "Germany",
+        "Russia"
+      ],
+      "answer": 0,
+      "explanation": "They are filled with potato, cheese or meat.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_127",
+      "question": "Falafel is made mainly from what?",
+      "options": [
+        "Lentils and flour",
+        "Rice",
+        "Chickpeas or fava beans",
+        "Potatoes"
+      ],
+      "answer": 2,
+      "explanation": "It is deep-fried.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_128",
+      "question": "Baklava is strongly associated with which cuisine?",
+      "options": [
+        "Mexican",
+        "Japanese",
+        "Turkish",
+        "Spanish"
+      ],
+      "answer": 2,
+      "explanation": "It is pastry with nuts and syrup.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_129",
+      "question": "Croissants are most associated with which country?",
+      "options": [
+        "Belgium",
+        "France",
+        "Germany",
+        "Italy"
+      ],
+      "answer": 1,
+      "explanation": "The shape was inspired by the Austrian kipferl.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_130",
+      "question": "Which country is famous for the dish 'biltong', a dried cured meat?",
+      "options": [
+        "Mongolia",
+        "South Africa",
+        "Argentina",
+        "Australia"
+      ],
+      "answer": 1,
+      "explanation": "It is similar to jerky.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_131",
+      "question": "Shakshuka is eggs poached in what?",
+      "options": [
+        "Coconut milk",
+        "Tomato sauce",
+        "Cheese sauce",
+        "Yogurt"
+      ],
+      "answer": 1,
+      "explanation": "It is popular in North Africa and the Middle East.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_132",
+      "question": "Which spice gives Spanish paella its golden colour?",
+      "options": [
+        "Saffron",
+        "Turmeric",
+        "Paprika",
+        "Annatto"
+      ],
+      "answer": 0,
+      "explanation": "Saffron comes from the stigmas of the crocus flower.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_133",
+      "question": "Ceviche, raw fish cured in citrus juice, is the national dish of which country?",
+      "options": [
+        "Ecuador",
+        "Peru",
+        "Mexico",
+        "Chile"
+      ],
+      "answer": 1,
+      "explanation": "Peru even has a national ceviche day each June.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_134",
+      "question": "The steamed savoury cake 'dhokla' comes from which Indian state?",
+      "options": [
+        "Gujarat",
+        "Rajasthan",
+        "Maharashtra",
+        "Punjab"
+      ],
+      "answer": 0,
+      "explanation": "It is made from a fermented batter of chickpea flour.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_135",
+      "question": "Which grain is the base of the Levantine salad tabbouleh?",
+      "options": [
+        "Couscous",
+        "Quinoa",
+        "Rice",
+        "Bulgur wheat"
+      ],
+      "answer": 3,
+      "explanation": "Bulgur is wheat that has been parboiled, dried and cracked.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_136",
+      "question": "The Thai stir-fry 'pad krapow' is named after which herb?",
+      "options": [
+        "Holy basil",
+        "Lemongrass",
+        "Coriander",
+        "Mint"
+      ],
+      "answer": 0,
+      "explanation": "Krapow is the Thai name for holy basil, which tastes peppery.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_137",
+      "question": "Bobotie, a spiced minced-meat dish topped with an egg custard, is a classic of which country?",
+      "options": [
+        "South Africa",
+        "Kenya",
+        "Morocco",
+        "Nigeria"
+      ],
+      "answer": 0,
+      "explanation": "Bobotie is often called South Africa's national dish.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_138",
+      "question": "Gazpacho, a cold tomato-based soup, comes from which country?",
+      "options": [
+        "Portugal",
+        "Spain",
+        "Mexico",
+        "Italy"
+      ],
+      "answer": 1,
+      "explanation": "Gazpacho is a cold soup from Andalusia in southern Spain.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_139",
+      "question": "Rendang, a slow-cooked spicy beef dish, comes from which country?",
+      "options": [
+        "Thailand",
+        "Vietnam",
+        "Indonesia",
+        "Philippines"
+      ],
+      "answer": 2,
+      "explanation": "Rendang comes from the Minangkabau people of West Sumatra, Indonesia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_140",
+      "question": "Which Japanese dish consists of seafood and vegetables dipped in a light batter and deep-fried?",
+      "options": [
+        "Teriyaki",
+        "Sukiyaki",
+        "Yakitori",
+        "Tempura"
+      ],
+      "answer": 3,
+      "explanation": "Tempura is lightly battered and deep-fried seafood or vegetables.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_141",
+      "question": "Ossobuco, braised veal shanks, is a speciality of which Italian city?",
+      "options": [
+        "Milan",
+        "Naples",
+        "Rome",
+        "Palermo"
+      ],
+      "answer": 0,
+      "explanation": "Ossobuco alla milanese is a classic dish of Milan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_142",
+      "question": "Rogan josh, an aromatic red lamb curry, is most associated with which region?",
+      "options": [
+        "Punjab",
+        "Kerala",
+        "Kashmir",
+        "Bengal"
+      ],
+      "answer": 2,
+      "explanation": "Rogan josh is a signature dish of Kashmiri cuisine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_143",
+      "question": "Khachapuri, a boat-shaped bread filled with cheese and egg, is a national dish of which country?",
+      "options": [
+        "Armenia",
+        "Turkey",
+        "Azerbaijan",
+        "Georgia"
+      ],
+      "answer": 3,
+      "explanation": "Khachapuri is Georgia's famous cheese-filled bread.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_144",
+      "question": "Which Japanese savoury pancake has a name meaning 'grilled as you like it'?",
+      "options": [
+        "Okonomiyaki",
+        "Takoyaki",
+        "Taiyaki",
+        "Dorayaki"
+      ],
+      "answer": 0,
+      "explanation": "Okonomi means 'as you like' and yaki means 'grilled'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_145",
+      "question": "The spongy Ethiopian flatbread injera is traditionally made from which grain?",
+      "options": [
+        "Millet",
+        "Teff",
+        "Sorghum",
+        "Barley"
+      ],
+      "answer": 1,
+      "explanation": "Injera is made from fermented teff flour.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_146",
+      "question": "Cassoulet, a slow-cooked stew of white beans and meat, comes from which French region?",
+      "options": [
+        "Brittany",
+        "Alsace",
+        "Languedoc",
+        "Normandy"
+      ],
+      "answer": 2,
+      "explanation": "Cassoulet comes from Languedoc, notably the town of Castelnaudary.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_147",
+      "question": "Which Peruvian street food consists of marinated, grilled skewers of beef heart?",
+      "options": [
+        "Lomo saltado",
+        "Causa",
+        "Aji de gallina",
+        "Anticuchos"
+      ],
+      "answer": 3,
+      "explanation": "Anticuchos are skewered beef heart, a Peruvian street-food classic.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_148",
+      "question": "Which Filipino dish is meat simmered in vinegar, soy sauce, garlic and bay leaves?",
+      "options": [
+        "Adobo",
+        "Sinigang",
+        "Kare-kare",
+        "Lechon"
+      ],
+      "answer": 0,
+      "explanation": "Adobo is often called the unofficial national dish of the Philippines.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_149",
+      "question": "Hakarl, fermented and dried shark meat, is a traditional food of which country?",
+      "options": [
+        "Norway",
+        "Iceland",
+        "Greenland",
+        "Faroe Islands"
+      ],
+      "answer": 1,
+      "explanation": "Hakarl is Icelandic and is made from Greenland shark.",
+      "difficulty": "hard"
+    }
+  ]
+}

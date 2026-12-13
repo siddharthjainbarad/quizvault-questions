@@ -1,0 +1,190 @@
+{
+  "id": "flag_oceania",
+  "name": "Oceania",
+  "icon": "🌏",
+  "color": "#00BCD4",
+  "questions": [
+    {
+      "id": "flag_oceania_001",
+      "question": "🇦🇺",
+      "options": [
+        "Papua New Guinea",
+        "New Zealand",
+        "Fiji",
+        "Australia"
+      ],
+      "answer": 3,
+      "explanation": "Union Jack and stars — Australia.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_oceania_002",
+      "question": "🇳🇿",
+      "options": [
+        "Samoa",
+        "New Zealand",
+        "Australia",
+        "Tonga"
+      ],
+      "answer": 1,
+      "explanation": "Union Jack and four red stars — New Zealand.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_oceania_003",
+      "question": "🇫🇯",
+      "options": [
+        "Vanuatu",
+        "Fiji",
+        "Samoa",
+        "Tonga"
+      ],
+      "answer": 1,
+      "explanation": "Light blue with Union Jack and shield — Fiji.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_oceania_004",
+      "question": "🇵🇬",
+      "options": [
+        "Papua New Guinea",
+        "Vanuatu",
+        "Samoa",
+        "Solomon Islands"
+      ],
+      "answer": 0,
+      "explanation": "Black and red with bird and stars — Papua New Guinea.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_oceania_005",
+      "question": "🇻🇺",
+      "options": [
+        "Vanuatu",
+        "Fiji",
+        "Tonga",
+        "Kiribati"
+      ],
+      "answer": 0,
+      "explanation": "Black, red, yellow, green with boar’s tusk — Vanuatu.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_oceania_006",
+      "question": "🇸🇧",
+      "options": [
+        "Tuvalu",
+        "Nauru",
+        "Micronesia",
+        "Solomon Islands"
+      ],
+      "answer": 3,
+      "explanation": "Blue and green diagonal with stars — Solomon Islands.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_oceania_007",
+      "question": "🇰🇮",
+      "options": [
+        "Samoa",
+        "Kiribati",
+        "Palau",
+        "Tonga"
+      ],
+      "answer": 1,
+      "explanation": "Red with bird and waves — Kiribati.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_oceania_008",
+      "question": "🇼🇸",
+      "options": [
+        "Taiwan",
+        "Samoa",
+        "Fiji",
+        "Tonga"
+      ],
+      "answer": 1,
+      "explanation": "Red field with a blue canton charged with the Southern Cross constellation — Samoa.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_oceania_009",
+      "question": "🇹🇴",
+      "options": [
+        "Switzerland",
+        "Denmark",
+        "Tonga",
+        "Georgia"
+      ],
+      "answer": 2,
+      "explanation": "Red field with a white canton bearing a red couped cross — Tonga.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_oceania_010",
+      "question": "🇹🇻",
+      "options": [
+        "New Zealand",
+        "Tuvalu",
+        "Fiji",
+        "Australia"
+      ],
+      "answer": 1,
+      "explanation": "Light blue field with the Union Jack and nine yellow stars representing the islands — Tuvalu.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_oceania_011",
+      "question": "🇲🇭",
+      "options": [
+        "Micronesia",
+        "Marshall Islands",
+        "Nauru",
+        "Philippines"
+      ],
+      "answer": 1,
+      "explanation": "Blue field with two diagonal stripes and a large white star — Marshall Islands.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_oceania_012",
+      "question": "🇫🇲",
+      "options": [
+        "Somalia",
+        "Panama",
+        "Micronesia",
+        "Vietnam"
+      ],
+      "answer": 2,
+      "explanation": "Light blue field with four white stars arranged in a diamond — Federated States of Micronesia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_oceania_013",
+      "question": "🇳🇷",
+      "options": [
+        "Kazakhstan",
+        "Solomon Islands",
+        "Kiribati",
+        "Nauru"
+      ],
+      "answer": 3,
+      "explanation": "Blue field with a yellow stripe and a white 12-pointed star — Nauru.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_oceania_014",
+      "question": "🇵🇼",
+      "options": [
+        "Laos",
+        "Japan",
+        "Palau",
+        "Bangladesh"
+      ],
+      "answer": 2,
+      "explanation": "Sky blue field with a large yellow disc slightly off-center — Palau.",
+      "difficulty": "medium"
+    }
+  ]
+}

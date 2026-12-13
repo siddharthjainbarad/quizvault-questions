@@ -1,0 +1,411 @@
+{
+  "id": "sports_olympics",
+  "name": "Olympics",
+  "icon": "🥇",
+  "color": "#FDD835",
+  "questions": [
+    {
+      "id": "sports_olympics_101",
+      "question": "How many rings are on the Olympic flag?",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "They represent five continents.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_102",
+      "question": "Where were the first modern Olympic Games held in 1896?",
+      "options": [
+        "Rome",
+        "Athens",
+        "London",
+        "Paris"
+      ],
+      "answer": 1,
+      "explanation": "Greece is the birthplace of the Olympics.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_103",
+      "question": "Which city hosted the 2024 Summer Olympics?",
+      "options": [
+        "Tokyo",
+        "Paris",
+        "Los Angeles",
+        "London"
+      ],
+      "answer": 1,
+      "explanation": "Paris also hosted in 1900 and 1924.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_104",
+      "question": "Which city will host the 2028 Summer Olympics?",
+      "options": [
+        "Los Angeles",
+        "Brisbane",
+        "Madrid",
+        "Paris"
+      ],
+      "answer": 0,
+      "explanation": "It will be LA's third Games.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_105",
+      "question": "Which city will host the 2032 Summer Olympics?",
+      "options": [
+        "Brisbane",
+        "Berlin",
+        "Istanbul",
+        "Doha"
+      ],
+      "answer": 0,
+      "explanation": "Brisbane is in Australia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_106",
+      "question": "Who has won the most Olympic gold medals?",
+      "options": [
+        "Michael Phelps",
+        "Usain Bolt",
+        "Larisa Latynina",
+        "Carl Lewis"
+      ],
+      "answer": 0,
+      "explanation": "Phelps won 23 golds in swimming.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_107",
+      "question": "What is Usain Bolt's 100 m world record time?",
+      "options": [
+        "9.79 seconds",
+        "9.69 seconds",
+        "9.63 seconds",
+        "9.58 seconds"
+      ],
+      "answer": 3,
+      "explanation": "He set it in Berlin in 2009.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_108",
+      "question": "Who founded the modern Olympic Games?",
+      "options": [
+        "Avery Brundage",
+        "Thomas Bach",
+        "Pierre de Coubertin",
+        "Juan Antonio Samaranch"
+      ],
+      "answer": 2,
+      "explanation": "He founded the IOC in 1894.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_109",
+      "question": "Which country is hosting the 2026 Winter Olympics?",
+      "options": [
+        "Canada",
+        "Italy",
+        "France",
+        "Switzerland"
+      ],
+      "answer": 1,
+      "explanation": "They are in Milan and Cortina d'Ampezzo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_110",
+      "question": "What is the official distance of a marathon?",
+      "options": [
+        "50 km",
+        "40 km",
+        "42.195 km",
+        "42 km"
+      ],
+      "answer": 2,
+      "explanation": "That is about 26.2 miles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_111",
+      "question": "Who scored the first perfect 10 in Olympic gymnastics?",
+      "options": [
+        "Nadia Comaneci",
+        "Simone Biles",
+        "Olga Korbut",
+        "Mary Lou Retton"
+      ],
+      "answer": 0,
+      "explanation": "She did it in 1976 at age 14.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_112",
+      "question": "Simone Biles is a superstar in which sport?",
+      "options": [
+        "Athletics",
+        "Gymnastics",
+        "Swimming",
+        "Figure skating"
+      ],
+      "answer": 1,
+      "explanation": "She has 30 World Championship medals.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_113",
+      "question": "Where is the Olympic flame lit before each Games?",
+      "options": [
+        "Lausanne, Switzerland",
+        "Rome, Italy",
+        "Olympia, Greece",
+        "Athens, Greece"
+      ],
+      "answer": 2,
+      "explanation": "It is lit using a parabolic mirror.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_114",
+      "question": "Where is the International Olympic Committee headquartered?",
+      "options": [
+        "Athens",
+        "Geneva",
+        "Lausanne",
+        "Paris"
+      ],
+      "answer": 2,
+      "explanation": "Lausanne is in Switzerland.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_115",
+      "question": "What is the Olympic motto?",
+      "options": [
+        "Play Fair, Win Together",
+        "Citius, Fortius, Unitas",
+        "One World, One Dream",
+        "Faster, Higher, Stronger - Together"
+      ],
+      "answer": 3,
+      "explanation": "'Together' was added in 2021.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_116",
+      "question": "In which year were the Olympics postponed due to COVID-19?",
+      "options": [
+        "2022",
+        "2020",
+        "2021",
+        "2016"
+      ],
+      "answer": 1,
+      "explanation": "Tokyo 2020 was held in 2021.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_117",
+      "question": "Which athlete won four gold medals at the 1936 Berlin Olympics?",
+      "options": [
+        "Jesse Owens",
+        "Carl Lewis",
+        "Jim Thorpe",
+        "Paavo Nurmi"
+      ],
+      "answer": 0,
+      "explanation": "He defied Nazi propaganda.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_118",
+      "question": "How many events make up a decathlon?",
+      "options": [
+        "10",
+        "7",
+        "12",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "The heptathlon has seven events.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_119",
+      "question": "Which city has hosted the Summer Olympics three times, most recently in 2012?",
+      "options": [
+        "Paris",
+        "London",
+        "Los Angeles",
+        "Athens"
+      ],
+      "answer": 1,
+      "explanation": "London hosted in 1908, 1948 and 2012.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_120",
+      "question": "Which sport made its Olympic debut at Paris 2024?",
+      "options": [
+        "Breaking (breakdancing)",
+        "Sport climbing",
+        "Skateboarding",
+        "Surfing"
+      ],
+      "answer": 0,
+      "explanation": "The others debuted at Tokyo 2020.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_121",
+      "question": "In which year did women first compete at the modern Olympic Games?",
+      "options": [
+        "1924",
+        "1900",
+        "1896",
+        "1912"
+      ],
+      "answer": 1,
+      "explanation": "Women took part in sports like tennis and golf at the Paris 1900 Games.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_122",
+      "question": "Which country has won the most medals in Winter Olympics history?",
+      "options": [
+        "Germany",
+        "Canada",
+        "Norway",
+        "United States"
+      ],
+      "answer": 2,
+      "explanation": "Cross-country skiing and biathlon have brought Norway many of them.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_123",
+      "question": "Which city hosted the first Winter Olympics, in 1924?",
+      "options": [
+        "St. Moritz",
+        "Oslo",
+        "Lake Placid",
+        "Chamonix"
+      ],
+      "answer": 3,
+      "explanation": "The French Alpine town held what was first called 'International Winter Sports Week'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_124",
+      "question": "Which city hosted the 1964 Summer Olympics, the first held in Asia?",
+      "options": [
+        "Seoul",
+        "Tokyo",
+        "Beijing",
+        "Manila"
+      ],
+      "answer": 1,
+      "explanation": "Tokyo 1964 was the first Summer Olympics held in Asia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_125",
+      "question": "The United States led a boycott of which city's 1980 Summer Olympics?",
+      "options": [
+        "Montreal",
+        "Los Angeles",
+        "Moscow",
+        "Munich"
+      ],
+      "answer": 2,
+      "explanation": "Dozens of nations boycotted Moscow 1980 over the invasion of Afghanistan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_126",
+      "question": "Which Winter Olympic sport combines cross-country skiing and rifle shooting?",
+      "options": [
+        "Nordic combined",
+        "Skeleton",
+        "Curling",
+        "Biathlon"
+      ],
+      "answer": 3,
+      "explanation": "Biathletes ski a course and stop to shoot at targets.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_127",
+      "question": "Which city hosted the 1956 Summer Olympics, the first in the Southern Hemisphere?",
+      "options": [
+        "Melbourne",
+        "Sydney",
+        "Buenos Aires",
+        "Johannesburg"
+      ],
+      "answer": 0,
+      "explanation": "Melbourne hosted in 1956, with equestrian events held in Stockholm.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_128",
+      "question": "Which runner won the 5,000 m, 10,000 m and marathon at the 1952 Helsinki Olympics?",
+      "options": [
+        "Paavo Nurmi",
+        "Emil Zatopek",
+        "Lasse Viren",
+        "Alain Mimoun"
+      ],
+      "answer": 1,
+      "explanation": "Czechoslovakia's Zatopek won all three in his first ever marathon.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_129",
+      "question": "Which Ethiopian athlete won the 1960 Olympic marathon in Rome running barefoot?",
+      "options": [
+        "Mamo Wolde",
+        "Haile Gebrselassie",
+        "Abebe Bikila",
+        "Miruts Yifter"
+      ],
+      "answer": 2,
+      "explanation": "Bikila became the first Black African Olympic champion.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_130",
+      "question": "Which athlete won nine Olympic golds, including four consecutive long jump titles?",
+      "options": [
+        "Jesse Owens",
+        "Bob Beamon",
+        "Mike Powell",
+        "Carl Lewis"
+      ],
+      "answer": 3,
+      "explanation": "Carl Lewis won the long jump at every Games from 1984 to 1996.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_131",
+      "question": "Which American swimmer won seven gold medals at the 1972 Munich Olympics?",
+      "options": [
+        "Mark Spitz",
+        "Matt Biondi",
+        "Don Schollander",
+        "Johnny Weissmuller"
+      ],
+      "answer": 0,
+      "explanation": "Spitz set a world record in each of his seven events in Munich.",
+      "difficulty": "hard"
+    }
+  ]
+}

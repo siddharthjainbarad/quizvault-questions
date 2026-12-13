@@ -1,0 +1,307 @@
+{
+  "id": "gk_classical_literature",
+  "name": "Classical Literature",
+  "icon": "📜",
+  "color": "#DAA520",
+  "questions": [
+    {
+      "id": "gk_lit_001",
+      "question": "Who wrote the epic 'Ramayana'?",
+      "options": [
+        "Kalidasa",
+        "Tulsidas",
+        "Vyasa",
+        "Valmiki"
+      ],
+      "answer": 3,
+      "explanation": "Maharishi Valmiki is credited with writing the original Sanskrit epic Ramayana.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_lit_002",
+      "question": "The 'Mahabharata' was written by?",
+      "options": [
+        "Bharata",
+        "Ved Vyasa",
+        "Valmiki",
+        "Kalidasa"
+      ],
+      "answer": 1,
+      "explanation": "Ved Vyasa is traditionally credited as the author of the Mahabharata.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_lit_003",
+      "question": "Who wrote 'Abhijnana Shakuntalam'?",
+      "options": [
+        "Bhartrhari",
+        "Dandin",
+        "Kalidasa",
+        "Magha"
+      ],
+      "answer": 2,
+      "explanation": "Kalidasa wrote 'Abhijnana Shakuntalam', considered one of the greatest Sanskrit dramas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_lit_004",
+      "question": "The 'Arthashastra' was written by?",
+      "options": [
+        "Chandragupta",
+        "Bindusara",
+        "Ashoka",
+        "Kautilya"
+      ],
+      "answer": 3,
+      "explanation": "Kautilya (also known as Chanakya) wrote the Arthashastra, an ancient treatise on economics and politics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_lit_005",
+      "question": "Who wrote 'Ramcharitmanas'?",
+      "options": [
+        "Kabir",
+        "Surdas",
+        "Tulsidas",
+        "Rahim"
+      ],
+      "answer": 2,
+      "explanation": "Tulsidas wrote Ramcharitmanas, an Awadhi version of the Ramayana.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_classical_literature_101",
+      "question": "Who wrote 'Meghaduta'?",
+      "options": [
+        "Bhasa",
+        "Banabhatta",
+        "Kalidasa",
+        "Bhavabhuti"
+      ],
+      "answer": 2,
+      "explanation": "Meghaduta is Kalidasa's lyric poem about a cloud messenger.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_classical_literature_102",
+      "question": "Who wrote 'Kadambari'?",
+      "options": [
+        "Bharavi",
+        "Kalidasa",
+        "Dandin",
+        "Banabhatta"
+      ],
+      "answer": 3,
+      "explanation": "Banabhatta wrote the Sanskrit romance Kadambari.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_103",
+      "question": "Who wrote 'Gita Govinda'?",
+      "options": [
+        "Jayadeva",
+        "Vidyapati",
+        "Kalidasa",
+        "Surdas"
+      ],
+      "answer": 0,
+      "explanation": "Jayadeva composed it in the 12th century.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_104",
+      "question": "The 'Panchatantra' is attributed to whom?",
+      "options": [
+        "Chanakya",
+        "Kalidasa",
+        "Valmiki",
+        "Vishnu Sharma"
+      ],
+      "answer": 3,
+      "explanation": "Vishnu Sharma is the traditional author of the Panchatantra.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_classical_literature_105",
+      "question": "Who wrote the 'Natyashastra'?",
+      "options": [
+        "Bharata Muni",
+        "Kalidasa",
+        "Patanjali",
+        "Panini"
+      ],
+      "answer": 0,
+      "explanation": "It is the ancient treatise on performing arts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_106",
+      "question": "Who wrote the Sanskrit grammar 'Ashtadhyayi'?",
+      "options": [
+        "Panini",
+        "Katyayana",
+        "Bharata Muni",
+        "Patanjali"
+      ],
+      "answer": 0,
+      "explanation": "Panini's Ashtadhyayi defines classical Sanskrit grammar.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_107",
+      "question": "Who wrote 'Rajatarangini', a history of Kashmir?",
+      "options": [
+        "Kalhana",
+        "Somadeva",
+        "Bilhana",
+        "Banabhatta"
+      ],
+      "answer": 0,
+      "explanation": "Kalhana wrote it in the 12th century.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_108",
+      "question": "Who wrote 'Harshacharita'?",
+      "options": [
+        "Harsha",
+        "Banabhatta",
+        "Harisena",
+        "Kalhana"
+      ],
+      "answer": 1,
+      "explanation": "Banabhatta was the court poet of King Harsha.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_109",
+      "question": "Who wrote the 'Tirukkural'?",
+      "options": [
+        "Thiruvalluvar",
+        "Avvaiyar",
+        "Kamban",
+        "Ilango Adigal"
+      ],
+      "answer": 0,
+      "explanation": "The Tirukkural is a classic Tamil text on ethics.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_classical_literature_110",
+      "question": "Who wrote the Tamil epic 'Silappatikaram'?",
+      "options": [
+        "Kamban",
+        "Sattanar",
+        "Thiruvalluvar",
+        "Ilango Adigal"
+      ],
+      "answer": 3,
+      "explanation": "Ilango Adigal wrote one of the five great Tamil epics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_111",
+      "question": "Who wrote the political drama 'Mudrarakshasa'?",
+      "options": [
+        "Kalidasa",
+        "Bhasa",
+        "Shudraka",
+        "Vishakhadatta"
+      ],
+      "answer": 3,
+      "explanation": "It depicts Chanakya's political strategy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_classical_literature_112",
+      "question": "Who wrote 'Mricchakatika' (The Little Clay Cart)?",
+      "options": [
+        "Shudraka",
+        "Vishakhadatta",
+        "Kalidasa",
+        "Bhasa"
+      ],
+      "answer": 0,
+      "explanation": "Shudraka's play is a classic Sanskrit drama.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_classical_literature_113",
+      "question": "Who compiled the 'Kathasaritsagara'?",
+      "options": [
+        "Kshemendra",
+        "Kalhana",
+        "Gunadhya",
+        "Somadeva"
+      ],
+      "answer": 3,
+      "explanation": "Somadeva compiled it in 11th-century Kashmir.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_classical_literature_114",
+      "question": "Who compiled the 'Yoga Sutras'?",
+      "options": [
+        "Vyasa",
+        "Kapila",
+        "Panini",
+        "Patanjali"
+      ],
+      "answer": 3,
+      "explanation": "Patanjali's Yoga Sutras are the foundational yoga text.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_classical_literature_115",
+      "question": "Who wrote 'Buddhacharita', a life of the Buddha?",
+      "options": [
+        "Vasubandhu",
+        "Ashvaghosha",
+        "Nagarjuna",
+        "Kalidasa"
+      ],
+      "answer": 1,
+      "explanation": "Ashvaghosha wrote it around the 1st-2nd century AD.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_classical_literature_116",
+      "question": "Which Kalidasa play tells the story of Pururavas and Urvashi?",
+      "options": [
+        "Kumarasambhava",
+        "Vikramorvasiyam",
+        "Raghuvamsha",
+        "Malavikagnimitram"
+      ],
+      "answer": 1,
+      "explanation": "Vikramorvasiyam is one of Kalidasa's three plays.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_classical_literature_117",
+      "question": "Who wrote 'Prithviraj Raso'?",
+      "options": [
+        "Chand Bardai",
+        "Malik Muhammad Jayasi",
+        "Kabir",
+        "Amir Khusrau"
+      ],
+      "answer": 0,
+      "explanation": "Chand Bardai was the court poet of Prithviraj Chauhan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_118",
+      "question": "Who wrote 'Padmavat'?",
+      "options": [
+        "Surdas",
+        "Malik Muhammad Jayasi",
+        "Tulsidas",
+        "Amir Khusrau"
+      ],
+      "answer": 1,
+      "explanation": "Jayasi wrote Padmavat in 1540.",
+      "difficulty": "medium"
+    }
+  ]
+}

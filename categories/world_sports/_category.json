@@ -1,0 +1,13 @@
+{
+  "id": "world_sports",
+  "name": "World Sports",
+  "description": "Football, Olympics, tennis and global sporting legends",
+  "icon": "🏅",
+  "color": "#1E88E5",
+  "requiredLevel": 8,
+  "questionTimerSeconds": 10,
+  "pointsPerQuestion": 10,
+  "order": 7,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

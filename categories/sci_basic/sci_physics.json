@@ -1,0 +1,2933 @@
+{
+  "id": "sci_physics",
+  "name": "Physics",
+  "icon": "⚛️",
+  "color": "#BA68C8",
+  "questions": [
+    {
+      "id": "phy_001",
+      "question": "What is the SI unit of force?",
+      "options": [
+        "Joule",
+        "Newton",
+        "Pascal",
+        "Watt"
+      ],
+      "answer": 1,
+      "explanation": "Force is measured in Newtons (N).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_002",
+      "question": "Speed of light in vacuum is approximately:",
+      "options": [
+        "3×10^6 m/s",
+        "3×10^3 km/s",
+        "3×10^8 m/s",
+        "3×10^5 km/s"
+      ],
+      "answer": 2,
+      "explanation": "c ≈ 3 × 10^8 m/s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_004",
+      "question": "What is the value of gravitational acceleration (g) on Earth?",
+      "options": [
+        "9.8 m/s²",
+        "1.6 m/s²",
+        "6.67×10⁻¹¹ m/s²",
+        "10 km/s²"
+      ],
+      "answer": 0,
+      "explanation": "g = 9.8 m/s² near Earth's surface.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_005",
+      "question": "Newton's first law is also called the law of:",
+      "options": [
+        "Gravitation",
+        "Acceleration",
+        "Inertia",
+        "Action-Reaction"
+      ],
+      "answer": 2,
+      "explanation": "Objects resist changes in motion (inertia).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_006",
+      "question": "Which law relates force, mass, and acceleration?",
+      "options": [
+        "Newton's Third Law",
+        "Newton's Second Law",
+        "Kepler's Law",
+        "Newton's First Law"
+      ],
+      "answer": 1,
+      "explanation": "F = ma (Newton's Second Law).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_007",
+      "question": "What is the unit of energy?",
+      "options": [
+        "Pascal",
+        "Joule",
+        "Watt",
+        "Newton"
+      ],
+      "answer": 1,
+      "explanation": "Energy is measured in Joules (J).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_008",
+      "question": "Work done is zero if displacement is:",
+      "options": [
+        "Parallel to force",
+        "In the direction of force",
+        "Opposite to force",
+        "Perpendicular to force"
+      ],
+      "answer": 3,
+      "explanation": "W = F·d·cos(θ); if θ = 90°, W = 0.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_009",
+      "question": "Power is defined as:",
+      "options": [
+        "Work / Time",
+        "Force × Time",
+        "Energy × Distance",
+        "Mass × Acceleration"
+      ],
+      "answer": 0,
+      "explanation": "Power = Work/Time, measured in Watts (W).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_010",
+      "question": "In a series circuit, what remains constant?",
+      "options": [
+        "Power",
+        "Resistance",
+        "Voltage",
+        "Current"
+      ],
+      "answer": 3,
+      "explanation": "Same current flows through all components.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_011",
+      "question": "What is the SI unit of pressure?",
+      "options": [
+        "Newton",
+        "Watt",
+        "Joule",
+        "Pascal"
+      ],
+      "answer": 3,
+      "explanation": "Pressure is measured in Pascals (Pa).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_012",
+      "question": "Archimedes' principle explains:",
+      "options": [
+        "Gravitational force",
+        "Frictional force",
+        "Tension force",
+        "Buoyant force"
+      ],
+      "answer": 3,
+      "explanation": "Buoyant force = Weight of displaced fluid.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_013",
+      "question": "Heat transfer through direct contact is called:",
+      "options": [
+        "Evaporation",
+        "Convection",
+        "Radiation",
+        "Conduction"
+      ],
+      "answer": 3,
+      "explanation": "Conduction occurs in solids.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_014",
+      "question": "Absolute zero temperature is:",
+      "options": [
+        "100°C",
+        "-273.15°C",
+        "273.15°C",
+        "0°C"
+      ],
+      "answer": 1,
+      "explanation": "0 K = -273.15°C, lowest possible temperature.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_015",
+      "question": "Which wave requires a medium?",
+      "options": [
+        "X-ray",
+        "Sound wave",
+        "Light wave",
+        "Gamma ray"
+      ],
+      "answer": 1,
+      "explanation": "Sound waves are mechanical waves.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_016",
+      "question": "The focal length of a plane mirror is:",
+      "options": [
+        "Infinite",
+        "Zero",
+        "1 meter",
+        "10 cm"
+      ],
+      "answer": 0,
+      "explanation": "Plane mirrors have f = ∞.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_017",
+      "question": "What is the formula for kinetic energy?",
+      "options": [
+        "½mv²",
+        "mgh",
+        "F·d",
+        "½kx²"
+      ],
+      "answer": 0,
+      "explanation": "KE = ½ × mass × velocity².",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_018",
+      "question": "Escape velocity from Earth's surface is approximately:",
+      "options": [
+        "9.8 m/s",
+        "11.2 km/s",
+        "3×10^8 m/s",
+        "1 km/h"
+      ],
+      "answer": 1,
+      "explanation": "vₑ ≈ 11.2 km/s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_019",
+      "question": "The SI unit of frequency is:",
+      "options": [
+        "Joule",
+        "Hertz",
+        "Watt",
+        "Newton"
+      ],
+      "answer": 1,
+      "explanation": "Frequency is measured in Hertz (Hz).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_020",
+      "question": "Who formulated the laws of planetary motion?",
+      "options": [
+        "Newton",
+        "Einstein",
+        "Galileo",
+        "Kepler"
+      ],
+      "answer": 3,
+      "explanation": "Kepler's three laws describe planetary orbits.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_021",
+      "question": "In a concave mirror, where is the focus located?",
+      "options": [
+        "In front of the mirror",
+        "Behind the mirror",
+        "At the mirror surface",
+        "At infinity"
+      ],
+      "answer": 0,
+      "explanation": "Concave mirrors converge light at a real focus.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_022",
+      "question": "The process of heat transfer in fluids is:",
+      "options": [
+        "Advection",
+        "Radiation",
+        "Convection",
+        "Conduction"
+      ],
+      "answer": 2,
+      "explanation": "Convection involves fluid movement.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_023",
+      "question": "What does Ohm's law state?",
+      "options": [
+        "E = mc²",
+        "P = IV",
+        "F = ma",
+        "V = IR"
+      ],
+      "answer": 3,
+      "explanation": "Voltage = Current × Resistance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_024",
+      "question": "The angle of incidence equals the angle of:",
+      "options": [
+        "Interference",
+        "Reflection",
+        "Refraction",
+        "Diffraction"
+      ],
+      "answer": 1,
+      "explanation": "Law of reflection: θᵢ = θᵣ.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_025",
+      "question": "Which force opposes motion between surfaces?",
+      "options": [
+        "Tension",
+        "Normal force",
+        "Gravitational force",
+        "Friction"
+      ],
+      "answer": 3,
+      "explanation": "Friction acts opposite to motion.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_026",
+      "question": "What is the critical angle in optics?",
+      "options": [
+        "Brewster's angle",
+        "Angle of polarization",
+        "Angle of incidence for total internal reflection",
+        "Angle of refraction"
+      ],
+      "answer": 2,
+      "explanation": "Beyond this angle, TIR occurs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_027",
+      "question": "The time period of a simple pendulum depends on:",
+      "options": [
+        "Velocity",
+        "Length",
+        "Amplitude",
+        "Mass"
+      ],
+      "answer": 1,
+      "explanation": "T = 2π√(L/g); mass does not affect T.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_028",
+      "question": "The universal gravitational constant (G) is approximately:",
+      "options": [
+        "3×10^8 m/s",
+        "1.6×10⁻¹⁹ C",
+        "6.67×10⁻¹¹ N·m²/kg²",
+        "9.8 m/s²"
+      ],
+      "answer": 2,
+      "explanation": "G ≈ 6.67 × 10⁻¹¹ N·m²/kg².",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_029",
+      "question": "What is the principle behind a hydraulic lift?",
+      "options": [
+        "Newton's third law",
+        "Bernoulli's principle",
+        "Pascal's law",
+        "Archimedes' principle"
+      ],
+      "answer": 2,
+      "explanation": "Pressure applied is transmitted undiminished.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_030",
+      "question": "The momentum of an object is:",
+      "options": [
+        "Force × Time",
+        "Mass × Acceleration",
+        "Mass × Velocity",
+        "Energy / Time"
+      ],
+      "answer": 2,
+      "explanation": "p = mv.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_031",
+      "question": "In projectile motion, horizontal velocity:",
+      "options": [
+        "Remains constant",
+        "Decreases",
+        "Increases",
+        "Becomes zero"
+      ],
+      "answer": 0,
+      "explanation": "No horizontal force (ignoring air resistance).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_032",
+      "question": "What is the energy of a photon proportional to?",
+      "options": [
+        "Speed",
+        "Intensity",
+        "Wavelength",
+        "Frequency"
+      ],
+      "answer": 3,
+      "explanation": "E = hν (Planck's equation).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_033",
+      "question": "The photoelectric effect demonstrates the:",
+      "options": [
+        "Particle nature of light",
+        "None of the above",
+        "Wave nature of light",
+        "Dual nature of light"
+      ],
+      "answer": 0,
+      "explanation": "Light behaves as photons (particles).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_034",
+      "question": "What is the decay process of unstable nuclei called?",
+      "options": [
+        "Fusion",
+        "Radioactivity",
+        "Fission",
+        "Ionization"
+      ],
+      "answer": 1,
+      "explanation": "Radioactive decay emits α, β, γ rays.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_035",
+      "question": "The half-life of a radioactive substance is:",
+      "options": [
+        "Double the decay time",
+        "None of the above",
+        "Time for half the nuclei to decay",
+        "Time to fully decay"
+      ],
+      "answer": 2,
+      "explanation": "T₁/₂ is the time for 50% decay.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_036",
+      "question": "Which device converts mechanical energy to electrical energy?",
+      "options": [
+        "Generator",
+        "Motor",
+        "Transformer",
+        "Inductor"
+      ],
+      "answer": 0,
+      "explanation": "Generators work on electromagnetic induction.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_037",
+      "question": "The core of an electromagnet is made of:",
+      "options": [
+        "Iron",
+        "Aluminum",
+        "Silver",
+        "Copper"
+      ],
+      "answer": 0,
+      "explanation": "Iron enhances magnetic strength.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_038",
+      "question": "What is the resonance condition in an LCR circuit?",
+      "options": [
+        "Xₗ < Xᶜ",
+        "R = 0",
+        "Xₗ > Xᶜ",
+        "Xₗ = Xᶜ"
+      ],
+      "answer": 3,
+      "explanation": "At resonance, inductive reactance = capacitive reactance.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "phy_039",
+      "question": "The SI unit of magnetic field strength is:",
+      "options": [
+        "Gauss",
+        "Tesla",
+        "Henry",
+        "Weber"
+      ],
+      "answer": 1,
+      "explanation": "1 Tesla = 1 N/(A·m).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_040",
+      "question": "Fleming's left-hand rule is used for:",
+      "options": [
+        "Motors",
+        "Inductors",
+        "Transformers",
+        "Generators"
+      ],
+      "answer": 0,
+      "explanation": "Determines direction of force on a current-carrying conductor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_041",
+      "question": "What is the Doppler effect?",
+      "options": [
+        "Reflection of waves",
+        "Change in wavelength due to medium",
+        "Change in frequency due to relative motion",
+        "Diffraction of waves"
+      ],
+      "answer": 2,
+      "explanation": "Observed frequency changes when source or observer moves.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_042",
+      "question": "The phenomenon of light bending around corners is:",
+      "options": [
+        "Refraction",
+        "Reflection",
+        "Interference",
+        "Diffraction"
+      ],
+      "answer": 3,
+      "explanation": "Diffraction occurs at edges or obstacles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_043",
+      "question": "The lens formula is:",
+      "options": [
+        "f = v + u",
+        "f = v × u",
+        "1/f = 1/v + 1/u",
+        "1/f = 1/v - 1/u"
+      ],
+      "answer": 3,
+      "explanation": "Lens formula: 1/f = 1/v - 1/u.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_044",
+      "question": "In a transformer, which law is used?",
+      "options": [
+        "Ohm's law",
+        "Faraday's law",
+        "Kirchhoff's law",
+        "Ampere's law"
+      ],
+      "answer": 1,
+      "explanation": "Transformers work on mutual induction.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_045",
+      "question": "What is the primary function of a fuse?",
+      "options": [
+        "To decrease resistance",
+        "To protect circuits from overcurrent",
+        "To store charge",
+        "To increase voltage"
+      ],
+      "answer": 1,
+      "explanation": "Fuses break the circuit during excessive current.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_046",
+      "question": "The force between two charges is given by:",
+      "options": [
+        "Ohm's law",
+        "Gauss's law",
+        "Newton's law",
+        "Coulomb's law"
+      ],
+      "answer": 3,
+      "explanation": "F = k(q₁q₂)/r².",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_047",
+      "question": "The speed of sound is maximum in:",
+      "options": [
+        "Air",
+        "Water",
+        "Steel",
+        "Vacuum"
+      ],
+      "answer": 2,
+      "explanation": "Sound travels fastest in solids.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_048",
+      "question": "What is the principle of a rocket's propulsion?",
+      "options": [
+        "Newton's third law",
+        "Newton's second law",
+        "Newton's first law",
+        "Law of gravitation"
+      ],
+      "answer": 0,
+      "explanation": "Action-reaction principle: exhaust gases push the rocket forward.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_049",
+      "question": "The coefficient of restitution (e) for a perfectly elastic collision is:",
+      "options": [
+        "∞",
+        "0.5",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "e = 1 means no energy loss.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_050",
+      "question": "The torque on a rotating body is:",
+      "options": [
+        "Mass × Acceleration",
+        "Work / Time",
+        "Force × Distance",
+        "Force × Perpendicular distance"
+      ],
+      "answer": 3,
+      "explanation": "τ = r × F sin(θ).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_051",
+      "question": "What does the term 'ampere' measure?",
+      "options": [
+        "Voltage",
+        "Power",
+        "Resistance",
+        "Current"
+      ],
+      "answer": 3,
+      "explanation": "Ampere (A) is the unit of electric current.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_052",
+      "question": "The energy stored in a capacitor is:",
+      "options": [
+        "IR",
+        "QV",
+        "½CV²",
+        "CV²"
+      ],
+      "answer": 2,
+      "explanation": "Energy = ½ × Capacitance × Voltage².",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_053",
+      "question": "The magnetic field inside a solenoid is:",
+      "options": [
+        "Zero",
+        "Non-uniform",
+        "Uniform",
+        "Circular"
+      ],
+      "answer": 2,
+      "explanation": "B = μ₀nI (constant inside).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_054",
+      "question": "What is the work done in moving a charge between two points on an equipotential surface?",
+      "options": [
+        "Infinite",
+        "Maximum",
+        "Depends on the path",
+        "Zero"
+      ],
+      "answer": 3,
+      "explanation": "Potential difference is zero.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_055",
+      "question": "The time period of a geostationary satellite is:",
+      "options": [
+        "12 hours",
+        "1 year",
+        "24 hours",
+        "365 days"
+      ],
+      "answer": 2,
+      "explanation": "Matches Earth's rotational period.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_056",
+      "question": "What is the unit of electric flux?",
+      "options": [
+        "Ampere",
+        "Newton/Coulomb",
+        "Volt-meter",
+        "Joule/Coulomb"
+      ],
+      "answer": 2,
+      "explanation": "Φₑ = E·A; unit is V·m or N·m²/C.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_057",
+      "question": "The radius of the nth orbit in the Bohr model is proportional to:",
+      "options": [
+        "1/n²",
+        "1/n",
+        "n",
+        "n²"
+      ],
+      "answer": 3,
+      "explanation": "rₙ ∝ n² (Bohr's atomic model).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_058",
+      "question": "The mass-energy equivalence relation is:",
+      "options": [
+        "F = ma",
+        "E = ½mv²",
+        "E = mc²",
+        "E = mc"
+      ],
+      "answer": 2,
+      "explanation": "Einstein's famous equation: E = mc².",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phy_059",
+      "question": "The force between two parallel current-carrying conductors is:",
+      "options": [
+        "Zero",
+        "Repulsive",
+        "Infinite",
+        "Attractive"
+      ],
+      "answer": 3,
+      "explanation": "Currents in the same direction attract.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_060",
+      "question": "The refractive index of a medium is:",
+      "options": [
+        "Speed of light in medium / Speed of light in vacuum",
+        "None of the above",
+        "Speed of light in vacuum / Speed of light in medium",
+        "Wavelength in vacuum / Wavelength in medium"
+      ],
+      "answer": 2,
+      "explanation": "n = c/v.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_061",
+      "question": "What is the critical angle for total internal reflection?",
+      "options": [
+        "cos⁻¹(n₂/n₁)",
+        "tan⁻¹(n₂/n₁)",
+        "sin⁻¹(n₂/n₁)",
+        "sin⁻¹(n₁/n₂)"
+      ],
+      "answer": 2,
+      "explanation": "θᶜ = sin⁻¹(n₂/n₁) for n₁ > n₂.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_062",
+      "question": "The SI unit of electric dipole moment is:",
+      "options": [
+        "Newton/Coulomb",
+        "Ampere-meter",
+        "Volt/meter",
+        "Coulomb-meter"
+      ],
+      "answer": 3,
+      "explanation": "p = q × d; unit is C·m.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_063",
+      "question": "The drift velocity of electrons in a conductor is:",
+      "options": [
+        "Very high (~10^8 m/s)",
+        "Zero",
+        "Moderate (~1 m/s)",
+        "Very low (~10⁻⁴ m/s)"
+      ],
+      "answer": 3,
+      "explanation": "Drift velocity is slow due to frequent collisions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_064",
+      "question": "Kirchhoff's first law (junction rule) is based on:",
+      "options": [
+        "Ohm's law",
+        "Conservation of momentum",
+        "Conservation of energy",
+        "Conservation of charge"
+      ],
+      "answer": 3,
+      "explanation": "ΣIᵢₙ = ΣIₒᵤₜ (charge conservation).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_065",
+      "question": "The magnetic field at the center of a current-carrying loop is:",
+      "options": [
+        "Independent of radius",
+        "Zero",
+        "Inversely proportional to radius",
+        "Directly proportional to radius"
+      ],
+      "answer": 2,
+      "explanation": "B = μ₀I/2R.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phy_066",
+      "question": "The equation for the de Broglie wavelength is:",
+      "options": [
+        "λ = hc/E",
+        "λ = h/p",
+        "λ = p/h",
+        "λ = mv"
+      ],
+      "answer": 1,
+      "explanation": "λ = h/mv (matter waves).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "physics_068",
+      "question": "Light travels fastest through which medium?",
+      "options": [
+        "Glass",
+        "Vacuum",
+        "Water",
+        "Diamond"
+      ],
+      "answer": 1,
+      "explanation": "Light travels fastest through a vacuum at approximately 299,792,458 meters per second. In any other medium, light slows down due to interactions with particles in the material.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "physics_069",
+      "question": "What type of energy is stored in a stretched rubber band?",
+      "options": [
+        "Thermal energy",
+        "Chemical energy",
+        "Kinetic energy",
+        "Elastic potential energy"
+      ],
+      "answer": 3,
+      "explanation": "Elastic potential energy is stored in objects that can be stretched or compressed, like rubber bands and springs. When released, this stored energy converts to kinetic energy as the object returns to its original shape.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "physics_070",
+      "question": "What happens to the resistance of a conductor when its temperature increases?",
+      "options": [
+        "It becomes zero",
+        "It increases",
+        "It decreases",
+        "It remains constant"
+      ],
+      "answer": 1,
+      "explanation": "For most conductors, resistance increases with temperature because atoms vibrate more vigorously at higher temperatures, creating more collisions with moving electrons and impeding current flow.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "physics_071",
+      "question": "A ball is thrown upward. At the highest point of its trajectory, what is its acceleration?",
+      "options": [
+        "Constantly changing",
+        "9.8 m/s² upward",
+        "9.8 m/s² downward",
+        "Zero"
+      ],
+      "answer": 2,
+      "explanation": "Even at the highest point where velocity is zero, the acceleration due to gravity remains constant at 9.8 m/s² downward. Gravity acts on the ball throughout its entire flight path.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "physics_072",
+      "question": "What is the wavelength range of visible light?",
+      "options": [
+        "400-700 nm",
+        "200-400 nm",
+        "100-200 nm",
+        "700-1000 nm"
+      ],
+      "answer": 0,
+      "explanation": "Visible light has wavelengths between approximately 400 nanometers (violet) and 700 nanometers (red). Wavelengths shorter than 400 nm are ultraviolet, while those longer than 700 nm are infrared.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "physics_073",
+      "question": "What phenomenon explains why a straw appears bent when placed in a glass of water?",
+      "options": [
+        "Diffraction",
+        "Reflection",
+        "Dispersion",
+        "Refraction"
+      ],
+      "answer": 3,
+      "explanation": "Refraction occurs when light changes speed as it passes from one medium to another, causing it to bend. The light from the submerged part of the straw bends as it exits the water, making the straw appear bent.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "physics_074",
+      "question": "In a parallel circuit with two resistors, what happens to the total resistance compared to the individual resistances?",
+      "options": [
+        "It is greater than either resistance",
+        "It equals the sum of both resistances",
+        "It equals the average of both resistances",
+        "It is less than the smallest resistance"
+      ],
+      "answer": 3,
+      "explanation": "In a parallel circuit, the total resistance is always less than the smallest individual resistance. This occurs because parallel paths provide additional routes for current flow, reducing overall resistance.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "physics_075",
+      "question": "A 2 kg object moving at 5 m/s collides with a stationary 3 kg object in a perfectly inelastic collision. What is the final velocity of the combined mass?",
+      "options": [
+        "3.33 m/s",
+        "2 m/s",
+        "2.5 m/s",
+        "1 m/s"
+      ],
+      "answer": 1,
+      "explanation": "Using conservation of momentum: (2 kg × 5 m/s) + (3 kg × 0 m/s) = (2 kg + 3 kg) × v. Solving: 10 kg·m/s = 5 kg × v, therefore v = 2 m/s. In perfectly inelastic collisions, objects stick together after impact.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_076",
+      "question": "What is the de Broglie wavelength of an electron with momentum of 2.0 × 10⁻²⁴ kg·m/s? (h = 6.63 × 10⁻³⁴ J·s)",
+      "options": [
+        "6.63 × 10⁻¹⁰ m",
+        "1.33 × 10⁻⁹ m",
+        "3.32 × 10⁻¹⁰ m",
+        "4.42 × 10⁻¹¹ m"
+      ],
+      "answer": 2,
+      "explanation": "The de Broglie wavelength is calculated using λ = h/p, where h is Planck's constant and p is momentum. Substituting: λ = (6.63 × 10⁻³⁴ J·s) / (2.0 × 10⁻²⁴ kg·m/s) = 3.32 × 10⁻¹⁰ m. This wave-particle duality principle applies to all matter.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_077",
+      "question": "What phenomenon explains why light bends around massive objects in space according to general relativity?",
+      "options": [
+        "Doppler shift",
+        "Rayleigh scattering",
+        "Gravitational lensing",
+        "Cherenkov radiation"
+      ],
+      "answer": 2,
+      "explanation": "Gravitational lensing occurs because massive objects curve spacetime, and light follows the curved geodesics in this spacetime, appearing to bend around the massive object.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_078",
+      "question": "In thermodynamics, which type of process involves no heat transfer between the system and its surroundings?",
+      "options": [
+        "Isobaric",
+        "Isothermal",
+        "Adiabatic",
+        "Isochoric"
+      ],
+      "answer": 2,
+      "explanation": "An adiabatic process is one where no heat is exchanged with the surroundings (Q=0). The system's temperature can change due to work done, but thermal energy doesn't cross the boundary.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_079",
+      "question": "What is the name of the hypothetical particle that mediates the gravitational force in quantum field theory?",
+      "options": [
+        "Higgs boson",
+        "Photon",
+        "Graviton",
+        "Gluon"
+      ],
+      "answer": 2,
+      "explanation": "The graviton is the hypothetical quantum of gravity, a massless spin-2 particle that would mediate gravitational interactions. It has not been experimentally observed.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_080",
+      "question": "In special relativity, what happens to the length of an object moving at relativistic speeds when measured by a stationary observer?",
+      "options": [
+        "It remains unchanged",
+        "It contracts perpendicular to motion",
+        "It increases",
+        "It contracts in the direction of motion"
+      ],
+      "answer": 3,
+      "explanation": "Length contraction (Lorentz contraction) causes objects moving at relativistic speeds to appear shorter in the direction of motion when measured by a stationary observer, by a factor of √(1-v²/c²).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_081",
+      "question": "Which quantum mechanical phenomenon allows particles to pass through potential barriers that they classically shouldn't be able to cross?",
+      "options": [
+        "Quantum decoherence",
+        "Quantum tunneling",
+        "Wave function collapse",
+        "Quantum entanglement"
+      ],
+      "answer": 1,
+      "explanation": "Quantum tunneling occurs when a particle's wave function extends through a potential barrier, giving it a non-zero probability of appearing on the other side, even if it lacks the classical energy to overcome the barrier.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_082",
+      "question": "What is the term for the boundary around a black hole beyond which nothing can escape?",
+      "options": [
+        "Schwarzschild radius",
+        "Singularity",
+        "Event horizon",
+        "Ergosphere"
+      ],
+      "answer": 2,
+      "explanation": "The event horizon is the boundary in spacetime beyond which events cannot affect an outside observer. For a non-rotating black hole, it occurs at the Schwarzschild radius.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_083",
+      "question": "In quantum field theory, what are the force-carrying particles called?",
+      "options": [
+        "Leptons",
+        "Hadrons",
+        "Bosons",
+        "Fermions"
+      ],
+      "answer": 2,
+      "explanation": "Bosons are force-carrying particles with integer spin. The fundamental forces are mediated by gauge bosons: photons (electromagnetic), W and Z bosons (weak), and gluons (strong).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_084",
+      "question": "What conservation law is associated with the homogeneity of space according to Noether's theorem?",
+      "options": [
+        "Conservation of angular momentum",
+        "Conservation of charge",
+        "Conservation of momentum",
+        "Conservation of energy"
+      ],
+      "answer": 2,
+      "explanation": "Noether's theorem states that for every continuous symmetry, there is a conserved quantity. The homogeneity (translational invariance) of space corresponds to the conservation of linear momentum.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_085",
+      "question": "In the context of superfluids, what is the name of the quantized vortices that form?",
+      "options": [
+        "Josephson junctions",
+        "Cooper pairs",
+        "Quantized circulation",
+        "Abrikosov vortices"
+      ],
+      "answer": 2,
+      "explanation": "In superfluids, circulation is quantized in units of h/m, where h is Planck's constant and m is the particle mass. These quantized vortices are topological defects in the superfluid order parameter.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_086",
+      "question": "What is the phenomenon where two particles become correlated such that the quantum state of one instantly affects the other, regardless of distance?",
+      "options": [
+        "Quantum tunneling",
+        "Quantum entanglement",
+        "Quantum superposition",
+        "Quantum decoherence"
+      ],
+      "answer": 1,
+      "explanation": "Quantum entanglement creates correlations between particles where measuring one particle's state instantaneously determines the other's state, regardless of separation. This 'spooky action at a distance' was famously questioned by Einstein.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_087",
+      "question": "In thermodynamics, which law states that the entropy of a perfect crystal at absolute zero is exactly zero?",
+      "options": [
+        "Zeroth law",
+        "Third law",
+        "Second law",
+        "First law"
+      ],
+      "answer": 1,
+      "explanation": "The Third Law of Thermodynamics states that the entropy of a perfect crystal approaches zero as temperature approaches absolute zero. This provides an absolute reference point for measuring entropy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_088",
+      "question": "What is the name of the effect where electrons can tunnel through an insulating barrier between two superconductors?",
+      "options": [
+        "Meissner effect",
+        "Josephson effect",
+        "Hall effect",
+        "Compton effect"
+      ],
+      "answer": 1,
+      "explanation": "The Josephson effect describes the tunneling of Cooper pairs through a thin insulating barrier between two superconductors, resulting in a DC supercurrent without applied voltage.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_089",
+      "question": "In particle physics, which fundamental force is responsible for radioactive beta decay?",
+      "options": [
+        "Strong nuclear force",
+        "Electromagnetic force",
+        "Gravitational force",
+        "Weak nuclear force"
+      ],
+      "answer": 3,
+      "explanation": "The weak nuclear force is responsible for beta decay, where a neutron transforms into a proton, electron, and antineutrino. It's mediated by W and Z bosons.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_090",
+      "question": "What is the term for the theoretical minimum amount of energy a quantum mechanical system can have?",
+      "options": [
+        "Zero-point energy",
+        "Kinetic energy",
+        "Ionization energy",
+        "Potential energy"
+      ],
+      "answer": 0,
+      "explanation": "Zero-point energy is the lowest possible energy a quantum mechanical system can possess, arising from the Heisenberg uncertainty principle. Even at absolute zero, particles retain this minimum energy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_091",
+      "question": "In general relativity, what causes the precession of Mercury's orbit that cannot be explained by Newtonian mechanics alone?",
+      "options": [
+        "Spacetime curvature",
+        "Solar wind",
+        "Dark matter",
+        "Gravitational waves"
+      ],
+      "answer": 0,
+      "explanation": "The curvature of spacetime near the Sun, as described by general relativity, causes an additional precession of Mercury's orbit of 43 arcseconds per century, which classical mechanics cannot account for.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_092",
+      "question": "What quantum number determines the orientation of an electron's angular momentum in space?",
+      "options": [
+        "Spin quantum number",
+        "Principal quantum number",
+        "Azimuthal quantum number",
+        "Magnetic quantum number"
+      ],
+      "answer": 3,
+      "explanation": "The magnetic quantum number (m_l) specifies the orientation of the orbital angular momentum in space. It can take values from -l to +l, where l is the azimuthal quantum number.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_093",
+      "question": "In condensed matter physics, what is the collective quantized excitation of a periodic elastic arrangement of atoms?",
+      "options": [
+        "Plasmon",
+        "Magnon",
+        "Photon",
+        "Phonon"
+      ],
+      "answer": 3,
+      "explanation": "A phonon is a quantum mechanical description of vibrational energy in a crystal lattice. It represents a quantized mode of vibration occurring in a rigid crystal structure.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_094",
+      "question": "What is the name of the theoretical prediction that black holes emit radiation due to quantum effects near the event horizon?",
+      "options": [
+        "Synchrotron radiation",
+        "Bremsstrahlung",
+        "Cerenkov radiation",
+        "Hawking radiation"
+      ],
+      "answer": 3,
+      "explanation": "Hawking radiation is predicted to be emitted by black holes due to quantum effects near the event horizon. Virtual particle pairs are separated by tidal forces, with one escaping while the other falls in.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_095",
+      "question": "In quantum mechanics, what principle states that no two identical fermions can occupy the same quantum state simultaneously?",
+      "options": [
+        "Heisenberg Uncertainty Principle",
+        "Pauli Exclusion Principle",
+        "Complementarity Principle",
+        "Correspondence Principle"
+      ],
+      "answer": 1,
+      "explanation": "The Pauli Exclusion Principle applies to fermions (particles with half-integer spin) and is fundamental to the structure of atoms, explaining the periodic table and chemical properties.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_096",
+      "question": "What phenomenon causes the apparent bending of a pencil when partially submerged in water?",
+      "options": [
+        "Reflection",
+        "Diffraction",
+        "Refraction",
+        "Dispersion"
+      ],
+      "answer": 2,
+      "explanation": "Refraction is the bending of light as it passes from one medium to another with different optical densities. The change in speed causes the light rays to bend at the interface.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_097",
+      "question": "In nuclear physics, what process involves the combination of light atomic nuclei to form heavier nuclei?",
+      "options": [
+        "Nuclear fission",
+        "Radioactive decay",
+        "Nuclear fusion",
+        "Nuclear transmutation"
+      ],
+      "answer": 2,
+      "explanation": "Nuclear fusion is the process where light nuclei combine to form heavier nuclei, releasing energy. This is the energy source powering stars, including our Sun.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_098",
+      "question": "What is the name of the phase transition where a material loses all electrical resistance below a critical temperature?",
+      "options": [
+        "Ferromagnetism",
+        "Bose-Einstein condensation",
+        "Superfluidity",
+        "Superconductivity"
+      ],
+      "answer": 3,
+      "explanation": "Superconductivity is a quantum mechanical phenomenon where certain materials exhibit zero electrical resistance and expel magnetic fields below a critical temperature, allowing for persistent currents.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_099",
+      "question": "In special relativity, what quantity replaces the classical concept of mass and is invariant for all observers?",
+      "options": [
+        "Relativistic mass",
+        "Kinetic energy",
+        "Rest mass",
+        "Total energy"
+      ],
+      "answer": 2,
+      "explanation": "Rest mass (invariant mass) is the same for all observers regardless of reference frame. It's the mass measured in the object's rest frame and is a fundamental invariant in special relativity.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_100",
+      "question": "What is the phenomenon where light exhibits particle-like properties, as demonstrated in the photoelectric effect?",
+      "options": [
+        "Wave-particle duality",
+        "Quantum entanglement",
+        "Quantum tunneling",
+        "Matter waves"
+      ],
+      "answer": 0,
+      "explanation": "Wave-particle duality describes how light and matter exhibit both wave-like and particle-like properties. The photoelectric effect demonstrated light's particle nature, with photons ejecting electrons from metal surfaces.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_101",
+      "question": "In fluid dynamics, what dimensionless number characterizes the ratio of inertial forces to viscous forces?",
+      "options": [
+        "Prandtl number",
+        "Nusselt number",
+        "Reynolds number",
+        "Mach number"
+      ],
+      "answer": 2,
+      "explanation": "The Reynolds number (Re = ρvL/μ) describes the flow regime of a fluid. Low Reynolds numbers indicate laminar flow, while high values indicate turbulent flow.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_102",
+      "question": "What is the name of the theoretical framework that attempts to unify quantum mechanics and general relativity?",
+      "options": [
+        "All of the above",
+        "Quantum gravity",
+        "Loop quantum gravity",
+        "String theory"
+      ],
+      "answer": 0,
+      "explanation": "Quantum gravity is the field attempting to describe gravity according to quantum mechanics. String theory and loop quantum gravity are two major approaches, along with other theories seeking this unification.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_103",
+      "question": "In electromagnetic theory, what law relates the circulation of a magnetic field to the electric current passing through a surface?",
+      "options": [
+        "Ampère's law",
+        "Faraday's law",
+        "Gauss's law",
+        "Lenz's law"
+      ],
+      "answer": 0,
+      "explanation": "Ampère's law (in its modified form with Maxwell's correction) states that the line integral of the magnetic field around a closed loop equals the permeability times the enclosed current plus the displacement current.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_104",
+      "question": "What is the name of the hypothetical particle that provides mass to other particles through the Higgs mechanism?",
+      "options": [
+        "Z boson",
+        "Graviton",
+        "Higgs boson",
+        "W boson"
+      ],
+      "answer": 2,
+      "explanation": "The Higgs boson, discovered at CERN in 2012, is associated with the Higgs field that permeates space. Particles acquire mass through their interaction with this field.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_105",
+      "question": "In quantum chromodynamics, what property of quarks is analogous to electric charge?",
+      "options": [
+        "Color charge",
+        "Flavor",
+        "Isospin",
+        "Spin"
+      ],
+      "answer": 0,
+      "explanation": "Color charge is the property of quarks that determines their strong force interactions. Unlike electric charge, color charge comes in three types (red, green, blue) and their anticolors.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_106",
+      "question": "What thermodynamic quantity measures the unavailability of a system's energy to do work?",
+      "options": [
+        "Entropy",
+        "Free energy",
+        "Internal energy",
+        "Enthalpy"
+      ],
+      "answer": 0,
+      "explanation": "Entropy is a measure of disorder and the energy unavailable for work. The second law of thermodynamics states that entropy in an isolated system always increases.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_107",
+      "question": "In optics, what effect explains the gradual change in the refractive index of a medium causing light to follow a curved path?",
+      "options": [
+        "Gradient-index optics",
+        "Chromatic aberration",
+        "Diffraction",
+        "Total internal reflection"
+      ],
+      "answer": 0,
+      "explanation": "Gradient-index (GRIN) optics involves materials with a spatially varying refractive index. Light rays follow curved paths according to Fermat's principle, enabling lens designs without curved surfaces.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_108",
+      "question": "What phenomenon in general relativity causes time to pass more slowly in stronger gravitational fields?",
+      "options": [
+        "Gravitational time dilation",
+        "Doppler effect",
+        "Gravitational redshift",
+        "Time dilation"
+      ],
+      "answer": 0,
+      "explanation": "Gravitational time dilation is the effect where time passes more slowly closer to massive objects. Clocks at lower gravitational potential run slower relative to clocks at higher potential.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_109",
+      "question": "In condensed matter physics, what are the paired electrons that allow superconductivity called?",
+      "options": [
+        "Fermion pairs",
+        "Electron-hole pairs",
+        "Cooper pairs",
+        "Valence pairs"
+      ],
+      "answer": 2,
+      "explanation": "Cooper pairs are bound pairs of electrons formed through phonon-mediated interactions in superconductors. These pairs behave as bosons and can condense into a macroscopic quantum state.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_110",
+      "question": "What is the name of the effect where a magnetic field perpendicular to current flow generates a voltage difference?",
+      "options": [
+        "Hall effect",
+        "Faraday effect",
+        "Zeeman effect",
+        "Meissner effect"
+      ],
+      "answer": 0,
+      "explanation": "The Hall effect occurs when a magnetic field perpendicular to current flow in a conductor deflects charge carriers, creating a voltage difference perpendicular to both the current and magnetic field.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_111",
+      "question": "In particle physics, what symmetry transformation changes particles into their antiparticles?",
+      "options": [
+        "Charge conjugation",
+        "Parity transformation",
+        "CPT transformation",
+        "Time reversal"
+      ],
+      "answer": 0,
+      "explanation": "Charge conjugation (C) is the symmetry operation that replaces particles with their antiparticles. Combined with parity (P) and time reversal (T), CPT symmetry is believed to be fundamental.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_112",
+      "question": "What is the theoretical state of matter at extremely high temperatures where quarks and gluons are no longer confined?",
+      "options": [
+        "Bose-Einstein condensate",
+        "Degenerate matter",
+        "Superfluid",
+        "Quark-gluon plasma"
+      ],
+      "answer": 3,
+      "explanation": "Quark-gluon plasma is a state of matter believed to have existed microseconds after the Big Bang. At extremely high temperatures, quarks and gluons become deconfined from hadrons.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_113",
+      "question": "In quantum mechanics, what mathematical object describes the complete state of a quantum system?",
+      "options": [
+        "Wave function",
+        "Operator",
+        "Observable",
+        "Hamiltonian"
+      ],
+      "answer": 0,
+      "explanation": "The wave function (ψ) is a complex-valued function that contains all information about a quantum system. Its square gives the probability density for finding the particle at different positions.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_114",
+      "question": "What conservation law is associated with the isotropy of space according to Noether's theorem?",
+      "options": [
+        "Conservation of angular momentum",
+        "Conservation of momentum",
+        "Conservation of charge",
+        "Conservation of energy"
+      ],
+      "answer": 0,
+      "explanation": "Noether's theorem connects symmetries to conservation laws. The isotropy (rotational invariance) of space corresponds to the conservation of angular momentum.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics_115",
+      "question": "In quantum field theory, what process involves the creation of particle-antiparticle pairs from pure energy?",
+      "options": [
+        "Annihilation",
+        "Beta decay",
+        "Bremsstrahlung",
+        "Pair production"
+      ],
+      "answer": 3,
+      "explanation": "Pair production occurs when a high-energy photon converts into a particle-antiparticle pair (typically electron-positron) near a nucleus. This demonstrates E=mc² and requires energy exceeding twice the rest mass.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_101",
+      "question": "What is the SI unit of magnetic flux?",
+      "options": [
+        "Henry",
+        "Gauss",
+        "Weber",
+        "Tesla"
+      ],
+      "answer": 2,
+      "explanation": "1 weber equals 1 tesla times 1 square metre.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_102",
+      "question": "What is the SI unit of inductance?",
+      "options": [
+        "Weber",
+        "Henry",
+        "Ohm",
+        "Farad"
+      ],
+      "answer": 1,
+      "explanation": "It is named after Joseph Henry.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_103",
+      "question": "What is the SI unit of capacitance?",
+      "options": [
+        "Coulomb",
+        "Siemens",
+        "Henry",
+        "Farad"
+      ],
+      "answer": 3,
+      "explanation": "It is named after Michael Faraday.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_104",
+      "question": "What is the SI unit of luminous intensity?",
+      "options": [
+        "Watt",
+        "Lumen",
+        "Candela",
+        "Lux"
+      ],
+      "answer": 2,
+      "explanation": "The candela is one of seven SI base units.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_105",
+      "question": "What is the approximate speed of sound in air at room temperature?",
+      "options": [
+        "1,500 m/s",
+        "150 m/s",
+        "3 x 10^8 m/s",
+        "343 m/s"
+      ],
+      "answer": 3,
+      "explanation": "Sound travels about 343 m/s at 20 degrees C.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_106",
+      "question": "A mirage is caused by which phenomenon?",
+      "options": [
+        "Polarisation",
+        "Total internal reflection",
+        "Diffraction",
+        "Interference"
+      ],
+      "answer": 1,
+      "explanation": "Hot air near the ground bends light.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_107",
+      "question": "A rainbow forms mainly due to which phenomenon?",
+      "options": [
+        "Polarisation",
+        "Dispersion of light",
+        "Scattering only",
+        "Diffraction"
+      ],
+      "answer": 1,
+      "explanation": "Water droplets split sunlight into colours.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_108",
+      "question": "Which device converts alternating current into direct current?",
+      "options": [
+        "Transformer",
+        "Inverter",
+        "Rectifier",
+        "Oscillator"
+      ],
+      "answer": 2,
+      "explanation": "Rectifiers use diodes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_109",
+      "question": "A transformer works on which principle?",
+      "options": [
+        "Thermionic emission",
+        "Mutual induction",
+        "Self induction",
+        "Photoelectric effect"
+      ],
+      "answer": 1,
+      "explanation": "A changing current in one coil induces voltage in another.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_110",
+      "question": "The Doppler effect describes a change in what?",
+      "options": [
+        "Mass due to speed",
+        "Frequency due to relative motion",
+        "Charge due to heat",
+        "Volume due to pressure"
+      ],
+      "answer": 1,
+      "explanation": "A passing siren changes pitch due to it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_111",
+      "question": "One horsepower is approximately equal to how many watts?",
+      "options": [
+        "746",
+        "1,000",
+        "360",
+        "500"
+      ],
+      "answer": 0,
+      "explanation": "1 hp is about 746 W.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_112",
+      "question": "A light-year is a unit of what?",
+      "options": [
+        "Brightness",
+        "Distance",
+        "Speed",
+        "Time"
+      ],
+      "answer": 1,
+      "explanation": "It is the distance light travels in a year.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_113",
+      "question": "Bernoulli's principle relates fluid speed to what?",
+      "options": [
+        "Colour",
+        "Pressure",
+        "Density only",
+        "Temperature"
+      ],
+      "answer": 1,
+      "explanation": "Faster-moving fluid has lower pressure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_114",
+      "question": "Why does the sky appear blue?",
+      "options": [
+        "Total internal reflection",
+        "Rayleigh scattering",
+        "Refraction",
+        "Reflection from oceans"
+      ],
+      "answer": 1,
+      "explanation": "Short blue wavelengths are scattered most.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_115",
+      "question": "What is the SI unit of electric charge?",
+      "options": [
+        "Coulomb",
+        "Ampere",
+        "Ohm",
+        "Volt"
+      ],
+      "answer": 0,
+      "explanation": "1 coulomb = 1 ampere x 1 second.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_116",
+      "question": "What is the SI unit of electrical resistance?",
+      "options": [
+        "Siemens",
+        "Ohm",
+        "Volt",
+        "Ampere"
+      ],
+      "answer": 1,
+      "explanation": "Named after Georg Ohm.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_117",
+      "question": "What is the SI unit of electric potential difference?",
+      "options": [
+        "Volt",
+        "Coulomb",
+        "Watt",
+        "Ampere"
+      ],
+      "answer": 0,
+      "explanation": "1 V = 1 J/C.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_118",
+      "question": "What is the SI unit of power?",
+      "options": [
+        "Joule",
+        "Newton",
+        "Pascal",
+        "Watt"
+      ],
+      "answer": 3,
+      "explanation": "1 W = 1 J/s.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_119",
+      "question": "What is the SI unit of thermodynamic temperature?",
+      "options": [
+        "Rankine",
+        "Kelvin",
+        "Celsius",
+        "Fahrenheit"
+      ],
+      "answer": 1,
+      "explanation": "Kelvin is an SI base unit.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_120",
+      "question": "What is the SI unit of momentum?",
+      "options": [
+        "N m",
+        "kg m/s",
+        "kg m/s^2",
+        "J s"
+      ],
+      "answer": 1,
+      "explanation": "Momentum = mass x velocity.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_121",
+      "question": "What are the dimensions of force?",
+      "options": [
+        "[MLT^-2]",
+        "[ML^2T^-2]",
+        "[MLT^-1]",
+        "[ML^-1T^-2]"
+      ],
+      "answer": 0,
+      "explanation": "F = ma gives M x LT^-2.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_122",
+      "question": "What is the SI unit of radioactivity?",
+      "options": [
+        "Gray",
+        "Curie",
+        "Sievert",
+        "Becquerel"
+      ],
+      "answer": 3,
+      "explanation": "1 Bq = one decay per second.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_123",
+      "question": "What is the SI unit of absorbed radiation dose?",
+      "options": [
+        "Rad",
+        "Gray",
+        "Becquerel",
+        "Roentgen"
+      ],
+      "answer": 1,
+      "explanation": "1 Gy = 1 J/kg absorbed.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_124",
+      "question": "What is the SI unit of illuminance?",
+      "options": [
+        "Lux",
+        "Lumen",
+        "Watt",
+        "Candela"
+      ],
+      "answer": 0,
+      "explanation": "1 lux = 1 lumen per square metre.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_125",
+      "question": "Loudness of sound is commonly measured in?",
+      "options": [
+        "Watts",
+        "Decibels",
+        "Hertz",
+        "Pascals"
+      ],
+      "answer": 1,
+      "explanation": "The decibel is a logarithmic scale.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_126",
+      "question": "Standard atmospheric pressure is approximately?",
+      "options": [
+        "101,325 Pa",
+        "1,000 Pa",
+        "10,000 Pa",
+        "1,013 Pa"
+      ],
+      "answer": 0,
+      "explanation": "1 atm = 101,325 Pa.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_127",
+      "question": "Which of these is a vector quantity?",
+      "options": [
+        "Mass",
+        "Temperature",
+        "Speed",
+        "Velocity"
+      ],
+      "answer": 3,
+      "explanation": "Velocity has magnitude and direction.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_128",
+      "question": "Which of these is a scalar quantity?",
+      "options": [
+        "Displacement",
+        "Acceleration",
+        "Force",
+        "Energy"
+      ],
+      "answer": 3,
+      "explanation": "Energy has magnitude only.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_129",
+      "question": "The slope of a velocity-time graph gives?",
+      "options": [
+        "Displacement",
+        "Acceleration",
+        "Jerk",
+        "Speed"
+      ],
+      "answer": 1,
+      "explanation": "a = dv/dt.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_130",
+      "question": "The area under a velocity-time graph gives?",
+      "options": [
+        "Power",
+        "Force",
+        "Displacement",
+        "Acceleration"
+      ],
+      "answer": 2,
+      "explanation": "Integrating velocity over time gives displacement.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_131",
+      "question": "The area under a force-time graph gives?",
+      "options": [
+        "Power",
+        "Impulse",
+        "Work",
+        "Pressure"
+      ],
+      "answer": 1,
+      "explanation": "Impulse equals change in momentum.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_132",
+      "question": "Acceleration due to gravity on the Moon is about?",
+      "options": [
+        "0.5 m/s^2",
+        "1.6 m/s^2",
+        "9.8 m/s^2",
+        "3.7 m/s^2"
+      ],
+      "answer": 1,
+      "explanation": "It is about one-sixth of Earth's.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_133",
+      "question": "If the length of a simple pendulum is made four times, its period becomes?",
+      "options": [
+        "Twice",
+        "Four times",
+        "Unchanged",
+        "Half"
+      ],
+      "answer": 0,
+      "explanation": "T is proportional to the square root of length.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_134",
+      "question": "In uniform circular motion, centripetal force acts in which direction?",
+      "options": [
+        "Away from the centre",
+        "Towards the centre",
+        "Along the axis",
+        "Along the tangent"
+      ],
+      "answer": 1,
+      "explanation": "It keeps the body on a circular path.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_135",
+      "question": "If the speed of a body is doubled, its kinetic energy becomes?",
+      "options": [
+        "Eight times",
+        "Half",
+        "Twice",
+        "Four times"
+      ],
+      "answer": 3,
+      "explanation": "KE is proportional to v^2.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_136",
+      "question": "What is the power of a convex lens of focal length 50 cm?",
+      "options": [
+        "+50 D",
+        "+0.5 D",
+        "-2 D",
+        "+2 D"
+      ],
+      "answer": 3,
+      "explanation": "P = 1/f(m) = 1/0.5 = +2 D.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_137",
+      "question": "What is the unit of power of a lens?",
+      "options": [
+        "Watt",
+        "Lux",
+        "Dioptre",
+        "Metre"
+      ],
+      "answer": 2,
+      "explanation": "1 D = 1 m^-1.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_138",
+      "question": "Myopia (short-sightedness) is corrected with which lens?",
+      "options": [
+        "Cylindrical lens",
+        "Bifocal lens",
+        "Concave lens",
+        "Convex lens"
+      ],
+      "answer": 2,
+      "explanation": "A diverging lens moves the image back to the retina.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_139",
+      "question": "Hypermetropia (long-sightedness) is corrected with which lens?",
+      "options": [
+        "Concave lens",
+        "Plane glass",
+        "Convex lens",
+        "Prism"
+      ],
+      "answer": 2,
+      "explanation": "A converging lens adds focusing power.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_140",
+      "question": "What kind of image does a plane mirror form?",
+      "options": [
+        "Virtual and inverted",
+        "Real and inverted",
+        "Real and erect",
+        "Virtual and erect"
+      ],
+      "answer": 3,
+      "explanation": "It is laterally inverted and the same size.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_141",
+      "question": "Which mirror is used as a rear-view mirror in vehicles?",
+      "options": [
+        "Parabolic mirror",
+        "Convex mirror",
+        "Plane mirror",
+        "Concave mirror"
+      ],
+      "answer": 1,
+      "explanation": "It gives a wider field of view.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_142",
+      "question": "Which mirror is used by dentists and for shaving?",
+      "options": [
+        "Convex mirror",
+        "Concave mirror",
+        "Cylindrical mirror",
+        "Plane mirror"
+      ],
+      "answer": 1,
+      "explanation": "It forms an enlarged erect image when close.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_143",
+      "question": "What is the approximate refractive index of water?",
+      "options": [
+        "1.5",
+        "1.0",
+        "1.33",
+        "2.42"
+      ],
+      "answer": 2,
+      "explanation": "Diamond is about 2.42, glass about 1.5.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_144",
+      "question": "What is the speed of light in glass of refractive index 1.5?",
+      "options": [
+        "2 x 10^8 m/s",
+        "4.5 x 10^8 m/s",
+        "1.5 x 10^8 m/s",
+        "3 x 10^8 m/s"
+      ],
+      "answer": 0,
+      "explanation": "v = c/n.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_145",
+      "question": "Which colour of visible light has the highest frequency?",
+      "options": [
+        "Red",
+        "Yellow",
+        "Violet",
+        "Green"
+      ],
+      "answer": 2,
+      "explanation": "Violet has the shortest wavelength.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_146",
+      "question": "What are the primary colours of light?",
+      "options": [
+        "Red, green, blue",
+        "Red, yellow, blue",
+        "Red, green, yellow",
+        "Cyan, magenta, yellow"
+      ],
+      "answer": 0,
+      "explanation": "RGB combine to make white light.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_147",
+      "question": "What is the audible frequency range for humans?",
+      "options": [
+        "20 kHz to 200 kHz",
+        "200 Hz to 200 kHz",
+        "20 Hz to 20 kHz",
+        "2 Hz to 2 kHz"
+      ],
+      "answer": 2,
+      "explanation": "Above it is ultrasound, below it infrasound.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_148",
+      "question": "SONAR works using which type of waves?",
+      "options": [
+        "Infrared waves",
+        "X-rays",
+        "Microwaves",
+        "Ultrasonic waves"
+      ],
+      "answer": 3,
+      "explanation": "SONAR = Sound Navigation and Ranging.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_149",
+      "question": "Sound travels fastest in which medium?",
+      "options": [
+        "Solids",
+        "Liquids",
+        "Vacuum",
+        "Gases"
+      ],
+      "answer": 0,
+      "explanation": "Particles in solids are tightly packed.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_150",
+      "question": "Light waves are what type of waves?",
+      "options": [
+        "Longitudinal",
+        "Mechanical",
+        "Transverse",
+        "Stationary only"
+      ],
+      "answer": 2,
+      "explanation": "EM waves oscillate perpendicular to propagation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_151",
+      "question": "Sound waves in air are what type of waves?",
+      "options": [
+        "Transverse",
+        "Electromagnetic",
+        "Longitudinal",
+        "Surface"
+      ],
+      "answer": 2,
+      "explanation": "They are compressions and rarefactions.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_152",
+      "question": "Two 4 ohm resistors connected in parallel give what total resistance?",
+      "options": [
+        "8 ohm",
+        "1 ohm",
+        "2 ohm",
+        "4 ohm"
+      ],
+      "answer": 2,
+      "explanation": "1/R = 1/4 + 1/4.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_153",
+      "question": "How many joules are there in 1 kilowatt-hour?",
+      "options": [
+        "3.6 x 10^6 J",
+        "3,600 J",
+        "1,000 J",
+        "3.6 x 10^3 J"
+      ],
+      "answer": 0,
+      "explanation": "1 kWh = 1000 W x 3600 s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_154",
+      "question": "A fuse wire should have which property?",
+      "options": [
+        "Zero resistance",
+        "High melting point",
+        "Low melting point",
+        "High resistance only"
+      ],
+      "answer": 2,
+      "explanation": "It melts to break the circuit on overload.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_155",
+      "question": "Which alloy is commonly used in heating elements?",
+      "options": [
+        "Brass",
+        "Solder",
+        "Bronze",
+        "Nichrome"
+      ],
+      "answer": 3,
+      "explanation": "Nichrome has high resistivity and resists oxidation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_156",
+      "question": "Which metal is used for filaments of incandescent bulbs?",
+      "options": [
+        "Tungsten",
+        "Copper",
+        "Aluminium",
+        "Nichrome"
+      ],
+      "answer": 0,
+      "explanation": "Tungsten has a very high melting point.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_157",
+      "question": "A galvanometer is converted into an ammeter by connecting?",
+      "options": [
+        "High resistance in parallel",
+        "Low resistance in parallel",
+        "Low resistance in series",
+        "High resistance in series"
+      ],
+      "answer": 1,
+      "explanation": "The shunt carries most of the current.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_158",
+      "question": "A voltmeter is connected in a circuit in?",
+      "options": [
+        "Parallel",
+        "Neither",
+        "Either way",
+        "Series"
+      ],
+      "answer": 0,
+      "explanation": "It measures potential difference across a component.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_159",
+      "question": "An ammeter is connected in a circuit in?",
+      "options": [
+        "Neither",
+        "Either way",
+        "Series",
+        "Parallel"
+      ],
+      "answer": 2,
+      "explanation": "All current must pass through it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_160",
+      "question": "The north pole of a compass needle points towards?",
+      "options": [
+        "East",
+        "West",
+        "Geographic south",
+        "Geographic north"
+      ],
+      "answer": 3,
+      "explanation": "Earth's magnetic south pole is near geographic north.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_161",
+      "question": "Who first experimentally produced and detected electromagnetic waves?",
+      "options": [
+        "Guglielmo Marconi",
+        "James Clerk Maxwell",
+        "Michael Faraday",
+        "Heinrich Hertz"
+      ],
+      "answer": 3,
+      "explanation": "Hertz did so in 1887.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_162",
+      "question": "Which electromagnetic radiation has the shortest wavelength?",
+      "options": [
+        "Ultraviolet",
+        "X-rays",
+        "Gamma rays",
+        "Radio waves"
+      ],
+      "answer": 2,
+      "explanation": "Gamma rays have the highest energy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_163",
+      "question": "TV remote controls usually use which radiation?",
+      "options": [
+        "Ultraviolet",
+        "X-rays",
+        "Infrared",
+        "Gamma rays"
+      ],
+      "answer": 2,
+      "explanation": "IR LEDs send coded pulses.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_164",
+      "question": "Which radiation is used to sterilise surgical instruments and water?",
+      "options": [
+        "Microwaves",
+        "Ultraviolet",
+        "Radio waves",
+        "Infrared"
+      ],
+      "answer": 1,
+      "explanation": "UV damages microbial DNA.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_165",
+      "question": "Which radiation is mainly used in RADAR?",
+      "options": [
+        "Ultraviolet",
+        "Gamma rays",
+        "Visible light",
+        "Microwaves"
+      ],
+      "answer": 3,
+      "explanation": "RADAR uses short radio waves called microwaves.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_166",
+      "question": "Who explained the photoelectric effect in 1905?",
+      "options": [
+        "Heinrich Hertz",
+        "Albert Einstein",
+        "Max Planck",
+        "Niels Bohr"
+      ],
+      "answer": 1,
+      "explanation": "He won the 1921 Nobel Prize for it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_167",
+      "question": "What is the approximate value of Planck's constant?",
+      "options": [
+        "9.1 x 10^-31 J s",
+        "6.022 x 10^23 J s",
+        "6.626 x 10^-34 J s",
+        "1.6 x 10^-19 J s"
+      ],
+      "answer": 2,
+      "explanation": "E = hf.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_168",
+      "question": "What is the magnitude of the charge of an electron?",
+      "options": [
+        "6.6 x 10^-34 C",
+        "1.6 x 10^-19 C",
+        "9.1 x 10^-31 C",
+        "1.6 x 10^-27 C"
+      ],
+      "answer": 1,
+      "explanation": "This is the elementary charge.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_169",
+      "question": "What is the approximate mass of an electron?",
+      "options": [
+        "1.67 x 10^-27 kg",
+        "1.6 x 10^-19 kg",
+        "6.6 x 10^-34 kg",
+        "9.11 x 10^-31 kg"
+      ],
+      "answer": 3,
+      "explanation": "A proton is about 1836 times heavier.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_170",
+      "question": "Who discovered the electron in 1897?",
+      "options": [
+        "James Chadwick",
+        "J.J. Thomson",
+        "Robert Millikan",
+        "Ernest Rutherford"
+      ],
+      "answer": 1,
+      "explanation": "He used cathode ray tubes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_171",
+      "question": "An alpha particle is identical to which nucleus?",
+      "options": [
+        "Carbon nucleus",
+        "Lithium nucleus",
+        "Helium nucleus",
+        "Hydrogen nucleus"
+      ],
+      "answer": 2,
+      "explanation": "It has 2 protons and 2 neutrons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_172",
+      "question": "A beta-minus particle is a?",
+      "options": [
+        "Proton",
+        "Electron",
+        "Neutron",
+        "Photon"
+      ],
+      "answer": 1,
+      "explanation": "It is emitted when a neutron becomes a proton.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_173",
+      "question": "Nuclear power reactors generate energy by which process?",
+      "options": [
+        "Nuclear fusion",
+        "Radioactive decay only",
+        "Nuclear fission",
+        "Combustion"
+      ],
+      "answer": 2,
+      "explanation": "Heavy nuclei like U-235 split.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_174",
+      "question": "Which substance is used as a moderator in many nuclear reactors?",
+      "options": [
+        "Lead",
+        "Cadmium",
+        "Uranium",
+        "Heavy water"
+      ],
+      "answer": 3,
+      "explanation": "It slows down neutrons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_175",
+      "question": "Control rods in nuclear reactors are commonly made of?",
+      "options": [
+        "Uranium",
+        "Graphite",
+        "Heavy water",
+        "Cadmium or boron"
+      ],
+      "answer": 3,
+      "explanation": "They absorb neutrons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_176",
+      "question": "Doping silicon with phosphorus produces which semiconductor?",
+      "options": [
+        "Intrinsic",
+        "Insulator",
+        "p-type",
+        "n-type"
+      ],
+      "answer": 3,
+      "explanation": "Phosphorus donates extra electrons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_177",
+      "question": "Doping silicon with boron produces which semiconductor?",
+      "options": [
+        "p-type",
+        "n-type",
+        "Intrinsic",
+        "Superconductor"
+      ],
+      "answer": 0,
+      "explanation": "Boron creates holes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_178",
+      "question": "Which logic gate outputs 1 only when all inputs are 1?",
+      "options": [
+        "XOR",
+        "OR",
+        "AND",
+        "NOR"
+      ],
+      "answer": 2,
+      "explanation": "AND is true only if all inputs are true.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_179",
+      "question": "Which gates are called universal gates?",
+      "options": [
+        "NOT and AND",
+        "XOR and XNOR",
+        "NAND and NOR",
+        "AND and OR"
+      ],
+      "answer": 2,
+      "explanation": "Any logic circuit can be built from them.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_180",
+      "question": "The first law of thermodynamics is a statement of?",
+      "options": [
+        "Conservation of mass",
+        "Conservation of energy",
+        "Increase of entropy",
+        "Absolute zero"
+      ],
+      "answer": 1,
+      "explanation": "dU = Q - W.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_181",
+      "question": "Heat from the Sun reaches Earth by?",
+      "options": [
+        "Induction",
+        "Convection",
+        "Radiation",
+        "Conduction"
+      ],
+      "answer": 2,
+      "explanation": "Radiation needs no medium.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_182",
+      "question": "What is the efficiency of a Carnot engine working between 600 K and 300 K?",
+      "options": [
+        "100%",
+        "75%",
+        "50%",
+        "25%"
+      ],
+      "answer": 2,
+      "explanation": "Efficiency = 1 - 300/600.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_183",
+      "question": "What happens to the boiling point of water at high altitude?",
+      "options": [
+        "It stays the same",
+        "It increases",
+        "It becomes 0 degrees C",
+        "It decreases"
+      ],
+      "answer": 3,
+      "explanation": "Lower air pressure lowers the boiling point.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_184",
+      "question": "Why does a pressure cooker cook food faster?",
+      "options": [
+        "Higher pressure raises the boiling point",
+        "It removes air",
+        "It lowers the boiling point",
+        "It increases heat conduction of metal only"
+      ],
+      "answer": 0,
+      "explanation": "Water boils at about 120 degrees C inside.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_185",
+      "question": "What is the specific heat capacity of water?",
+      "options": [
+        "About 420 J/kg K",
+        "About 4186 J/kg K",
+        "About 1000 J/kg K",
+        "About 2100 J/kg K"
+      ],
+      "answer": 1,
+      "explanation": "Water has a very high specific heat.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_186",
+      "question": "Liquid drops are spherical because of?",
+      "options": [
+        "Viscosity",
+        "Surface tension",
+        "Gravity",
+        "Buoyancy"
+      ],
+      "answer": 1,
+      "explanation": "A sphere has minimum surface area.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_187",
+      "question": "What is the SI unit of coefficient of viscosity?",
+      "options": [
+        "Pascal second",
+        "Poise per metre",
+        "Joule per second",
+        "Newton per metre"
+      ],
+      "answer": 0,
+      "explanation": "1 Pa s = 10 poise.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_188",
+      "question": "Stokes' law gives what?",
+      "options": [
+        "Pressure in fluids",
+        "Viscous drag on a moving sphere",
+        "Surface tension",
+        "Buoyant force"
+      ],
+      "answer": 1,
+      "explanation": "F = 6 pi eta r v.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_189",
+      "question": "Young's modulus measures a material's?",
+      "options": [
+        "Thermal conductivity",
+        "Density",
+        "Hardness",
+        "Stiffness under tension"
+      ],
+      "answer": 3,
+      "explanation": "It is stress divided by strain.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_190",
+      "question": "According to Wien's law, the hottest stars appear which colour?",
+      "options": [
+        "Yellow",
+        "Red",
+        "Blue",
+        "Orange"
+      ],
+      "answer": 2,
+      "explanation": "Peak wavelength is inversely proportional to temperature.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_191",
+      "question": "The power radiated by a black body is proportional to?",
+      "options": [
+        "T",
+        "T^3",
+        "T^4",
+        "T^2"
+      ],
+      "answer": 2,
+      "explanation": "This is the Stefan-Boltzmann law.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_192",
+      "question": "A geostationary satellite orbits at about what height above Earth?",
+      "options": [
+        "384,000 km",
+        "400 km",
+        "35,786 km",
+        "2,000 km"
+      ],
+      "answer": 2,
+      "explanation": "At this height its period equals one day.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_193",
+      "question": "The Michelson-Morley experiment showed the absence of?",
+      "options": [
+        "Electrons",
+        "Photons",
+        "Gravitational waves",
+        "Luminiferous ether"
+      ],
+      "answer": 3,
+      "explanation": "This supported special relativity.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_194",
+      "question": "Which particle carries the electromagnetic force?",
+      "options": [
+        "W boson",
+        "Graviton",
+        "Gluon",
+        "Photon"
+      ],
+      "answer": 3,
+      "explanation": "Photons mediate electromagnetic interactions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_195",
+      "question": "Which particle carries the strong nuclear force?",
+      "options": [
+        "Gluon",
+        "Photon",
+        "Higgs boson",
+        "Z boson"
+      ],
+      "answer": 0,
+      "explanation": "Gluons bind quarks together.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_196",
+      "question": "How many flavours of quarks are there?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Up, down, charm, strange, top, bottom.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_197",
+      "question": "The electron belongs to which family of particles?",
+      "options": [
+        "Mesons",
+        "Leptons",
+        "Baryons",
+        "Hadrons"
+      ],
+      "answer": 1,
+      "explanation": "Leptons do not feel the strong force.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_198",
+      "question": "What is the Lorentz factor for a body moving at 0.6c?",
+      "options": [
+        "1.67",
+        "1.25",
+        "0.8",
+        "1.5"
+      ],
+      "answer": 1,
+      "explanation": "gamma = 1/sqrt(1 - 0.36) = 1.25.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_199",
+      "question": "At Brewster's angle, the reflected light is?",
+      "options": [
+        "Completely polarised",
+        "Unpolarised",
+        "Doubled in intensity",
+        "Totally absorbed"
+      ],
+      "answer": 0,
+      "explanation": "tan(theta) = n.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_200",
+      "question": "Malus' law gives the intensity through a polariser as?",
+      "options": [
+        "I0 cos(theta)",
+        "I0 cos^2(theta)",
+        "I0 tan^2(theta)",
+        "I0 sin(theta)"
+      ],
+      "answer": 1,
+      "explanation": "It applies to polarised light.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_201",
+      "question": "What is Bragg's law of X-ray diffraction?",
+      "options": [
+        "n lambda = 2d sin(theta)",
+        "lambda = h/p",
+        "E = hf",
+        "n1 sin(theta1) = n2 sin(theta2)"
+      ],
+      "answer": 0,
+      "explanation": "It relates crystal spacing to diffraction angle.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_202",
+      "question": "Kirchhoff's voltage law is based on conservation of what?",
+      "options": [
+        "Mass",
+        "Energy",
+        "Momentum",
+        "Charge"
+      ],
+      "answer": 1,
+      "explanation": "The sum of voltages around a loop is zero.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_203",
+      "question": "What is the resonant frequency of an LC circuit?",
+      "options": [
+        "2 pi sqrt(LC)",
+        "1/(LC)",
+        "1/(2 pi sqrt(LC))",
+        "sqrt(L/C)"
+      ],
+      "answer": 2,
+      "explanation": "At resonance XL = XC.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_204",
+      "question": "What is the moment of inertia of a solid sphere about its diameter?",
+      "options": [
+        "MR^2",
+        "(2/5)MR^2",
+        "(1/2)MR^2",
+        "(2/3)MR^2"
+      ],
+      "answer": 1,
+      "explanation": "A hollow sphere has (2/3)MR^2.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_205",
+      "question": "Escape velocity is how many times the orbital velocity near the surface?",
+      "options": [
+        "2",
+        "sqrt(2)",
+        "sqrt(3)",
+        "1/2"
+      ],
+      "answer": 1,
+      "explanation": "ve = sqrt(2) x vo.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_206",
+      "question": "In simple harmonic motion, acceleration is proportional to?",
+      "options": [
+        "Displacement, directed opposite",
+        "Velocity",
+        "Square of displacement",
+        "Time"
+      ],
+      "answer": 0,
+      "explanation": "a = -omega^2 x.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_207",
+      "question": "Two sounds of 256 Hz and 260 Hz produce how many beats per second?",
+      "options": [
+        "2",
+        "8",
+        "4",
+        "516"
+      ],
+      "answer": 2,
+      "explanation": "Beat frequency = difference in frequencies.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_208",
+      "question": "The expulsion of magnetic fields from a superconductor is called?",
+      "options": [
+        "Hall effect",
+        "Zeeman effect",
+        "Seebeck effect",
+        "Meissner effect"
+      ],
+      "answer": 3,
+      "explanation": "It enables magnetic levitation.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_209",
+      "question": "The Compton effect shows what for scattered X-rays?",
+      "options": [
+        "An increase in wavelength",
+        "A decrease in wavelength",
+        "Total absorption",
+        "No change"
+      ],
+      "answer": 0,
+      "explanation": "Photons transfer momentum to electrons.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_210",
+      "question": "The rms speed of gas molecules is proportional to?",
+      "options": [
+        "Temperature",
+        "Square of temperature",
+        "Square root of temperature",
+        "Inverse of temperature"
+      ],
+      "answer": 2,
+      "explanation": "v_rms = sqrt(3RT/M).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_211",
+      "question": "The splitting of spectral lines in a magnetic field is called?",
+      "options": [
+        "Zeeman effect",
+        "Doppler effect",
+        "Stark effect",
+        "Raman effect"
+      ],
+      "answer": 0,
+      "explanation": "In an electric field it is the Stark effect.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_212",
+      "question": "What does a thermocouple use to measure temperature?",
+      "options": [
+        "Seebeck effect",
+        "Peltier effect",
+        "Joule effect",
+        "Hall effect"
+      ],
+      "answer": 0,
+      "explanation": "Two metal junctions produce a voltage.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,658 @@
+{
+  "id": "gk_history",
+  "name": "Indian History",
+  "icon": "🏰",
+  "color": "#FFCC00",
+  "questions": [
+    {
+      "id": "gk_hist_001",
+      "question": "Who was the first President of India?",
+      "options": [
+        "Indira Gandhi",
+        "Jawaharlal Nehru",
+        "Sarvepalli Radhakrishnan",
+        "Dr. Rajendra Prasad"
+      ],
+      "answer": 3,
+      "explanation": "Dr. Rajendra Prasad served as the first President of India (1950–1962).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_hist_002",
+      "question": "In which year did India gain independence?",
+      "options": [
+        "1930",
+        "1942",
+        "1950",
+        "1947"
+      ],
+      "answer": 3,
+      "explanation": "India became independent on 15 August 1947.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_hist_003",
+      "question": "Who was known as the 'Iron Man of India'?",
+      "options": [
+        "Sardar Vallabhbhai Patel",
+        "B. R. Ambedkar",
+        "Subhas Chandra Bose",
+        "Bhagat Singh"
+      ],
+      "answer": 0,
+      "explanation": "Sardar Vallabhbhai Patel is called the 'Iron Man of India' for his role in unifying the princely states.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_hist_004",
+      "question": "Who founded the Maurya Empire?",
+      "options": [
+        "Ashoka",
+        "Chandragupta Maurya",
+        "Chanakya",
+        "Bindusara"
+      ],
+      "answer": 1,
+      "explanation": "Chandragupta Maurya established the Maurya Empire with guidance from Chanakya.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_hist_005",
+      "question": "The Dandi March (Salt March) was led by whom?",
+      "options": [
+        "Bal Gangadhar Tilak",
+        "Jawaharlal Nehru",
+        "Lala Lajpat Rai",
+        "Mahatma Gandhi"
+      ],
+      "answer": 3,
+      "explanation": "Gandhi led the Salt March in 1930 to protest the salt tax.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_hist_006",
+      "question": "The Battle of Plassey was fought in which year?",
+      "options": [
+        "1761",
+        "1764",
+        "1757",
+        "1857"
+      ],
+      "answer": 2,
+      "explanation": "The Battle of Plassey was fought in 1757 between the British East India Company and Siraj-ud-Daulah.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_hist_007",
+      "question": "Who was the founder of the Mughal Empire in India?",
+      "options": [
+        "Babur",
+        "Aurangzeb",
+        "Humayun",
+        "Akbar"
+      ],
+      "answer": 0,
+      "explanation": "Babur founded the Mughal Empire in 1526 after the First Battle of Panipat.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_hist_008",
+      "question": "The Quit India Movement was launched in which year?",
+      "options": [
+        "1939",
+        "1942",
+        "1940",
+        "1945"
+      ],
+      "answer": 1,
+      "explanation": "The Quit India Movement was launched by Gandhi on August 8, 1942.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_hist_009",
+      "question": "Who was the last Viceroy of India?",
+      "options": [
+        "Lord Mountbatten",
+        "Lord Irwin",
+        "Lord Curzon",
+        "Lord Wavell"
+      ],
+      "answer": 0,
+      "explanation": "Lord Mountbatten was the last Viceroy of India (1947) and the first Governor-General of independent India.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_hist_010",
+      "question": "The Indus Valley Civilization was discovered in which year?",
+      "options": [
+        "1920",
+        "1925",
+        "1921",
+        "1922"
+      ],
+      "answer": 2,
+      "explanation": "Harappa, the first site of Indus Valley Civilization, was discovered in 1921 by Dayaram Sahni.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_hist_011",
+      "question": "Who established the Chola Empire?",
+      "options": [
+        "Kulottunga Chola I",
+        "Rajendra Chola I",
+        "Vijayalaya Chola",
+        "Rajaraja Chola I"
+      ],
+      "answer": 2,
+      "explanation": "Vijayalaya Chola founded the medieval Chola Empire in 848 CE.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_hist_012",
+      "question": "The Jallianwala Bagh massacre took place in which year?",
+      "options": [
+        "1917",
+        "1923",
+        "1921",
+        "1919"
+      ],
+      "answer": 3,
+      "explanation": "The Jallianwala Bagh massacre occurred on April 13, 1919, in Amritsar.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_hist_013",
+      "question": "Who was known as 'Netaji'?",
+      "options": [
+        "Lala Lajpat Rai",
+        "Chandra Shekhar Azad",
+        "Subhas Chandra Bose",
+        "Bhagat Singh"
+      ],
+      "answer": 2,
+      "explanation": "Subhas Chandra Bose was popularly known as 'Netaji' and founded the Indian National Army.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_hist_014",
+      "question": "The Simon Commission arrived in India in which year?",
+      "options": [
+        "1932",
+        "1928",
+        "1930",
+        "1926"
+      ],
+      "answer": 1,
+      "explanation": "The Simon Commission arrived in India in 1928 and was boycotted as it had no Indian members.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_hist_015",
+      "question": "Who wrote 'Discovery of India'?",
+      "options": [
+        "S. Radhakrishnan",
+        "Mahatma Gandhi",
+        "Rabindranath Tagore",
+        "Jawaharlal Nehru"
+      ],
+      "answer": 3,
+      "explanation": "Jawaharlal Nehru wrote 'Discovery of India' while imprisoned in Ahmednagar Fort (1942-1946).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_hist_016",
+      "question": "The Revolt of 1857 started from which place?",
+      "options": [
+        "Lucknow",
+        "Meerut",
+        "Delhi",
+        "Kanpur"
+      ],
+      "answer": 1,
+      "explanation": "The Revolt of 1857 began in Meerut on May 10, 1857.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_hist_017",
+      "question": "Who was the first Indian woman to become President of Indian National Congress?",
+      "options": [
+        "Sarojini Naidu",
+        "Annie Besant",
+        "Indira Gandhi",
+        "Vijaya Lakshmi Pandit"
+      ],
+      "answer": 1,
+      "explanation": "Annie Besant was the first woman president of INC in 1917.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_hist_018",
+      "question": "The Battle of Haldighati was fought between?",
+      "options": [
+        "Babur and Ibrahim Lodi",
+        "Akbar and Rana Pratap",
+        "Aurangzeb and Shivaji",
+        "Muhammad Ghori and Prithviraj"
+      ],
+      "answer": 1,
+      "explanation": "The Battle of Haldighati (1576) was fought between Akbar's forces and Maharana Pratap.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_hist_019",
+      "question": "Who gave the slogan 'Jai Hind'?",
+      "options": [
+        "Subhas Chandra Bose",
+        "Bhagat Singh",
+        "Lal Bahadur Shastri",
+        "Mahatma Gandhi"
+      ],
+      "answer": 0,
+      "explanation": "Subhas Chandra Bose popularized the slogan 'Jai Hind' as a greeting for the Indian National Army.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_hist_020",
+      "question": "The Khilafat Movement was led by?",
+      "options": [
+        "Khan Abdul Ghaffar Khan",
+        "Maulana Azad",
+        "Sir Syed Ahmed Khan",
+        "Ali Brothers"
+      ],
+      "answer": 3,
+      "explanation": "The Ali Brothers (Mohammad Ali and Shaukat Ali) led the Khilafat Movement (1919-1924).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_101",
+      "question": "Who founded the Indian National Congress in 1885?",
+      "options": [
+        "A.O. Hume",
+        "W.C. Bonnerjee",
+        "Dadabhai Naoroji",
+        "Surendranath Banerjee"
+      ],
+      "answer": 0,
+      "explanation": "Allan Octavian Hume founded the INC in 1885.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_102",
+      "question": "Who was the first President of the Indian National Congress?",
+      "options": [
+        "Badruddin Tyabji",
+        "A.O. Hume",
+        "W.C. Bonnerjee",
+        "Dadabhai Naoroji"
+      ],
+      "answer": 2,
+      "explanation": "W.C. Bonnerjee presided over the 1885 Bombay session.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_103",
+      "question": "In which year did the Partition of Bengal take place?",
+      "options": [
+        "1905",
+        "1911",
+        "1947",
+        "1919"
+      ],
+      "answer": 0,
+      "explanation": "Lord Curzon partitioned Bengal in 1905.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_104",
+      "question": "Who gave the slogan 'Swaraj is my birthright and I shall have it'?",
+      "options": [
+        "Gopal Krishna Gokhale",
+        "Bal Gangadhar Tilak",
+        "Lala Lajpat Rai",
+        "Bipin Chandra Pal"
+      ],
+      "answer": 1,
+      "explanation": "Tilak popularised this slogan.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_105",
+      "question": "The Non-Cooperation Movement was launched in which year?",
+      "options": [
+        "1930",
+        "1919",
+        "1942",
+        "1920"
+      ],
+      "answer": 3,
+      "explanation": "Gandhi launched it in 1920.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_106",
+      "question": "Which incident led Gandhi to call off the Non-Cooperation Movement in 1922?",
+      "options": [
+        "Moplah rebellion",
+        "Jallianwala Bagh massacre",
+        "Chauri Chaura incident",
+        "Kakori conspiracy"
+      ],
+      "answer": 2,
+      "explanation": "Violence at Chauri Chaura made Gandhi withdraw the movement.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_107",
+      "question": "Who founded the Arya Samaj?",
+      "options": [
+        "Raja Ram Mohan Roy",
+        "Swami Dayanand Saraswati",
+        "Keshab Chandra Sen",
+        "Swami Vivekananda"
+      ],
+      "answer": 1,
+      "explanation": "The Arya Samaj was founded in 1875.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_108",
+      "question": "Who founded the Brahmo Samaj?",
+      "options": [
+        "Dayanand Saraswati",
+        "Ishwar Chandra Vidyasagar",
+        "Raja Ram Mohan Roy",
+        "Debendranath Tagore"
+      ],
+      "answer": 2,
+      "explanation": "Ram Mohan Roy founded it in 1828.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_109",
+      "question": "Which Governor-General abolished Sati in 1829?",
+      "options": [
+        "Lord Dalhousie",
+        "Lord William Bentinck",
+        "Lord Curzon",
+        "Lord Canning"
+      ],
+      "answer": 1,
+      "explanation": "Bentinck banned Sati with Ram Mohan Roy's support.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_110",
+      "question": "The Doctrine of Lapse was introduced by which Governor-General?",
+      "options": [
+        "Lord Wellesley",
+        "Lord Dalhousie",
+        "Lord Cornwallis",
+        "Lord Ripon"
+      ],
+      "answer": 1,
+      "explanation": "Dalhousie used it to annex states like Jhansi and Satara.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_111",
+      "question": "In the First Battle of Panipat (1526), Babur defeated whom?",
+      "options": [
+        "Hemu",
+        "Sher Shah Suri",
+        "Ibrahim Lodi",
+        "Rana Sanga"
+      ],
+      "answer": 2,
+      "explanation": "Babur's victory founded the Mughal Empire.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_112",
+      "question": "The Third Battle of Panipat (1761) was fought between the Marathas and whom?",
+      "options": [
+        "Nadir Shah",
+        "Akbar",
+        "Babur",
+        "Ahmad Shah Abdali"
+      ],
+      "answer": 3,
+      "explanation": "Ahmad Shah Abdali defeated the Marathas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_113",
+      "question": "Which Gupta ruler is called the 'Napoleon of India'?",
+      "options": [
+        "Chandragupta I",
+        "Samudragupta",
+        "Chandragupta II",
+        "Skandagupta"
+      ],
+      "answer": 1,
+      "explanation": "Historian V.A. Smith gave him this title.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_114",
+      "question": "Which war made Emperor Ashoka embrace Buddhism?",
+      "options": [
+        "Battle of Hydaspes",
+        "Battle of Tarain",
+        "Battle of Talikota",
+        "Kalinga War"
+      ],
+      "answer": 3,
+      "explanation": "The bloodshed at Kalinga changed Ashoka.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_115",
+      "question": "Who founded the Vijayanagara Empire?",
+      "options": [
+        "Devaraya II",
+        "Krishnadeva Raya",
+        "Pulakeshin II",
+        "Harihara and Bukka"
+      ],
+      "answer": 3,
+      "explanation": "It was founded in 1336.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_116",
+      "question": "Who was the founder of Sikhism?",
+      "options": [
+        "Guru Tegh Bahadur",
+        "Guru Nanak Dev",
+        "Guru Arjan Dev",
+        "Guru Gobind Singh"
+      ],
+      "answer": 1,
+      "explanation": "Guru Nanak founded Sikhism in the 15th century.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_117",
+      "question": "Who founded the Khalsa in 1699?",
+      "options": [
+        "Guru Nanak Dev",
+        "Guru Gobind Singh",
+        "Guru Arjan Dev",
+        "Guru Har Gobind"
+      ],
+      "answer": 1,
+      "explanation": "The Khalsa was created at Anandpur Sahib.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_118",
+      "question": "Chhatrapati Shivaji was crowned in which year?",
+      "options": [
+        "1707",
+        "1674",
+        "1659",
+        "1680"
+      ],
+      "answer": 1,
+      "explanation": "Shivaji was crowned at Raigad in 1674.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_119",
+      "question": "Who led the Revolt of 1857 in Jhansi?",
+      "options": [
+        "Kunwar Singh",
+        "Begum Hazrat Mahal",
+        "Tantia Tope",
+        "Rani Lakshmibai"
+      ],
+      "answer": 3,
+      "explanation": "Rani Lakshmibai fought the British at Jhansi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_120",
+      "question": "Gandhi returned to India from South Africa in which year?",
+      "options": [
+        "1919",
+        "1910",
+        "1906",
+        "1915"
+      ],
+      "answer": 3,
+      "explanation": "He returned on 9 January 1915.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_121",
+      "question": "Gandhi's first satyagraha in India took place at which place in 1917?",
+      "options": [
+        "Kheda",
+        "Bardoli",
+        "Ahmedabad",
+        "Champaran"
+      ],
+      "answer": 3,
+      "explanation": "It supported indigo farmers in Bihar.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_122",
+      "question": "Bhagat Singh was executed in which year?",
+      "options": [
+        "1928",
+        "1931",
+        "1929",
+        "1935"
+      ],
+      "answer": 1,
+      "explanation": "He was hanged on 23 March 1931.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_123",
+      "question": "The Poona Pact of 1932 was signed between Gandhi and whom?",
+      "options": [
+        "Muhammad Ali Jinnah",
+        "B.R. Ambedkar",
+        "Subhas Chandra Bose",
+        "Jawaharlal Nehru"
+      ],
+      "answer": 1,
+      "explanation": "It concerned representation for depressed classes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_124",
+      "question": "The Cabinet Mission came to India in which year?",
+      "options": [
+        "1945",
+        "1942",
+        "1947",
+        "1946"
+      ],
+      "answer": 3,
+      "explanation": "It proposed a plan for transfer of power in 1946.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_125",
+      "question": "Who was the first and only Indian Governor-General of India?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Sardar Patel",
+        "Rajendra Prasad",
+        "C. Rajagopalachari"
+      ],
+      "answer": 3,
+      "explanation": "Rajagopalachari succeeded Mountbatten in 1948.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_126",
+      "question": "Which Delhi Sultan introduced market control reforms?",
+      "options": [
+        "Firoz Shah Tughlaq",
+        "Iltutmish",
+        "Balban",
+        "Alauddin Khalji"
+      ],
+      "answer": 3,
+      "explanation": "Alauddin fixed prices of goods in Delhi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_127",
+      "question": "Which Sultan shifted his capital from Delhi to Daulatabad?",
+      "options": [
+        "Alauddin Khalji",
+        "Muhammad bin Tughluq",
+        "Ibrahim Lodi",
+        "Qutb-ud-din Aibak"
+      ],
+      "answer": 1,
+      "explanation": "He moved the capital in 1327.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_128",
+      "question": "The Battle of Buxar was fought in which year?",
+      "options": [
+        "1761",
+        "1799",
+        "1757",
+        "1764"
+      ],
+      "answer": 3,
+      "explanation": "The British defeated an alliance of Mughal, Awadh and Bengal rulers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_129",
+      "question": "Who founded the Gadar Party in 1913?",
+      "options": [
+        "Lala Har Dayal",
+        "Bhagat Singh",
+        "Rash Behari Bose",
+        "Chandra Shekhar Azad"
+      ],
+      "answer": 0,
+      "explanation": "The Gadar Party was founded in the USA.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_130",
+      "question": "The Kakori train robbery of 1925 was led by whom?",
+      "options": [
+        "Udham Singh",
+        "Ram Prasad Bismil",
+        "Bhagat Singh",
+        "Sukhdev"
+      ],
+      "answer": 1,
+      "explanation": "Bismil led HRA revolutionaries at Kakori.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "mapsDir": "maps",
+  "distDir": "dist",
+  "maxPackBytes": 1000000
+}

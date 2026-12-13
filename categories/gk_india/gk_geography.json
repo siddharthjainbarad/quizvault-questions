@@ -1,0 +1,606 @@
+{
+  "id": "gk_geography",
+  "name": "Indian Geography",
+  "icon": "🗺️",
+  "color": "#99CCFF",
+  "questions": [
+    {
+      "id": "gk_geo_001",
+      "question": "What is the southernmost point of India (mainland)?",
+      "options": [
+        "Cape Comorin",
+        "Kanyakumari",
+        "Indira Point",
+        "Rameswaram"
+      ],
+      "answer": 1,
+      "explanation": "Kanyakumari is the southernmost point of mainland India; Indira Point is the southernmost point of the Indian territory (Nicobar).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geo_002",
+      "question": "Which is the largest state in India by area?",
+      "options": [
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "answer": 0,
+      "explanation": "Rajasthan is the largest state by area (342,239 sq km).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geo_003",
+      "question": "Which river is known as the 'Sorrow of Bihar'?",
+      "options": [
+        "Ganga",
+        "Yamuna",
+        "Kosi",
+        "Godavari"
+      ],
+      "answer": 2,
+      "explanation": "Kosi River is called the 'Sorrow of Bihar' due to frequent floods.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geo_004",
+      "question": "Which is the highest mountain peak in India?",
+      "options": [
+        "Kamet",
+        "K2 (Godwin-Austen)",
+        "Nanda Devi",
+        "Kangchenjunga"
+      ],
+      "answer": 3,
+      "explanation": "Kangchenjunga (8,586 m) is the highest peak located entirely within India.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_geo_005",
+      "question": "The Thar Desert is primarily located in which state?",
+      "options": [
+        "Haryana",
+        "Punjab",
+        "Gujarat",
+        "Rajasthan"
+      ],
+      "answer": 3,
+      "explanation": "Most of the Thar Desert lies in Rajasthan.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geo_006",
+      "question": "Which is the longest river in India?",
+      "options": [
+        "Brahmaputra",
+        "Narmada",
+        "Ganga",
+        "Godavari"
+      ],
+      "answer": 2,
+      "explanation": "Ganga is the longest river in India with a length of 2,525 km.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geo_007",
+      "question": "How many states share border with Bangladesh?",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Five states share border with Bangladesh: West Bengal, Tripura, Meghalaya, Mizoram, and Assam.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geo_008",
+      "question": "Which Indian state has the longest coastline?",
+      "options": [
+        "Andhra Pradesh",
+        "Gujarat",
+        "Maharashtra",
+        "Tamil Nadu"
+      ],
+      "answer": 1,
+      "explanation": "Gujarat has the longest coastline of about 1,600 km.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geo_009",
+      "question": "The Tropic of Cancer passes through how many Indian states?",
+      "options": [
+        "9",
+        "7",
+        "8",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Tropic of Cancer passes through 8 states: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, WB, Tripura, and Mizoram.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_geo_010",
+      "question": "Which is the smallest state in India by area?",
+      "options": [
+        "Goa",
+        "Nagaland",
+        "Tripura",
+        "Sikkim"
+      ],
+      "answer": 0,
+      "explanation": "Goa is the smallest state with an area of 3,702 sq km.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geo_011",
+      "question": "Chilika Lake is located in which state?",
+      "options": [
+        "Andhra Pradesh",
+        "West Bengal",
+        "Odisha",
+        "Tamil Nadu"
+      ],
+      "answer": 2,
+      "explanation": "Chilika Lake, Asia's largest brackish water lagoon, is in Odisha.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geo_012",
+      "question": "Which Indian state is known as 'Land of Five Rivers'?",
+      "options": [
+        "Uttarakhand",
+        "Punjab",
+        "Himachal Pradesh",
+        "Haryana"
+      ],
+      "answer": 1,
+      "explanation": "Punjab means 'Land of Five Rivers' - Sutlej, Beas, Ravi, Chenab, and Jhelum.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geo_013",
+      "question": "The Western Ghats are also known as?",
+      "options": [
+        "Siwalik",
+        "Sahyadri",
+        "Vindhya",
+        "Himadri"
+      ],
+      "answer": 1,
+      "explanation": "The Western Ghats are also known as Sahyadri Mountains.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geo_014",
+      "question": "Which is the largest coffee producing state in India?",
+      "options": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "answer": 1,
+      "explanation": "Karnataka produces about 70% of India's coffee.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geo_015",
+      "question": "The Sundarbans Delta is formed by which rivers?",
+      "options": [
+        "Ganga and Yamuna",
+        "Brahmaputra and Barak",
+        "Ganga and Brahmaputra",
+        "Godavari and Krishna"
+      ],
+      "answer": 2,
+      "explanation": "The Sundarbans is formed by the Ganga-Brahmaputra delta system.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geo_016",
+      "question": "Which Indian state is the largest producer of tea?",
+      "options": [
+        "West Bengal",
+        "Assam",
+        "Kerala",
+        "Tamil Nadu"
+      ],
+      "answer": 1,
+      "explanation": "Assam produces more than 50% of India's tea.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geo_017",
+      "question": "The Palk Strait separates India from which country?",
+      "options": [
+        "Sri Lanka",
+        "Myanmar",
+        "Indonesia",
+        "Maldives"
+      ],
+      "answer": 0,
+      "explanation": "The Palk Strait separates Tamil Nadu (India) from Sri Lanka.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geo_018",
+      "question": "Which is the wettest place in India?",
+      "options": [
+        "Mahabaleshwar",
+        "Mawsynram",
+        "Cherrapunji",
+        "Agumbe"
+      ],
+      "answer": 1,
+      "explanation": "Mawsynram in Meghalaya receives the highest rainfall in India.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geo_019",
+      "question": "The Narmada river flows into which body of water?",
+      "options": [
+        "Gulf of Khambhat",
+        "Bay of Bengal",
+        "Indian Ocean",
+        "Arabian Sea"
+      ],
+      "answer": 3,
+      "explanation": "Narmada flows westward and drains into the Arabian Sea.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geo_020",
+      "question": "Which Indian city is known as the 'Silicon Valley of India'?",
+      "options": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai",
+        "Pune"
+      ],
+      "answer": 0,
+      "explanation": "Bengaluru is known as the Silicon Valley of India due to its IT industry.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_101",
+      "question": "Which Indian state has the largest population?",
+      "options": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Bihar",
+        "West Bengal"
+      ],
+      "answer": 0,
+      "explanation": "Uttar Pradesh is India's most populous state.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_102",
+      "question": "Which river is known as the 'Dakshin Ganga'?",
+      "options": [
+        "Godavari",
+        "Mahanadi",
+        "Krishna",
+        "Kaveri"
+      ],
+      "answer": 0,
+      "explanation": "The Godavari is the longest river of peninsular India.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_103",
+      "question": "Which is the largest freshwater lake in India?",
+      "options": [
+        "Dal Lake",
+        "Wular Lake",
+        "Chilika Lake",
+        "Loktak Lake"
+      ],
+      "answer": 1,
+      "explanation": "Wular Lake is in Jammu and Kashmir.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_104",
+      "question": "Indian Standard Time is based on which longitude?",
+      "options": [
+        "75.5 degrees E",
+        "80 degrees E",
+        "82.5 degrees E",
+        "90 degrees E"
+      ],
+      "answer": 2,
+      "explanation": "The meridian passes near Mirzapur.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_105",
+      "question": "Which state is called the 'Spice Garden of India'?",
+      "options": [
+        "Kerala",
+        "Goa",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "answer": 0,
+      "explanation": "Kerala is famous for pepper and cardamom.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_106",
+      "question": "Loktak Lake, known for floating phumdis, is in which state?",
+      "options": [
+        "Mizoram",
+        "Meghalaya",
+        "Manipur",
+        "Assam"
+      ],
+      "answer": 2,
+      "explanation": "Loktak has the floating Keibul Lamjao park.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_107",
+      "question": "Kaziranga National Park is famous for which animal?",
+      "options": [
+        "Asiatic lion",
+        "One-horned rhinoceros",
+        "Snow leopard",
+        "Bengal tiger"
+      ],
+      "answer": 1,
+      "explanation": "Kaziranga in Assam protects the one-horned rhino.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_108",
+      "question": "Gir National Park is the home of which animal?",
+      "options": [
+        "One-horned rhinoceros",
+        "Wild ass",
+        "Asiatic lion",
+        "Red panda"
+      ],
+      "answer": 2,
+      "explanation": "Gir in Gujarat is the last home of Asiatic lions.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_109",
+      "question": "Jim Corbett National Park is located in which state?",
+      "options": [
+        "Uttarakhand",
+        "Madhya Pradesh",
+        "Uttar Pradesh",
+        "Himachal Pradesh"
+      ],
+      "answer": 0,
+      "explanation": "It is India's oldest national park (1936).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_110",
+      "question": "Which pass connects Srinagar and Leh?",
+      "options": [
+        "Shipki La",
+        "Nathu La",
+        "Rohtang Pass",
+        "Zoji La"
+      ],
+      "answer": 3,
+      "explanation": "Zoji La lies on the Srinagar-Leh highway.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_111",
+      "question": "Which is the highest dam in India?",
+      "options": [
+        "Tehri Dam",
+        "Bhakra Dam",
+        "Hirakud Dam",
+        "Sardar Sarovar Dam"
+      ],
+      "answer": 0,
+      "explanation": "Tehri Dam on the Bhagirathi is about 260 m tall.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_112",
+      "question": "Which is the longest dam in India?",
+      "options": [
+        "Bhakra Dam",
+        "Tehri Dam",
+        "Nagarjuna Sagar Dam",
+        "Hirakud Dam"
+      ],
+      "answer": 3,
+      "explanation": "Hirakud on the Mahanadi is about 25 km long.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_113",
+      "question": "The Siachen Glacier lies in which mountain range?",
+      "options": [
+        "Zanskar",
+        "Pir Panjal",
+        "Shivalik",
+        "Karakoram"
+      ],
+      "answer": 3,
+      "explanation": "Siachen is in the eastern Karakoram.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_114",
+      "question": "India's only active volcano, Barren Island, is in which territory?",
+      "options": [
+        "Lakshadweep",
+        "Andaman and Nicobar Islands",
+        "Puducherry",
+        "Daman and Diu"
+      ],
+      "answer": 1,
+      "explanation": "Barren Island is in the Andaman Sea.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_115",
+      "question": "The Ten Degree Channel separates which islands?",
+      "options": [
+        "Minicoy and Amindivi",
+        "Lakshadweep and Maldives",
+        "Andaman and Nicobar",
+        "India and Sri Lanka"
+      ],
+      "answer": 2,
+      "explanation": "It lies between Little Andaman and Car Nicobar.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_116",
+      "question": "The Brahmaputra is known by what name in Tibet?",
+      "options": [
+        "Siang",
+        "Jamuna",
+        "Dihang",
+        "Yarlung Tsangpo"
+      ],
+      "answer": 3,
+      "explanation": "It flows east across Tibet before entering India.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_117",
+      "question": "Which plateau is called the 'mineral storehouse of India'?",
+      "options": [
+        "Deccan Plateau",
+        "Meghalaya Plateau",
+        "Malwa Plateau",
+        "Chota Nagpur Plateau"
+      ],
+      "answer": 3,
+      "explanation": "It is rich in coal, iron and mica.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_118",
+      "question": "The Mahanadi river originates in which state?",
+      "options": [
+        "Odisha",
+        "Madhya Pradesh",
+        "Chhattisgarh",
+        "Jharkhand"
+      ],
+      "answer": 2,
+      "explanation": "It rises near Sihawa in Chhattisgarh.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_119",
+      "question": "Which city is known as the 'Pink City'?",
+      "options": [
+        "Jodhpur",
+        "Bikaner",
+        "Udaipur",
+        "Jaipur"
+      ],
+      "answer": 3,
+      "explanation": "Jaipur's buildings were painted pink in 1876.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_120",
+      "question": "Which city is known as the 'City of Lakes'?",
+      "options": [
+        "Bhopal",
+        "Udaipur",
+        "Nainital",
+        "Srinagar"
+      ],
+      "answer": 1,
+      "explanation": "Udaipur is famous for Lake Pichola and Fateh Sagar.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_121",
+      "question": "Which is the highest peak in the Western Ghats?",
+      "options": [
+        "Anamudi",
+        "Kalsubai",
+        "Doddabetta",
+        "Mullayanagiri"
+      ],
+      "answer": 0,
+      "explanation": "Anamudi in Kerala is 2,695 m high.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_122",
+      "question": "Nathu La pass connects Sikkim with which region?",
+      "options": [
+        "Bhutan",
+        "Bangladesh",
+        "Tibet",
+        "Nepal"
+      ],
+      "answer": 2,
+      "explanation": "Nathu La is on the old Silk Route to Tibet.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_123",
+      "question": "Jog Falls is formed by which river?",
+      "options": [
+        "Krishna",
+        "Tungabhadra",
+        "Sharavathi",
+        "Kaveri"
+      ],
+      "answer": 2,
+      "explanation": "Jog Falls is in Karnataka.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_124",
+      "question": "Dal Lake is located in which city?",
+      "options": [
+        "Leh",
+        "Jammu",
+        "Shimla",
+        "Srinagar"
+      ],
+      "answer": 3,
+      "explanation": "Dal Lake is famous for houseboats.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_125",
+      "question": "Kanha National Park is located in which state?",
+      "options": [
+        "Chhattisgarh",
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Odisha"
+      ],
+      "answer": 2,
+      "explanation": "Kanha is a major tiger reserve.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_126",
+      "question": "Which Indian state has the highest population density?",
+      "options": [
+        "Bihar",
+        "Uttar Pradesh",
+        "West Bengal",
+        "Kerala"
+      ],
+      "answer": 0,
+      "explanation": "Bihar has the highest population density among states.",
+      "difficulty": "medium"
+    }
+  ]
+}

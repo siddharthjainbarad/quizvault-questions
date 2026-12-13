@@ -1,0 +1,606 @@
+{
+  "id": "music_pop_rock",
+  "name": "Pop & Rock",
+  "icon": "🎸",
+  "color": "#AB47BC",
+  "questions": [
+    {
+      "id": "music_pop_rock_101",
+      "question": "Who is known as the 'King of Pop'?",
+      "options": [
+        "Prince",
+        "Justin Timberlake",
+        "Michael Jackson",
+        "Elvis Presley"
+      ],
+      "answer": 2,
+      "explanation": "His album Thriller is the best-selling ever.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_102",
+      "question": "Who is known as the 'Queen of Pop'?",
+      "options": [
+        "Lady Gaga",
+        "Madonna",
+        "Beyonce",
+        "Britney Spears"
+      ],
+      "answer": 1,
+      "explanation": "She has sold over 300 million records.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_103",
+      "question": "Which band recorded 'Bohemian Rhapsody'?",
+      "options": [
+        "Pink Floyd",
+        "The Beatles",
+        "Queen",
+        "Led Zeppelin"
+      ],
+      "answer": 2,
+      "explanation": "It was released in 1975.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_104",
+      "question": "The Beatles came from which city?",
+      "options": [
+        "Birmingham",
+        "London",
+        "Manchester",
+        "Liverpool"
+      ],
+      "answer": 3,
+      "explanation": "They formed in 1960.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_105",
+      "question": "Who is known as the 'King of Rock and Roll'?",
+      "options": [
+        "Elvis Presley",
+        "Buddy Holly",
+        "Little Richard",
+        "Chuck Berry"
+      ],
+      "answer": 0,
+      "explanation": "His home was Graceland.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_106",
+      "question": "What was Taylor Swift's record-breaking 2023-24 tour called?",
+      "options": [
+        "Reputation Tour",
+        "1989 World Tour",
+        "Midnights Tour",
+        "The Eras Tour"
+      ],
+      "answer": 3,
+      "explanation": "It is the highest-grossing tour ever.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_107",
+      "question": "Who sang 'Shape of You'?",
+      "options": [
+        "Ed Sheeran",
+        "Shawn Mendes",
+        "Sam Smith",
+        "Justin Bieber"
+      ],
+      "answer": 0,
+      "explanation": "It was released in 2017.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_108",
+      "question": "Who sang 'Rolling in the Deep' and 'Hello'?",
+      "options": [
+        "Adele",
+        "Sia",
+        "Amy Winehouse",
+        "Rihanna"
+      ],
+      "answer": 0,
+      "explanation": "Her albums are named after her age.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_109",
+      "question": "Which singer recorded 'Despacito' with Daddy Yankee?",
+      "options": [
+        "Luis Fonsi",
+        "Ricky Martin",
+        "Enrique Iglesias",
+        "J Balvin"
+      ],
+      "answer": 0,
+      "explanation": "It was released in 2017.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_110",
+      "question": "K-pop group BTS comes from which country?",
+      "options": [
+        "China",
+        "South Korea",
+        "Japan",
+        "Thailand"
+      ],
+      "answer": 1,
+      "explanation": "BTS formed in 2013.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_111",
+      "question": "Which artist released 'Gangnam Style'?",
+      "options": [
+        "G-Dragon",
+        "Big Bang",
+        "PSY",
+        "BTS"
+      ],
+      "answer": 2,
+      "explanation": "It was the first YouTube video to reach 1 billion views.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_112",
+      "question": "Bob Marley is most associated with which genre?",
+      "options": [
+        "Jazz",
+        "Blues",
+        "Reggae",
+        "Hip hop"
+      ],
+      "answer": 2,
+      "explanation": "He was from Jamaica.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_113",
+      "question": "Who was the lead singer of Queen?",
+      "options": [
+        "Mick Jagger",
+        "Freddie Mercury",
+        "Robert Plant",
+        "Brian May"
+      ],
+      "answer": 1,
+      "explanation": "He was born in Zanzibar.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_114",
+      "question": "Which artist released the album 'Purple Rain'?",
+      "options": [
+        "David Bowie",
+        "Michael Jackson",
+        "Prince",
+        "Stevie Wonder"
+      ],
+      "answer": 2,
+      "explanation": "It was also a 1984 film.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_115",
+      "question": "Which singer-songwriter won the Nobel Prize in Literature in 2016?",
+      "options": [
+        "Bob Dylan",
+        "Leonard Cohen",
+        "Bruce Springsteen",
+        "Paul McCartney"
+      ],
+      "answer": 0,
+      "explanation": "He was honoured for his song lyrics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_116",
+      "question": "Who has won the most Grammy Awards?",
+      "options": [
+        "Taylor Swift",
+        "Quincy Jones",
+        "Georg Solti",
+        "Beyonce"
+      ],
+      "answer": 3,
+      "explanation": "She has won 35.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_117",
+      "question": "Which band released 'Smells Like Teen Spirit'?",
+      "options": [
+        "Foo Fighters",
+        "Pearl Jam",
+        "Nirvana",
+        "Green Day"
+      ],
+      "answer": 2,
+      "explanation": "Kurt Cobain was its singer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_118",
+      "question": "Which band recorded 'Stairway to Heaven'?",
+      "options": [
+        "Black Sabbath",
+        "Led Zeppelin",
+        "The Rolling Stones",
+        "Deep Purple"
+      ],
+      "answer": 1,
+      "explanation": "It was released in 1971.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_119",
+      "question": "Which band recorded 'Hotel California'?",
+      "options": [
+        "The Doors",
+        "Fleetwood Mac",
+        "Lynyrd Skynyrd",
+        "Eagles"
+      ],
+      "answer": 3,
+      "explanation": "It was released in 1976.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_120",
+      "question": "Rock band AC/DC comes from which country?",
+      "options": [
+        "Canada",
+        "UK",
+        "Australia",
+        "USA"
+      ],
+      "answer": 2,
+      "explanation": "They formed in Sydney in 1973.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_121",
+      "question": "ABBA comes from which country?",
+      "options": [
+        "Finland",
+        "Denmark",
+        "Norway",
+        "Sweden"
+      ],
+      "answer": 3,
+      "explanation": "They won Eurovision in 1974.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_122",
+      "question": "With which song did ABBA win Eurovision in 1974?",
+      "options": [
+        "Dancing Queen",
+        "Mamma Mia",
+        "Fernando",
+        "Waterloo"
+      ],
+      "answer": 3,
+      "explanation": "The contest was held in Brighton.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_123",
+      "question": "Who sang 'Blinding Lights'?",
+      "options": [
+        "Post Malone",
+        "The Weeknd",
+        "Drake",
+        "Bruno Mars"
+      ],
+      "answer": 1,
+      "explanation": "It is one of Spotify's most-streamed songs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_124",
+      "question": "Who is the lead singer of The Rolling Stones?",
+      "options": [
+        "Mick Jagger",
+        "Bono",
+        "Keith Richards",
+        "Roger Daltrey"
+      ],
+      "answer": 0,
+      "explanation": "The band formed in 1962.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_125",
+      "question": "Bono is the lead singer of which band?",
+      "options": [
+        "Oasis",
+        "Radiohead",
+        "U2",
+        "Coldplay"
+      ],
+      "answer": 2,
+      "explanation": "U2 is from Dublin.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_126",
+      "question": "Chris Martin is the lead singer of which band?",
+      "options": [
+        "Keane",
+        "Snow Patrol",
+        "The Killers",
+        "Coldplay"
+      ],
+      "answer": 3,
+      "explanation": "Their hits include 'Yellow'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_127",
+      "question": "Which singer is known as 'Lady Gaga'?",
+      "options": [
+        "Alecia Moore",
+        "Robyn Fenty",
+        "Stefani Germanotta",
+        "Katy Hudson"
+      ],
+      "answer": 2,
+      "explanation": "Robyn Fenty is Rihanna.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_128",
+      "question": "Which rapper's real name is Marshall Mathers?",
+      "options": [
+        "Jay-Z",
+        "Eminem",
+        "50 Cent",
+        "Snoop Dogg"
+      ],
+      "answer": 1,
+      "explanation": "His alter ego is Slim Shady.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_129",
+      "question": "Which Pink Floyd album has a prism on its cover?",
+      "options": [
+        "The Dark Side of the Moon",
+        "Animals",
+        "The Wall",
+        "Wish You Were Here"
+      ],
+      "answer": 0,
+      "explanation": "It charted for over 900 weeks.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_130",
+      "question": "What does 'K-pop' stand for?",
+      "options": [
+        "Karaoke pop",
+        "Kids pop",
+        "Kinetic pop",
+        "Korean pop"
+      ],
+      "answer": 3,
+      "explanation": "K-pop is a global music genre.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_131",
+      "question": "Which band released the album 'The Dark Side of the Moon' in 1973?",
+      "options": [
+        "Led Zeppelin",
+        "The Who",
+        "Genesis",
+        "Pink Floyd"
+      ],
+      "answer": 3,
+      "explanation": "It stayed on the US Billboard 200 chart for more than 900 weeks.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_132",
+      "question": "What was Freddie Mercury's birth name?",
+      "options": [
+        "Gordon Sumner",
+        "David Jones",
+        "Farrokh Bulsara",
+        "Reginald Dwight"
+      ],
+      "answer": 2,
+      "explanation": "The others are the birth names of Elton John, Sting and David Bowie.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_133",
+      "question": "Which singer was born Stefani Germanotta?",
+      "options": [
+        "Katy Perry",
+        "Pink",
+        "Lady Gaga",
+        "Madonna"
+      ],
+      "answer": 2,
+      "explanation": "She took her stage name from the Queen song 'Radio Ga Ga'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_134",
+      "question": "Which guitarist played a famous Fender Stratocaster nicknamed 'Blackie'?",
+      "options": [
+        "Eric Clapton",
+        "Jimi Hendrix",
+        "Jimmy Page",
+        "Keith Richards"
+      ],
+      "answer": 0,
+      "explanation": "Clapton built it from parts of three 1950s Stratocasters.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_135",
+      "question": "Which band released the album 'Abbey Road' in 1969?",
+      "options": [
+        "The Rolling Stones",
+        "The Beatles",
+        "The Kinks",
+        "The Who"
+      ],
+      "answer": 1,
+      "explanation": "'Abbey Road' is named after the London street where EMI's studios stand.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_136",
+      "question": "Which band recorded the 1987 hit 'Sweet Child O' Mine'?",
+      "options": [
+        "Bon Jovi",
+        "Def Leppard",
+        "Guns N' Roses",
+        "Aerosmith"
+      ],
+      "answer": 2,
+      "explanation": "It appeared on Guns N' Roses' debut album 'Appetite for Destruction'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_137",
+      "question": "Which British band released the song 'Wonderwall' in 1995?",
+      "options": [
+        "Blur",
+        "Pulp",
+        "Radiohead",
+        "Oasis"
+      ],
+      "answer": 3,
+      "explanation": "'Wonderwall' was written by Noel Gallagher and sung by his brother Liam.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_138",
+      "question": "Who released the 1984 album 'Born in the U.S.A.'?",
+      "options": [
+        "Bruce Springsteen",
+        "Bob Seger",
+        "Tom Petty",
+        "John Mellencamp"
+      ],
+      "answer": 0,
+      "explanation": "'Born in the U.S.A.' was Bruce Springsteen's seventh studio album.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_139",
+      "question": "Which band recorded the rock classic 'Smoke on the Water'?",
+      "options": [
+        "Black Sabbath",
+        "Deep Purple",
+        "Uriah Heep",
+        "Rainbow"
+      ],
+      "answer": 1,
+      "explanation": "The song recalls a 1971 fire at the casino in Montreux, Switzerland.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_140",
+      "question": "What was David Bowie's birth name?",
+      "options": [
+        "David Bowman",
+        "David Robert Jones",
+        "David Evans",
+        "David Hughes"
+      ],
+      "answer": 1,
+      "explanation": "Bowie changed his name to avoid confusion with Davy Jones of the Monkees.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_141",
+      "question": "Phil Collins was the drummer and later lead singer of which band?",
+      "options": [
+        "Yes",
+        "Supertramp",
+        "Genesis",
+        "Queen"
+      ],
+      "answer": 2,
+      "explanation": "Collins became Genesis' lead singer after Peter Gabriel left in 1975.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_142",
+      "question": "Who replaced Bon Scott as the lead singer of AC/DC in 1980?",
+      "options": [
+        "Dave Evans",
+        "Axl Rose",
+        "Ian Gillan",
+        "Brian Johnson"
+      ],
+      "answer": 3,
+      "explanation": "Brian Johnson debuted on AC/DC's 1980 album 'Back in Black'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_143",
+      "question": "Which band released the 1977 album 'Rumours'?",
+      "options": [
+        "Fleetwood Mac",
+        "Eagles",
+        "The Doobie Brothers",
+        "Steely Dan"
+      ],
+      "answer": 0,
+      "explanation": "'Rumours' was recorded amid break-ups within Fleetwood Mac.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_144",
+      "question": "What was Elton John's birth name?",
+      "options": [
+        "Gordon Sumner",
+        "Paul Hewson",
+        "Declan MacManus",
+        "Reginald Kenneth Dwight"
+      ],
+      "answer": 3,
+      "explanation": "Elton John was born Reginald Kenneth Dwight in Pinner, England, in 1947.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_145",
+      "question": "Sting was the lead singer and bassist of which band?",
+      "options": [
+        "The Clash",
+        "The Police",
+        "Dire Straits",
+        "The Cure"
+      ],
+      "answer": 1,
+      "explanation": "Sting fronted The Police from 1977 until the band split in the 1980s.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_146",
+      "question": "Which Irish band released the 1994 song 'Zombie'?",
+      "options": [
+        "U2",
+        "The Corrs",
+        "The Cranberries",
+        "Thin Lizzy"
+      ],
+      "answer": 2,
+      "explanation": "'Zombie' was written by Dolores O'Riordan of The Cranberries.",
+      "difficulty": "hard"
+    }
+  ]
+}

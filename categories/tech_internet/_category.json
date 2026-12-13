@@ -1,0 +1,13 @@
+{
+  "id": "tech_internet",
+  "name": "Tech & Internet",
+  "description": "Tech giants, gadgets, the internet and computing basics",
+  "icon": "💻",
+  "color": "#455A64",
+  "requiredLevel": 9,
+  "questionTimerSeconds": 10,
+  "pointsPerQuestion": 10,
+  "order": 13,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

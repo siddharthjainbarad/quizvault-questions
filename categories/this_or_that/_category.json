@@ -1,0 +1,13 @@
+{
+  "id": "this_or_that",
+  "name": "This or That",
+  "description": "Choose between two options! Test your knowledge with quick comparison questions about animals, tech, geography, and more.",
+  "icon": "↔️",
+  "color": "#ff6b9d",
+  "requiredLevel": 3,
+  "questionTimerSeconds": 10,
+  "pointsPerQuestion": 10,
+  "order": 2,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 2
+}

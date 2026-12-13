@@ -1,0 +1,710 @@
+{
+  "id": "flag_africa",
+  "name": "Africa",
+  "icon": "🌍",
+  "color": "#4CAF50",
+  "questions": [
+    {
+      "id": "flag_africa_001",
+      "question": "🇿🇦",
+      "options": [
+        "South Africa",
+        "Nigeria",
+        "Zimbabwe",
+        "Kenya"
+      ],
+      "answer": 0,
+      "explanation": "Multicolor Y-shape — South Africa.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_002",
+      "question": "🇪🇬",
+      "options": [
+        "Morocco",
+        "Egypt",
+        "Algeria",
+        "Sudan"
+      ],
+      "answer": 1,
+      "explanation": "Red, white, black with eagle — Egypt.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_africa_003",
+      "question": "🇳🇬",
+      "options": [
+        "Nigeria",
+        "Ghana",
+        "Kenya",
+        "Zambia"
+      ],
+      "answer": 0,
+      "explanation": "Green, white, green vertical stripes — Nigeria.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_africa_004",
+      "question": "🇰🇪",
+      "options": [
+        "Tanzania",
+        "Uganda",
+        "Kenya",
+        "Ethiopia"
+      ],
+      "answer": 2,
+      "explanation": "Black, red, green with shield — Kenya.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_005",
+      "question": "🇬🇭",
+      "options": [
+        "Ghana",
+        "Cameroon",
+        "Ethiopia",
+        "Senegal"
+      ],
+      "answer": 0,
+      "explanation": "Red, yellow, green with black star — Ghana.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_africa_006",
+      "question": "🇲🇦",
+      "options": [
+        "Tunisia",
+        "Algeria",
+        "Libya",
+        "Morocco"
+      ],
+      "answer": 3,
+      "explanation": "Red with green star — Morocco.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_africa_007",
+      "question": "🇪🇹",
+      "options": [
+        "Cameroon",
+        "Ghana",
+        "Sudan",
+        "Ethiopia"
+      ],
+      "answer": 3,
+      "explanation": "Green, yellow, red with blue star — Ethiopia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_008",
+      "question": "🇹🇿",
+      "options": [
+        "Zambia",
+        "Tanzania",
+        "Kenya",
+        "Uganda"
+      ],
+      "answer": 1,
+      "explanation": "Diagonal green and blue with yellow stripes — Tanzania.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_009",
+      "question": "🇺🇬",
+      "options": [
+        "Kenya",
+        "Rwanda",
+        "Tanzania",
+        "Uganda"
+      ],
+      "answer": 3,
+      "explanation": "Black, yellow, red stripes with crane — Uganda.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_010",
+      "question": "🇸🇳",
+      "options": [
+        "Cameroon",
+        "Mali",
+        "Senegal",
+        "Guinea"
+      ],
+      "answer": 2,
+      "explanation": "Green, yellow, red with star — Senegal.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_africa_011",
+      "question": "🇩🇿",
+      "options": [
+        "Pakistan",
+        "Tunisia",
+        "Algeria",
+        "Turkey"
+      ],
+      "answer": 2,
+      "explanation": "Green and white with a red star and crescent — Algeria.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_012",
+      "question": "🇦🇴",
+      "options": [
+        "Mozambique",
+        "China",
+        "Angola",
+        "Vietnam"
+      ],
+      "answer": 2,
+      "explanation": "Red and black with a machete, gear, and star — Angola.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_013",
+      "question": "🇧🇼",
+      "options": [
+        "Lesotho",
+        "Botswana",
+        "Estonia",
+        "Argentina"
+      ],
+      "answer": 1,
+      "explanation": "Light blue with a black horizontal stripe trimmed in white — Botswana.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_014",
+      "question": "🇨🇲",
+      "options": [
+        "Cameroon",
+        "Mali",
+        "Ghana",
+        "Senegal"
+      ],
+      "answer": 0,
+      "explanation": "Green, red, and yellow vertical stripes with a yellow star — Cameroon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_africa_015",
+      "question": "🇹🇩",
+      "options": [
+        "Chad",
+        "France",
+        "Andorra",
+        "Romania"
+      ],
+      "answer": 0,
+      "explanation": "Blue, yellow, and red vertical stripes — Chad.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_016",
+      "question": "🇨🇩",
+      "options": [
+        "Somalia",
+        "Congo",
+        "Angola",
+        "DR Congo"
+      ],
+      "answer": 3,
+      "explanation": "Sky blue with a red diagonal stripe and a yellow star — Democratic Republic of the Congo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_017",
+      "question": "🇩🇯",
+      "options": [
+        "Djibouti",
+        "Comoros",
+        "Somalia",
+        "Philippines"
+      ],
+      "answer": 0,
+      "explanation": "Light blue and green with a white triangle and a red star — Djibouti.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_018",
+      "question": "🇬🇶",
+      "options": [
+        "Rwanda",
+        "Gabon",
+        "Equatorial Guinea",
+        "Sierra Leone"
+      ],
+      "answer": 2,
+      "explanation": "Green, white, and red stripes with a blue triangle and coat of arms — Equatorial Guinea.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_019",
+      "question": "🇸🇿",
+      "options": [
+        "Lesotho",
+        "South Africa",
+        "Eswatini",
+        "Kenya"
+      ],
+      "answer": 2,
+      "explanation": "Blue, yellow, and red stripes with a large shield — Eswatini (formerly Swaziland).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_020",
+      "question": "🇬🇦",
+      "options": [
+        "Sierra Leone",
+        "Russia",
+        "Armenia",
+        "Gabon"
+      ],
+      "answer": 3,
+      "explanation": "Green, yellow, and blue horizontal stripes — Gabon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_021",
+      "question": "🇬🇲",
+      "options": [
+        "Uzbekistan",
+        "Comoros",
+        "Gambia",
+        "Kenya"
+      ],
+      "answer": 2,
+      "explanation": "Red, blue, and green stripes separated by white fimbriations — The Gambia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_022",
+      "question": "🇬🇳",
+      "options": [
+        "Guinea",
+        "Senegal",
+        "Cameroon",
+        "Mali"
+      ],
+      "answer": 0,
+      "explanation": "Red, yellow, and green vertical stripes — Guinea.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_africa_023",
+      "question": "🇱🇸",
+      "options": [
+        "Botswana",
+        "Argentina",
+        "Lesotho",
+        "Sierra Leone"
+      ],
+      "answer": 2,
+      "explanation": "Blue, white, and green stripes with a black Basotho hat — Lesotho.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_024",
+      "question": "🇱🇷",
+      "options": [
+        "USA",
+        "Malaysia",
+        "Liberia",
+        "Puerto Rico"
+      ],
+      "answer": 2,
+      "explanation": "Stripes with a blue square and a single white star — Liberia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_025",
+      "question": "🇱🇾",
+      "options": [
+        "Syria",
+        "Sudan",
+        "Jordan",
+        "Libya"
+      ],
+      "answer": 3,
+      "explanation": "Red, black, and green stripes with a white crescent and star — Libya.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_026",
+      "question": "🇲🇬",
+      "options": [
+        "Monaco",
+        "Madagascar",
+        "Belarus",
+        "Poland"
+      ],
+      "answer": 1,
+      "explanation": "White vertical band with red and green horizontal bands — Madagascar.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_027",
+      "question": "🇲🇱",
+      "options": [
+        "Mali",
+        "Cameroon",
+        "Guinea",
+        "Senegal"
+      ],
+      "answer": 0,
+      "explanation": "Green, yellow, and red vertical stripes — Mali.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_africa_028",
+      "question": "🇲🇺",
+      "options": [
+        "Estonia",
+        "Germany",
+        "Gabon",
+        "Mauritius"
+      ],
+      "answer": 3,
+      "explanation": "Red, blue, yellow, and green horizontal stripes — Mauritius.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_029",
+      "question": "🇲🇿",
+      "options": [
+        "Mozambique",
+        "Angola",
+        "South Sudan",
+        "Zimbabwe"
+      ],
+      "answer": 0,
+      "explanation": "Green, black, and yellow stripes with a red triangle featuring a star, book, and AK-47 — Mozambique.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_030",
+      "question": "🇳🇦",
+      "options": [
+        "Tanzania",
+        "Namibia",
+        "Saint Kitts and Nevis",
+        "Trinidad and Tobago"
+      ],
+      "answer": 1,
+      "explanation": "Blue and green triangles separated by a red diagonal stripe with a golden sun — Namibia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_031",
+      "question": "🇷🇼",
+      "options": [
+        "Rwanda",
+        "Ecuador",
+        "Gabon",
+        "Colombia"
+      ],
+      "answer": 0,
+      "explanation": "Blue, yellow, and green stripes with a yellow sun — Rwanda.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_032",
+      "question": "🇸🇱",
+      "options": [
+        "Hungary",
+        "Bulgaria",
+        "Gabon",
+        "Sierra Leone"
+      ],
+      "answer": 3,
+      "explanation": "Green, white, and blue horizontal stripes — Sierra Leone.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_033",
+      "question": "🇸🇸",
+      "options": [
+        "South Sudan",
+        "Sudan",
+        "Kenya",
+        "Ethiopia"
+      ],
+      "answer": 0,
+      "explanation": "Black, red, and green stripes with a blue triangle and a yellow star — South Sudan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_034",
+      "question": "🇹🇳",
+      "options": [
+        "Algeria",
+        "Tunisia",
+        "Turkey",
+        "Singapore"
+      ],
+      "answer": 1,
+      "explanation": "Red field with a central white disc containing a red star and crescent — Tunisia.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_africa_035",
+      "question": "🇿🇼",
+      "options": [
+        "Guyana",
+        "Zimbabwe",
+        "Zambia",
+        "Mozambique"
+      ],
+      "answer": 1,
+      "explanation": "Seven horizontal stripes with a white triangle containing a red star and the Zimbabwe Bird — Zimbabwe.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_036",
+      "question": "🇧🇯",
+      "options": [
+        "Ghana",
+        "Cameroon",
+        "Benin",
+        "Ethiopia"
+      ],
+      "answer": 2,
+      "explanation": "Two horizontal yellow and red bands and a vertical green band — Benin.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_037",
+      "question": "🇧🇫",
+      "options": [
+        "Vietnam",
+        "Suriname",
+        "Cameroon",
+        "Burkina Faso"
+      ],
+      "answer": 3,
+      "explanation": "Red and green horizontal bands with a yellow star — Burkina Faso.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_038",
+      "question": "🇨🇻",
+      "options": [
+        "Brazil",
+        "Cabo Verde",
+        "European Union",
+        "USA"
+      ],
+      "answer": 1,
+      "explanation": "Blue field with a red and white stripe and a circle of ten yellow stars — Cabo Verde.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_039",
+      "question": "🇨🇫",
+      "options": [
+        "Gambia",
+        "Central African Republic",
+        "Thailand",
+        "Comoros"
+      ],
+      "answer": 1,
+      "explanation": "Blue, white, green, and yellow stripes with a red vertical stripe and a yellow star — Central African Republic.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_040",
+      "question": "🇨🇮",
+      "options": [
+        "Italy",
+        "Ireland",
+        "Ivory Coast",
+        "Niger"
+      ],
+      "answer": 2,
+      "explanation": "Orange, white, and green vertical stripes — Ivory Coast.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_africa_041",
+      "question": "🇲🇼",
+      "options": [
+        "Kenya",
+        "Malawi",
+        "Egypt",
+        "Germany"
+      ],
+      "answer": 1,
+      "explanation": "Black, red, and green stripes with a red rising sun — Malawi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_042",
+      "question": "🇳🇪",
+      "options": [
+        "Ireland",
+        "Ivory Coast",
+        "India",
+        "Niger"
+      ],
+      "answer": 3,
+      "explanation": "Orange, white, and green stripes with an orange disc in the center — Niger.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_043",
+      "question": "🇸🇴",
+      "options": [
+        "Somalia",
+        "Bosnia and Herzegovina",
+        "Micronesia",
+        "Vietnam"
+      ],
+      "answer": 0,
+      "explanation": "Light blue with a single white star — Somalia.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "flag_africa_044",
+      "question": "🇹🇬",
+      "options": [
+        "Togo",
+        "Greece",
+        "Liberia",
+        "USA"
+      ],
+      "answer": 0,
+      "explanation": "Green and yellow stripes with a red canton and a white star — Togo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_045",
+      "question": "🇿🇲",
+      "options": [
+        "Kenya",
+        "Zambia",
+        "South Africa",
+        "Zimbabwe"
+      ],
+      "answer": 1,
+      "explanation": "Green field with an orange eagle and a block of red, black, and orange vertical stripes — Zambia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_046",
+      "question": "🇧🇮",
+      "options": [
+        "Uganda",
+        "Burundi",
+        "Bolivia",
+        "Rwanda"
+      ],
+      "answer": 1,
+      "explanation": "A white saltire divides the field, with a central circle of three red stars — Burundi.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_047",
+      "question": "🇰🇲",
+      "options": [
+        "Gambia",
+        "Mauritius",
+        "Comoros",
+        "Central African Republic"
+      ],
+      "answer": 2,
+      "explanation": "Four horizontal stripes with a green triangle, crescent, and four stars — Comoros.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_048",
+      "question": "🇨🇬",
+      "options": [
+        "DR Congo",
+        "Ghana",
+        "Republic of the Congo",
+        "Senegal"
+      ],
+      "answer": 2,
+      "explanation": "A yellow diagonal band divides the flag into a green upper triangle and a red lower triangle — Republic of the Congo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_049",
+      "question": "🇪🇷",
+      "options": [
+        "Ethiopia",
+        "Eritrea",
+        "Mozambique",
+        "Guyana"
+      ],
+      "answer": 1,
+      "explanation": "A large red triangle with green and blue triangles, and a yellow wreath emblem — Eritrea.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_050",
+      "question": "🇬🇼",
+      "options": [
+        "Ghana",
+        "Cameroon",
+        "Togo",
+        "Guinea-Bissau"
+      ],
+      "answer": 3,
+      "explanation": "A vertical red band with a black star, alongside yellow and green horizontal bands — Guinea-Bissau.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_051",
+      "question": "🇲🇷",
+      "options": [
+        "Mauritania",
+        "Pakistan",
+        "Algeria",
+        "Saudi Arabia"
+      ],
+      "answer": 0,
+      "explanation": "Green field with red bands, and a central gold crescent and star — Mauritania.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_052",
+      "question": "🇸🇹",
+      "options": [
+        "Ghana",
+        "Togo",
+        "Sao Tome and Principe",
+        "Suriname"
+      ],
+      "answer": 2,
+      "explanation": "Green and yellow stripes with a red triangle and two black stars — Sao Tome and Principe.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "flag_africa_053",
+      "question": "🇸🇨",
+      "options": [
+        "South Africa",
+        "Mauritius",
+        "Seychelles",
+        "Comoros"
+      ],
+      "answer": 2,
+      "explanation": "Five oblique bands of blue, yellow, red, white, and green — Seychelles.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "flag_africa_054",
+      "question": "🇸🇩",
+      "options": [
+        "South Sudan",
+        "Palestine",
+        "Jordan",
+        "Sudan"
+      ],
+      "answer": 3,
+      "explanation": "Red, white, and black horizontal stripes with a green triangle at the hoist — Sudan.",
+      "difficulty": "medium"
+    }
+  ]
+}

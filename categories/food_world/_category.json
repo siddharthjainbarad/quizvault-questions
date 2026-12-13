@@ -1,0 +1,13 @@
+{
+  "id": "food_world",
+  "name": "Food & Cuisine",
+  "description": "World dishes, ingredients and tasty food facts",
+  "icon": "🍕",
+  "color": "#FB8C00",
+  "requiredLevel": 2,
+  "questionTimerSeconds": 10,
+  "pointsPerQuestion": 10,
+  "order": 9,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

@@ -1,0 +1,13 @@
+{
+  "id": "gk_india",
+  "name": "Indian GK",
+  "description": "Test your knowledge about India",
+  "icon": "📝",
+  "color": "#FF9933",
+  "requiredLevel": 20,
+  "questionTimerSeconds": 10,
+  "pointsPerQuestion": 10,
+  "order": 15,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

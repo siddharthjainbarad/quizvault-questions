@@ -1,0 +1,658 @@
+{
+  "id": "cs_dsa",
+  "name": "Data Structures & Algorithms",
+  "icon": "🧩",
+  "color": "#F59E0B",
+  "questions": [
+    {
+      "id": "cs_dsa_001",
+      "question": "A step-by-step procedure to solve a problem is called an:",
+      "options": [
+        "Interface",
+        "Compiler",
+        "Array",
+        "Algorithm"
+      ],
+      "answer": 3,
+      "explanation": "An algorithm is a finite, well-defined sequence of steps that solves a problem.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_002",
+      "question": "Big-O notation describes an algorithm's:",
+      "options": [
+        "Output format",
+        "Exact running time in seconds",
+        "Memory address",
+        "Upper bound on growth of running time"
+      ],
+      "answer": 3,
+      "explanation": "Big-O gives an upper bound on how the running time grows as input size grows.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_003",
+      "question": "Which notation gives a lower bound on an algorithm's running time?",
+      "options": [
+        "Little-o",
+        "Big-Theta",
+        "Big-Omega",
+        "Big-O"
+      ],
+      "answer": 2,
+      "explanation": "Big-Omega (Ω) gives the lower bound; Big-Theta (Θ) gives a tight bound.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_004",
+      "question": "What is the time complexity of accessing an array element by its index?",
+      "options": [
+        "O(n)",
+        "O(1)",
+        "O(log n)",
+        "O(n²)"
+      ],
+      "answer": 1,
+      "explanation": "Arrays store elements contiguously, so any index is reached in constant time.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_005",
+      "question": "Which algorithm design makes the locally best choice at each step?",
+      "options": [
+        "Divide and conquer",
+        "Greedy",
+        "Dynamic programming",
+        "Backtracking"
+      ],
+      "answer": 1,
+      "explanation": "Greedy algorithms pick the best option at each step, hoping it leads to a global optimum.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_006",
+      "question": "Merge sort and quick sort use which design approach?",
+      "options": [
+        "Brute force",
+        "Divide and conquer",
+        "Dynamic programming",
+        "Greedy"
+      ],
+      "answer": 1,
+      "explanation": "They split the problem into smaller parts, solve them, and combine the results.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_007",
+      "question": "Which technique stores answers to overlapping subproblems so they are not recomputed?",
+      "options": [
+        "Hashing",
+        "Dynamic programming",
+        "Greedy method",
+        "Linear search"
+      ],
+      "answer": 1,
+      "explanation": "Dynamic programming uses memoization or tables to reuse solutions of subproblems.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_008",
+      "question": "Which data structure follows Last In, First Out (LIFO)?",
+      "options": [
+        "Queue",
+        "Stack",
+        "Tree",
+        "Array"
+      ],
+      "answer": 1,
+      "explanation": "In a stack the last item pushed is the first one popped.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_009",
+      "question": "Which data structure follows First In, First Out (FIFO)?",
+      "options": [
+        "Stack",
+        "Graph",
+        "Queue",
+        "Heap"
+      ],
+      "answer": 2,
+      "explanation": "In a queue elements are removed in the same order they were added.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_010",
+      "question": "Adding an element to a stack is called:",
+      "options": [
+        "Push",
+        "Enqueue",
+        "Dequeue",
+        "Insert-front"
+      ],
+      "answer": 0,
+      "explanation": "Push adds to the top of a stack; pop removes from the top.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_011",
+      "question": "Removing an element from a queue is called:",
+      "options": [
+        "Peek",
+        "Dequeue",
+        "Push",
+        "Pop"
+      ],
+      "answer": 1,
+      "explanation": "Enqueue adds at the rear; dequeue removes from the front.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_012",
+      "question": "Trying to pop from an empty stack causes:",
+      "options": [
+        "Overflow",
+        "Underflow",
+        "Deadlock",
+        "Collision"
+      ],
+      "answer": 1,
+      "explanation": "Underflow means removing from an empty structure; overflow means adding to a full one.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_013",
+      "question": "Which data structure is used to evaluate postfix expressions?",
+      "options": [
+        "Queue",
+        "Linked list",
+        "Stack",
+        "Hash table"
+      ],
+      "answer": 2,
+      "explanation": "Operands are pushed onto a stack and popped when an operator is read.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_014",
+      "question": "What is the postfix form of the infix expression A + B * C?",
+      "options": [
+        "A + B C *",
+        "A B C * +",
+        "A B + C *",
+        "+ A * B C"
+      ],
+      "answer": 1,
+      "explanation": "* has higher precedence, so B C * is formed first, then + is applied: A B C * +.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dsa_015",
+      "question": "Each node of a singly linked list contains data and a:",
+      "options": [
+        "Hash key",
+        "Index number",
+        "Pointer to the previous node",
+        "Pointer to the next node"
+      ],
+      "answer": 3,
+      "explanation": "A singly linked list node stores its data and a link to the next node.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_016",
+      "question": "Which linked list lets you move both forwards and backwards?",
+      "options": [
+        "Stack",
+        "Linear array",
+        "Doubly linked list",
+        "Singly linked list"
+      ],
+      "answer": 2,
+      "explanation": "A doubly linked list node has links to both the next and the previous node.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_017",
+      "question": "In a circular linked list, the last node points to:",
+      "options": [
+        "The first node",
+        "The middle node",
+        "Itself",
+        "NULL"
+      ],
+      "answer": 0,
+      "explanation": "The last node links back to the first, forming a circle.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_018",
+      "question": "What is the time complexity of linear search in the worst case?",
+      "options": [
+        "O(n log n)",
+        "O(n)",
+        "O(1)",
+        "O(log n)"
+      ],
+      "answer": 1,
+      "explanation": "Linear search may have to check every one of the n elements.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_019",
+      "question": "Binary search works only on data that is:",
+      "options": [
+        "Stored in a linked list",
+        "Hashed",
+        "Sorted",
+        "Unsorted"
+      ],
+      "answer": 2,
+      "explanation": "Binary search halves a sorted range each step by comparing with the middle item.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_020",
+      "question": "What is the time complexity of binary search?",
+      "options": [
+        "O(n)",
+        "O(n²)",
+        "O(log n)",
+        "O(1)"
+      ],
+      "answer": 2,
+      "explanation": "Each comparison halves the search space, giving O(log n).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_021",
+      "question": "Interpolation search works best when data is:",
+      "options": [
+        "Unsorted",
+        "Sorted and uniformly distributed",
+        "Random strings",
+        "Stored in a stack"
+      ],
+      "answer": 1,
+      "explanation": "Interpolation search guesses the position from the value, which works well for evenly spread data.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dsa_022",
+      "question": "In a hash table, when two keys map to the same slot it is called a:",
+      "options": [
+        "Collision",
+        "Underflow",
+        "Rotation",
+        "Overflow"
+      ],
+      "answer": 0,
+      "explanation": "Collisions are handled with chaining or open addressing (e.g. linear probing).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_023",
+      "question": "What is the average time to look up a key in a good hash table?",
+      "options": [
+        "O(n)",
+        "O(1)",
+        "O(log n)",
+        "O(n²)"
+      ],
+      "answer": 1,
+      "explanation": "A good hash function spreads keys evenly, so lookups take constant time on average.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_024",
+      "question": "Which sort repeatedly swaps adjacent elements that are in the wrong order?",
+      "options": [
+        "Quick sort",
+        "Selection sort",
+        "Bubble sort",
+        "Merge sort"
+      ],
+      "answer": 2,
+      "explanation": "Bubble sort makes passes, swapping neighbours until no swaps are needed.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_025",
+      "question": "What is the worst-case time complexity of bubble sort?",
+      "options": [
+        "O(n²)",
+        "O(n log n)",
+        "O(n)",
+        "O(log n)"
+      ],
+      "answer": 0,
+      "explanation": "Bubble sort compares pairs in nested passes, giving O(n²) in the worst case.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_026",
+      "question": "Which sort builds the final list one item at a time, like sorting playing cards in your hand?",
+      "options": [
+        "Merge sort",
+        "Shell sort",
+        "Insertion sort",
+        "Heap sort"
+      ],
+      "answer": 2,
+      "explanation": "Insertion sort takes each element and inserts it into its place in the sorted part.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_027",
+      "question": "Which sort repeatedly selects the smallest remaining element and puts it in place?",
+      "options": [
+        "Bubble sort",
+        "Selection sort",
+        "Quick sort",
+        "Insertion sort"
+      ],
+      "answer": 1,
+      "explanation": "Selection sort finds the minimum of the unsorted part and swaps it to the front.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_028",
+      "question": "What is the time complexity of merge sort in all cases?",
+      "options": [
+        "O(log n)",
+        "O(n log n)",
+        "O(n²)",
+        "O(n)"
+      ],
+      "answer": 1,
+      "explanation": "Merge sort always splits in half (log n levels) and merges in O(n) per level.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_029",
+      "question": "Which sort picks a pivot and partitions the array around it?",
+      "options": [
+        "Bubble sort",
+        "Merge sort",
+        "Quick sort",
+        "Shell sort"
+      ],
+      "answer": 2,
+      "explanation": "Quick sort places smaller elements before the pivot and larger ones after it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_030",
+      "question": "What is the worst-case time complexity of quick sort?",
+      "options": [
+        "O(n²)",
+        "O(n log n)",
+        "O(n)",
+        "O(log n)"
+      ],
+      "answer": 0,
+      "explanation": "With bad pivots (e.g. already sorted data and first-element pivot) quick sort becomes O(n²).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_031",
+      "question": "Shell sort is an improved version of:",
+      "options": [
+        "Insertion sort",
+        "Bubble sort",
+        "Quick sort",
+        "Merge sort"
+      ],
+      "answer": 0,
+      "explanation": "Shell sort runs insertion sort on elements a gap apart, shrinking the gap each pass.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_032",
+      "question": "Which sorting algorithm is stable and needs extra memory for merging?",
+      "options": [
+        "Heap sort",
+        "Merge sort",
+        "Selection sort",
+        "Quick sort"
+      ],
+      "answer": 1,
+      "explanation": "Merge sort keeps equal elements in order and uses O(n) extra space to merge.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dsa_033",
+      "question": "A graph is made up of:",
+      "options": [
+        "Vertices and edges",
+        "Rows and columns",
+        "Keys and values",
+        "Roots and leaves only"
+      ],
+      "answer": 0,
+      "explanation": "Vertices (nodes) are connected by edges.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_034",
+      "question": "Which traversal uses a queue to visit a graph level by level?",
+      "options": [
+        "Breadth First Search",
+        "Depth First Search",
+        "Inorder",
+        "Preorder"
+      ],
+      "answer": 0,
+      "explanation": "BFS visits all neighbours first, using a queue.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_035",
+      "question": "Which traversal goes as deep as possible before backtracking, using a stack?",
+      "options": [
+        "Breadth First Search",
+        "Depth First Search",
+        "Binary search",
+        "Level order"
+      ],
+      "answer": 1,
+      "explanation": "DFS follows one path to the end, using a stack or recursion.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_036",
+      "question": "The topmost node of a tree is called the:",
+      "options": [
+        "Root",
+        "Branch",
+        "Leaf",
+        "Parent"
+      ],
+      "answer": 0,
+      "explanation": "The root has no parent; every other node descends from it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_037",
+      "question": "A tree node with no children is called a:",
+      "options": [
+        "Edge",
+        "Root",
+        "Leaf",
+        "Sibling"
+      ],
+      "answer": 2,
+      "explanation": "Leaf (external) nodes have no children.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_038",
+      "question": "In a binary tree, each node has at most how many children?",
+      "options": [
+        "3",
+        "2",
+        "Any number",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Binary means each node has at most two children: left and right.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_039",
+      "question": "Which traversal visits Left subtree, Root, then Right subtree?",
+      "options": [
+        "Postorder",
+        "Level order",
+        "Inorder",
+        "Preorder"
+      ],
+      "answer": 2,
+      "explanation": "Inorder is Left-Root-Right; on a BST it lists the keys in sorted order.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_040",
+      "question": "Which traversal visits the Root first, then Left, then Right?",
+      "options": [
+        "Postorder",
+        "Inorder",
+        "Level order",
+        "Preorder"
+      ],
+      "answer": 3,
+      "explanation": "Preorder is Root-Left-Right.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_041",
+      "question": "Which traversal visits Left, Right, then the Root last?",
+      "options": [
+        "Inorder",
+        "Postorder",
+        "Breadth first",
+        "Preorder"
+      ],
+      "answer": 1,
+      "explanation": "Postorder is Left-Right-Root; it is used to delete a tree safely.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_042",
+      "question": "In a binary search tree, values in a node's left subtree are:",
+      "options": [
+        "Equal to the node",
+        "Greater than the node",
+        "Smaller than the node",
+        "In random order"
+      ],
+      "answer": 2,
+      "explanation": "BST rule: left subtree smaller, right subtree larger.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_043",
+      "question": "Inorder traversal of a binary search tree gives the keys in:",
+      "options": [
+        "Ascending order",
+        "Descending order",
+        "Random order",
+        "Level order"
+      ],
+      "answer": 0,
+      "explanation": "Left-Root-Right on a BST visits keys from smallest to largest.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_044",
+      "question": "An AVL tree is a binary search tree that is:",
+      "options": [
+        "Always complete",
+        "Stored in an array only",
+        "Unordered",
+        "Self-balancing"
+      ],
+      "answer": 3,
+      "explanation": "AVL trees keep the height difference of subtrees at most 1 using rotations.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_045",
+      "question": "In an AVL tree, the balance factor of every node must be:",
+      "options": [
+        "Between -2 and +2",
+        "Positive",
+        "-1, 0 or +1",
+        "0 only"
+      ],
+      "answer": 2,
+      "explanation": "Balance factor = height(left) - height(right) and must stay within -1..+1.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_046",
+      "question": "What is the search time in a balanced binary search tree?",
+      "options": [
+        "O(n)",
+        "O(1)",
+        "O(n²)",
+        "O(log n)"
+      ],
+      "answer": 3,
+      "explanation": "A balanced tree has height log n, so a search walks at most log n levels.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_047",
+      "question": "A spanning tree of a connected graph with n vertices has how many edges?",
+      "options": [
+        "2n",
+        "n + 1",
+        "n",
+        "n - 1"
+      ],
+      "answer": 3,
+      "explanation": "A spanning tree connects all n vertices without cycles using exactly n - 1 edges.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_048",
+      "question": "Kruskal's and Prim's algorithms find a:",
+      "options": [
+        "Maximum flow",
+        "Topological order",
+        "Minimum spanning tree",
+        "Shortest path"
+      ],
+      "answer": 2,
+      "explanation": "Both build a spanning tree with the smallest total edge weight.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_049",
+      "question": "Which data structure stores elements in contiguous memory locations?",
+      "options": [
+        "Tree",
+        "Graph",
+        "Linked list",
+        "Array"
+      ],
+      "answer": 3,
+      "explanation": "Array elements sit next to each other in memory, enabling O(1) indexing.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_050",
+      "question": "Linear data structures include:",
+      "options": [
+        "Arrays, stacks and queues",
+        "Graphs only",
+        "Heaps and tries",
+        "Trees and graphs"
+      ],
+      "answer": 0,
+      "explanation": "In linear structures elements form a sequence; trees and graphs are non-linear.",
+      "difficulty": "easy"
+    }
+  ]
+}

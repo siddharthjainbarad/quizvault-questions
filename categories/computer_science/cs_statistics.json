@@ -1,0 +1,658 @@
+{
+  "id": "cs_statistics",
+  "name": "Statistics",
+  "icon": "📈",
+  "color": "#5E35B1",
+  "questions": [
+    {
+      "id": "cs_statistics_001",
+      "question": "The arithmetic mean of 2, 4, 6 and 8 is:",
+      "options": [
+        "4",
+        "6",
+        "20",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Mean = (2 + 4 + 6 + 8) / 4 = 20 / 4 = 5.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_002",
+      "question": "The median of 3, 7, 1, 9, 5 is:",
+      "options": [
+        "7",
+        "3",
+        "5",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Sorted: 1, 3, 5, 7, 9; the middle value is 5.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_003",
+      "question": "The mode of 2, 3, 3, 5, 7, 3, 9 is:",
+      "options": [
+        "7",
+        "5",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "3 appears three times, more than any other value.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_004",
+      "question": "The range of 4, 10, 15, 22 is:",
+      "options": [
+        "4",
+        "15",
+        "22",
+        "18"
+      ],
+      "answer": 3,
+      "explanation": "Range = maximum - minimum = 22 - 4 = 18.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_005",
+      "question": "The geometric mean of 4 and 9 is:",
+      "options": [
+        "6",
+        "13",
+        "6.5",
+        "36"
+      ],
+      "answer": 0,
+      "explanation": "Geometric mean = √(4 × 9) = √36 = 6.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_006",
+      "question": "The harmonic mean is especially useful for averaging:",
+      "options": [
+        "Colours",
+        "Rates such as speeds",
+        "Heights",
+        "Categories"
+      ],
+      "answer": 1,
+      "explanation": "For equal distances at different speeds, the harmonic mean gives the true average speed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_007",
+      "question": "Standard deviation is the square root of the:",
+      "options": [
+        "Range",
+        "Mean",
+        "Median",
+        "Variance"
+      ],
+      "answer": 3,
+      "explanation": "SD = √variance, so it is in the same units as the data.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_008",
+      "question": "The coefficient of variation is:",
+      "options": [
+        "SD ÷ mean (often × 100%)",
+        "Mean ÷ SD",
+        "Range ÷ 2",
+        "Variance × mean"
+      ],
+      "answer": 0,
+      "explanation": "CV compares spread relative to the mean, letting you compare different datasets.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_009",
+      "question": "A trimmed mean is calculated after:",
+      "options": [
+        "Adding a constant",
+        "Removing a percentage of the smallest and largest values",
+        "Squaring all values",
+        "Removing the median"
+      ],
+      "answer": 1,
+      "explanation": "Trimming reduces the effect of outliers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_010",
+      "question": "Which graph uses bars that touch each other to show the frequency of continuous data?",
+      "options": [
+        "Line graph",
+        "Pie chart",
+        "Histogram",
+        "Bar graph"
+      ],
+      "answer": 2,
+      "explanation": "Histogram bars touch because the classes are continuous intervals.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_011",
+      "question": "A pie chart is best for showing:",
+      "options": [
+        "Parts of a whole",
+        "Change over time",
+        "Correlation",
+        "Exact distributions"
+      ],
+      "answer": 0,
+      "explanation": "Each slice is a share of 100%.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_012",
+      "question": "Which plot splits each value into a stem and a leaf?",
+      "options": [
+        "Box plot",
+        "Dot plot",
+        "Scatter plot",
+        "Stem and leaf plot"
+      ],
+      "answer": 3,
+      "explanation": "It keeps the actual data values while showing the shape of the distribution.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_013",
+      "question": "A box plot displays the minimum, maximum, median and:",
+      "options": [
+        "Quartiles",
+        "Mode",
+        "Mean only",
+        "Variance"
+      ],
+      "answer": 0,
+      "explanation": "The box spans Q1 to Q3, with the median line inside.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_014",
+      "question": "The interquartile range (IQR) is:",
+      "options": [
+        "Q2 - Q1",
+        "Max - Min",
+        "Mean - Median",
+        "Q3 - Q1"
+      ],
+      "answer": 3,
+      "explanation": "IQR covers the middle 50% of the data.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_015",
+      "question": "Quartile deviation is equal to:",
+      "options": [
+        "Q3 - Q1",
+        "(Q3 - Q1) / 2",
+        "Q3 + Q1",
+        "Q2 / 2"
+      ],
+      "answer": 1,
+      "explanation": "Quartile deviation (semi-interquartile range) is half the IQR.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_016",
+      "question": "Deciles divide sorted data into how many equal parts?",
+      "options": [
+        "4",
+        "10",
+        "5",
+        "100"
+      ],
+      "answer": 1,
+      "explanation": "Quartiles give 4 parts, deciles 10, percentiles 100.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_017",
+      "question": "A distribution with a long tail to the right is:",
+      "options": [
+        "Negatively skewed",
+        "Positively skewed",
+        "Uniform",
+        "Symmetric"
+      ],
+      "answer": 1,
+      "explanation": "In right (positive) skew, mean > median.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_018",
+      "question": "Kurtosis describes the:",
+      "options": [
+        "Slope of a line",
+        "Centre of a distribution",
+        "Number of observations",
+        "Tailedness or peakedness of a distribution"
+      ],
+      "answer": 3,
+      "explanation": "High kurtosis means heavy tails and more outliers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_019",
+      "question": "The number of ways to arrange 4 different books on a shelf is:",
+      "options": [
+        "24",
+        "16",
+        "12",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "4! = 4 × 3 × 2 × 1 = 24.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_020",
+      "question": "5! (5 factorial) equals:",
+      "options": [
+        "60",
+        "20",
+        "120",
+        "25"
+      ],
+      "answer": 2,
+      "explanation": "5! = 5 × 4 × 3 × 2 × 1 = 120.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_021",
+      "question": "In how many ways can 2 people be chosen from 5 (order not important)?",
+      "options": [
+        "10",
+        "25",
+        "20",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "C(5,2) = 5! / (2! 3!) = 10.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_022",
+      "question": "In how many ways can 2 prizes (1st and 2nd) be given to 5 people?",
+      "options": [
+        "25",
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 3,
+      "explanation": "P(5,2) = 5 × 4 = 20 because order matters.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_023",
+      "question": "The number of ways to seat 5 people around a round table is:",
+      "options": [
+        "60",
+        "24",
+        "120",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Circular permutations = (n - 1)! = 4! = 24.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_024",
+      "question": "Probability of an event always lies between:",
+      "options": [
+        "0 and 100",
+        "-1 and 1",
+        "0 and 1",
+        "1 and 10"
+      ],
+      "answer": 2,
+      "explanation": "0 means impossible and 1 means certain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_025",
+      "question": "The probability of getting a 6 on a fair die is:",
+      "options": [
+        "1/3",
+        "1/6",
+        "1/12",
+        "1/2"
+      ],
+      "answer": 1,
+      "explanation": "One favourable outcome out of six equally likely outcomes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_026",
+      "question": "For mutually exclusive events A and B, P(A or B) equals:",
+      "options": [
+        "P(A) × P(B)",
+        "P(A) + P(B)",
+        "P(A) - P(B)",
+        "1 - P(A)"
+      ],
+      "answer": 1,
+      "explanation": "This is the addition theorem for events that cannot happen together.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_027",
+      "question": "For independent events A and B, P(A and B) equals:",
+      "options": [
+        "P(A) - P(B)",
+        "P(A) × P(B)",
+        "P(A) / P(B)",
+        "P(A) + P(B)"
+      ],
+      "answer": 1,
+      "explanation": "This is the multiplication theorem for independent events.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_028",
+      "question": "Bayes' theorem is used to:",
+      "options": [
+        "Sort data",
+        "Update a probability using new evidence",
+        "Calculate the mean",
+        "Draw histograms"
+      ],
+      "answer": 1,
+      "explanation": "It finds P(A given B) from P(B given A), P(A) and P(B).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_029",
+      "question": "A distribution with only two possible outcomes per trial, repeated n times, is:",
+      "options": [
+        "Normal",
+        "Exponential",
+        "Binomial",
+        "Poisson"
+      ],
+      "answer": 2,
+      "explanation": "Binomial counts successes in n independent trials with the same probability p.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_030",
+      "question": "The mean of a binomial distribution is:",
+      "options": [
+        "n/p",
+        "p/n",
+        "np(1 - p)",
+        "np"
+      ],
+      "answer": 3,
+      "explanation": "Expected successes = number of trials × probability of success.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_031",
+      "question": "For a Poisson distribution, the mean is equal to the:",
+      "options": [
+        "Standard deviation",
+        "Variance",
+        "Range",
+        "Median"
+      ],
+      "answer": 1,
+      "explanation": "In a Poisson distribution, mean = variance = λ.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_032",
+      "question": "The exponential distribution models:",
+      "options": [
+        "Coin tosses",
+        "Time between events in a Poisson process",
+        "Number of successes",
+        "Heights of students"
+      ],
+      "answer": 1,
+      "explanation": "Example: the time until the next customer arrives.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_033",
+      "question": "A continuous uniform distribution means:",
+      "options": [
+        "All values in an interval are equally likely",
+        "Values cluster at the centre",
+        "Only two values occur",
+        "Values grow exponentially"
+      ],
+      "answer": 0,
+      "explanation": "Its probability density is flat between a and b.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_034",
+      "question": "The standard normal distribution has mean and standard deviation:",
+      "options": [
+        "1 and 1",
+        "0 and 1",
+        "0 and 0",
+        "1 and 0"
+      ],
+      "answer": 1,
+      "explanation": "Any normal value converts to it with z = (x - μ) / σ.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_035",
+      "question": "A Z table gives:",
+      "options": [
+        "Areas (probabilities) under the standard normal curve",
+        "Factorials",
+        "Random numbers",
+        "Regression slopes"
+      ],
+      "answer": 0,
+      "explanation": "It tells you the probability below a given z-score.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_036",
+      "question": "The Central Limit Theorem says the distribution of sample means approaches:",
+      "options": [
+        "Normal",
+        "Uniform",
+        "Poisson",
+        "Exponential"
+      ],
+      "answer": 0,
+      "explanation": "For large samples, sample means are approximately normal whatever the population shape.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_037",
+      "question": "Chebyshev's theorem says at least what fraction of data lies within k standard deviations of the mean?",
+      "options": [
+        "1 - k",
+        "1/k",
+        "1 - 1/k²",
+        "k²"
+      ],
+      "answer": 2,
+      "explanation": "For k = 2, at least 75% of data lies within 2 SD, for any distribution.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_038",
+      "question": "The weak law of large numbers says that as sample size grows, the sample mean:",
+      "options": [
+        "Gets further from the population mean",
+        "Gets closer to the population mean",
+        "Becomes zero",
+        "Stays random"
+      ],
+      "answer": 1,
+      "explanation": "More data makes the sample average converge towards the true mean.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_039",
+      "question": "In simple random sampling:",
+      "options": [
+        "The population is split into groups first",
+        "Every member has an equal chance of selection",
+        "Only volunteers are chosen",
+        "Every 10th person is chosen"
+      ],
+      "answer": 1,
+      "explanation": "It removes selection bias by giving everyone the same chance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_040",
+      "question": "Dividing a population into subgroups and sampling from each is:",
+      "options": [
+        "Systematic sampling",
+        "Cluster sampling",
+        "Convenience sampling",
+        "Stratified sampling"
+      ],
+      "answer": 3,
+      "explanation": "Stratified sampling ensures each subgroup (stratum) is represented.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_041",
+      "question": "Randomly selecting whole groups, such as entire schools, is:",
+      "options": [
+        "Quota sampling",
+        "Simple random sampling",
+        "Cluster sampling",
+        "Stratified sampling"
+      ],
+      "answer": 2,
+      "explanation": "In cluster sampling, all members of the chosen clusters are studied.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_042",
+      "question": "The null hypothesis usually states that:",
+      "options": [
+        "The data is wrong",
+        "There is no effect or no difference",
+        "The sample is biased",
+        "There is a big effect"
+      ],
+      "answer": 1,
+      "explanation": "We test whether the data give enough evidence to reject it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_043",
+      "question": "Rejecting a true null hypothesis is a:",
+      "options": [
+        "Rounding error",
+        "Sampling error",
+        "Type I error",
+        "Type II error"
+      ],
+      "answer": 2,
+      "explanation": "Type I is a false positive; its probability is the significance level α.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_044",
+      "question": "Failing to reject a false null hypothesis is a:",
+      "options": [
+        "Type II error",
+        "Standard error",
+        "Bias",
+        "Type I error"
+      ],
+      "answer": 0,
+      "explanation": "Type II is a false negative; its probability is β.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_045",
+      "question": "Which test compares the means of two small samples?",
+      "options": [
+        "Chi-square test",
+        "F-test",
+        "Z test for proportions",
+        "Student's t-test"
+      ],
+      "answer": 3,
+      "explanation": "The t-test is used when samples are small and the population SD is unknown.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_046",
+      "question": "ANOVA is used to compare the means of:",
+      "options": [
+        "Two proportions",
+        "Three or more groups",
+        "Categorical frequencies",
+        "Exactly one group"
+      ],
+      "answer": 1,
+      "explanation": "Analysis of Variance tests whether several group means are equal.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_statistics_047",
+      "question": "The F-test compares:",
+      "options": [
+        "Two ranges",
+        "Two variances",
+        "Two modes",
+        "Two medians"
+      ],
+      "answer": 1,
+      "explanation": "F = ratio of two sample variances.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_048",
+      "question": "A correlation coefficient (r) of 0 means:",
+      "options": [
+        "Perfect negative relation",
+        "Perfect positive relation",
+        "A curved line",
+        "No linear relationship"
+      ],
+      "answer": 3,
+      "explanation": "r ranges from -1 to +1; 0 means no linear association.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_statistics_049",
+      "question": "The standard error of the mean is:",
+      "options": [
+        "σ / √n",
+        "σ²",
+        "√σ / n",
+        "σ × n"
+      ],
+      "answer": 0,
+      "explanation": "SE shrinks as the sample size n increases.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_050",
+      "question": "Adjusted R-squared differs from R-squared because it:",
+      "options": [
+        "Penalises adding unnecessary predictors",
+        "Ignores the data",
+        "Measures skewness",
+        "Is always larger"
+      ],
+      "answer": 0,
+      "explanation": "It only increases if a new variable improves the model more than chance would.",
+      "difficulty": "hard"
+    }
+  ]
+}

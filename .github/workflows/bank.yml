@@ -1,0 +1,45 @@
+# Validate + test the bank, then rebuild dist/ and commit it.
+# Runs only when started by hand (Actions > Question bank > Run workflow).
+# Always run `dart run tool/bank.dart build` locally and commit dist/ too.
+name: Question bank
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bank:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+      - run: dart pub get
+      - name: Validate
+        run: dart run tool/bank.dart validate
+      - name: Tool tests
+        run: dart test
+      - name: Build dist
+        if: github.event_name != 'pull_request'
+        run: dart run tool/bank.dart build
+      - name: Commit dist
+        if: github.event_name != 'pull_request'
+        run: |
+          if [ -n "$(git status --porcelain dist)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+            git add dist
+            git commit -m "Build dist (bank v$(jq .bankVersion dist/manifest.json))"
+            git push
+          else
+            echo "dist unchanged"
+          fi
+      # Category files are versioned by name, so only the manifest can go
+      # stale on the free jsDelivr CDN. Purging it makes updates visible in
+      # minutes instead of up to 12 hours.
+      - name: Refresh CDN manifest
+        if: github.event_name != 'pull_request'
+        run: curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/dist/manifest.json" || true

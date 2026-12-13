@@ -1,0 +1,2283 @@
+{
+  "id": "mov_quotes_directors",
+  "name": "Quotes & Directors",
+  "icon": "🎥",
+  "color": "#C62828",
+  "questions": [
+    {
+      "id": "mov_quotes_directors_101",
+      "question": "\"May the Force be with you\" comes from which franchise?",
+      "options": [
+        "Star Trek",
+        "Dune",
+        "Star Wars",
+        "The Matrix"
+      ],
+      "answer": 2,
+      "explanation": "It is said throughout the saga.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_102",
+      "question": "\"Here's Johnny!\" is a famous line from which film?",
+      "options": [
+        "Misery",
+        "Halloween",
+        "Psycho",
+        "The Shining"
+      ],
+      "answer": 3,
+      "explanation": "Jack Nicholson says it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_103",
+      "question": "\"You can't handle the truth!\" comes from which film?",
+      "options": [
+        "The Firm",
+        "A Few Good Men",
+        "Philadelphia",
+        "Scent of a Woman"
+      ],
+      "answer": 1,
+      "explanation": "Jack Nicholson shouts it in court.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_104",
+      "question": "\"Why so serious?\" is said by which character?",
+      "options": [
+        "Hannibal Lecter",
+        "Darth Vader",
+        "The Joker",
+        "Bane"
+      ],
+      "answer": 2,
+      "explanation": "Heath Ledger says it in The Dark Knight.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_105",
+      "question": "\"I see dead people\" comes from which film?",
+      "options": [
+        "Ghost",
+        "Poltergeist",
+        "The Sixth Sense",
+        "The Others"
+      ],
+      "answer": 2,
+      "explanation": "Haley Joel Osment says it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_106",
+      "question": "\"There's no place like home\" comes from which film?",
+      "options": [
+        "The Wizard of Oz",
+        "E.T.",
+        "Mary Poppins",
+        "Home Alone"
+      ],
+      "answer": 0,
+      "explanation": "Dorothy clicks her ruby slippers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_107",
+      "question": "\"Houston, we have a problem\" is linked to which film?",
+      "options": [
+        "The Martian",
+        "Armageddon",
+        "Apollo 13",
+        "Gravity"
+      ],
+      "answer": 2,
+      "explanation": "It is based on the 1970 mission.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_108",
+      "question": "\"You're gonna need a bigger boat\" comes from which film?",
+      "options": [
+        "Jaws",
+        "Titanic",
+        "Moby Dick",
+        "The Perfect Storm"
+      ],
+      "answer": 0,
+      "explanation": "Roy Scheider says it on seeing the shark.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_109",
+      "question": "\"I'm the king of the world!\" is shouted in which film?",
+      "options": [
+        "Gladiator",
+        "King Kong",
+        "Titanic",
+        "The Lion King"
+      ],
+      "answer": 2,
+      "explanation": "Jack says it at the ship's bow.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_110",
+      "question": "\"Hasta la vista, baby\" comes from which film?",
+      "options": [
+        "True Lies",
+        "Terminator 2: Judgment Day",
+        "Predator",
+        "Total Recall"
+      ],
+      "answer": 1,
+      "explanation": "Arnold Schwarzenegger says it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_111",
+      "question": "Which character only says \"I am Groot\"?",
+      "options": [
+        "Yondu",
+        "Groot",
+        "Rocket",
+        "Drax"
+      ],
+      "answer": 1,
+      "explanation": "He is from Guardians of the Galaxy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_112",
+      "question": "\"Just keep swimming\" is said by which character?",
+      "options": [
+        "Dory",
+        "Crush",
+        "Marlin",
+        "Nemo"
+      ],
+      "answer": 0,
+      "explanation": "It is from Finding Nemo.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_113",
+      "question": "\"Show me the money!\" comes from which film?",
+      "options": [
+        "Jerry Maguire",
+        "Wall Street",
+        "Moneyball",
+        "The Wolf of Wall Street"
+      ],
+      "answer": 0,
+      "explanation": "Cuba Gooding Jr. shouts it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_114",
+      "question": "\"After all, tomorrow is another day!\" ends which film?",
+      "options": [
+        "Gone with the Wind",
+        "Annie",
+        "Casablanca",
+        "Gigi"
+      ],
+      "answer": 0,
+      "explanation": "Scarlett O'Hara says it.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_115",
+      "question": "\"Life finds a way\" is said in which film?",
+      "options": [
+        "Jurassic Park",
+        "The Martian",
+        "Contagion",
+        "Interstellar"
+      ],
+      "answer": 0,
+      "explanation": "Jeff Goldblum's Ian Malcolm says it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_116",
+      "question": "\"Wax on, wax off\" comes from which film?",
+      "options": [
+        "Kung Fu Panda",
+        "Bloodsport",
+        "The Karate Kid",
+        "Rocky"
+      ],
+      "answer": 2,
+      "explanation": "Mr. Miyagi teaches Daniel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_117",
+      "question": "\"Elementary, my dear Watson\" is linked to which detective?",
+      "options": [
+        "Sherlock Holmes",
+        "Inspector Clouseau",
+        "Miss Marple",
+        "Hercule Poirot"
+      ],
+      "answer": 0,
+      "explanation": "The exact line never appears in the original books.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_118",
+      "question": "Which director is known as the 'Master of Suspense'?",
+      "options": [
+        "David Fincher",
+        "Stanley Kubrick",
+        "M. Night Shyamalan",
+        "Alfred Hitchcock"
+      ],
+      "answer": 3,
+      "explanation": "He directed Psycho, Vertigo and Rear Window.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_119",
+      "question": "Who directed 'Pan's Labyrinth' and 'The Shape of Water'?",
+      "options": [
+        "Alfonso Cuaron",
+        "Guillermo del Toro",
+        "Pedro Almodovar",
+        "Alejandro G. Inarritu"
+      ],
+      "answer": 1,
+      "explanation": "The Shape of Water won Best Picture.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_120",
+      "question": "Who directed the Japanese classic 'Seven Samurai'?",
+      "options": [
+        "Takeshi Kitano",
+        "Hayao Miyazaki",
+        "Yasujiro Ozu",
+        "Akira Kurosawa"
+      ],
+      "answer": 3,
+      "explanation": "It was released in 1954.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_121",
+      "question": "Who directed 'Crouching Tiger, Hidden Dragon' and 'Life of Pi'?",
+      "options": [
+        "Zhang Yimou",
+        "John Woo",
+        "Wong Kar-wai",
+        "Ang Lee"
+      ],
+      "answer": 3,
+      "explanation": "He won Best Director for Life of Pi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_122",
+      "question": "Who directed 'Gravity' and 'Roma'?",
+      "options": [
+        "Alejandro G. Inarritu",
+        "Alfonso Cuaron",
+        "Ridley Scott",
+        "Guillermo del Toro"
+      ],
+      "answer": 1,
+      "explanation": "He won Best Director for both.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_123",
+      "question": "Who directed 'The Grand Budapest Hotel'?",
+      "options": [
+        "Spike Jonze",
+        "Wes Anderson",
+        "Tim Burton",
+        "Coen brothers"
+      ],
+      "answer": 1,
+      "explanation": "It is known for symmetric visuals.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_124",
+      "question": "Who directed 'Goodfellas' and 'Taxi Driver'?",
+      "options": [
+        "Sidney Lumet",
+        "Martin Scorsese",
+        "Brian De Palma",
+        "Francis Ford Coppola"
+      ],
+      "answer": 1,
+      "explanation": "He often worked with Robert De Niro.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_125",
+      "question": "Who directed 'Get Out' (2017)?",
+      "options": [
+        "Jordan Peele",
+        "Spike Lee",
+        "Barry Jenkins",
+        "Ari Aster"
+      ],
+      "answer": 0,
+      "explanation": "He won Best Original Screenplay.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_126",
+      "question": "Who directed 'Avatar' and 'Terminator 2'?",
+      "options": [
+        "Ridley Scott",
+        "Steven Spielberg",
+        "Michael Bay",
+        "James Cameron"
+      ],
+      "answer": 3,
+      "explanation": "He also directed Titanic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_127",
+      "question": "Who directed 'The Revenant' and 'Birdman'?",
+      "options": [
+        "Damien Chazelle",
+        "Guillermo del Toro",
+        "Alfonso Cuaron",
+        "Alejandro G. Inarritu"
+      ],
+      "answer": 3,
+      "explanation": "He won Best Director twice in a row.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_128",
+      "question": "Which martial arts star starred in 'Enter the Dragon' (1973)?",
+      "options": [
+        "Bruce Lee",
+        "Jackie Chan",
+        "Jet Li",
+        "Chuck Norris"
+      ],
+      "answer": 0,
+      "explanation": "He died just before its release.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_129",
+      "question": "Which actor created the character Mr. Bean?",
+      "options": [
+        "Jim Carrey",
+        "Steve Coogan",
+        "Rowan Atkinson",
+        "Hugh Grant"
+      ],
+      "answer": 2,
+      "explanation": "Mr. Bean rarely speaks.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_130",
+      "question": "Nollywood is the film industry of which country?",
+      "options": [
+        "Ghana",
+        "Nigeria",
+        "Kenya",
+        "South Africa"
+      ],
+      "answer": 1,
+      "explanation": "It is one of the largest film industries.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_131",
+      "question": "Who held the first public film screening in Paris in 1895?",
+      "options": [
+        "Georges Melies",
+        "Charlie Chaplin",
+        "Thomas Edison",
+        "Lumiere brothers"
+      ],
+      "answer": 3,
+      "explanation": "They invented the Cinematographe.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_132",
+      "question": "Which director made 'A Trip to the Moon' (1902)?",
+      "options": [
+        "Fritz Lang",
+        "D.W. Griffith",
+        "Georges Melies",
+        "Lumiere brothers"
+      ],
+      "answer": 2,
+      "explanation": "It is famous for a rocket in the Moon's eye.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_133",
+      "question": "The famous Hollywood Sign is located in which city?",
+      "options": [
+        "New York",
+        "Los Angeles",
+        "Las Vegas",
+        "San Francisco"
+      ],
+      "answer": 1,
+      "explanation": "It originally read 'Hollywoodland'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_134",
+      "question": "Who directed 'Parasite' (2019)?",
+      "options": [
+        "Lee Chang-dong",
+        "Kim Ki-duk",
+        "Bong Joon-ho",
+        "Park Chan-wook"
+      ],
+      "answer": 2,
+      "explanation": "He won four Oscars for it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_135",
+      "question": "Who directed the Italian classic 'Cinema Paradiso'?",
+      "options": [
+        "Sergio Leone",
+        "Giuseppe Tornatore",
+        "Roberto Benigni",
+        "Federico Fellini"
+      ],
+      "answer": 1,
+      "explanation": "It won the Best Foreign Language Film Oscar.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_136",
+      "question": "'I'll be back' is a famous line from which film?",
+      "options": [
+        "RoboCop",
+        "The Terminator",
+        "Predator",
+        "Total Recall"
+      ],
+      "answer": 1,
+      "explanation": "Arnold Schwarzenegger's cyborg says it in 'The Terminator' (1984).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_137",
+      "question": "'Here's looking at you, kid' is said in which film?",
+      "options": [
+        "Casablanca",
+        "The Maltese Falcon",
+        "Gone with the Wind",
+        "Citizen Kane"
+      ],
+      "answer": 0,
+      "explanation": "Humphrey Bogart's Rick says it to Ilsa in 'Casablanca' (1942).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_138",
+      "question": "'You talking to me?' is a famous line from which film?",
+      "options": [
+        "Raging Bull",
+        "Mean Streets",
+        "The King of Comedy",
+        "Taxi Driver"
+      ],
+      "answer": 3,
+      "explanation": "Robert De Niro's Travis Bickle says it to a mirror in 'Taxi Driver'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_139",
+      "question": "'I'm gonna make him an offer he can't refuse' comes from which film?",
+      "options": [
+        "The Godfather",
+        "Casino",
+        "Scarface",
+        "Goodfellas"
+      ],
+      "answer": 0,
+      "explanation": "Vito Corleone says it in 'The Godfather' (1972).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_140",
+      "question": "In which film does Dirty Harry say 'Go ahead, make my day'?",
+      "options": [
+        "The Enforcer",
+        "Sudden Impact",
+        "Magnum Force",
+        "Dirty Harry"
+      ],
+      "answer": 1,
+      "explanation": "The line comes from 'Sudden Impact' (1983), the fourth Dirty Harry film.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_141",
+      "question": "'Say hello to my little friend!' comes from which film?",
+      "options": [
+        "Scarface",
+        "Heat",
+        "Carlito's Way",
+        "The Untouchables"
+      ],
+      "answer": 0,
+      "explanation": "Al Pacino's Tony Montana says it in 'Scarface' (1983).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_142",
+      "question": "'My mama always said life was like a box of chocolates' comes from which film?",
+      "options": [
+        "Forrest Gump",
+        "Cast Away",
+        "Big",
+        "Rain Man"
+      ],
+      "answer": 0,
+      "explanation": "Tom Hanks says it as Forrest Gump.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_143",
+      "question": "Which character's catchphrase is 'To infinity and beyond!'?",
+      "options": [
+        "Woody",
+        "Mr. Incredible",
+        "WALL-E",
+        "Buzz Lightyear"
+      ],
+      "answer": 3,
+      "explanation": "Buzz Lightyear says it in the 'Toy Story' films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_144",
+      "question": "In which film is 'Bond. James Bond.' first spoken on screen?",
+      "options": [
+        "Thunderball",
+        "From Russia with Love",
+        "Dr. No",
+        "Goldfinger"
+      ],
+      "answer": 2,
+      "explanation": "Sean Connery introduces himself this way in 'Dr. No' (1962).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_145",
+      "question": "'Keep your friends close, but your enemies closer' is said in which film?",
+      "options": [
+        "The Departed",
+        "The Godfather Part II",
+        "The Godfather",
+        "Goodfellas"
+      ],
+      "answer": 1,
+      "explanation": "Michael Corleone says it in 'The Godfather Part II' (1974).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_146",
+      "question": "In 'Citizen Kane', what turns out to be 'Rosebud'?",
+      "options": [
+        "A sled",
+        "A horse",
+        "A woman",
+        "A newspaper"
+      ],
+      "answer": 0,
+      "explanation": "Rosebud is revealed to be Kane's childhood sled.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_147",
+      "question": "'Fasten your seatbelts. It's going to be a bumpy night.' comes from which film?",
+      "options": [
+        "Sunset Boulevard",
+        "What Ever Happened to Baby Jane?",
+        "All About Eve",
+        "The Philadelphia Story"
+      ],
+      "answer": 2,
+      "explanation": "Bette Davis's Margo Channing says it in 'All About Eve' (1950).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_148",
+      "question": "'All right, Mr. DeMille, I'm ready for my close-up' ends which film?",
+      "options": [
+        "A Star Is Born",
+        "Sunset Boulevard",
+        "Singin' in the Rain",
+        "All About Eve"
+      ],
+      "answer": 1,
+      "explanation": "Norma Desmond says it in the final scene of 'Sunset Boulevard' (1950).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_149",
+      "question": "'The first rule of Fight Club is: you do not talk about Fight Club' comes from which film?",
+      "options": [
+        "Trainspotting",
+        "Fight Club",
+        "Snatch",
+        "American Psycho"
+      ],
+      "answer": 1,
+      "explanation": "Brad Pitt's Tyler Durden states the rule in 'Fight Club' (1999).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_150",
+      "question": "In which film does Darth Vader say 'No, I am your father'?",
+      "options": [
+        "Revenge of the Sith",
+        "Return of the Jedi",
+        "A New Hope",
+        "The Empire Strikes Back"
+      ],
+      "answer": 3,
+      "explanation": "The revelation comes in 'The Empire Strikes Back' (1980).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_151",
+      "question": "'Are you not entertained?' is shouted in which film?",
+      "options": [
+        "Gladiator",
+        "Troy",
+        "Ben-Hur",
+        "Spartacus"
+      ],
+      "answer": 0,
+      "explanation": "Russell Crowe's Maximus shouts it in the arena in 'Gladiator'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_152",
+      "question": "'I drink your milkshake!' comes from which film?",
+      "options": [
+        "Magnolia",
+        "Giant",
+        "No Country for Old Men",
+        "There Will Be Blood"
+      ],
+      "answer": 3,
+      "explanation": "Daniel Day-Lewis's Daniel Plainview says it in 'There Will Be Blood'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_153",
+      "question": "Which character shouts 'You shall not pass!' in 'The Lord of the Rings'?",
+      "options": [
+        "Elrond",
+        "Gandalf",
+        "Aragorn",
+        "Saruman"
+      ],
+      "answer": 1,
+      "explanation": "Gandalf says it to the Balrog in 'The Fellowship of the Ring'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_154",
+      "question": "'I'm walking here! I'm walking here!' comes from which film?",
+      "options": [
+        "Taxi Driver",
+        "Mean Streets",
+        "The French Connection",
+        "Midnight Cowboy"
+      ],
+      "answer": 3,
+      "explanation": "Dustin Hoffman's Ratso Rizzo yells it in 'Midnight Cowboy' (1969).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_155",
+      "question": "'What we've got here is failure to communicate' comes from which film?",
+      "options": [
+        "Papillon",
+        "The Great Escape",
+        "Escape from Alcatraz",
+        "Cool Hand Luke"
+      ],
+      "answer": 3,
+      "explanation": "The Captain says it to Paul Newman's Luke in 'Cool Hand Luke' (1967).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_156",
+      "question": "'Gentlemen, you can't fight in here! This is the War Room!' comes from which film?",
+      "options": [
+        "Dr. Strangelove",
+        "WarGames",
+        "Fail Safe",
+        "The Day After"
+      ],
+      "answer": 0,
+      "explanation": "President Muffley says it in Kubrick's 'Dr. Strangelove' (1964).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_157",
+      "question": "'I love the smell of napalm in the morning' comes from which film?",
+      "options": [
+        "Apocalypse Now",
+        "Platoon",
+        "The Deer Hunter",
+        "Full Metal Jacket"
+      ],
+      "answer": 0,
+      "explanation": "Robert Duvall's Lt. Col. Kilgore says it in 'Apocalypse Now'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_158",
+      "question": "Which character says 'I ate his liver with some fava beans and a nice chianti'?",
+      "options": [
+        "Hannibal Lecter",
+        "Jack Torrance",
+        "Patrick Bateman",
+        "Norman Bates"
+      ],
+      "answer": 0,
+      "explanation": "Anthony Hopkins's Hannibal Lecter says it in 'The Silence of the Lambs'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_159",
+      "question": "'Carpe diem. Seize the day, boys.' comes from which film?",
+      "options": [
+        "Dead Poets Society",
+        "School of Rock",
+        "Good Will Hunting",
+        "Mr. Holland's Opus"
+      ],
+      "answer": 0,
+      "explanation": "Robin Williams's John Keating says it in 'Dead Poets Society'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_160",
+      "question": "'Roads? Where we're going, we don't need roads' comes from which film?",
+      "options": [
+        "Back to the Future",
+        "Mad Max",
+        "Ghostbusters",
+        "The Goonies"
+      ],
+      "answer": 0,
+      "explanation": "Doc Brown says it at the end of 'Back to the Future' (1985).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_161",
+      "question": "'Just when I thought I was out, they pull me back in' comes from which film?",
+      "options": [
+        "The Godfather Part II",
+        "The Godfather Part III",
+        "Carlito's Way",
+        "The Irishman"
+      ],
+      "answer": 1,
+      "explanation": "Al Pacino's Michael Corleone says it in 'The Godfather Part III'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_162",
+      "question": "'It's alive! It's alive!' is shouted in which 1931 film?",
+      "options": [
+        "Frankenstein",
+        "Dracula",
+        "The Invisible Man",
+        "The Mummy"
+      ],
+      "answer": 0,
+      "explanation": "Dr. Frankenstein shouts it when his creature first moves.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_163",
+      "question": "'I'm sorry, Dave. I'm afraid I can't do that' comes from which film?",
+      "options": [
+        "Alien",
+        "Silent Running",
+        "2001: A Space Odyssey",
+        "Solaris"
+      ],
+      "answer": 2,
+      "explanation": "The computer HAL 9000 says it in Kubrick's '2001: A Space Odyssey'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_164",
+      "question": "'Be afraid. Be very afraid.' comes from which 1986 film?",
+      "options": [
+        "Hellraiser",
+        "The Fly",
+        "Aliens",
+        "The Thing"
+      ],
+      "answer": 1,
+      "explanation": "Geena Davis's character says it in David Cronenberg's 'The Fly'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_165",
+      "question": "'Well, nobody's perfect' is the closing line of which film?",
+      "options": [
+        "Tootsie",
+        "Some Like It Hot",
+        "The Apartment",
+        "The Seven Year Itch"
+      ],
+      "answer": 1,
+      "explanation": "Osgood says it to Jack Lemmon's Daphne in 'Some Like It Hot' (1959).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_166",
+      "question": "Which fictional spy likes his martini 'shaken, not stirred'?",
+      "options": [
+        "Ethan Hunt",
+        "Jason Bourne",
+        "James Bond",
+        "Harry Palmer"
+      ],
+      "answer": 2,
+      "explanation": "It is James Bond's signature drink order.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_167",
+      "question": "'The Dude abides' is a line from which film?",
+      "options": [
+        "Raising Arizona",
+        "The Big Lebowski",
+        "Pineapple Express",
+        "Fargo"
+      ],
+      "answer": 1,
+      "explanation": "Jeff Bridges's The Dude says it in the Coen brothers' 'The Big Lebowski'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_168",
+      "question": "Which character says 'Do, or do not. There is no try.'?",
+      "options": [
+        "Yoda",
+        "Mace Windu",
+        "Qui-Gon Jinn",
+        "Obi-Wan Kenobi"
+      ],
+      "answer": 0,
+      "explanation": "Yoda teaches Luke on Dagobah in 'The Empire Strikes Back'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_169",
+      "question": "'What's in the box?!' is screamed in which film?",
+      "options": [
+        "Saw",
+        "Se7en",
+        "The Game",
+        "Zodiac"
+      ],
+      "answer": 1,
+      "explanation": "Brad Pitt's Detective Mills screams it in David Fincher's 'Se7en'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_170",
+      "question": "'They call me Mister Tibbs!' comes from which film?",
+      "options": [
+        "To Sir, with Love",
+        "Lilies of the Field",
+        "Guess Who's Coming to Dinner",
+        "In the Heat of the Night"
+      ],
+      "answer": 3,
+      "explanation": "Sidney Poitier says it in 'In the Heat of the Night' (1967).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_171",
+      "question": "Marlon Brando's anguished cry 'Stella!' comes from which film?",
+      "options": [
+        "The Wild One",
+        "A Streetcar Named Desire",
+        "Viva Zapata!",
+        "On the Waterfront"
+      ],
+      "answer": 1,
+      "explanation": "Stanley Kowalski shouts for Stella in 'A Streetcar Named Desire' (1951).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_172",
+      "question": "'I coulda been a contender' comes from which film?",
+      "options": [
+        "The Hustler",
+        "On the Waterfront",
+        "Rocky",
+        "Raging Bull"
+      ],
+      "answer": 1,
+      "explanation": "Marlon Brando's Terry Malloy says it in 'On the Waterfront' (1954).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_173",
+      "question": "'Wait a minute, wait a minute, you ain't heard nothin' yet!' comes from which film?",
+      "options": [
+        "Top Hat",
+        "Singin' in the Rain",
+        "42nd Street",
+        "The Jazz Singer"
+      ],
+      "answer": 3,
+      "explanation": "Al Jolson says it in 'The Jazz Singer' (1927), the first feature with synchronized dialogue.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_174",
+      "question": "'Hope is a good thing, maybe the best of things' comes from which film?",
+      "options": [
+        "Good Will Hunting",
+        "The Shawshank Redemption",
+        "Stand by Me",
+        "The Green Mile"
+      ],
+      "answer": 1,
+      "explanation": "Andy Dufresne writes it to Red in 'The Shawshank Redemption'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_175",
+      "question": "In 'The Dark Knight', who says 'Some men just want to watch the world burn'?",
+      "options": [
+        "Harvey Dent",
+        "Alfred Pennyworth",
+        "Commissioner Gordon",
+        "The Joker"
+      ],
+      "answer": 1,
+      "explanation": "Michael Caine's Alfred says it to Bruce Wayne.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_176",
+      "question": "Who says 'You either die a hero, or you live long enough to see yourself become the villain'?",
+      "options": [
+        "The Joker",
+        "Lucius Fox",
+        "Harvey Dent",
+        "Bruce Wayne"
+      ],
+      "answer": 2,
+      "explanation": "Aaron Eckhart's Harvey Dent says it in 'The Dark Knight'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_177",
+      "question": "'The greatest trick the devil ever pulled was convincing the world he didn't exist' comes from which film?",
+      "options": [
+        "Se7en",
+        "Angel Heart",
+        "The Devil's Advocate",
+        "The Usual Suspects"
+      ],
+      "answer": 3,
+      "explanation": "Kevin Spacey's Verbal Kint says it in 'The Usual Suspects'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_178",
+      "question": "'I'm as mad as hell, and I'm not going to take this anymore!' comes from which film?",
+      "options": [
+        "The China Syndrome",
+        "Network",
+        "All the President's Men",
+        "Broadcast News"
+      ],
+      "answer": 1,
+      "explanation": "Peter Finch's news anchor Howard Beale says it in 'Network' (1976).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_179",
+      "question": "Which character delivers the 'tears in rain' monologue in 'Blade Runner'?",
+      "options": [
+        "Roy Batty",
+        "Rachael",
+        "Eldon Tyrell",
+        "Rick Deckard"
+      ],
+      "answer": 0,
+      "explanation": "Rutger Hauer's replicant Roy Batty delivers it before dying.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_180",
+      "question": "Which director made the 1960 thriller 'Psycho'?",
+      "options": [
+        "Billy Wilder",
+        "Stanley Kubrick",
+        "Alfred Hitchcock",
+        "Orson Welles"
+      ],
+      "answer": 2,
+      "explanation": "Hitchcock shot it in black and white on a small TV-style budget.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_181",
+      "question": "Who directed 'Pulp Fiction' and 'Kill Bill'?",
+      "options": [
+        "Robert Rodriguez",
+        "Quentin Tarantino",
+        "Martin Scorsese",
+        "Guy Ritchie"
+      ],
+      "answer": 1,
+      "explanation": "Tarantino wrote and directed both films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_182",
+      "question": "Who directed 'Inception' and 'Interstellar'?",
+      "options": [
+        "David Fincher",
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "Ridley Scott"
+      ],
+      "answer": 1,
+      "explanation": "Christopher Nolan directed both films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_183",
+      "question": "Who directed '2001: A Space Odyssey' and 'A Clockwork Orange'?",
+      "options": [
+        "George Lucas",
+        "Stanley Kubrick",
+        "Ridley Scott",
+        "Andrei Tarkovsky"
+      ],
+      "answer": 1,
+      "explanation": "Stanley Kubrick directed both films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_184",
+      "question": "In which Alfred Hitchcock film does the famous shower scene take place?",
+      "options": [
+        "Rear Window",
+        "The Birds",
+        "Vertigo",
+        "Psycho"
+      ],
+      "answer": 3,
+      "explanation": "Janet Leigh's character is murdered in the shower in 'Psycho' (1960).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_185",
+      "question": "Who directed 'Fight Club' and 'The Social Network'?",
+      "options": [
+        "Darren Aronofsky",
+        "Steven Soderbergh",
+        "Christopher Nolan",
+        "David Fincher"
+      ],
+      "answer": 3,
+      "explanation": "David Fincher directed both films.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_186",
+      "question": "Who directed 'Edward Scissorhands' and 'Beetlejuice'?",
+      "options": [
+        "Joe Dante",
+        "Henry Selick",
+        "Sam Raimi",
+        "Tim Burton"
+      ],
+      "answer": 3,
+      "explanation": "Tim Burton directed both films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_187",
+      "question": "Who directed 'Persona' and 'Wild Strawberries'?",
+      "options": [
+        "Ingmar Bergman",
+        "Lars von Trier",
+        "Michelangelo Antonioni",
+        "Carl Theodor Dreyer"
+      ],
+      "answer": 0,
+      "explanation": "Swedish director Ingmar Bergman made both films.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_188",
+      "question": "Who directed 'La Dolce Vita' and '8½'?",
+      "options": [
+        "Roberto Rossellini",
+        "Michelangelo Antonioni",
+        "Federico Fellini",
+        "Luchino Visconti"
+      ],
+      "answer": 2,
+      "explanation": "Italian director Federico Fellini made both films.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_189",
+      "question": "Who directed 'The 400 Blows' (1959)?",
+      "options": [
+        "François Truffaut",
+        "Eric Rohmer",
+        "Jean-Luc Godard",
+        "Claude Chabrol"
+      ],
+      "answer": 0,
+      "explanation": "François Truffaut's debut feature launched the French New Wave.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_190",
+      "question": "Who directed 'All About My Mother' and 'Talk to Her'?",
+      "options": [
+        "Luis Buñuel",
+        "Carlos Saura",
+        "Pedro Almodóvar",
+        "Alejandro Amenábar"
+      ],
+      "answer": 2,
+      "explanation": "Spanish director Pedro Almodóvar made both films.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_191",
+      "question": "Who directed the South Korean thriller 'Oldboy' (2003)?",
+      "options": [
+        "Kim Jee-woon",
+        "Park Chan-wook",
+        "Bong Joon-ho",
+        "Lee Chang-dong"
+      ],
+      "answer": 1,
+      "explanation": "Park Chan-wook directed 'Oldboy' as part of his Vengeance Trilogy.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_192",
+      "question": "Who directed 'In the Mood for Love' and 'Chungking Express'?",
+      "options": [
+        "John Woo",
+        "Zhang Yimou",
+        "Ang Lee",
+        "Wong Kar-wai"
+      ],
+      "answer": 3,
+      "explanation": "Hong Kong director Wong Kar-wai made both films.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_193",
+      "question": "Who directed 'Arrival' and 'Dune' (2021)?",
+      "options": [
+        "Christopher Nolan",
+        "Ridley Scott",
+        "Denis Villeneuve",
+        "Alex Garland"
+      ],
+      "answer": 2,
+      "explanation": "Canadian director Denis Villeneuve made both films.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_194",
+      "question": "Who directed the animated film 'Spirited Away'?",
+      "options": [
+        "Mamoru Hosoda",
+        "Isao Takahata",
+        "Makoto Shinkai",
+        "Hayao Miyazaki"
+      ],
+      "answer": 3,
+      "explanation": "Hayao Miyazaki directed 'Spirited Away' (2001) for Studio Ghibli.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_195",
+      "question": "Who directed the French New Wave classic 'Breathless' (1960)?",
+      "options": [
+        "Alain Resnais",
+        "Jean-Luc Godard",
+        "Louis Malle",
+        "François Truffaut"
+      ],
+      "answer": 1,
+      "explanation": "Jean-Luc Godard's debut feature starred Jean-Paul Belmondo.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_196",
+      "question": "Who directed the Italian neorealist film 'Bicycle Thieves' (1948)?",
+      "options": [
+        "Pier Paolo Pasolini",
+        "Vittorio De Sica",
+        "Roberto Rossellini",
+        "Federico Fellini"
+      ],
+      "answer": 1,
+      "explanation": "Vittorio De Sica directed 'Bicycle Thieves'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_197",
+      "question": "Who directed the Japanese classic 'Tokyo Story' (1953)?",
+      "options": [
+        "Kenji Mizoguchi",
+        "Yasujiro Ozu",
+        "Nagisa Oshima",
+        "Akira Kurosawa"
+      ],
+      "answer": 1,
+      "explanation": "Yasujiro Ozu directed 'Tokyo Story'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_198",
+      "question": "Who directed the Soviet silent film 'Battleship Potemkin' (1925)?",
+      "options": [
+        "Andrei Tarkovsky",
+        "Dziga Vertov",
+        "Sergei Eisenstein",
+        "Vsevolod Pudovkin"
+      ],
+      "answer": 2,
+      "explanation": "Sergei Eisenstein directed it, famous for the Odessa Steps sequence.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_199",
+      "question": "Who directed 'Solaris' (1972) and 'Stalker' (1979)?",
+      "options": [
+        "Sergei Bondarchuk",
+        "Sergei Eisenstein",
+        "Andrei Konchalovsky",
+        "Andrei Tarkovsky"
+      ],
+      "answer": 3,
+      "explanation": "Soviet director Andrei Tarkovsky made both films.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_200",
+      "question": "Who directed 'The Good, the Bad and the Ugly'?",
+      "options": [
+        "John Ford",
+        "Sam Peckinpah",
+        "Sergio Leone",
+        "Sergio Corbucci"
+      ],
+      "answer": 2,
+      "explanation": "Sergio Leone directed the 1966 spaghetti western.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_201",
+      "question": "Which actor appears in Wes Anderson's 'Rushmore', 'The Life Aquatic' and 'The Grand Budapest Hotel'?",
+      "options": [
+        "Adrien Brody",
+        "Ralph Fiennes",
+        "Bill Murray",
+        "Jeff Goldblum"
+      ],
+      "answer": 2,
+      "explanation": "Bill Murray is one of Anderson's most frequent collaborators.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_202",
+      "question": "Who directed 'Lady Bird' and 'Barbie'?",
+      "options": [
+        "Greta Gerwig",
+        "Emerald Fennell",
+        "Sofia Coppola",
+        "Olivia Wilde"
+      ],
+      "answer": 0,
+      "explanation": "Greta Gerwig directed both films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_203",
+      "question": "Who directed 'Do the Right Thing' (1989)?",
+      "options": [
+        "Spike Jonze",
+        "John Singleton",
+        "Spike Lee",
+        "Carl Franklin"
+      ],
+      "answer": 2,
+      "explanation": "Spike Lee wrote, directed and starred in it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_204",
+      "question": "Who directed 'Eraserhead' and 'Mulholland Drive'?",
+      "options": [
+        "Terry Gilliam",
+        "David Cronenberg",
+        "David Lynch",
+        "David Fincher"
+      ],
+      "answer": 2,
+      "explanation": "David Lynch directed both surreal films.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_205",
+      "question": "Which filmmakers directed 'Fargo' (1996)?",
+      "options": [
+        "The Russo brothers",
+        "The Farrelly brothers",
+        "Joel and Ethan Coen",
+        "The Wachowskis"
+      ],
+      "answer": 2,
+      "explanation": "The Coen brothers made 'Fargo'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_206",
+      "question": "Which Christopher Nolan film is told largely in reverse chronological order?",
+      "options": [
+        "Insomnia",
+        "Memento",
+        "Following",
+        "The Prestige"
+      ],
+      "answer": 1,
+      "explanation": "'Memento' (2000) follows a man with short-term memory loss backwards in time.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_207",
+      "question": "Christopher Nolan's 'Dunkirk' (2017) is set during which war?",
+      "options": [
+        "The Korean War",
+        "The Napoleonic Wars",
+        "World War I",
+        "World War II"
+      ],
+      "answer": 3,
+      "explanation": "It depicts the 1940 evacuation of Allied troops from Dunkirk.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_208",
+      "question": "Who wrote the novel that Kubrick adapted as 'The Shining'?",
+      "options": [
+        "Stephen King",
+        "Peter Benchley",
+        "Ira Levin",
+        "William Peter Blatty"
+      ],
+      "answer": 0,
+      "explanation": "Stephen King published 'The Shining' in 1977.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_209",
+      "question": "Which Kubrick film is famous for scenes lit only by candlelight using NASA-developed lenses?",
+      "options": [
+        "Paths of Glory",
+        "Spartacus",
+        "Barry Lyndon",
+        "Eyes Wide Shut"
+      ],
+      "answer": 2,
+      "explanation": "Kubrick used ultra-fast Zeiss lenses to shoot 'Barry Lyndon' by candlelight.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_210",
+      "question": "Kurosawa's 'Ran' (1985) is an adaptation of which Shakespeare play?",
+      "options": [
+        "King Lear",
+        "Othello",
+        "Macbeth",
+        "Hamlet"
+      ],
+      "answer": 0,
+      "explanation": "'Ran' transposes 'King Lear' to feudal Japan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_211",
+      "question": "What was Quentin Tarantino's first feature film as director?",
+      "options": [
+        "Jackie Brown",
+        "Reservoir Dogs",
+        "True Romance",
+        "Pulp Fiction"
+      ],
+      "answer": 1,
+      "explanation": "'Reservoir Dogs' (1992) was his feature debut.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_212",
+      "question": "Who directed 'The Nightmare Before Christmas' (1993)?",
+      "options": [
+        "Mike Johnson",
+        "Danny Elfman",
+        "Henry Selick",
+        "Tim Burton"
+      ],
+      "answer": 2,
+      "explanation": "Henry Selick directed it, from a story and characters by Tim Burton.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_213",
+      "question": "Which studio made 'Toy Story' (1995), the first fully computer-animated feature film?",
+      "options": [
+        "Blue Sky Studios",
+        "Pixar",
+        "DreamWorks Animation",
+        "Illumination"
+      ],
+      "answer": 1,
+      "explanation": "Pixar produced 'Toy Story', released by Disney.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_214",
+      "question": "Hayao Miyazaki co-founded which Japanese animation studio?",
+      "options": [
+        "Toei Animation",
+        "Studio Ghibli",
+        "Madhouse",
+        "Sunrise"
+      ],
+      "answer": 1,
+      "explanation": "Miyazaki co-founded Studio Ghibli in 1985.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_215",
+      "question": "Which Hollywood studio's logo features a roaring lion?",
+      "options": [
+        "Metro-Goldwyn-Mayer",
+        "Columbia Pictures",
+        "Paramount Pictures",
+        "Universal Pictures"
+      ],
+      "answer": 0,
+      "explanation": "MGM's mascot is Leo the Lion.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_216",
+      "question": "Which London studio made comedies such as 'Kind Hearts and Coronets' and 'The Ladykillers'?",
+      "options": [
+        "Ealing Studios",
+        "Shepperton Studios",
+        "Pinewood Studios",
+        "Hammer Films"
+      ],
+      "answer": 0,
+      "explanation": "These classics are known as the Ealing comedies.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_217",
+      "question": "Which British studio was famous for horror films starring Christopher Lee and Peter Cushing?",
+      "options": [
+        "Rank Organisation",
+        "Amicus Productions",
+        "Ealing Studios",
+        "Hammer Films"
+      ],
+      "answer": 3,
+      "explanation": "Hammer Films revived Dracula and Frankenstein from the late 1950s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_218",
+      "question": "Which visual effects company did George Lucas found for 'Star Wars'?",
+      "options": [
+        "Weta Digital",
+        "Framestore",
+        "Digital Domain",
+        "Industrial Light & Magic"
+      ],
+      "answer": 3,
+      "explanation": "Lucas founded ILM in 1975.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_219",
+      "question": "What was John Wayne's birth name?",
+      "options": [
+        "Michael Morris",
+        "Walter Wayne",
+        "John Morrison",
+        "Marion Morrison"
+      ],
+      "answer": 3,
+      "explanation": "John Wayne was born Marion Robert Morrison in Iowa in 1907.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_220",
+      "question": "What was Marilyn Monroe's birth name?",
+      "options": [
+        "Norma Jeane Mortenson",
+        "Marilyn Baker",
+        "Jean Harlow",
+        "Norma Talmadge"
+      ],
+      "answer": 0,
+      "explanation": "She was born Norma Jeane Mortenson in Los Angeles in 1926.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_221",
+      "question": "What was Michael Caine's birth name?",
+      "options": [
+        "Maurice Cohen",
+        "Maurice Micklewhite",
+        "Malcolm Mitchell",
+        "Michael Kane"
+      ],
+      "answer": 1,
+      "explanation": "He took the name Caine from 'The Caine Mutiny'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_222",
+      "question": "What is Vin Diesel's birth name?",
+      "options": [
+        "Michael Sinclair",
+        "Mark Vincent",
+        "Mark Sinclair",
+        "Vincent Diesel"
+      ],
+      "answer": 2,
+      "explanation": "Vin Diesel was born Mark Sinclair in 1967.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_223",
+      "question": "In which film did Tom Cruise climb the outside of the Burj Khalifa?",
+      "options": [
+        "Mission: Impossible - Fallout",
+        "Mission: Impossible III",
+        "Mission: Impossible - Ghost Protocol",
+        "Mission: Impossible - Rogue Nation"
+      ],
+      "answer": 2,
+      "explanation": "Cruise performed the Dubai skyscraper stunt himself in 'Ghost Protocol' (2011).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_224",
+      "question": "Which Hong Kong star is famous for performing his own stunts in the 'Police Story' films?",
+      "options": [
+        "Jet Li",
+        "Jackie Chan",
+        "Donnie Yen",
+        "Chow Yun-fat"
+      ],
+      "answer": 1,
+      "explanation": "Jackie Chan is renowned for doing his own dangerous stunts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_225",
+      "question": "Who directed the 1927 science-fiction classic 'Metropolis'?",
+      "options": [
+        "Fritz Lang",
+        "F. W. Murnau",
+        "Sergei Eisenstein",
+        "Robert Wiene"
+      ],
+      "answer": 0,
+      "explanation": "Its robot Maria inspired screen androids for decades.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_226",
+      "question": "What is the name of Charlie Chaplin's famous bowler-hatted character?",
+      "options": [
+        "The Gentleman",
+        "The Tramp",
+        "The Wanderer",
+        "The Clown"
+      ],
+      "answer": 1,
+      "explanation": "Chaplin played the Little Tramp in many films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_227",
+      "question": "Which actor plays the assassin John Wick?",
+      "options": [
+        "Liam Neeson",
+        "Jason Statham",
+        "Tom Hardy",
+        "Keanu Reeves"
+      ],
+      "answer": 3,
+      "explanation": "Keanu Reeves has starred in the series since 2014.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_228",
+      "question": "Which actor played both Han Solo and Indiana Jones?",
+      "options": [
+        "Harrison Ford",
+        "Kurt Russell",
+        "Tom Selleck",
+        "Mark Hamill"
+      ],
+      "answer": 0,
+      "explanation": "Harrison Ford played both iconic roles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_229",
+      "question": "Which film features the line 'I'll be back'?",
+      "options": [
+        "Total Recall",
+        "RoboCop",
+        "The Terminator",
+        "Predator"
+      ],
+      "answer": 2,
+      "explanation": "Arnold Schwarzenegger first said it in The Terminator (1984).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_230",
+      "question": "Who directed 'Parasite' (2019), the first non-English film to win Best Picture?",
+      "options": [
+        "Ang Lee",
+        "Bong Joon-ho",
+        "Park Chan-wook",
+        "Hirokazu Kore-eda"
+      ],
+      "answer": 1,
+      "explanation": "It also won the Palme d'Or at Cannes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_231",
+      "question": "Which actor played the monster in Universal's 'Frankenstein' (1931)?",
+      "options": [
+        "Boris Karloff",
+        "Claude Rains",
+        "Bela Lugosi",
+        "Lon Chaney"
+      ],
+      "answer": 0,
+      "explanation": "Boris Karloff's performance defined the monster's image.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_232",
+      "question": "Which actor is famous for motion-capture roles as Gollum and Caesar?",
+      "options": [
+        "Toby Kebbell",
+        "Doug Jones",
+        "Andy Serkis",
+        "Benedict Cumberbatch"
+      ],
+      "answer": 2,
+      "explanation": "Andy Serkis pioneered performance capture in these roles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_233",
+      "question": "Which actress plays Ellen Ripley in the 'Alien' films?",
+      "options": [
+        "Carrie Fisher",
+        "Jamie Lee Curtis",
+        "Sigourney Weaver",
+        "Linda Hamilton"
+      ],
+      "answer": 2,
+      "explanation": "Sigourney Weaver played Ripley from 1979 onwards.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_234",
+      "question": "Which actor starred in Scorsese's 'The Departed', 'Shutter Island' and 'The Wolf of Wall Street'?",
+      "options": [
+        "Leonardo DiCaprio",
+        "Matt Damon",
+        "Robert De Niro",
+        "Mark Wahlberg"
+      ],
+      "answer": 0,
+      "explanation": "DiCaprio is one of Scorsese's key collaborators.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_235",
+      "question": "Which composer wrote the scores for 'Star Wars', 'Jaws' and 'Indiana Jones'?",
+      "options": [
+        "Jerry Goldsmith",
+        "Danny Elfman",
+        "John Williams",
+        "James Horner"
+      ],
+      "answer": 2,
+      "explanation": "John Williams scored all three franchises.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_236",
+      "question": "Who composed the score for 'The Good, the Bad and the Ugly'?",
+      "options": [
+        "Elmer Bernstein",
+        "Nino Rota",
+        "Ennio Morricone",
+        "Bernard Herrmann"
+      ],
+      "answer": 2,
+      "explanation": "Ennio Morricone scored Sergio Leone's westerns.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_237",
+      "question": "Which composer scored 'Gladiator', 'Inception' and 'The Lion King' (1994)?",
+      "options": [
+        "Alan Silvestri",
+        "John Williams",
+        "Hans Zimmer",
+        "Howard Shore"
+      ],
+      "answer": 2,
+      "explanation": "Hans Zimmer composed the music for all three films.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_238",
+      "question": "Who composed the score for 'The Lord of the Rings' trilogy?",
+      "options": [
+        "James Horner",
+        "Alan Silvestri",
+        "Hans Zimmer",
+        "Howard Shore"
+      ],
+      "answer": 3,
+      "explanation": "Howard Shore scored all three films.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_239",
+      "question": "Who composed the shrieking-strings score for Hitchcock's 'Psycho'?",
+      "options": [
+        "Dimitri Tiomkin",
+        "Bernard Herrmann",
+        "Max Steiner",
+        "Miklos Rozsa"
+      ],
+      "answer": 1,
+      "explanation": "Bernard Herrmann wrote the famous strings-only score.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_240",
+      "question": "Who composed the scores for 'Back to the Future' and 'Avengers: Endgame'?",
+      "options": [
+        "John Williams",
+        "Alan Silvestri",
+        "Danny Elfman",
+        "Michael Giacchino"
+      ],
+      "answer": 1,
+      "explanation": "Alan Silvestri is a longtime Robert Zemeckis collaborator.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_241",
+      "question": "Which composer scored Hayao Miyazaki's 'Spirited Away'?",
+      "options": [
+        "Yoko Kanno",
+        "Ryuichi Sakamoto",
+        "Toru Takemitsu",
+        "Joe Hisaishi"
+      ],
+      "answer": 3,
+      "explanation": "Joe Hisaishi has scored nearly all of Miyazaki's films.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_242",
+      "question": "Which composer created the synthesizer score for 'Blade Runner' (1982)?",
+      "options": [
+        "Giorgio Moroder",
+        "Tangerine Dream",
+        "Jean-Michel Jarre",
+        "Vangelis"
+      ],
+      "answer": 3,
+      "explanation": "Greek composer Vangelis scored 'Blade Runner'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_243",
+      "question": "Who composed the score for Christopher Nolan's 'Oppenheimer'?",
+      "options": [
+        "Max Richter",
+        "Ludwig Göransson",
+        "Jóhann Jóhannsson",
+        "Hans Zimmer"
+      ],
+      "answer": 1,
+      "explanation": "Swedish composer Ludwig Göransson scored 'Oppenheimer' (2023).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_244",
+      "question": "Who composed the score for 'The Godfather'?",
+      "options": [
+        "Henry Mancini",
+        "Ennio Morricone",
+        "Carmine Coppola",
+        "Nino Rota"
+      ],
+      "answer": 3,
+      "explanation": "Italian composer Nino Rota, a longtime Fellini collaborator, wrote it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_245",
+      "question": "On a film set, what is the 'gaffer' responsible for?",
+      "options": [
+        "Catering",
+        "Costumes",
+        "Camera movement",
+        "Lighting and electrics"
+      ],
+      "answer": 3,
+      "explanation": "The gaffer is the head of the electrical and lighting department.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_246",
+      "question": "What does a Foley artist do?",
+      "options": [
+        "Recreates everyday sound effects in post-production",
+        "Designs costumes",
+        "Operates the boom microphone",
+        "Paints matte backgrounds"
+      ],
+      "answer": 0,
+      "explanation": "Foley artists perform sounds like footsteps in sync with the picture.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_247",
+      "question": "What is the standard frame rate for traditional sound film?",
+      "options": [
+        "30 frames per second",
+        "16 frames per second",
+        "60 frames per second",
+        "24 frames per second"
+      ],
+      "answer": 3,
+      "explanation": "24 fps became the standard with the arrival of sound film.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_248",
+      "question": "In film, what does 'CGI' stand for?",
+      "options": [
+        "Computer-Generated Imagery",
+        "Cinematic Graphic Illusion",
+        "Computer Graphics Interface",
+        "Camera-Guided Imaging"
+      ],
+      "answer": 0,
+      "explanation": "CGI refers to images created with computer graphics.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_249",
+      "question": "The IMAX film format was developed in which country?",
+      "options": [
+        "United States",
+        "Canada",
+        "Japan",
+        "Germany"
+      ],
+      "answer": 1,
+      "explanation": "IMAX was developed in Canada and debuted at Expo 70 in Osaka.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_250",
+      "question": "What term, popularized by Hitchcock, describes an object that drives the plot but matters little in itself?",
+      "options": [
+        "Deus ex machina",
+        "Red herring",
+        "MacGuffin",
+        "Chekhov's gun"
+      ],
+      "answer": 2,
+      "explanation": "Hitchcock popularized the term MacGuffin.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_251",
+      "question": "The 'dolly zoom' camera effect is often named after which Hitchcock film?",
+      "options": [
+        "North by Northwest",
+        "Psycho",
+        "Rear Window",
+        "Vertigo"
+      ],
+      "answer": 3,
+      "explanation": "It is often called the 'Vertigo effect' after its use in 'Vertigo' (1958).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_252",
+      "question": "What is the French term for everything placed in front of the camera, such as set, props and actors?",
+      "options": [
+        "Mise-en-scène",
+        "Cinéma vérité",
+        "Auteur",
+        "Montage"
+      ],
+      "answer": 0,
+      "explanation": "Mise-en-scène means 'placing on stage'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_253",
+      "question": "What is the technique of filming against a green or blue screen called?",
+      "options": [
+        "Matte cut",
+        "Rotoscoping",
+        "Day for night",
+        "Chroma key"
+      ],
+      "answer": 3,
+      "explanation": "Chroma keying replaces a single color with another image.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_254",
+      "question": "What is the main purpose of a clapperboard?",
+      "options": [
+        "Signalling lunch breaks",
+        "Measuring focus distance",
+        "Syncing picture and sound and identifying takes",
+        "Controlling the lights"
+      ],
+      "answer": 2,
+      "explanation": "The clap gives a visual and audio cue to sync sound in editing.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_255",
+      "question": "What is a storyboard?",
+      "options": [
+        "A budget spreadsheet",
+        "A sequence of drawings planning the shots",
+        "A script supervisor's notes",
+        "A list of cast members"
+      ],
+      "answer": 1,
+      "explanation": "Storyboards visualize each shot before filming.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_256",
+      "question": "In film sound, what does 'diegetic' sound mean?",
+      "options": [
+        "Sound added only for trailers",
+        "Sound whose source exists within the story world",
+        "Silence used for tension",
+        "Music composed for the score"
+      ],
+      "answer": 1,
+      "explanation": "Diegetic sound, like a character's radio, can be heard by the characters.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_257",
+      "question": "What is a 'spaghetti western'?",
+      "options": [
+        "A western made by Italian filmmakers",
+        "A western comedy",
+        "A low-budget TV western",
+        "A western set in Mexico"
+      ],
+      "answer": 0,
+      "explanation": "The nickname refers to westerns produced and directed by Italians.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_258",
+      "question": "The 'Nouvelle Vague' film movement originated in which country?",
+      "options": [
+        "Germany",
+        "France",
+        "Italy",
+        "Sweden"
+      ],
+      "answer": 1,
+      "explanation": "The French New Wave emerged in the late 1950s.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_259",
+      "question": "Which Marvel co-creator made cameo appearances in many Marvel films?",
+      "options": [
+        "Kevin Feige",
+        "Stan Lee",
+        "Jack Kirby",
+        "Steve Ditko"
+      ],
+      "answer": 1,
+      "explanation": "Stan Lee appeared in cameos until his death in 2018.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_260",
+      "question": "Sam Mendes's '1917' was designed to look like what?",
+      "options": [
+        "A silent film",
+        "A black-and-white newsreel",
+        "One continuous shot",
+        "A documentary"
+      ],
+      "answer": 2,
+      "explanation": "'1917' is edited to appear as one or two unbroken takes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_261",
+      "question": "Which 2002 film was shot in a single unbroken take inside the Hermitage Museum?",
+      "options": [
+        "Victoria",
+        "Rope",
+        "Russian Ark",
+        "Timecode"
+      ],
+      "answer": 2,
+      "explanation": "Alexander Sokurov's 'Russian Ark' is one continuous 96-minute shot.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_262",
+      "question": "Which film popularized the slow-motion 'bullet time' effect?",
+      "options": [
+        "Hard Boiled",
+        "Equilibrium",
+        "The Matrix",
+        "Max Payne"
+      ],
+      "answer": 2,
+      "explanation": "'The Matrix' (1999) made bullet time famous.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_263",
+      "question": "Who wrote the screenplay for 'Rocky' (1976)?",
+      "options": [
+        "Sylvester Stallone",
+        "Paul Schrader",
+        "Robert Towne",
+        "John G. Avildsen"
+      ],
+      "answer": 0,
+      "explanation": "Stallone wrote the script and starred as Rocky Balboa.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_264",
+      "question": "Who directed the original 'Star Wars' (1977)?",
+      "options": [
+        "Irvin Kershner",
+        "Steven Spielberg",
+        "George Lucas",
+        "Richard Marquand"
+      ],
+      "answer": 2,
+      "explanation": "George Lucas wrote and directed the first film.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_265",
+      "question": "Who directed 'The Empire Strikes Back' (1980)?",
+      "options": [
+        "George Lucas",
+        "Irvin Kershner",
+        "Steven Spielberg",
+        "Richard Marquand"
+      ],
+      "answer": 1,
+      "explanation": "Irvin Kershner directed the first 'Star Wars' sequel.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_266",
+      "question": "Who directed 'Harry Potter and the Prisoner of Azkaban'?",
+      "options": [
+        "Chris Columbus",
+        "Alfonso Cuarón",
+        "Mike Newell",
+        "David Yates"
+      ],
+      "answer": 1,
+      "explanation": "Alfonso Cuarón directed the third 'Harry Potter' film (2004).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_267",
+      "question": "What nickname did the crew give the mechanical shark in 'Jaws'?",
+      "options": [
+        "Jaws",
+        "Chompy",
+        "Moby",
+        "Bruce"
+      ],
+      "answer": 3,
+      "explanation": "The shark was named Bruce after Spielberg's lawyer.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_268",
+      "question": "Martin Scorsese's 'Raging Bull' is about a star of which sport?",
+      "options": [
+        "Boxing",
+        "Baseball",
+        "Wrestling",
+        "Pool"
+      ],
+      "answer": 0,
+      "explanation": "It follows middleweight boxer Jake LaMotta.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_269",
+      "question": "Spielberg's 'Schindler's List' was shot mainly in what format?",
+      "options": [
+        "Technicolor",
+        "Black and white",
+        "Sepia tone",
+        "3D"
+      ],
+      "answer": 1,
+      "explanation": "The film is in black and white with a few color touches.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_270",
+      "question": "What was Stanley Kubrick's final film?",
+      "options": [
+        "Full Metal Jacket",
+        "Eyes Wide Shut",
+        "Barry Lyndon",
+        "The Shining"
+      ],
+      "answer": 1,
+      "explanation": "'Eyes Wide Shut' was released in 1999, months after his death.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_271",
+      "question": "Kubrick's 'Full Metal Jacket' is set during which war?",
+      "options": [
+        "Vietnam War",
+        "Gulf War",
+        "World War II",
+        "Korean War"
+      ],
+      "answer": 0,
+      "explanation": "The film follows Marines from boot camp to the Vietnam War.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_272",
+      "question": "Kurosawa's 'Yojimbo' was unofficially remade as which Sergio Leone western?",
+      "options": [
+        "Duck, You Sucker",
+        "A Fistful of Dollars",
+        "Once Upon a Time in the West",
+        "For a Few Dollars More"
+      ],
+      "answer": 1,
+      "explanation": "Leone's 'A Fistful of Dollars' (1964) closely follows 'Yojimbo'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_273",
+      "question": "Kurosawa's 'Seven Samurai' was remade as which Hollywood western?",
+      "options": [
+        "The Searchers",
+        "Rio Bravo",
+        "The Wild Bunch",
+        "The Magnificent Seven"
+      ],
+      "answer": 3,
+      "explanation": "'The Magnificent Seven' (1960) adapted the story to the Old West.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_274",
+      "question": "Which actor played Truffaut's alter ego Antoine Doinel across five films?",
+      "options": [
+        "Jean-Pierre Léaud",
+        "Gérard Depardieu",
+        "Alain Delon",
+        "Jean-Paul Belmondo"
+      ],
+      "answer": 0,
+      "explanation": "Jean-Pierre Léaud first played Doinel in 'The 400 Blows'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_275",
+      "question": "'Apocalypse Now' is loosely based on which novella?",
+      "options": [
+        "The Heart of the Matter",
+        "Heart of Darkness",
+        "Typhoon",
+        "Lord of the Flies"
+      ],
+      "answer": 1,
+      "explanation": "Coppola relocated Joseph Conrad's 'Heart of Darkness' to Vietnam.",
+      "difficulty": "medium"
+    }
+  ]
+}

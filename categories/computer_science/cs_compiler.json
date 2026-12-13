@@ -1,0 +1,658 @@
+{
+  "id": "cs_compiler",
+  "name": "Compiler Design",
+  "icon": "⚙️",
+  "color": "#00897B",
+  "questions": [
+    {
+      "id": "cs_compiler_001",
+      "question": "A compiler translates:",
+      "options": [
+        "Machine code into source code",
+        "Text into images",
+        "A high-level program into machine (or lower-level) code",
+        "Data into tables"
+      ],
+      "answer": 2,
+      "explanation": "A compiler converts the whole source program into target code before it runs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_002",
+      "question": "How does an interpreter differ from a compiler?",
+      "options": [
+        "It translates and runs the program line by line",
+        "It produces an executable file first",
+        "It only checks spelling",
+        "It runs only assembly code"
+      ],
+      "answer": 0,
+      "explanation": "Interpreters execute statements one at a time; compilers translate the whole program first.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_003",
+      "question": "Which program translates assembly language into machine code?",
+      "options": [
+        "Linker",
+        "Compiler",
+        "Loader",
+        "Assembler"
+      ],
+      "answer": 3,
+      "explanation": "An assembler converts mnemonics like MOV and ADD into binary instructions.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_004",
+      "question": "Which program combines object files and libraries into one executable?",
+      "options": [
+        "Preprocessor",
+        "Loader",
+        "Linker",
+        "Assembler"
+      ],
+      "answer": 2,
+      "explanation": "The linker resolves references between separately compiled modules.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_005",
+      "question": "Which program places an executable into memory to run?",
+      "options": [
+        "Lexer",
+        "Parser",
+        "Linker",
+        "Loader"
+      ],
+      "answer": 3,
+      "explanation": "The loader loads the program into memory and starts it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_006",
+      "question": "The first phase of a compiler is:",
+      "options": [
+        "Code generation",
+        "Code optimization",
+        "Semantic analysis",
+        "Lexical analysis"
+      ],
+      "answer": 3,
+      "explanation": "Lexical analysis reads characters and groups them into tokens.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_007",
+      "question": "The front end of a compiler includes:",
+      "options": [
+        "Code generation only",
+        "Only the linker",
+        "The operating system",
+        "Lexical, syntax and semantic analysis"
+      ],
+      "answer": 3,
+      "explanation": "The front end analyses the source; the back end optimises and generates target code.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_008",
+      "question": "The lexical analyzer produces a stream of:",
+      "options": [
+        "Parse trees",
+        "Tokens",
+        "Symbol tables only",
+        "Machine instructions"
+      ],
+      "answer": 1,
+      "explanation": "Tokens are units like keywords, identifiers, operators and literals.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_009",
+      "question": "In the statement int x = 10; how many tokens are there?",
+      "options": [
+        "6",
+        "5",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Tokens: int, x, =, 10 and ; make 5.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_010",
+      "question": "A sequence of characters that matches a token pattern is a:",
+      "options": [
+        "Lexeme",
+        "Production",
+        "Grammar",
+        "Parse tree"
+      ],
+      "answer": 0,
+      "explanation": "For example, \"count\" is a lexeme of the token identifier.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_011",
+      "question": "Token patterns are usually described using:",
+      "options": [
+        "Flowcharts",
+        "HTML",
+        "Regular expressions",
+        "SQL"
+      ],
+      "answer": 2,
+      "explanation": "Regular expressions define identifiers, numbers and other token patterns.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_012",
+      "question": "Lexical analyzers are implemented using:",
+      "options": [
+        "Hash tables only",
+        "Turing machines only",
+        "Stacks only",
+        "Finite automata"
+      ],
+      "answer": 3,
+      "explanation": "Regular expressions are converted into DFAs that recognise tokens.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_013",
+      "question": "In a DFA, for each state and input symbol there is:",
+      "options": [
+        "Exactly one next state",
+        "Always two next states",
+        "Zero or more next states",
+        "No transitions"
+      ],
+      "answer": 0,
+      "explanation": "Deterministic means exactly one move; an NFA may have several or none.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_014",
+      "question": "Which is true about NFAs and DFAs?",
+      "options": [
+        "DFAs recognise more languages",
+        "Neither recognises regular languages",
+        "They recognise the same class of languages",
+        "NFAs recognise more languages"
+      ],
+      "answer": 2,
+      "explanation": "Every NFA can be converted to an equivalent DFA by subset construction.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_015",
+      "question": "The parser is also called the:",
+      "options": [
+        "Code generator",
+        "Lexical analyzer",
+        "Syntax analyzer",
+        "Optimizer"
+      ],
+      "answer": 2,
+      "explanation": "Syntax analysis checks that tokens follow the grammar.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_016",
+      "question": "The syntax analyzer builds a:",
+      "options": [
+        "Parse tree",
+        "Object file",
+        "Token list",
+        "Symbol table only"
+      ],
+      "answer": 0,
+      "explanation": "The parse tree shows how the input is derived from the grammar.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_017",
+      "question": "Programming language syntax is usually defined by a:",
+      "options": [
+        "Context-free grammar",
+        "Regular grammar",
+        "Natural language",
+        "Truth table"
+      ],
+      "answer": 0,
+      "explanation": "Context-free grammars (often written in BNF) describe nested structures.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_018",
+      "question": "A grammar that produces more than one parse tree for the same string is:",
+      "options": [
+        "Ambiguous",
+        "Regular",
+        "Deterministic",
+        "Left-factored"
+      ],
+      "answer": 0,
+      "explanation": "Ambiguity must be removed or resolved with precedence rules.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_019",
+      "question": "Which parsing builds the parse tree from the root down to the leaves?",
+      "options": [
+        "Top-down parsing",
+        "Shift-reduce parsing",
+        "Bottom-up parsing",
+        "LR parsing"
+      ],
+      "answer": 0,
+      "explanation": "Top-down parsers start with the start symbol and expand it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_020",
+      "question": "Recursive descent is a type of:",
+      "options": [
+        "Top-down parser",
+        "Bottom-up parser",
+        "Code optimizer",
+        "Lexical analyzer"
+      ],
+      "answer": 0,
+      "explanation": "It uses a set of recursive functions, one per non-terminal.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_021",
+      "question": "Top-down parsers cannot handle grammars with:",
+      "options": [
+        "Right recursion",
+        "Terminals",
+        "Left recursion",
+        "Start symbols"
+      ],
+      "answer": 2,
+      "explanation": "A rule like E → E + T makes a top-down parser loop forever, so left recursion is removed first.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_022",
+      "question": "LL(1) parsers read input from:",
+      "options": [
+        "Both ends",
+        "Left to right, leftmost derivation, 1 lookahead",
+        "Right to left, rightmost derivation",
+        "Random order"
+      ],
+      "answer": 1,
+      "explanation": "LL(1) = Left-to-right scan, Leftmost derivation, 1 token of lookahead.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_023",
+      "question": "Shift-reduce parsing is a type of:",
+      "options": [
+        "Lexical analysis",
+        "Code generation",
+        "Bottom-up parsing",
+        "Top-down parsing"
+      ],
+      "answer": 2,
+      "explanation": "It shifts tokens onto a stack and reduces them using grammar rules.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_024",
+      "question": "LR parsers are:",
+      "options": [
+        "Used only for regular expressions",
+        "Top-down",
+        "Interpreters",
+        "Bottom-up"
+      ],
+      "answer": 3,
+      "explanation": "LR parsers (SLR, LALR, CLR) are powerful bottom-up parsers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_025",
+      "question": "Which LR parser is used by tools like Yacc and Bison?",
+      "options": [
+        "LALR",
+        "LL(1)",
+        "Recursive descent",
+        "SLR"
+      ],
+      "answer": 0,
+      "explanation": "LALR(1) gives most of LR(1)'s power with much smaller tables.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_026",
+      "question": "In panic-mode error recovery, the parser:",
+      "options": [
+        "Stops immediately",
+        "Ignores all errors",
+        "Rewrites the program",
+        "Skips input until a synchronising token is found"
+      ],
+      "answer": 3,
+      "explanation": "Synchronising tokens like ; or } let the parser continue after an error.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_027",
+      "question": "Semantic analysis checks things like:",
+      "options": [
+        "Type compatibility and declarations",
+        "Spelling of comments",
+        "File names",
+        "Line lengths"
+      ],
+      "answer": 0,
+      "explanation": "For example, it reports adding a string to an integer or using an undeclared variable.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_028",
+      "question": "Type checking is performed during:",
+      "options": [
+        "Semantic analysis",
+        "Lexical analysis",
+        "Linking",
+        "Loading"
+      ],
+      "answer": 0,
+      "explanation": "The semantic analyser checks that operations use compatible types.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_029",
+      "question": "Rules attached to grammar productions to compute values are called:",
+      "options": [
+        "Syntax-directed definitions",
+        "Opcodes",
+        "Tokens",
+        "Regular expressions"
+      ],
+      "answer": 0,
+      "explanation": "Attribute grammars attach semantic rules to productions.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_030",
+      "question": "The symbol table stores information about:",
+      "options": [
+        "The computer's hardware",
+        "Only constants",
+        "Only comments",
+        "Identifiers such as variables and functions"
+      ],
+      "answer": 3,
+      "explanation": "It keeps names, types, scopes and memory locations.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_031",
+      "question": "Which data structure is commonly used to implement a symbol table for fast lookup?",
+      "options": [
+        "Queue",
+        "Stack only",
+        "Hash table",
+        "Linked list only"
+      ],
+      "answer": 2,
+      "explanation": "Hash tables give near constant-time insertion and search.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_032",
+      "question": "Each function call creates an entry on the call stack called an:",
+      "options": [
+        "Object file",
+        "Basic block",
+        "Token",
+        "Activation record"
+      ],
+      "answer": 3,
+      "explanation": "It holds parameters, local variables and the return address.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_033",
+      "question": "Dynamically allocated memory (e.g. with malloc or new) comes from the:",
+      "options": [
+        "Register file",
+        "Heap",
+        "Code segment",
+        "Stack"
+      ],
+      "answer": 1,
+      "explanation": "The heap is managed at run time; the stack holds function frames.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_034",
+      "question": "Three-address code is a form of:",
+      "options": [
+        "Byte order",
+        "Machine code",
+        "Source code",
+        "Intermediate code"
+      ],
+      "answer": 3,
+      "explanation": "Each instruction has at most three addresses, e.g. t1 = a + b.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_035",
+      "question": "Why do compilers generate intermediate code?",
+      "options": [
+        "To make the target code machine-independent at first and easier to optimise",
+        "To print the program",
+        "To replace the parser",
+        "To slow down compilation"
+      ],
+      "answer": 0,
+      "explanation": "An intermediate representation separates the front end from the back end.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_036",
+      "question": "In quadruples, each instruction has fields for:",
+      "options": [
+        "Only an operator",
+        "Line numbers only",
+        "Operator, arg1, arg2 and result",
+        "Four registers"
+      ],
+      "answer": 2,
+      "explanation": "A quadruple is (op, arg1, arg2, result).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_037",
+      "question": "Which phase converts intermediate code into target machine code?",
+      "options": [
+        "Semantic analysis",
+        "Code optimization",
+        "Code generation",
+        "Lexical analysis"
+      ],
+      "answer": 2,
+      "explanation": "The code generator chooses instructions and registers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_038",
+      "question": "Deciding which values to keep in CPU registers is called:",
+      "options": [
+        "Linking",
+        "Parsing",
+        "Register allocation",
+        "Tokenization"
+      ],
+      "answer": 2,
+      "explanation": "Good register allocation reduces slow memory accesses.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_039",
+      "question": "Code optimization aims to:",
+      "options": [
+        "Remove all loops",
+        "Add comments",
+        "Make the program faster or smaller without changing its output",
+        "Change the program's meaning"
+      ],
+      "answer": 2,
+      "explanation": "Optimisations must preserve the program's behaviour.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_compiler_040",
+      "question": "Replacing 3 * 4 with 12 at compile time is called:",
+      "options": [
+        "Loop unrolling",
+        "Dead code elimination",
+        "Inlining",
+        "Constant folding"
+      ],
+      "answer": 3,
+      "explanation": "Expressions with constant operands are computed during compilation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_041",
+      "question": "Removing code that can never run or whose result is never used is:",
+      "options": [
+        "Strength reduction",
+        "Code motion",
+        "Dead code elimination",
+        "Constant folding"
+      ],
+      "answer": 2,
+      "explanation": "It makes the program smaller and faster.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_042",
+      "question": "Replacing x * 2 with x + x or a shift is an example of:",
+      "options": [
+        "Peephole parsing",
+        "Loop unrolling",
+        "Strength reduction",
+        "Dead code elimination"
+      ],
+      "answer": 2,
+      "explanation": "Expensive operations are replaced by cheaper ones.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_043",
+      "question": "Moving a calculation that gives the same result each time out of a loop is:",
+      "options": [
+        "Loop unrolling",
+        "Register spilling",
+        "Loop-invariant code motion",
+        "Constant folding"
+      ],
+      "answer": 2,
+      "explanation": "The value is computed once before the loop instead of on every iteration.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_044",
+      "question": "Peephole optimization looks at:",
+      "options": [
+        "Only the symbol table",
+        "The whole program at once",
+        "A small window of consecutive instructions",
+        "Only comments"
+      ],
+      "answer": 2,
+      "explanation": "It removes redundant loads, jumps and other local inefficiencies.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_045",
+      "question": "A basic block is a sequence of instructions with:",
+      "options": [
+        "Only function calls",
+        "Many jumps in the middle",
+        "No instructions",
+        "One entry and one exit point"
+      ],
+      "answer": 3,
+      "explanation": "Control enters at the start and leaves at the end, with no branches inside.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_046",
+      "question": "A compiler that runs on one machine but produces code for another is a:",
+      "options": [
+        "Assembler",
+        "Cross compiler",
+        "Interpreter",
+        "Decompiler"
+      ],
+      "answer": 1,
+      "explanation": "For example, compiling Android ARM code on an x86 PC.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_047",
+      "question": "Each pass of a compiler:",
+      "options": [
+        "Reads through the whole source or intermediate code once",
+        "Links one library",
+        "Prints the output",
+        "Runs the program once"
+      ],
+      "answer": 0,
+      "explanation": "One-pass compilers do everything in a single scan; multi-pass compilers scan several times.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_048",
+      "question": "Which tool generates lexical analyzers?",
+      "options": [
+        "Lex (Flex)",
+        "Make",
+        "GCC linker",
+        "Yacc"
+      ],
+      "answer": 0,
+      "explanation": "Lex takes regular expressions and generates a scanner in C.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_049",
+      "question": "Which tool generates parsers from a grammar?",
+      "options": [
+        "Yacc (Bison)",
+        "Lex",
+        "Grep",
+        "Tar"
+      ],
+      "answer": 0,
+      "explanation": "Yacc stands for \"Yet Another Compiler-Compiler\".",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_050",
+      "question": "Just-in-time (JIT) compilation means:",
+      "options": [
+        "Compiling code while the program runs",
+        "Compiling on paper",
+        "Never compiling",
+        "Compiling only once a year"
+      ],
+      "answer": 0,
+      "explanation": "JVM and JavaScript engines compile frequently used code at run time for speed.",
+      "difficulty": "medium"
+    }
+  ]
+}

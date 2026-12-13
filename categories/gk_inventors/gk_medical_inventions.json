@@ -1,0 +1,437 @@
+{
+  "id": "gk_medical_inventions",
+  "name": "Medical & Health Innovations",
+  "icon": "🏥",
+  "color": "#DC143C",
+  "questions": [
+    {
+      "id": "gk_medical_inventions_110",
+      "question": "Who performed the first successful kidney transplant in India?",
+      "options": [
+        "Dr. Devi Shetty",
+        "Dr. Naresh Trehan",
+        "Dr. A.S. Soin",
+        "Dr. P.K. Sen"
+      ],
+      "answer": 3,
+      "explanation": "Dr. P.K. Sen performed India's first successful kidney transplant in 1971.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_inventions_111",
+      "question": "The oral rehydration therapy (ORS) was developed by?",
+      "options": [
+        "Dr. Vulimiri Ramalingaswami",
+        "Dr. V. Ramalingaswami",
+        "Dr. M.S. Valiathan",
+        "Dr. Dilip Mahalanabis"
+      ],
+      "answer": 3,
+      "explanation": "Dr. Dilip Mahalanabis pioneered oral rehydration therapy, saving millions of lives.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_med_003",
+      "question": "Who developed the rotavirus vaccine?",
+      "options": [
+        "Dr. M.K. Bhan",
+        "Dr. Gagandeep Kang",
+        "Dr. N.K. Arora",
+        "Dr. T. Jacob John"
+      ],
+      "answer": 1,
+      "explanation": "Dr. Gagandeep Kang developed India's rotavirus vaccine and won international recognition.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_inventions_112",
+      "question": "The first heart valve replacement in India was done by?",
+      "options": [
+        "Dr. K.M. Cherian",
+        "Dr. Naresh Trehan",
+        "Dr. P. Venugopal",
+        "Dr. Devi Shetty"
+      ],
+      "answer": 2,
+      "explanation": "Dr. P. Venugopal performed the first heart valve replacement surgery in India.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_inventions_113",
+      "question": "The vaccine for Japanese Encephalitis was developed in India by?",
+      "options": [
+        "Bharat Biotech",
+        "Serum Institute",
+        "Biological E",
+        "Indian Immunologicals"
+      ],
+      "answer": 0,
+      "explanation": "Bharat Biotech developed India's first indigenous Japanese Encephalitis vaccine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_inventions_114",
+      "question": "Who established the first cancer hospital in India?",
+      "options": [
+        "CMC Vellore",
+        "AIIMS",
+        "Tata Memorial Hospital",
+        "PGIMER"
+      ],
+      "answer": 2,
+      "explanation": "Tata Memorial Hospital, established in 1941, was India's first dedicated cancer hospital.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_med_008",
+      "question": "The indigenous COVID-19 vaccine Covaxin was developed by?",
+      "options": [
+        "Dr. Reddy's",
+        "Serum Institute",
+        "Biological E",
+        "Bharat Biotech"
+      ],
+      "answer": 3,
+      "explanation": "Bharat Biotech developed Covaxin in collaboration with ICMR and NIV.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_inventions_115",
+      "question": "Who pioneered microsurgery in India?",
+      "options": [
+        "Dr. Rajalakshmi Parthasarathy",
+        "Dr. V.P. Choudhary",
+        "Dr. S.G. Deshmukh",
+        "Dr. Mukund Thatte"
+      ],
+      "answer": 3,
+      "explanation": "Dr. Mukund Thatte is considered a pioneer of microsurgery and plastic surgery in India.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_inventions_116",
+      "question": "The world's cheapest hepatitis B vaccine was developed by?",
+      "options": [
+        "Shantha Biotechnics",
+        "Serum Institute",
+        "Panacea Biotec",
+        "Bharat Biotech"
+      ],
+      "answer": 0,
+      "explanation": "Shantha Biotechnics developed the world's most affordable hepatitis B vaccine.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_med_011",
+      "question": "Who performed India's first liver transplant?",
+      "options": [
+        "Dr. Subhash Gupta",
+        "Dr. Mohamed Rela",
+        "Dr. A.S. Soin",
+        "Dr. P.K. Sen"
+      ],
+      "answer": 0,
+      "explanation": "Dr. Subhash Gupta performed India's first successful liver transplant in 1998.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_med_012",
+      "question": "The world's first leprosy vaccine was developed by?",
+      "options": [
+        "Dr. V. Ramalingaswami",
+        "Dr. C.K. Job",
+        "Dr. M.G. Deo",
+        "Dr. G.P. Talwar"
+      ],
+      "answer": 3,
+      "explanation": "Dr. G.P. Talwar developed the world's first anti-leprosy vaccine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_med_013",
+      "question": "Who developed the birth control vaccine?",
+      "options": [
+        "Dr. G.P. Talwar",
+        "Dr. B.N. Chakravarty",
+        "Dr. Indira Hinduja",
+        "Dr. Kamini Rao"
+      ],
+      "answer": 0,
+      "explanation": "Dr. G.P. Talwar developed the world's first birth control vaccine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_med_014",
+      "question": "India's first test-tube baby was delivered by?",
+      "options": [
+        "Dr. Subhash Mukhopadhyay",
+        "Dr. Indira Hinduja",
+        "Dr. Kamini Rao",
+        "Dr. T.C. Anand Kumar"
+      ],
+      "answer": 0,
+      "explanation": "Dr. Subhash Mukhopadhyay created India's first test-tube baby in 1978.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_med_015",
+      "question": "Who developed the anti-rabies vaccine in India?",
+      "options": [
+        "Haffkine Institute",
+        "Serum Institute",
+        "Central Research Institute",
+        "Pasteur Institute"
+      ],
+      "answer": 2,
+      "explanation": "Central Research Institute, Kasauli developed India's first anti-rabies vaccine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_med_016",
+      "question": "The Chitra heart valve was developed by?",
+      "options": [
+        "CMC Vellore",
+        "Apollo Hospitals",
+        "Sree Chitra Institute",
+        "AIIMS"
+      ],
+      "answer": 2,
+      "explanation": "Sree Chitra Institute developed the indigenous Chitra heart valve.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_med_017",
+      "question": "Who pioneered bone marrow transplantation in India?",
+      "options": [
+        "Dr. Purvish Parikh",
+        "Dr. Mammen Chandy",
+        "Dr. Suresh Advani",
+        "Dr. Tapan Saikia"
+      ],
+      "answer": 1,
+      "explanation": "Dr. Mammen Chandy pioneered bone marrow transplantation in India.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_med_018",
+      "question": "The Aravind Eye Care System was founded by?",
+      "options": [
+        "Dr. Gullapalli N. Rao",
+        "Dr. S.S. Badrinath",
+        "Dr. G. Venkataswamy",
+        "Dr. P. Namperumalsamy"
+      ],
+      "answer": 2,
+      "explanation": "Dr. G. Venkataswamy founded Aravind Eye Care, revolutionizing cataract surgery.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_med_019",
+      "question": "Who developed the indigenous malaria vaccine?",
+      "options": [
+        "Dr. V.P. Sharma",
+        "Dr. Chetan Chitnis",
+        "All of the above",
+        "Dr. Virander Chauhan"
+      ],
+      "answer": 2,
+      "explanation": "All three scientists contributed to malaria vaccine development in India.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_med_020",
+      "question": "The Bangalore Blue baby syndrome was first described by?",
+      "options": [
+        "Dr. K.M. Cherian",
+        "Dr. M.S. Valiathan",
+        "Dr. P. Venugopal",
+        "Dr. K.S. Iyer"
+      ],
+      "answer": 1,
+      "explanation": "Dr. M.S. Valiathan described this cardiac condition specific to certain populations.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_med_021",
+      "question": "Who developed India's first 3D printed liver tissue?",
+      "options": [
+        "IIT Madras",
+        "AIIMS",
+        "Pandorum Technologies",
+        "IISc Bangalore"
+      ],
+      "answer": 2,
+      "explanation": "Pandorum Technologies developed India's first 3D bioprinted liver tissue.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_med_022",
+      "question": "The Rotavac vaccine was developed by?",
+      "options": [
+        "Biological E",
+        "Shantha Biotechnics",
+        "Bharat Biotech",
+        "Serum Institute"
+      ],
+      "answer": 2,
+      "explanation": "Bharat Biotech developed Rotavac, India's indigenous rotavirus vaccine.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_med_023",
+      "question": "Who performed India's first robotic surgery?",
+      "options": [
+        "Dr. C.S. Pramesh",
+        "Dr. Ashok Vaid",
+        "Dr. Mahendra Bhandari",
+        "Dr. Suresh Advani"
+      ],
+      "answer": 2,
+      "explanation": "Dr. Mahendra Bhandari performed India's first robotic surgery in 2002.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_med_024",
+      "question": "The low-cost sanitary pad making machine was invented by?",
+      "options": [
+        "Sonam Wangchuk",
+        "Mansukhbhai Prajapati",
+        "Dr. A.P.J. Abdul Kalam",
+        "Arunachalam Muruganantham"
+      ],
+      "answer": 3,
+      "explanation": "Arunachalam Muruganantham invented the low-cost sanitary pad making machine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_med_025",
+      "question": "Who developed India's first indigenous stent?",
+      "options": [
+        "All of the above",
+        "Sahajanand Medical Technologies",
+        "Meril Life Sciences",
+        "Translumina"
+      ],
+      "answer": 0,
+      "explanation": "Multiple Indian companies have developed indigenous cardiac stents.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_inventions_101",
+      "question": "Who developed the Jaipur Foot artificial limb?",
+      "options": [
+        "Dr. B.C. Roy",
+        "Dr. Naresh Trehan",
+        "Dr. Devi Shetty",
+        "Dr. P.K. Sethi"
+      ],
+      "answer": 3,
+      "explanation": "It was developed in 1969 with Ram Chandra Sharma.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_inventions_102",
+      "question": "Which company manufactured Covishield in India?",
+      "options": [
+        "Zydus Cadila",
+        "Bharat Biotech",
+        "Serum Institute of India",
+        "Biological E"
+      ],
+      "answer": 2,
+      "explanation": "Covishield is the Oxford-AstraZeneca vaccine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_inventions_103",
+      "question": "Who founded Narayana Health?",
+      "options": [
+        "Dr. Devi Shetty",
+        "Dr. Prathap C. Reddy",
+        "Dr. Naresh Trehan",
+        "Dr. G. Venkataswamy"
+      ],
+      "answer": 0,
+      "explanation": "Devi Shetty is a noted cardiac surgeon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_inventions_104",
+      "question": "Who founded Apollo Hospitals?",
+      "options": [
+        "Dr. Naresh Trehan",
+        "Dr. P.K. Sethi",
+        "Dr. Prathap C. Reddy",
+        "Dr. Devi Shetty"
+      ],
+      "answer": 2,
+      "explanation": "The first Apollo Hospital opened in Chennai in 1983.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_inventions_105",
+      "question": "India's National Institute of Virology is located in which city?",
+      "options": [
+        "Kolkata",
+        "Delhi",
+        "Pune",
+        "Hyderabad"
+      ],
+      "answer": 2,
+      "explanation": "NIV Pune isolated India's first SARS-CoV-2 strain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_inventions_106",
+      "question": "WHO certified India polio-free in which year?",
+      "options": [
+        "2010",
+        "2016",
+        "2011",
+        "2014"
+      ],
+      "answer": 3,
+      "explanation": "India's last wild polio case was in 2011.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_inventions_107",
+      "question": "Which Indian company developed ZyCoV-D, the world's first DNA vaccine for COVID-19?",
+      "options": [
+        "Biological E",
+        "Bharat Biotech",
+        "Zydus Cadila",
+        "Serum Institute of India"
+      ],
+      "answer": 2,
+      "explanation": "It was approved in 2021.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_inventions_108",
+      "question": "Which Indian city is home to the Christian Medical College founded by Ida Scudder?",
+      "options": [
+        "Vellore",
+        "Ludhiana",
+        "Manipal",
+        "Chennai"
+      ],
+      "answer": 0,
+      "explanation": "CMC Vellore was founded in 1900.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_inventions_109",
+      "question": "AIIMS New Delhi was established in which year?",
+      "options": [
+        "1961",
+        "1972",
+        "1947",
+        "1956"
+      ],
+      "answer": 3,
+      "explanation": "It was created by an Act of Parliament in 1956.",
+      "difficulty": "medium"
+    }
+  ]
+}

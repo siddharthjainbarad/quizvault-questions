@@ -1,0 +1,13 @@
+{
+  "id": "myth_world",
+  "name": "Mythology",
+  "description": "Gods, heroes and legends from world mythologies",
+  "icon": "⚡",
+  "color": "#6D4C41",
+  "requiredLevel": 13,
+  "questionTimerSeconds": 12,
+  "pointsPerQuestion": 10,
+  "order": 14,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

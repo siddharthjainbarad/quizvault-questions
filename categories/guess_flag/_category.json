@@ -1,0 +1,13 @@
+{
+  "id": "guess_flag",
+  "name": "Guess the Flag",
+  "description": "Identify the country from its flag",
+  "icon": "🚩",
+  "color": "#FF5722",
+  "requiredLevel": 1,
+  "questionTimerSeconds": 10,
+  "pointsPerQuestion": 10,
+  "order": 1,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

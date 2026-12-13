@@ -1,0 +1,658 @@
+{
+  "id": "cs_cloud",
+  "name": "Cloud Computing",
+  "icon": "☁️",
+  "color": "#00ACC1",
+  "questions": [
+    {
+      "id": "cs_cloud_001",
+      "question": "Cloud computing means:",
+      "options": [
+        "Using computers without electricity",
+        "Building your own data centre",
+        "Using computing resources over the internet on demand",
+        "Storing data only on a USB drive"
+      ],
+      "answer": 2,
+      "explanation": "Cloud computing delivers servers, storage and software over the internet, paid as you use them.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_002",
+      "question": "Which is a key feature of cloud computing?",
+      "options": [
+        "No internet needed",
+        "Manual hardware setup",
+        "On-demand self-service",
+        "Fixed capacity"
+      ],
+      "answer": 2,
+      "explanation": "Users can provision resources themselves whenever they need, without contacting the provider.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_003",
+      "question": "Paying only for the resources you actually use is called:",
+      "options": [
+        "Fixed licensing",
+        "Prepaid hardware",
+        "Capital expenditure",
+        "Pay-as-you-go"
+      ],
+      "answer": 3,
+      "explanation": "Cloud billing is usage-based, like an electricity bill.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_004",
+      "question": "The ability to quickly add or remove resources as demand changes is:",
+      "options": [
+        "Latency",
+        "Encryption",
+        "Virtualization",
+        "Rapid elasticity"
+      ],
+      "answer": 3,
+      "explanation": "Elasticity lets an application scale out at busy times and scale back when quiet.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_005",
+      "question": "Which deployment model is open to the general public and owned by a provider?",
+      "options": [
+        "Community cloud",
+        "Private cloud",
+        "Public cloud",
+        "On-premises"
+      ],
+      "answer": 2,
+      "explanation": "Public clouds like AWS, Azure and Google Cloud serve many customers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_006",
+      "question": "A cloud used exclusively by a single organisation is a:",
+      "options": [
+        "Public cloud",
+        "Community cloud",
+        "Hybrid cloud",
+        "Private cloud"
+      ],
+      "answer": 3,
+      "explanation": "A private cloud offers more control and security for one organisation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_007",
+      "question": "A mix of public and private clouds working together is a:",
+      "options": [
+        "Edge cloud",
+        "Multi-tenant cloud",
+        "Hybrid cloud",
+        "Community cloud"
+      ],
+      "answer": 2,
+      "explanation": "Hybrid clouds keep sensitive data private while using public cloud for extra capacity.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_008",
+      "question": "A cloud shared by several organisations with common concerns is a:",
+      "options": [
+        "Public cloud",
+        "Community cloud",
+        "Personal cloud",
+        "Private cloud"
+      ],
+      "answer": 1,
+      "explanation": "For example, several hospitals or government departments may share a community cloud.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_009",
+      "question": "Which service model provides virtual machines, storage and networks?",
+      "options": [
+        "IDaaS",
+        "PaaS",
+        "SaaS",
+        "IaaS"
+      ],
+      "answer": 3,
+      "explanation": "Infrastructure as a Service gives raw computing resources; you manage the OS and apps.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_010",
+      "question": "Which service model provides a platform to build and deploy apps without managing servers?",
+      "options": [
+        "SaaS",
+        "NaaS",
+        "IaaS",
+        "PaaS"
+      ],
+      "answer": 3,
+      "explanation": "Platform as a Service (e.g. Google App Engine, Heroku) handles the OS and runtime.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_011",
+      "question": "Gmail and Google Docs are examples of:",
+      "options": [
+        "NaaS",
+        "SaaS",
+        "IaaS",
+        "PaaS"
+      ],
+      "answer": 1,
+      "explanation": "Software as a Service delivers ready-to-use applications through a browser.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_012",
+      "question": "Amazon EC2 is an example of:",
+      "options": [
+        "SaaS",
+        "IDaaS",
+        "IaaS",
+        "PaaS"
+      ],
+      "answer": 2,
+      "explanation": "EC2 rents virtual servers, which is Infrastructure as a Service.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_013",
+      "question": "In IaaS, who manages the operating system?",
+      "options": [
+        "The internet service provider",
+        "Nobody",
+        "The cloud provider",
+        "The customer"
+      ],
+      "answer": 3,
+      "explanation": "In IaaS the provider runs the hardware and virtualization; the customer manages the OS and apps.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_014",
+      "question": "Identity-as-a-Service (IDaaS) mainly provides:",
+      "options": [
+        "Virtual servers",
+        "User authentication and single sign-on",
+        "Video streaming",
+        "Email hosting"
+      ],
+      "answer": 1,
+      "explanation": "IDaaS manages identities, logins and access control as a cloud service.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_015",
+      "question": "Network-as-a-Service (NaaS) provides:",
+      "options": [
+        "Office software",
+        "Network connectivity and services on demand",
+        "Databases only",
+        "Physical cables"
+      ],
+      "answer": 1,
+      "explanation": "NaaS offers virtual networks, bandwidth and VPNs as a service.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_016",
+      "question": "Which technology lets one physical server run many virtual machines?",
+      "options": [
+        "Virtualization",
+        "Compilation",
+        "Defragmentation",
+        "Encryption"
+      ],
+      "answer": 0,
+      "explanation": "Virtualization divides one machine's hardware between several isolated virtual machines.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_017",
+      "question": "The software that creates and runs virtual machines is called a:",
+      "options": [
+        "Hypervisor",
+        "Kernel module",
+        "Router",
+        "Compiler"
+      ],
+      "answer": 0,
+      "explanation": "A hypervisor (e.g. VMware ESXi, KVM, Hyper-V) manages virtual machines.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_018",
+      "question": "A Type 1 hypervisor runs:",
+      "options": [
+        "On top of a host operating system",
+        "Only on phones",
+        "Inside a web browser",
+        "Directly on the hardware (bare metal)"
+      ],
+      "answer": 3,
+      "explanation": "Type 1 hypervisors run on bare metal; Type 2 run on a host OS like VirtualBox on Windows.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_019",
+      "question": "Many customers sharing the same cloud infrastructure securely is called:",
+      "options": [
+        "Clustering",
+        "Mirroring",
+        "Multi-tenancy",
+        "Single tenancy"
+      ],
+      "answer": 2,
+      "explanation": "Multi-tenancy isolates each customer's data while sharing hardware.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_020",
+      "question": "Which is an advantage of cloud computing?",
+      "options": [
+        "Higher upfront hardware cost",
+        "Fixed capacity",
+        "Access from anywhere with internet",
+        "Requires more IT staff"
+      ],
+      "answer": 2,
+      "explanation": "Cloud services can be reached from any device with an internet connection.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_021",
+      "question": "Which is a disadvantage of cloud computing?",
+      "options": [
+        "Scalability",
+        "Automatic updates",
+        "Dependence on internet connectivity",
+        "Lower upfront cost"
+      ],
+      "answer": 2,
+      "explanation": "Without a reliable internet connection, cloud services may be unavailable.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_022",
+      "question": "Being stuck with one provider because moving away is hard is called:",
+      "options": [
+        "Elasticity",
+        "Load balancing",
+        "Vendor lock-in",
+        "Failover"
+      ],
+      "answer": 2,
+      "explanation": "Proprietary services and data formats can make switching providers costly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_023",
+      "question": "Spreading incoming traffic across multiple servers is called:",
+      "options": [
+        "Load balancing",
+        "Backup",
+        "Virtualization",
+        "Caching"
+      ],
+      "answer": 0,
+      "explanation": "Load balancers keep any single server from being overloaded.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_024",
+      "question": "Amazon S3 is a service for:",
+      "options": [
+        "Email",
+        "Virtual machines",
+        "DNS only",
+        "Object storage"
+      ],
+      "answer": 3,
+      "explanation": "S3 (Simple Storage Service) stores files as objects in buckets.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_025",
+      "question": "Storing copies of data in several locations to survive failures is:",
+      "options": [
+        "Compression",
+        "Fragmentation",
+        "Redundancy (replication)",
+        "Normalization"
+      ],
+      "answer": 2,
+      "explanation": "Replication keeps data available even if one data centre fails.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_026",
+      "question": "Which is NOT a major public cloud provider?",
+      "options": [
+        "Adobe Photoshop",
+        "Amazon Web Services",
+        "Microsoft Azure",
+        "Google Cloud"
+      ],
+      "answer": 0,
+      "explanation": "Photoshop is design software, not a cloud platform.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_027",
+      "question": "Microsoft's cloud platform is called:",
+      "options": [
+        "iCloud",
+        "Azure",
+        "GCP",
+        "AWS"
+      ],
+      "answer": 1,
+      "explanation": "Azure is Microsoft's public cloud.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_028",
+      "question": "A Service Level Agreement (SLA) defines:",
+      "options": [
+        "The guaranteed level of service, such as uptime",
+        "The programming language",
+        "The office address",
+        "The price of hardware"
+      ],
+      "answer": 0,
+      "explanation": "SLAs set commitments like 99.9% uptime and the penalties if they are missed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_029",
+      "question": "In cloud security, encrypting data while it moves over the network protects data:",
+      "options": [
+        "At rest",
+        "In use only",
+        "In transit",
+        "On paper"
+      ],
+      "answer": 2,
+      "explanation": "TLS/HTTPS protects data in transit; disk encryption protects data at rest.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_030",
+      "question": "Multi-factor authentication (MFA) improves cloud security by:",
+      "options": [
+        "Requiring more than one proof of identity",
+        "Removing encryption",
+        "Turning off logins",
+        "Making passwords shorter"
+      ],
+      "answer": 0,
+      "explanation": "MFA combines something you know, have or are, like a password and a phone code.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_031",
+      "question": "Under the shared responsibility model, who secures the physical data centre?",
+      "options": [
+        "Nobody",
+        "The cloud provider",
+        "The end user's ISP",
+        "The customer"
+      ],
+      "answer": 1,
+      "explanation": "Providers secure the infrastructure; customers secure their data, accounts and configurations.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_032",
+      "question": "Packaging an app with its dependencies so it runs the same anywhere is done with:",
+      "options": [
+        "Containers (e.g. Docker)",
+        "Spreadsheets",
+        "Routers",
+        "Firewalls"
+      ],
+      "answer": 0,
+      "explanation": "Containers share the host OS kernel and are lighter than full virtual machines.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_033",
+      "question": "Running code without managing any servers, paying per execution, is called:",
+      "options": [
+        "Mainframe computing",
+        "Serverless computing",
+        "Edge cabling",
+        "Grid computing"
+      ],
+      "answer": 1,
+      "explanation": "Serverless services such as AWS Lambda run functions on demand.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_034",
+      "question": "Which is a common cloud operation task?",
+      "options": [
+        "Laying fibre under the sea",
+        "Monitoring performance and usage",
+        "Soldering circuits",
+        "Writing BIOS code"
+      ],
+      "answer": 1,
+      "explanation": "Operations teams monitor, scale, patch and back up cloud resources.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_035",
+      "question": "Mobile cloud computing means:",
+      "options": [
+        "Only offline apps",
+        "Cloud servers built into phones",
+        "Phones doing all processing locally",
+        "Mobile apps using cloud resources for processing and storage"
+      ],
+      "answer": 3,
+      "explanation": "Mobile apps offload heavy work and storage to the cloud, saving battery and space.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_036",
+      "question": "Google Drive and Dropbox are examples of:",
+      "options": [
+        "Programming languages",
+        "Cloud storage services",
+        "Firewalls",
+        "Hypervisors"
+      ],
+      "answer": 1,
+      "explanation": "They store files in the cloud and sync them across devices.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_037",
+      "question": "Moving data and applications from on-premises systems to the cloud is called:",
+      "options": [
+        "Cloud bursting",
+        "Cloud migration",
+        "Compilation",
+        "Defragmentation"
+      ],
+      "answer": 1,
+      "explanation": "Migration may involve rehosting, refactoring or replacing applications.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_038",
+      "question": "Using the public cloud only when a private cloud runs out of capacity is called:",
+      "options": [
+        "Cloud mirroring",
+        "Cloud bursting",
+        "Cloud locking",
+        "Cloud scaling down"
+      ],
+      "answer": 1,
+      "explanation": "Cloud bursting sends overflow workloads to a public cloud at peak times.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_cloud_039",
+      "question": "Which is a major challenge of cloud computing?",
+      "options": [
+        "Data privacy and security",
+        "Unlimited free usage",
+        "Too much physical hardware at home",
+        "No way to scale"
+      ],
+      "answer": 0,
+      "explanation": "Storing data with a third party raises privacy, compliance and security concerns.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_040",
+      "question": "Increasing the power of a single server (more CPU or RAM) is:",
+      "options": [
+        "Horizontal scaling",
+        "Vertical scaling",
+        "Load balancing",
+        "Replication"
+      ],
+      "answer": 1,
+      "explanation": "Vertical scaling (scale up) makes one machine bigger; horizontal scaling adds more machines.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_041",
+      "question": "Adding more servers to share the load is:",
+      "options": [
+        "Vertical scaling",
+        "Horizontal scaling",
+        "Virtualization",
+        "Caching"
+      ],
+      "answer": 1,
+      "explanation": "Horizontal scaling (scale out) adds machines behind a load balancer.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_042",
+      "question": "A Content Delivery Network (CDN) speeds up websites by:",
+      "options": [
+        "Using only one data centre",
+        "Removing images",
+        "Serving content from servers close to the user",
+        "Compressing hard disks"
+      ],
+      "answer": 2,
+      "explanation": "CDNs cache content at edge locations around the world.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_043",
+      "question": "Which cloud model gives the customer the most control over the software stack?",
+      "options": [
+        "SaaS",
+        "They all give equal control",
+        "IaaS",
+        "PaaS"
+      ],
+      "answer": 2,
+      "explanation": "IaaS leaves the OS, middleware and apps to the customer.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_044",
+      "question": "Which cloud model gives the customer the least management work?",
+      "options": [
+        "On-premises",
+        "PaaS",
+        "SaaS",
+        "IaaS"
+      ],
+      "answer": 2,
+      "explanation": "With SaaS the provider manages everything; users just use the app.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_045",
+      "question": "Cloud computing changes IT spending from capital expenditure to:",
+      "options": [
+        "Operational expenditure",
+        "Fixed assets",
+        "Inventory",
+        "Loans"
+      ],
+      "answer": 0,
+      "explanation": "Instead of buying hardware upfront (CapEx), you pay a running cost (OpEx).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_cloud_046",
+      "question": "Availability zones in a cloud region are:",
+      "options": [
+        "Isolated data centres that protect against local failures",
+        "Different programming languages",
+        "User account types",
+        "Pricing plans"
+      ],
+      "answer": 0,
+      "explanation": "Spreading an application across zones keeps it running if one data centre fails.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_cloud_047",
+      "question": "Measured service in cloud computing means:",
+      "options": [
+        "Services are never tracked",
+        "Users measure cables",
+        "Resource usage is monitored and reported",
+        "Only storage is billed"
+      ],
+      "answer": 2,
+      "explanation": "Usage is metered for billing, control and optimisation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_048",
+      "question": "Which of these is a PaaS offering?",
+      "options": [
+        "Google App Engine",
+        "Dropbox",
+        "Amazon EC2",
+        "Gmail"
+      ],
+      "answer": 0,
+      "explanation": "App Engine runs your code on a managed platform.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_049",
+      "question": "Salesforce CRM is an example of:",
+      "options": [
+        "PaaS",
+        "NaaS",
+        "SaaS",
+        "IaaS"
+      ],
+      "answer": 2,
+      "explanation": "Salesforce delivers its CRM software over the web as a service.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_050",
+      "question": "Which feature allows a cloud app to keep working when a server fails?",
+      "options": [
+        "Vendor lock-in",
+        "Fault tolerance",
+        "Single tenancy",
+        "Manual scaling"
+      ],
+      "answer": 1,
+      "explanation": "Fault-tolerant designs use redundancy and automatic failover.",
+      "difficulty": "medium"
+    }
+  ]
+}

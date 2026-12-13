@@ -1,0 +1,88 @@
+{
+  "renamed_ids": {
+    "gk_india/gk_science/gk_sci_001": "gk_science_121",
+    "gk_india/gk_science/gk_sci_002": "gk_science_122",
+    "gk_india/gk_science/gk_sci_003": "gk_science_123",
+    "gk_india/gk_science/gk_sci_004": "gk_science_124",
+    "gk_india/gk_science/gk_sci_005": "gk_science_125",
+    "gk_india/gk_science/gk_sci_006": "gk_science_126",
+    "gk_india/gk_science/gk_sci_007": "gk_science_127",
+    "gk_india/gk_science/gk_sci_008": "gk_science_128",
+    "gk_india/gk_science/gk_sci_009": "gk_science_129",
+    "gk_india/gk_science/gk_sci_010": "gk_science_130",
+    "gk_inventors/gk_medical_inventions/gk_med_001": "gk_medical_inventions_110",
+    "gk_inventors/gk_medical_inventions/gk_med_002": "gk_medical_inventions_111",
+    "gk_inventors/gk_medical_inventions/gk_med_004": "gk_medical_inventions_112",
+    "gk_inventors/gk_medical_inventions/gk_med_006": "gk_medical_inventions_113",
+    "gk_inventors/gk_medical_inventions/gk_med_007": "gk_medical_inventions_114",
+    "gk_inventors/gk_medical_inventions/gk_med_009": "gk_medical_inventions_115",
+    "gk_inventors/gk_medical_inventions/gk_med_010": "gk_medical_inventions_116",
+    "gk_inventors/gk_tech_innovations/gk_tech_001": "gk_tech_innovations_115",
+    "gk_inventors/gk_tech_innovations/gk_tech_002": "gk_tech_innovations_116",
+    "gk_inventors/gk_tech_innovations/gk_tech_003": "gk_tech_innovations_117",
+    "gk_inventors/gk_tech_innovations/gk_tech_005": "gk_tech_innovations_118",
+    "gk_inventors/gk_tech_innovations/gk_tech_007": "gk_tech_innovations_119",
+    "gk_inventors/gk_tech_innovations/gk_tech_009": "gk_tech_innovations_120"
+  },
+  "dropped_duplicates": [
+    {
+      "id": "physics_067",
+      "duplicate_of": "phy_001"
+    },
+    {
+      "id": "chem_083",
+      "duplicate_of": "chem_009"
+    },
+    {
+      "id": "off_061",
+      "duplicate_of": "off_037"
+    },
+    {
+      "id": "map_asia_051",
+      "duplicate_of": "map_asia_033"
+    },
+    {
+      "id": "map_asia_052",
+      "duplicate_of": "map_asia_028"
+    },
+    {
+      "id": "map_europe_022",
+      "duplicate_of": "map_asia_019"
+    },
+    {
+      "id": "map_europe_030",
+      "duplicate_of": "map_asia_020"
+    },
+    {
+      "id": "map_africa_050",
+      "duplicate_of": "map_africa_039"
+    },
+    {
+      "id": "map_africa_051",
+      "duplicate_of": "map_africa_028"
+    },
+    {
+      "id": "map_africa_052",
+      "duplicate_of": "map_africa_043"
+    },
+    {
+      "id": "map_africa_054",
+      "duplicate_of": "map_africa_036"
+    },
+    {
+      "id": "map_africa_056",
+      "duplicate_of": "map_africa_032"
+    },
+    {
+      "id": "map_africa_057",
+      "duplicate_of": "map_africa_033"
+    }
+  ],
+  "citations_stripped": 48,
+  "dropped_missing_map": [
+    "map_asia_050",
+    "map_oceania_009",
+    "map_oceania_011",
+    "map_oceania_014"
+  ]
+}

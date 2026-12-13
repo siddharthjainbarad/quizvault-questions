@@ -1,0 +1,658 @@
+{
+  "id": "cs_electronics",
+  "name": "Electronics",
+  "icon": "🔌",
+  "color": "#E53935",
+  "questions": [
+    {
+      "id": "cs_electronics_001",
+      "question": "Materials that allow electric current to flow easily are:",
+      "options": [
+        "Semiconductors",
+        "Conductors",
+        "Insulators",
+        "Dielectrics"
+      ],
+      "answer": 1,
+      "explanation": "Metals like copper and silver are good conductors.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_002",
+      "question": "Rubber and glass are examples of:",
+      "options": [
+        "Semiconductors",
+        "Conductors",
+        "Superconductors",
+        "Insulators"
+      ],
+      "answer": 3,
+      "explanation": "Insulators have very few free electrons, so they resist current.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_003",
+      "question": "In energy band theory, the gap between the valence band and conduction band is the:",
+      "options": [
+        "Hall gap",
+        "Junction gap",
+        "Fermi gap",
+        "Forbidden energy gap"
+      ],
+      "answer": 3,
+      "explanation": "Insulators have a large gap, semiconductors a small one and conductors almost none.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_004",
+      "question": "Which material is the most widely used semiconductor?",
+      "options": [
+        "Rubber",
+        "Aluminium",
+        "Copper",
+        "Silicon"
+      ],
+      "answer": 3,
+      "explanation": "Silicon is cheap, plentiful and has a suitable band gap of about 1.1 eV.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_005",
+      "question": "A pure semiconductor with no impurities is called:",
+      "options": [
+        "Extrinsic",
+        "Doped",
+        "N-type",
+        "Intrinsic"
+      ],
+      "answer": 3,
+      "explanation": "Intrinsic means pure; adding impurities (doping) makes it extrinsic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_006",
+      "question": "Adding a pentavalent impurity like phosphorus to silicon creates a:",
+      "options": [
+        "N-type semiconductor",
+        "Insulator",
+        "P-type semiconductor",
+        "Conductor"
+      ],
+      "answer": 0,
+      "explanation": "The fifth electron becomes a free electron, so electrons are the majority carriers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_007",
+      "question": "In a P-type semiconductor, the majority charge carriers are:",
+      "options": [
+        "Holes",
+        "Electrons",
+        "Protons",
+        "Neutrons"
+      ],
+      "answer": 0,
+      "explanation": "Trivalent impurities like boron create holes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_008",
+      "question": "The Hall effect produces a voltage when a current-carrying conductor is placed in a:",
+      "options": [
+        "Vacuum",
+        "Water bath",
+        "Magnetic field",
+        "Dark room"
+      ],
+      "answer": 2,
+      "explanation": "The Hall voltage appears across the conductor, perpendicular to both current and field.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_009",
+      "question": "The Hall effect can be used to find:",
+      "options": [
+        "The colour of a material",
+        "Whether a semiconductor is N-type or P-type",
+        "The weight of a conductor",
+        "The frequency of sound"
+      ],
+      "answer": 1,
+      "explanation": "The sign of the Hall voltage reveals the type of majority carrier.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_electronics_010",
+      "question": "The unit of resistance is the:",
+      "options": [
+        "Ohm",
+        "Ampere",
+        "Volt",
+        "Farad"
+      ],
+      "answer": 0,
+      "explanation": "Resistance is measured in ohms (Ω).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_011",
+      "question": "Ohm's law states that:",
+      "options": [
+        "V = I × R",
+        "P = V / I",
+        "R = V × I",
+        "V = I / R"
+      ],
+      "answer": 0,
+      "explanation": "Voltage equals current times resistance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_012",
+      "question": "Two 10 Ω resistors in series have a total resistance of:",
+      "options": [
+        "5 Ω",
+        "10 Ω",
+        "100 Ω",
+        "20 Ω"
+      ],
+      "answer": 3,
+      "explanation": "In series, resistances add: 10 + 10 = 20 Ω.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_013",
+      "question": "Two 10 Ω resistors in parallel have a total resistance of:",
+      "options": [
+        "5 Ω",
+        "1 Ω",
+        "20 Ω",
+        "10 Ω"
+      ],
+      "answer": 0,
+      "explanation": "1/R = 1/10 + 1/10, so R = 5 Ω.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_014",
+      "question": "A resistor whose resistance changes with temperature is a:",
+      "options": [
+        "Thermistor",
+        "Potentiometer",
+        "Varistor",
+        "Rheostat"
+      ],
+      "answer": 0,
+      "explanation": "Thermistors are used as temperature sensors.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_015",
+      "question": "A resistor whose resistance decreases when light falls on it is an:",
+      "options": [
+        "SMD",
+        "LDR",
+        "NTC",
+        "VDR"
+      ],
+      "answer": 1,
+      "explanation": "A Light Dependent Resistor is used in automatic street lights.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_016",
+      "question": "A resistor that obeys Ohm's law (straight-line V-I graph) is:",
+      "options": [
+        "Linear",
+        "Variable only",
+        "Non-linear",
+        "Polarized"
+      ],
+      "answer": 0,
+      "explanation": "Its resistance stays constant as voltage changes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_017",
+      "question": "Carbon composition and wire-wound resistors are examples of:",
+      "options": [
+        "Thermistors",
+        "Capacitors",
+        "Variable resistors",
+        "Fixed resistors"
+      ],
+      "answer": 3,
+      "explanation": "Fixed resistors have a resistance value that cannot be adjusted.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_018",
+      "question": "The colour bands on a resistor show its:",
+      "options": [
+        "Power rating only",
+        "Resistance value and tolerance",
+        "Weight",
+        "Temperature"
+      ],
+      "answer": 1,
+      "explanation": "Each colour stands for a digit or multiplier, with a final band for tolerance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_019",
+      "question": "The unit of capacitance is the:",
+      "options": [
+        "Farad",
+        "Ohm",
+        "Tesla",
+        "Henry"
+      ],
+      "answer": 0,
+      "explanation": "Capacitance is measured in farads; µF and pF are common.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_020",
+      "question": "A capacitor stores energy in an:",
+      "options": [
+        "Magnetic field",
+        "Chemical reaction",
+        "Electric field",
+        "Spring"
+      ],
+      "answer": 2,
+      "explanation": "Charge on its plates creates an electric field across the dielectric.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_021",
+      "question": "Capacitors in parallel:",
+      "options": [
+        "Have a total less than the smallest",
+        "Have zero capacitance",
+        "Add their capacitances",
+        "Cancel each other"
+      ],
+      "answer": 2,
+      "explanation": "C_total = C1 + C2 + … for capacitors in parallel.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_022",
+      "question": "Two 10 µF capacitors in series give a total capacitance of:",
+      "options": [
+        "20 µF",
+        "10 µF",
+        "5 µF",
+        "100 µF"
+      ],
+      "answer": 2,
+      "explanation": "In series, 1/C = 1/10 + 1/10, so C = 5 µF.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_023",
+      "question": "A capacitor generally blocks:",
+      "options": [
+        "Both AC and DC",
+        "DC (after charging)",
+        "AC",
+        "Neither"
+      ],
+      "answer": 1,
+      "explanation": "Once charged it stops DC, but alternating current keeps passing through.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_024",
+      "question": "Which capacitor must be connected the right way round (it has + and − terminals)?",
+      "options": [
+        "Mica",
+        "Ceramic",
+        "Paper",
+        "Electrolytic"
+      ],
+      "answer": 3,
+      "explanation": "Electrolytic capacitors are polarized; reversing them can damage them.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_025",
+      "question": "A trimmer is a type of:",
+      "options": [
+        "Diode",
+        "Transformer",
+        "Variable capacitor",
+        "Fixed resistor"
+      ],
+      "answer": 2,
+      "explanation": "Trimmer capacitors are adjusted with a screwdriver to fine-tune circuits.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_026",
+      "question": "The unit of inductance is the:",
+      "options": [
+        "Farad",
+        "Henry",
+        "Ohm",
+        "Weber"
+      ],
+      "answer": 1,
+      "explanation": "Inductance is measured in henries (H).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_027",
+      "question": "An inductor stores energy in a:",
+      "options": [
+        "Electric field",
+        "Dielectric",
+        "Magnetic field",
+        "Battery"
+      ],
+      "answer": 2,
+      "explanation": "Current through the coil creates a magnetic field.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_028",
+      "question": "An inductor opposes changes in:",
+      "options": [
+        "Resistance",
+        "Voltage",
+        "Temperature",
+        "Current"
+      ],
+      "answer": 3,
+      "explanation": "By Lenz's law, a changing current induces a voltage that opposes the change.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_029",
+      "question": "Inductors in series:",
+      "options": [
+        "Divide their inductances",
+        "Act as capacitors",
+        "Cancel out",
+        "Add their inductances"
+      ],
+      "answer": 3,
+      "explanation": "Without mutual coupling, L_total = L1 + L2 + …",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_030",
+      "question": "An inductor with an iron core has:",
+      "options": [
+        "Lower inductance than an air core",
+        "Negative inductance",
+        "No inductance",
+        "Higher inductance than an air core"
+      ],
+      "answer": 3,
+      "explanation": "Iron has high permeability, which concentrates the magnetic field.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_031",
+      "question": "RF inductors are mainly used in:",
+      "options": [
+        "Power stations only",
+        "High-frequency (radio) circuits",
+        "Batteries",
+        "Fuses"
+      ],
+      "answer": 1,
+      "explanation": "They tune and filter signals in radios, TVs and mobile phones.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_032",
+      "question": "A transformer works on the principle of:",
+      "options": [
+        "Mutual induction",
+        "Thermionic emission",
+        "Hall effect",
+        "Electrostatic induction"
+      ],
+      "answer": 0,
+      "explanation": "A changing current in the primary coil induces a voltage in the secondary.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_033",
+      "question": "A transformer works only with:",
+      "options": [
+        "Static charges",
+        "AC",
+        "Both AC and DC equally",
+        "DC"
+      ],
+      "answer": 1,
+      "explanation": "It needs a changing magnetic flux, which only alternating current provides.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_034",
+      "question": "A step-up transformer has:",
+      "options": [
+        "Fewer turns on the secondary",
+        "More turns on the secondary than the primary",
+        "No secondary coil",
+        "Equal turns"
+      ],
+      "answer": 1,
+      "explanation": "More secondary turns give a higher output voltage.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_035",
+      "question": "If a transformer has a turns ratio of 1:10 (primary:secondary) and 230 V input, the output is:",
+      "options": [
+        "10 V",
+        "230 V",
+        "23 V",
+        "2300 V"
+      ],
+      "answer": 3,
+      "explanation": "Vs / Vp = Ns / Np, so Vs = 230 × 10 = 2300 V.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_036",
+      "question": "Transformer cores are laminated to reduce:",
+      "options": [
+        "Copper loss",
+        "Voltage",
+        "Eddy current loss",
+        "Turns ratio"
+      ],
+      "answer": 2,
+      "explanation": "Thin insulated sheets stop large eddy currents from flowing in the core.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_electronics_037",
+      "question": "Transformer efficiency is the ratio of:",
+      "options": [
+        "Turns to current",
+        "Input voltage to output voltage",
+        "Resistance to reactance",
+        "Output power to input power"
+      ],
+      "answer": 3,
+      "explanation": "Efficiency = (output power / input power) × 100%.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_038",
+      "question": "A diode allows current to flow:",
+      "options": [
+        "Only in AC circuits",
+        "In both directions",
+        "In one direction only",
+        "Only at night"
+      ],
+      "answer": 2,
+      "explanation": "It conducts when forward biased and blocks when reverse biased.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_039",
+      "question": "A PN junction diode is forward biased when:",
+      "options": [
+        "It is in darkness",
+        "P side is connected to positive, N side to negative",
+        "Both sides are grounded",
+        "P side is connected to negative"
+      ],
+      "answer": 1,
+      "explanation": "Forward bias shrinks the depletion layer and lets current flow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_040",
+      "question": "The approximate forward voltage drop of a silicon diode is:",
+      "options": [
+        "0.7 V",
+        "1.5 V",
+        "0.3 V",
+        "5 V"
+      ],
+      "answer": 0,
+      "explanation": "Silicon diodes drop about 0.7 V; germanium about 0.3 V.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_041",
+      "question": "Converting AC into DC using diodes is called:",
+      "options": [
+        "Rectification",
+        "Oscillation",
+        "Modulation",
+        "Amplification"
+      ],
+      "answer": 0,
+      "explanation": "Rectifiers use diodes to let current flow in only one direction.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_042",
+      "question": "Which diode is designed to work in reverse breakdown to regulate voltage?",
+      "options": [
+        "LED",
+        "Zener diode",
+        "Varactor",
+        "Photodiode"
+      ],
+      "answer": 1,
+      "explanation": "A Zener diode holds a steady voltage across it in reverse bias.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_043",
+      "question": "An LED emits light when it is:",
+      "options": [
+        "Disconnected",
+        "Forward biased",
+        "Reverse biased",
+        "Heated"
+      ],
+      "answer": 1,
+      "explanation": "Electrons recombining with holes release energy as light.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_044",
+      "question": "A photodiode is used to:",
+      "options": [
+        "Store charge",
+        "Amplify sound",
+        "Detect light",
+        "Emit light"
+      ],
+      "answer": 2,
+      "explanation": "Light falling on it produces a current, used in sensors and solar cells.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_045",
+      "question": "A transistor has how many terminals?",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "A BJT has emitter, base and collector; a FET has source, gate and drain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_046",
+      "question": "The two main uses of a transistor are as a:",
+      "options": [
+        "Fuse and resistor",
+        "Transformer and motor",
+        "Battery and capacitor",
+        "Switch and amplifier"
+      ],
+      "answer": 3,
+      "explanation": "Transistors amplify signals and switch circuits on and off.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_047",
+      "question": "Which transistor configuration is most commonly used for voltage amplification?",
+      "options": [
+        "Common emitter",
+        "Common collector",
+        "Common base",
+        "Common drain only"
+      ],
+      "answer": 0,
+      "explanation": "Common emitter gives high voltage and current gain with a 180° phase shift.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_048",
+      "question": "For a transistor to act as an amplifier it must operate in the:",
+      "options": [
+        "Active region",
+        "Breakdown region",
+        "Saturation region",
+        "Cut-off region"
+      ],
+      "answer": 0,
+      "explanation": "In the active region the collector current is controlled by the base current.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_049",
+      "question": "A JFET is controlled by:",
+      "options": [
+        "Collector current",
+        "Gate voltage",
+        "Base current",
+        "Light only"
+      ],
+      "answer": 1,
+      "explanation": "Field-effect transistors are voltage-controlled devices with very high input impedance.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_050",
+      "question": "MOSFET stands for:",
+      "options": [
+        "Multi Output Switching FET",
+        "Magnetic Oscillating Silicon Field Element Transistor",
+        "Metal Oxide Silicon Fuse Element Transistor",
+        "Metal Oxide Semiconductor Field Effect Transistor"
+      ],
+      "answer": 3,
+      "explanation": "MOSFETs are the building blocks of modern processors and memory chips.",
+      "difficulty": "easy"
+    }
+  ]
+}

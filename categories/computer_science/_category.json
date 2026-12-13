@@ -1,0 +1,13 @@
+{
+  "id": "computer_science",
+  "name": "Computer Science",
+  "description": "DSA, databases, networks, cloud, compilers & more",
+  "icon": "💻",
+  "color": "#FF5722",
+  "requiredLevel": 0,
+  "questionTimerSeconds": 15,
+  "pointsPerQuestion": 10,
+  "order": 18,
+  "minAppVersion": "1.1.0",
+  "optionsPerQuestion": 4
+}

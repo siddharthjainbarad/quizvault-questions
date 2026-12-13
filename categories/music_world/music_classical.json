@@ -1,0 +1,606 @@
+{
+  "id": "music_classical",
+  "name": "Classical & Instruments",
+  "icon": "🎻",
+  "color": "#6A1B9A",
+  "questions": [
+    {
+      "id": "music_classical_101",
+      "question": "Who composed the 'Moonlight Sonata'?",
+      "options": [
+        "Frederic Chopin",
+        "Wolfgang Amadeus Mozart",
+        "Franz Schubert",
+        "Ludwig van Beethoven"
+      ],
+      "answer": 3,
+      "explanation": "Beethoven wrote it in 1801.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_102",
+      "question": "Who composed the opera 'The Magic Flute'?",
+      "options": [
+        "Wolfgang Amadeus Mozart",
+        "Richard Wagner",
+        "Joseph Haydn",
+        "Giuseppe Verdi"
+      ],
+      "answer": 0,
+      "explanation": "It premiered in Vienna in 1791.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_103",
+      "question": "In which city was Mozart born?",
+      "options": [
+        "Vienna",
+        "Prague",
+        "Salzburg",
+        "Berlin"
+      ],
+      "answer": 2,
+      "explanation": "Salzburg is in Austria.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_104",
+      "question": "Who composed 'The Four Seasons'?",
+      "options": [
+        "Claudio Monteverdi",
+        "Johann Sebastian Bach",
+        "George Frideric Handel",
+        "Antonio Vivaldi"
+      ],
+      "answer": 3,
+      "explanation": "It is a set of four violin concertos.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_105",
+      "question": "Who composed the ballet 'Swan Lake'?",
+      "options": [
+        "Sergei Rachmaninoff",
+        "Sergei Prokofiev",
+        "Igor Stravinsky",
+        "Pyotr Ilyich Tchaikovsky"
+      ],
+      "answer": 3,
+      "explanation": "He also composed The Nutcracker.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_106",
+      "question": "Who composed the 'Brandenburg Concertos'?",
+      "options": [
+        "George Frideric Handel",
+        "Georg Philipp Telemann",
+        "Antonio Vivaldi",
+        "Johann Sebastian Bach"
+      ],
+      "answer": 3,
+      "explanation": "Bach presented them in 1721.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_107",
+      "question": "How many keys does a standard piano have?",
+      "options": [
+        "100",
+        "88",
+        "76",
+        "61"
+      ],
+      "answer": 1,
+      "explanation": "52 white keys and 36 black keys.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_108",
+      "question": "How many strings does a standard guitar have?",
+      "options": [
+        "7",
+        "12",
+        "6",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Bass guitars usually have four.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_109",
+      "question": "Which is the largest instrument in the violin family?",
+      "options": [
+        "Viola",
+        "Cello",
+        "Double bass",
+        "Violin"
+      ],
+      "answer": 2,
+      "explanation": "It has the lowest pitch.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_110",
+      "question": "How many lines are there on a standard musical staff?",
+      "options": [
+        "5",
+        "7",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Notes sit on lines and spaces.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_111",
+      "question": "Who composed the opera 'La Traviata'?",
+      "options": [
+        "Giacomo Puccini",
+        "Giuseppe Verdi",
+        "Gioachino Rossini",
+        "Georges Bizet"
+      ],
+      "answer": 1,
+      "explanation": "It premiered in Venice in 1853.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_112",
+      "question": "Who composed 'Bolero'?",
+      "options": [
+        "Claude Debussy",
+        "Maurice Ravel",
+        "Erik Satie",
+        "Camille Saint-Saens"
+      ],
+      "answer": 1,
+      "explanation": "It repeats one melody with a growing crescendo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_113",
+      "question": "Who composed 'Clair de Lune'?",
+      "options": [
+        "Frederic Chopin",
+        "Franz Liszt",
+        "Maurice Ravel",
+        "Claude Debussy"
+      ],
+      "answer": 3,
+      "explanation": "It is part of the Suite bergamasque.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_114",
+      "question": "'Ode to Joy' comes from which Beethoven symphony?",
+      "options": [
+        "Symphony No. 5",
+        "Symphony No. 3",
+        "Symphony No. 7",
+        "Symphony No. 9"
+      ],
+      "answer": 3,
+      "explanation": "It is the anthem of the European Union.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_115",
+      "question": "Which woodwind instrument does not use a reed?",
+      "options": [
+        "Oboe",
+        "Bassoon",
+        "Clarinet",
+        "Flute"
+      ],
+      "answer": 3,
+      "explanation": "Air is blown across an opening.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_116",
+      "question": "Which brass instrument uses a slide to change pitch?",
+      "options": [
+        "Tuba",
+        "Trombone",
+        "Trumpet",
+        "French horn"
+      ],
+      "answer": 1,
+      "explanation": "The others use valves.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_117",
+      "question": "Who composed the opera 'Madama Butterfly'?",
+      "options": [
+        "Giuseppe Verdi",
+        "Gaetano Donizetti",
+        "Giacomo Puccini",
+        "Richard Wagner"
+      ],
+      "answer": 2,
+      "explanation": "It premiered in Milan in 1904.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_118",
+      "question": "Who composed the 'Ring Cycle' operas?",
+      "options": [
+        "Johannes Brahms",
+        "Richard Strauss",
+        "Gustav Mahler",
+        "Richard Wagner"
+      ],
+      "answer": 3,
+      "explanation": "It is four operas long.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_119",
+      "question": "Frederic Chopin mainly composed for which instrument?",
+      "options": [
+        "Violin",
+        "Organ",
+        "Cello",
+        "Piano"
+      ],
+      "answer": 3,
+      "explanation": "He was a Polish composer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_120",
+      "question": "Who composed 'Messiah', including the 'Hallelujah' chorus?",
+      "options": [
+        "Joseph Haydn",
+        "Johann Sebastian Bach",
+        "George Frideric Handel",
+        "Henry Purcell"
+      ],
+      "answer": 2,
+      "explanation": "It premiered in Dublin in 1742.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_121",
+      "question": "Which composer continued to compose after becoming almost completely deaf?",
+      "options": [
+        "Ludwig van Beethoven",
+        "Johann Sebastian Bach",
+        "Antonio Vivaldi",
+        "Franz Joseph Haydn"
+      ],
+      "answer": 0,
+      "explanation": "He composed his Ninth Symphony while deaf.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_122",
+      "question": "What does the musical term 'forte' mean?",
+      "options": [
+        "Fast",
+        "Soft",
+        "Slow",
+        "Loud"
+      ],
+      "answer": 3,
+      "explanation": "'Piano' means soft.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_123",
+      "question": "What does 'allegro' mean in music?",
+      "options": [
+        "Fast and lively",
+        "Gradually louder",
+        "Very soft",
+        "Slow"
+      ],
+      "answer": 0,
+      "explanation": "'Adagio' means slow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_124",
+      "question": "A group of four musicians is called a?",
+      "options": [
+        "Duet",
+        "Trio",
+        "Quartet",
+        "Quintet"
+      ],
+      "answer": 2,
+      "explanation": "A string quartet has two violins, viola and cello.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_125",
+      "question": "Which instrument is the 'king of instruments'?",
+      "options": [
+        "Harp",
+        "Piano",
+        "Violin",
+        "Pipe organ"
+      ],
+      "answer": 3,
+      "explanation": "Mozart gave it this title.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_126",
+      "question": "The koto is a traditional stringed instrument of which country?",
+      "options": [
+        "Japan",
+        "Vietnam",
+        "Korea",
+        "China"
+      ],
+      "answer": 0,
+      "explanation": "It is Japan's national instrument.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_127",
+      "question": "The didgeridoo is a traditional instrument from which country?",
+      "options": [
+        "Fiji",
+        "New Zealand",
+        "Australia",
+        "Papua New Guinea"
+      ],
+      "answer": 2,
+      "explanation": "It is played by Aboriginal Australians.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_128",
+      "question": "The balalaika is a traditional instrument of which country?",
+      "options": [
+        "Russia",
+        "Spain",
+        "Turkey",
+        "Greece"
+      ],
+      "answer": 0,
+      "explanation": "It has a triangular body.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_129",
+      "question": "The bagpipes are most associated with which country?",
+      "options": [
+        "Ireland",
+        "Wales",
+        "Norway",
+        "Scotland"
+      ],
+      "answer": 3,
+      "explanation": "The Great Highland bagpipe is iconic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_130",
+      "question": "How many symphonies did Beethoven complete?",
+      "options": [
+        "9",
+        "7",
+        "12",
+        "41"
+      ],
+      "answer": 0,
+      "explanation": "His Ninth ends with the choral 'Ode to Joy'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_131",
+      "question": "Which Baroque composer was nicknamed 'The Red Priest'?",
+      "options": [
+        "Arcangelo Corelli",
+        "Domenico Scarlatti",
+        "Tomaso Albinoni",
+        "Antonio Vivaldi"
+      ],
+      "answer": 3,
+      "explanation": "He was an ordained priest with striking red hair.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_132",
+      "question": "Which composer's ballet 'The Rite of Spring' caused a riot at its 1913 premiere?",
+      "options": [
+        "Pyotr Tchaikovsky",
+        "Sergei Prokofiev",
+        "Sergei Rachmaninoff",
+        "Igor Stravinsky"
+      ],
+      "answer": 3,
+      "explanation": "Its clashing rhythms shocked the Paris audience.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_133",
+      "question": "Which composer wrote the 'Goldberg Variations'?",
+      "options": [
+        "J. S. Bach",
+        "George Frideric Handel",
+        "Joseph Haydn",
+        "Georg Philipp Telemann"
+      ],
+      "answer": 0,
+      "explanation": "The 30 variations were published in 1741 for harpsichord.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_134",
+      "question": "Which composer wrote the 'Surprise' Symphony, No. 94?",
+      "options": [
+        "Joseph Haydn",
+        "Franz Schubert",
+        "Felix Mendelssohn",
+        "Robert Schumann"
+      ],
+      "answer": 0,
+      "explanation": "Haydn's Symphony No. 94 is nicknamed 'Surprise' for its sudden loud chord.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_135",
+      "question": "Who composed the opera 'Carmen'?",
+      "options": [
+        "Jules Massenet",
+        "Georges Bizet",
+        "Charles Gounod",
+        "Hector Berlioz"
+      ],
+      "answer": 1,
+      "explanation": "Bizet's 'Carmen' premiered in Paris in 1875.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_136",
+      "question": "Who composed the 1816 opera 'The Barber of Seville'?",
+      "options": [
+        "Gaetano Donizetti",
+        "Vincenzo Bellini",
+        "Gioachino Rossini",
+        "Giuseppe Verdi"
+      ],
+      "answer": 2,
+      "explanation": "Rossini's 'The Barber of Seville' premiered in Rome in 1816.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_137",
+      "question": "What does the musical term 'pianissimo' mean?",
+      "options": [
+        "Slowly",
+        "Smoothly",
+        "Gradually louder",
+        "Very soft"
+      ],
+      "answer": 3,
+      "explanation": "Pianissimo, marked pp, means to play very softly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_138",
+      "question": "The sitar is most associated with the classical music of which country?",
+      "options": [
+        "India",
+        "Turkey",
+        "Indonesia",
+        "Iran"
+      ],
+      "answer": 0,
+      "explanation": "The sitar is a long-necked plucked string instrument central to Hindustani music.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_139",
+      "question": "Which composer wrote the orchestral suite 'The Planets'?",
+      "options": [
+        "Edward Elgar",
+        "Gustav Holst",
+        "Benjamin Britten",
+        "Gustav Mahler"
+      ],
+      "answer": 1,
+      "explanation": "Gustav Holst wrote 'The Planets' between 1914 and 1916.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_140",
+      "question": "Who composed the piano suite 'Pictures at an Exhibition'?",
+      "options": [
+        "Nikolai Rimsky-Korsakov",
+        "Alexander Borodin",
+        "Modest Mussorgsky",
+        "Sergei Rachmaninoff"
+      ],
+      "answer": 2,
+      "explanation": "Mussorgsky wrote it in 1874; Ravel later orchestrated it.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_141",
+      "question": "Which composer's Symphony No. 8 is known as the 'Unfinished' Symphony?",
+      "options": [
+        "Anton Bruckner",
+        "Johannes Brahms",
+        "Antonin Dvorak",
+        "Franz Schubert"
+      ],
+      "answer": 3,
+      "explanation": "Schubert completed only two movements of his Symphony No. 8.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_142",
+      "question": "Who composed the 'New World' Symphony?",
+      "options": [
+        "Antonin Dvorak",
+        "Bedrich Smetana",
+        "Leos Janacek",
+        "Zoltan Kodaly"
+      ],
+      "answer": 0,
+      "explanation": "Dvorak wrote his Symphony No. 9 'From the New World' in America in 1893.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_143",
+      "question": "'In the Hall of the Mountain King' was written by which composer?",
+      "options": [
+        "Jean Sibelius",
+        "Edvard Grieg",
+        "Carl Nielsen",
+        "Franz Liszt"
+      ],
+      "answer": 1,
+      "explanation": "Grieg wrote it for the incidental music to Ibsen's play 'Peer Gynt'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_144",
+      "question": "Which composer wrote the cantata 'Carmina Burana'?",
+      "options": [
+        "Richard Strauss",
+        "Paul Hindemith",
+        "Carl Orff",
+        "Kurt Weill"
+      ],
+      "answer": 2,
+      "explanation": "Carl Orff's 'Carmina Burana' premiered in Frankfurt in 1937.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_145",
+      "question": "Which Finnish composer wrote the tone poem 'Finlandia'?",
+      "options": [
+        "Edvard Grieg",
+        "Carl Nielsen",
+        "Bela Bartok",
+        "Jean Sibelius"
+      ],
+      "answer": 3,
+      "explanation": "Sibelius wrote 'Finlandia' in 1899 as a patriotic protest piece.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_146",
+      "question": "Which English composer wrote 'The Lark Ascending'?",
+      "options": [
+        "Ralph Vaughan Williams",
+        "Henry Purcell",
+        "Gustav Holst",
+        "Edward Elgar"
+      ],
+      "answer": 0,
+      "explanation": "Vaughan Williams based 'The Lark Ascending' on a poem by George Meredith.",
+      "difficulty": "hard"
+    }
+  ]
+}

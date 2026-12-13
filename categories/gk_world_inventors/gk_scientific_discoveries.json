@@ -1,0 +1,385 @@
+{
+  "id": "gk_scientific_discoveries",
+  "name": "Scientific Discoveries & Physics",
+  "icon": "🔬",
+  "color": "#FF6347",
+  "questions": [
+    {
+      "id": "gk_sci_001",
+      "question": "Who invented the telephone?",
+      "options": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Guglielmo Marconi"
+      ],
+      "answer": 0,
+      "explanation": "Alexander Graham Bell patented the first practical telephone in 1876.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sci_002",
+      "question": "Who discovered penicillin?",
+      "options": [
+        "Marie Curie",
+        "Alexander Fleming",
+        "Jonas Salk",
+        "Louis Pasteur"
+      ],
+      "answer": 1,
+      "explanation": "Alexander Fleming discovered penicillin in 1928, revolutionizing medicine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sci_003",
+      "question": "Who invented the X-ray?",
+      "options": [
+        "Ernest Rutherford",
+        "Henri Becquerel",
+        "Wilhelm Roentgen",
+        "Marie Curie"
+      ],
+      "answer": 2,
+      "explanation": "Wilhelm Roentgen discovered X-rays in 1895 and won the first Nobel Prize in Physics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sci_004",
+      "question": "Who developed the theory of relativity?",
+      "options": [
+        "Albert Einstein",
+        "Stephen Hawking",
+        "Niels Bohr",
+        "Isaac Newton"
+      ],
+      "answer": 0,
+      "explanation": "Albert Einstein developed both special and general theories of relativity.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sci_005",
+      "question": "Who invented the microscope?",
+      "options": [
+        "Galileo Galilei",
+        "Antonie van Leeuwenhoek",
+        "Robert Hooke",
+        "Zacharias Janssen"
+      ],
+      "answer": 3,
+      "explanation": "Zacharias Janssen is credited with inventing the compound microscope around 1590.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sci_006",
+      "question": "Who discovered radioactivity?",
+      "options": [
+        "Wilhelm Roentgen",
+        "Henri Becquerel",
+        "Marie Curie",
+        "Ernest Rutherford"
+      ],
+      "answer": 1,
+      "explanation": "Henri Becquerel discovered radioactivity in 1896, though Marie Curie named the phenomenon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sci_007",
+      "question": "Who invented the telescope?",
+      "options": [
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Johannes Kepler",
+        "Hans Lippershey"
+      ],
+      "answer": 3,
+      "explanation": "Hans Lippershey is credited with inventing the first telescope in 1608.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sci_008",
+      "question": "Who discovered the electron?",
+      "options": [
+        "Ernest Rutherford",
+        "Max Planck",
+        "Niels Bohr",
+        "J.J. Thomson"
+      ],
+      "answer": 3,
+      "explanation": "J.J. Thomson discovered the electron in 1897 through his cathode ray experiments.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_sci_009",
+      "question": "Who invented the lightning rod?",
+      "options": [
+        "Nikola Tesla",
+        "Thomas Edison",
+        "Benjamin Franklin",
+        "Michael Faraday"
+      ],
+      "answer": 2,
+      "explanation": "Benjamin Franklin invented the lightning rod in 1752 after his famous kite experiment.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sci_010",
+      "question": "Who developed the periodic table?",
+      "options": [
+        "John Dalton",
+        "Antoine Lavoisier",
+        "Dmitri Mendeleev",
+        "Marie Curie"
+      ],
+      "answer": 2,
+      "explanation": "Dmitri Mendeleev created the first periodic table of elements in 1869.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sci_011",
+      "question": "Who invented the laser?",
+      "options": [
+        "Gordon Gould",
+        "Theodore Maiman",
+        "Charles Townes",
+        "Arthur Schawlow"
+      ],
+      "answer": 1,
+      "explanation": "Theodore Maiman built the first working laser in 1960, though the concept was developed by others.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_sci_012",
+      "question": "Who discovered DNA structure?",
+      "options": [
+        "James Watson",
+        "All contributed",
+        "Rosalind Franklin",
+        "Francis Crick"
+      ],
+      "answer": 1,
+      "explanation": "Watson, Crick, and Franklin all contributed to discovering DNA's double helix structure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_101",
+      "question": "Who formulated the laws of motion and universal gravitation?",
+      "options": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Galileo Galilei",
+        "Johannes Kepler"
+      ],
+      "answer": 0,
+      "explanation": "Newton published them in Principia (1687).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_scientific_discoveries_102",
+      "question": "Who discovered the neutron?",
+      "options": [
+        "Niels Bohr",
+        "J.J. Thomson",
+        "James Chadwick",
+        "Ernest Rutherford"
+      ],
+      "answer": 2,
+      "explanation": "Chadwick discovered the neutron in 1932.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_103",
+      "question": "Who proposed the heliocentric model of the solar system?",
+      "options": [
+        "Aristotle",
+        "Nicolaus Copernicus",
+        "Tycho Brahe",
+        "Ptolemy"
+      ],
+      "answer": 1,
+      "explanation": "Copernicus placed the Sun at the centre in 1543.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_scientific_discoveries_104",
+      "question": "Who discovered the atomic nucleus through the gold foil experiment?",
+      "options": [
+        "James Chadwick",
+        "Max Planck",
+        "Ernest Rutherford",
+        "Niels Bohr"
+      ],
+      "answer": 2,
+      "explanation": "Rutherford's 1911 experiment revealed the nucleus.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_105",
+      "question": "Who proposed the theory of evolution by natural selection?",
+      "options": [
+        "Charles Darwin",
+        "Louis Pasteur",
+        "Gregor Mendel",
+        "Jean-Baptiste Lamarck"
+      ],
+      "answer": 0,
+      "explanation": "Darwin published On the Origin of Species in 1859.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_scientific_discoveries_106",
+      "question": "Who is known as the father of genetics?",
+      "options": [
+        "Thomas Hunt Morgan",
+        "James Watson",
+        "Charles Darwin",
+        "Gregor Mendel"
+      ],
+      "answer": 3,
+      "explanation": "Mendel's pea plant experiments founded genetics.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_scientific_discoveries_107",
+      "question": "Who discovered electromagnetic induction?",
+      "options": [
+        "James Clerk Maxwell",
+        "Andre-Marie Ampere",
+        "Alessandro Volta",
+        "Michael Faraday"
+      ],
+      "answer": 3,
+      "explanation": "Faraday discovered electromagnetic induction in 1831.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_108",
+      "question": "Who invented the electric battery known as the voltaic pile?",
+      "options": [
+        "Georg Ohm",
+        "Alessandro Volta",
+        "Luigi Galvani",
+        "Benjamin Franklin"
+      ],
+      "answer": 1,
+      "explanation": "Volta built the voltaic pile in 1800.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_109",
+      "question": "Who discovered the planet Uranus?",
+      "options": [
+        "Edmond Halley",
+        "William Herschel",
+        "Galileo Galilei",
+        "Johannes Kepler"
+      ],
+      "answer": 1,
+      "explanation": "Herschel discovered Uranus in 1781.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_110",
+      "question": "Who originated quantum theory with the idea of energy quanta?",
+      "options": [
+        "Werner Heisenberg",
+        "Max Planck",
+        "Paul Dirac",
+        "Erwin Schrodinger"
+      ],
+      "answer": 1,
+      "explanation": "Planck introduced energy quanta in 1900.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_111",
+      "question": "Who discovered the elements polonium and radium?",
+      "options": [
+        "Marie and Pierre Curie",
+        "Henri Becquerel",
+        "Ernest Rutherford",
+        "Dmitri Mendeleev"
+      ],
+      "answer": 0,
+      "explanation": "The Curies discovered both elements in 1898.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_scientific_discoveries_112",
+      "question": "Who formulated the three laws of planetary motion?",
+      "options": [
+        "Isaac Newton",
+        "Nicolaus Copernicus",
+        "Galileo Galilei",
+        "Johannes Kepler"
+      ],
+      "answer": 3,
+      "explanation": "Kepler published his laws between 1609 and 1619.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_113",
+      "question": "Who proposed the uncertainty principle?",
+      "options": [
+        "Niels Bohr",
+        "Wolfgang Pauli",
+        "Werner Heisenberg",
+        "Max Born"
+      ],
+      "answer": 2,
+      "explanation": "Heisenberg formulated it in 1927.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_114",
+      "question": "Who first described cells after observing cork under a microscope?",
+      "options": [
+        "Robert Brown",
+        "Antonie van Leeuwenhoek",
+        "Matthias Schleiden",
+        "Robert Hooke"
+      ],
+      "answer": 3,
+      "explanation": "Hooke coined the term cell in Micrographia (1665).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_115",
+      "question": "Who discovered the principle of buoyancy?",
+      "options": [
+        "Aristotle",
+        "Pythagoras",
+        "Euclid",
+        "Archimedes"
+      ],
+      "answer": 3,
+      "explanation": "Archimedes' principle explains buoyant force.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_scientific_discoveries_116",
+      "question": "Who showed that the universe is expanding using galaxy redshifts?",
+      "options": [
+        "Stephen Hawking",
+        "Edwin Hubble",
+        "Edmond Halley",
+        "Carl Sagan"
+      ],
+      "answer": 1,
+      "explanation": "Hubble published evidence of expansion in 1929.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_117",
+      "question": "Who predicted the existence of black hole radiation?",
+      "options": [
+        "Karl Schwarzschild",
+        "Roger Penrose",
+        "Albert Einstein",
+        "Stephen Hawking"
+      ],
+      "answer": 3,
+      "explanation": "Hawking radiation was predicted in 1974.",
+      "difficulty": "medium"
+    }
+  ]
+}

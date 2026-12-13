@@ -1,0 +1,818 @@
+{
+  "id": "maps_africa",
+  "name": "Africa",
+  "icon": "🐘",
+  "color": "#2C6E49",
+  "questions": [
+    {
+      "id": "map_africa_001",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Namibia",
+        "Botswana",
+        "Lesotho",
+        "South Africa"
+      ],
+      "answer": 3,
+      "explanation": "This map shows the southernmost country on the African continent, which also completely surrounds the nation of Lesotho.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "za"
+    },
+    {
+      "id": "map_africa_002",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Libya",
+        "Algeria",
+        "Sudan",
+        "Egypt"
+      ],
+      "answer": 3,
+      "explanation": "Located in the northeast corner of Africa, this country's map is defined by the Nile River and the distinctive Sinai Peninsula.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "eg"
+    },
+    {
+      "id": "map_africa_003",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Comoros",
+        "Mozambique",
+        "Tanzania",
+        "Madagascar"
+      ],
+      "answer": 3,
+      "explanation": "This is the world's fourth-largest island, located off the southeastern coast of mainland Africa, known for its unique biodiversity.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "mg"
+    },
+    {
+      "id": "map_africa_004",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Nigeria",
+        "Cameroon",
+        "Ghana",
+        "Niger"
+      ],
+      "answer": 0,
+      "explanation": "As Africa's most populous nation, this West African country has a significant coastline on the Gulf of Guinea and a squarish shape.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ng"
+    },
+    {
+      "id": "map_africa_005",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Ethiopia",
+        "Somalia",
+        "Kenya",
+        "Djibouti"
+      ],
+      "answer": 1,
+      "explanation": "This country forms the 'Horn of Africa,' with a very distinct shape resembling a rhino's horn or the number 7.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "so"
+    },
+    {
+      "id": "map_africa_006",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Democratic Republic of the Congo",
+        "Zambia",
+        "Republic of the Congo",
+        "Angola"
+      ],
+      "answer": 0,
+      "explanation": "This massive central African country has a very small outlet to the Atlantic Ocean and is the second-largest country by area on the continent.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "cd"
+    },
+    {
+      "id": "map_africa_007",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Eritrea",
+        "Kenya",
+        "Ethiopia",
+        "Sudan"
+      ],
+      "answer": 2,
+      "explanation": "This populous, landlocked nation in the Horn of Africa has a rugged, mountainous terrain and a shape sometimes compared to a rhino's head.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "et"
+    },
+    {
+      "id": "map_africa_008",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Somalia",
+        "Tanzania",
+        "Kenya",
+        "Uganda"
+      ],
+      "answer": 2,
+      "explanation": "This East African country on the Indian Ocean has a shape resembling a kite or a diamond.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ke"
+    },
+    {
+      "id": "map_africa_009",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Libya",
+        "Niger",
+        "Mali",
+        "Algeria"
+      ],
+      "answer": 3,
+      "explanation": "As the largest country in Africa by area, it has a vast rectangular shape in the Sahara region of North Africa.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "dz"
+    },
+    {
+      "id": "map_africa_010",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Tunisia",
+        "Western Sahara",
+        "Algeria",
+        "Morocco"
+      ],
+      "answer": 3,
+      "explanation": "Located in the northwestern corner of Africa, this country has coastlines on both the Atlantic Ocean and the Mediterranean Sea.",
+      "difficulty": "easy",
+      "type": "map",
+      "map": "ma"
+    },
+    {
+      "id": "map_africa_011",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Zambia",
+        "Kenya",
+        "Mozambique",
+        "Tanzania"
+      ],
+      "answer": 3,
+      "explanation": "This large East African nation is home to Mount Kilimanjaro and a significant portion of Lake Victoria.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "tz"
+    },
+    {
+      "id": "map_africa_012",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Togo",
+        "Ivory Coast",
+        "Burkina Faso",
+        "Ghana"
+      ],
+      "answer": 3,
+      "explanation": "A rectangular-shaped country in West Africa on the Gulf of Guinea, historically known as the Gold Coast.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "gh"
+    },
+    {
+      "id": "map_africa_013",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Mali",
+        "Algeria",
+        "Chad",
+        "Niger"
+      ],
+      "answer": 0,
+      "explanation": "This very large, landlocked West African country has a distinctive shape often compared to a butterfly or a figure-eight.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ml"
+    },
+    {
+      "id": "map_africa_014",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Namibia",
+        "Angola",
+        "DRC",
+        "Zambia"
+      ],
+      "answer": 1,
+      "explanation": "Located on the southwestern coast, this country has a roughly square shape with a separate small exclave (Cabinda) to its north.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ao"
+    },
+    {
+      "id": "map_africa_015",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Botswana",
+        "Angola",
+        "Namibia",
+        "South Africa"
+      ],
+      "answer": 2,
+      "explanation": "This arid southwestern country is known for its tall sand dunes and a unique, long, thin panhandle known as the Caprivi Strip.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "na"
+    },
+    {
+      "id": "map_africa_016",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Egypt",
+        "Chad",
+        "Tunisia",
+        "Libya"
+      ],
+      "answer": 3,
+      "explanation": "A large, mostly desert nation in North Africa with a significant coastline on the Mediterranean Sea, located west of Egypt.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "ly"
+    },
+    {
+      "id": "map_africa_017",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "South Africa",
+        "Mozambique",
+        "Madagascar",
+        "Tanzania"
+      ],
+      "answer": 1,
+      "explanation": "This nation in southeastern Africa is defined by its very long coastline along the Indian Ocean.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "mz"
+    },
+    {
+      "id": "map_africa_018",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Nigeria",
+        "Cameroon",
+        "Chad",
+        "Gabon"
+      ],
+      "answer": 1,
+      "explanation": "Often called 'Africa in miniature' due to its diverse geography, this country is shaped like an elongated triangle linking West and Central Africa.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "cm"
+    },
+    {
+      "id": "map_africa_019",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Zambia",
+        "Botswana",
+        "Zimbabwe",
+        "Namibia"
+      ],
+      "answer": 1,
+      "explanation": "A landlocked and arid country in Southern Africa, known for its roughly circular shape and the Okavango Delta.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "bw"
+    },
+    {
+      "id": "map_africa_020",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Gambia",
+        "Guinea-Bissau",
+        "Mali",
+        "Senegal"
+      ],
+      "answer": 3,
+      "explanation": "This country is the westernmost point of mainland Africa and is notable for almost completely surrounding the nation of The Gambia.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "sn"
+    },
+    {
+      "id": "map_africa_021",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "South Sudan",
+        "Chad",
+        "Egypt",
+        "Sudan"
+      ],
+      "answer": 3,
+      "explanation": "A large nation in Northeast Africa, south of Egypt, that was formerly the largest country on the continent before the secession of its southern region.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "sd"
+    },
+    {
+      "id": "map_africa_022",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Ghana",
+        "Liberia",
+        "Ivory Coast",
+        "Sierra Leone"
+      ],
+      "answer": 2,
+      "explanation": "This West African country, also known as Côte d'Ivoire, has a shape resembling a rough square with a coastline on the Gulf of Guinea.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ci"
+    },
+    {
+      "id": "map_africa_023",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "South Sudan",
+        "Kenya",
+        "Rwanda",
+        "Uganda"
+      ],
+      "answer": 3,
+      "explanation": "This landlocked East African country includes a substantial portion of Lake Victoria and is known as the 'Pearl of Africa'.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ug"
+    },
+    {
+      "id": "map_africa_024",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Zambia",
+        "Angola",
+        "Zimbabwe",
+        "Botswana"
+      ],
+      "answer": 0,
+      "explanation": "A landlocked country in Southern Africa, east of Angola, with a shape often likened to a butterfly or a figure-eight.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "zm"
+    },
+    {
+      "id": "map_africa_025",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Zambia",
+        "Botswana",
+        "Zimbabwe",
+        "South Africa"
+      ],
+      "answer": 2,
+      "explanation": "A landlocked country in Southern Africa known for the Victoria Falls, with a shape resembling a teapot.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "zw"
+    },
+    {
+      "id": "map_africa_026",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Sudan",
+        "Cameroon",
+        "Niger",
+        "Chad"
+      ],
+      "answer": 3,
+      "explanation": "A large, landlocked country in Central Africa, south of Libya, named after Lake Chad.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "td"
+    },
+    {
+      "id": "map_africa_027",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Chad",
+        "Mali",
+        "Nigeria",
+        "Niger"
+      ],
+      "answer": 3,
+      "explanation": "A large landlocked nation in West Africa named after the Niger River, with a shape sometimes compared to a frying pan.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ne"
+    },
+    {
+      "id": "map_africa_028",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Burkina Faso",
+        "Ghana",
+        "Mali",
+        "Niger"
+      ],
+      "answer": 0,
+      "explanation": "A landlocked country in West Africa, located north of Ghana, with a relatively compact shape.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "bf"
+    },
+    {
+      "id": "map_africa_029",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Sierra Leone",
+        "Guinea",
+        "Liberia",
+        "Senegal"
+      ],
+      "answer": 1,
+      "explanation": "A West African country with a crescent-shaped outline, curving from the Atlantic coast around its northern neighbors.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "gn"
+    },
+    {
+      "id": "map_africa_030",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Morocco",
+        "Algeria",
+        "Tunisia",
+        "Libya"
+      ],
+      "answer": 2,
+      "explanation": "A small North African country with a significant coastline on the Mediterranean, known for its dagger-like shape pointing north.",
+      "difficulty": "medium",
+      "type": "map",
+      "map": "tn"
+    },
+    {
+      "id": "map_africa_031",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "South Sudan",
+        "Ethiopia",
+        "Central African Republic",
+        "Sudan"
+      ],
+      "answer": 0,
+      "explanation": "A landlocked country in East-Central Africa that gained independence from Sudan in 2011, with a roughly circular shape.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ss"
+    },
+    {
+      "id": "map_africa_032",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Djibouti",
+        "Eritrea",
+        "Ethiopia",
+        "Somalia"
+      ],
+      "answer": 1,
+      "explanation": "A country in the Horn of Africa with an extensive coastline on the Red Sea, shaped like a long, thin strip.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "er"
+    },
+    {
+      "id": "map_africa_033",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Liberia",
+        "Ivory Coast",
+        "Sierra Leone",
+        "Guinea"
+      ],
+      "answer": 0,
+      "explanation": "A country on the coast of West Africa, founded by freed American slaves, with a diagonal coastline.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "lr"
+    },
+    {
+      "id": "map_africa_034",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Liberia",
+        "Sierra Leone",
+        "Guinea",
+        "Guinea-Bissau"
+      ],
+      "answer": 1,
+      "explanation": "A small country in West Africa with a roughly circular shape and a coastline known for its diamond trade.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "sl"
+    },
+    {
+      "id": "map_africa_035",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Cameroon",
+        "Republic of the Congo",
+        "Gabon",
+        "Democratic Republic of the Congo"
+      ],
+      "answer": 1,
+      "explanation": "A country in Central Africa with a narrow shape that extends inland from the Atlantic coast, located west of its much larger neighbor of a similar name.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "cg"
+    },
+    {
+      "id": "map_africa_036",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "South Sudan",
+        "Chad",
+        "Cameroon",
+        "Central African Republic"
+      ],
+      "answer": 3,
+      "explanation": "A landlocked country located in the very heart of the African continent.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "cf"
+    },
+    {
+      "id": "map_africa_037",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Mali",
+        "Western Sahara",
+        "Mauritania",
+        "Algeria"
+      ],
+      "answer": 2,
+      "explanation": "A large, arid country in Northwest Africa with a long Atlantic coastline, located south of Western Sahara.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "mr"
+    },
+    {
+      "id": "map_africa_038",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Cameroon",
+        "Republic of the Congo",
+        "Equatorial Guinea",
+        "Gabon"
+      ],
+      "answer": 3,
+      "explanation": "A country on the equator in Central Africa with a significant coastline and rich in oil and mineral reserves.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ga"
+    },
+    {
+      "id": "map_africa_039",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Ghana",
+        "Nigeria",
+        "Benin",
+        "Togo"
+      ],
+      "answer": 2,
+      "explanation": "A narrow, French-speaking country in West Africa, located between Togo and Nigeria.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "bj"
+    },
+    {
+      "id": "map_africa_040",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Benin",
+        "Ghana",
+        "Burkina Faso",
+        "Togo"
+      ],
+      "answer": 3,
+      "explanation": "A very narrow country in West Africa, squeezed between Ghana and Benin.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "tg"
+    },
+    {
+      "id": "map_africa_041",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Tanzania",
+        "Mozambique",
+        "Zambia",
+        "Malawi"
+      ],
+      "answer": 3,
+      "explanation": "A landlocked country in Southeastern Africa, defined by its long, narrow shape dominated by Lake Malawi.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "mw"
+    },
+    {
+      "id": "map_africa_042",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Tanzania",
+        "Burundi",
+        "Rwanda",
+        "Uganda"
+      ],
+      "answer": 2,
+      "explanation": "A small, landlocked country in the Great Rift Valley of Central Africa, known for its mountainous terrain and often called the 'Land of a Thousand Hills'.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "rw"
+    },
+    {
+      "id": "map_africa_043",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Rwanda",
+        "Tanzania",
+        "Burundi",
+        "DRC"
+      ],
+      "answer": 2,
+      "explanation": "A small, landlocked nation in the Great Rift Valley at the junction of the African Great Lakes region and East Africa, located south of Rwanda.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "bi"
+    },
+    {
+      "id": "map_africa_044",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Lesotho",
+        "Botswana",
+        "Eswatini (Swaziland)",
+        "South Africa"
+      ],
+      "answer": 0,
+      "explanation": "An enclaved, mountainous country completely surrounded by the territory of South Africa.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "ls"
+    },
+    {
+      "id": "map_africa_045",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Lesotho",
+        "Eswatini (Swaziland)",
+        "South Africa",
+        "Mozambique"
+      ],
+      "answer": 1,
+      "explanation": "A small, landlocked monarchy in Southern Africa, bordered by Mozambique to its northeast and South Africa to its north, west, and south.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "sz"
+    },
+    {
+      "id": "map_africa_046",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Djibouti",
+        "Ethiopia",
+        "Eritrea",
+        "Somalia"
+      ],
+      "answer": 0,
+      "explanation": "A small country in the Horn of Africa, located at the strategic entrance to the Red Sea.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "dj"
+    },
+    {
+      "id": "map_africa_047",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Senegal",
+        "Guinea-Bissau",
+        "Guinea",
+        "The Gambia"
+      ],
+      "answer": 1,
+      "explanation": "A small tropical country on the Atlantic coast of West Africa, located between Senegal and Guinea.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "gw"
+    },
+    {
+      "id": "map_africa_048",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Equatorial Guinea",
+        "Gabon",
+        "Cameroon",
+        "Sao Tome and Principe"
+      ],
+      "answer": 0,
+      "explanation": "A unique Central African country composed of a mainland portion (Río Muni) and several islands, including Bioko.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "gq"
+    },
+    {
+      "id": "map_africa_049",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "The Gambia",
+        "Mali",
+        "Guinea-Bissau",
+        "Senegal"
+      ],
+      "answer": 0,
+      "explanation": "A very small and narrow country whose borders mirror the path of the Gambia River, almost entirely surrounded by Senegal.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "gm"
+    },
+    {
+      "id": "map_africa_053",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Sao Tome and Principe",
+        "Mauritius",
+        "Comoros",
+        "Cabo Verde"
+      ],
+      "answer": 3,
+      "explanation": "An archipelago nation of 10 volcanic islands in the central Atlantic Ocean, off the coast of West Africa.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "cv"
+    },
+    {
+      "id": "map_africa_055",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Mauritius",
+        "Madagascar",
+        "Comoros",
+        "Seychelles"
+      ],
+      "answer": 2,
+      "explanation": "A volcanic archipelago island nation in the Indian Ocean, located at the northern end of the Mozambique Channel.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "km"
+    },
+    {
+      "id": "map_africa_058",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Comoros",
+        "Reunion",
+        "Mauritius",
+        "Seychelles"
+      ],
+      "answer": 2,
+      "explanation": "An island nation in the Indian Ocean, east of Madagascar, known for its beaches, lagoons, and reefs.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "mu"
+    },
+    {
+      "id": "map_africa_059",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Equatorial Guinea",
+        "Cabo Verde",
+        "Comoros",
+        "Sao Tome and Principe"
+      ],
+      "answer": 3,
+      "explanation": "An island nation consisting of two main islands near the equator in the Gulf of Guinea.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "st"
+    },
+    {
+      "id": "map_africa_060",
+      "question": "Which country is shown in this map?",
+      "options": [
+        "Seychelles",
+        "Mauritius",
+        "Maldives",
+        "Comoros"
+      ],
+      "answer": 0,
+      "explanation": "An archipelago nation of 115 islands in the Indian Ocean, northeast of Madagascar.",
+      "difficulty": "hard",
+      "type": "map",
+      "map": "sc"
+    }
+  ]
+}
