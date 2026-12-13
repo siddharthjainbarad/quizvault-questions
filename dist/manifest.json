@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "bankVersion": 5,
-  "generatedAt": "2026-12-11T19:39:24.357218Z",
-  "questionCount": 4552,
+  "bankVersion": 6,
+  "generatedAt": "2026-12-13T05:50:35.289647Z",
+  "questionCount": 4742,
   "categories": [
     {
       "id": "sci_basic",
@@ -275,14 +275,14 @@
       "pointsPerQuestion": 10,
       "order": 4,
       "minAppVersion": "1.1.0",
-      "version": 1,
-      "sha256": "7e406b216107a5e7d883152e1ca9457d783ca8d95f37ec2c5470c9103894a61e",
-      "bytes": 45002,
+      "version": 2,
+      "sha256": "f141efb4f378054f8304eb18b8895f322880612eec845d5b21b70301e31244ad",
+      "bytes": 48603,
       "packs": [
         {
-          "file": "gk_world_inventors.v1.json",
-          "sha256": "7e406b216107a5e7d883152e1ca9457d783ca8d95f37ec2c5470c9103894a61e",
-          "bytes": 45002,
+          "file": "gk_world_inventors.v2.json",
+          "sha256": "f141efb4f378054f8304eb18b8895f322880612eec845d5b21b70301e31244ad",
+          "bytes": 48603,
           "subcategories": [
             "gk_computing_digital",
             "gk_medical_breakthroughs",
@@ -295,7 +295,7 @@
       "counts": {
         "easy": 44,
         "medium": 66,
-        "hard": 26
+        "hard": 36
       },
       "subcategories": [
         {
@@ -303,35 +303,35 @@
           "name": "Computing & Digital Age",
           "icon": "💻",
           "color": "#9370DB",
-          "count": 28
+          "count": 30
         },
         {
           "id": "gk_medical_breakthroughs",
           "name": "Medical & Health Breakthroughs",
           "icon": "🏥",
           "color": "#DC143C",
-          "count": 25
+          "count": 27
         },
         {
           "id": "gk_scientific_discoveries",
           "name": "Scientific Discoveries & Physics",
           "icon": "🔬",
           "color": "#FF6347",
-          "count": 29
+          "count": 31
         },
         {
           "id": "gk_technology_communication",
           "name": "Technology & Communication",
           "icon": "📻",
           "color": "#4169E1",
-          "count": 28
+          "count": 30
         },
         {
           "id": "gk_transportation_engineering",
           "name": "Transportation & Engineering",
           "icon": "🚗",
           "color": "#32CD32",
-          "count": 26
+          "count": 28
         }
       ]
     },
@@ -385,14 +385,14 @@
       "pointsPerQuestion": 10,
       "order": 6,
       "minAppVersion": "1.1.0",
-      "version": 2,
-      "sha256": "e89754a6306b5a9fdc6c7f2cff07914c77e20579498eb0ad2d023d836dfb7304",
-      "bytes": 312949,
+      "version": 3,
+      "sha256": "f73d08afbdb50cd9304e5d69ae8ab35eb282a965a06e7b4c13fd3c95e524de9c",
+      "bytes": 325608,
       "packs": [
         {
-          "file": "movies_tv.v2.json",
-          "sha256": "e89754a6306b5a9fdc6c7f2cff07914c77e20579498eb0ad2d023d836dfb7304",
-          "bytes": 312949,
+          "file": "movies_tv.v3.json",
+          "sha256": "f73d08afbdb50cd9304e5d69ae8ab35eb282a965a06e7b4c13fd3c95e524de9c",
+          "bytes": 325608,
           "subcategories": [
             "mov_animated",
             "mov_awards",
@@ -406,7 +406,7 @@
       "counts": {
         "easy": 477,
         "medium": 394,
-        "hard": 176
+        "hard": 216
       },
       "subcategories": [
         {
@@ -414,42 +414,42 @@
           "name": "Animated Movies",
           "icon": "🧸",
           "color": "#FF7043",
-          "count": 181
+          "count": 188
         },
         {
           "id": "mov_awards",
           "name": "Oscars & Awards",
           "icon": "🏆",
           "color": "#FFB300",
-          "count": 160
+          "count": 167
         },
         {
           "id": "mov_blockbusters",
           "name": "Modern Blockbusters",
           "icon": "🍿",
           "color": "#F44336",
-          "count": 176
+          "count": 183
         },
         {
           "id": "mov_classics",
           "name": "Hollywood Classics",
           "icon": "🎞️",
           "color": "#EF5350",
-          "count": 178
+          "count": 185
         },
         {
           "id": "mov_quotes_directors",
           "name": "Quotes & Directors",
           "icon": "🎥",
           "color": "#C62828",
-          "count": 175
+          "count": 181
         },
         {
           "id": "mov_tv_series",
           "name": "TV Series",
           "icon": "📺",
           "color": "#8D6E63",
-          "count": 177
+          "count": 183
         }
       ]
     },
@@ -848,14 +848,14 @@
       "pointsPerQuestion": 10,
       "order": 15,
       "minAppVersion": "1.1.0",
-      "version": 3,
-      "sha256": "4dfdf349dd453d4fcfce157b4ba272fa2c6b84c96df6cffcc4ad3ce51e996f76",
-      "bytes": 94689,
+      "version": 4,
+      "sha256": "125e3c81c1510999545346abc174c66bd71fa72e33831556ba36742dcda01241",
+      "bytes": 109901,
       "packs": [
         {
-          "file": "gk_india.v3.json",
-          "sha256": "4dfdf349dd453d4fcfce157b4ba272fa2c6b84c96df6cffcc4ad3ce51e996f76",
-          "bytes": 94689,
+          "file": "gk_india.v4.json",
+          "sha256": "125e3c81c1510999545346abc174c66bd71fa72e33831556ba36742dcda01241",
+          "bytes": 109901,
           "subcategories": [
             "gk_civics",
             "gk_culture",
@@ -870,7 +870,7 @@
       "counts": {
         "easy": 142,
         "medium": 139,
-        "hard": 27
+        "hard": 72
       },
       "subcategories": [
         {
@@ -878,49 +878,49 @@
           "name": "Indian Polity & Civics",
           "icon": "⚖️",
           "color": "#CCE5FF",
-          "count": 46
+          "count": 55
         },
         {
           "id": "gk_culture",
           "name": "Indian Culture & Heritage",
           "icon": "🎭",
           "color": "#FF6B6B",
-          "count": 37
+          "count": 45
         },
         {
           "id": "gk_economy",
           "name": "Indian Economy",
           "icon": "💰",
           "color": "#4ECDC4",
-          "count": 51
+          "count": 54
         },
         {
           "id": "gk_geography",
           "name": "Indian Geography",
           "icon": "🗺️",
           "color": "#99CCFF",
-          "count": 46
+          "count": 55
         },
         {
           "id": "gk_history",
           "name": "Indian History",
           "icon": "🏰",
           "color": "#FFCC00",
-          "count": 50
+          "count": 60
         },
         {
           "id": "gk_science",
           "name": "Indian Science & Technology",
           "icon": "🚀",
           "color": "#F38181",
-          "count": 50
+          "count": 53
         },
         {
           "id": "gk_sports",
           "name": "Indian Sports",
           "icon": "🏏",
           "color": "#95E1D3",
-          "count": 28
+          "count": 31
         }
       ]
     },
@@ -998,14 +998,14 @@
       "pointsPerQuestion": 10,
       "order": 17,
       "minAppVersion": "1.1.0",
-      "version": 2,
-      "sha256": "25c2222150e8ad962a4a15ac58f0911fcf44bd6b2c43a4cef8514ecfbe8e0f87",
-      "bytes": 78638,
+      "version": 3,
+      "sha256": "87b87907815a2732412e6ae103866e6b435c2130c0cc07421def48f23f4b72c4",
+      "bytes": 83409,
       "packs": [
         {
-          "file": "gk_literature_arts.v2.json",
-          "sha256": "25c2222150e8ad962a4a15ac58f0911fcf44bd6b2c43a4cef8514ecfbe8e0f87",
-          "bytes": 78638,
+          "file": "gk_literature_arts.v3.json",
+          "sha256": "87b87907815a2732412e6ae103866e6b435c2130c0cc07421def48f23f4b72c4",
+          "bytes": 83409,
           "subcategories": [
             "gk_classical_literature",
             "gk_modern_authors",
@@ -1017,7 +1017,7 @@
       "counts": {
         "easy": 70,
         "medium": 76,
-        "hard": 33
+        "hard": 48
       },
       "subcategories": [
         {
@@ -1025,28 +1025,28 @@
           "name": "Classical Literature",
           "icon": "📜",
           "color": "#DAA520",
-          "count": 23
+          "count": 27
         },
         {
           "id": "gk_modern_authors",
           "name": "Modern Indian Authors",
           "icon": "✍️",
           "color": "#4682B4",
-          "count": 28
+          "count": 32
         },
         {
           "id": "gk_poets_poetry",
           "name": "Poets & Poetry",
           "icon": "🎭",
           "color": "#9370DB",
-          "count": 23
+          "count": 27
         },
         {
           "id": "gk_regional_literature",
           "name": "Regional Literature",
           "icon": "🗣️",
           "color": "#FF8C00",
-          "count": 105
+          "count": 108
         }
       ]
     },
@@ -1061,14 +1061,14 @@
       "pointsPerQuestion": 10,
       "order": 18,
       "minAppVersion": "1.1.0",
-      "version": 1,
-      "sha256": "2264713e5603f12c4d415984ed06d2648e809b374f7f942d5f9148ec11515c5d",
-      "bytes": 148835,
+      "version": 2,
+      "sha256": "09d35db1c303cc1b3b87765097a0e3c32489d62f9999658e2c6d6180aae28398",
+      "bytes": 175980,
       "packs": [
         {
-          "file": "computer_science.v1.json",
-          "sha256": "2264713e5603f12c4d415984ed06d2648e809b374f7f942d5f9148ec11515c5d",
-          "bytes": 148835,
+          "file": "computer_science.v2.json",
+          "sha256": "09d35db1c303cc1b3b87765097a0e3c32489d62f9999658e2c6d6180aae28398",
+          "bytes": 175980,
           "subcategories": [
             "cs_assembly",
             "cs_basics",
@@ -1086,7 +1086,7 @@
       "counts": {
         "easy": 239,
         "medium": 224,
-        "hard": 37
+        "hard": 117
       },
       "subcategories": [
         {
@@ -1094,70 +1094,70 @@
           "name": "Assembly Language",
           "icon": "🔧",
           "color": "#3949AB",
-          "count": 50
+          "count": 58
         },
         {
           "id": "cs_basics",
           "name": "Computer Basics",
           "icon": "🖥️",
           "color": "#FF5722",
-          "count": 50
+          "count": 58
         },
         {
           "id": "cs_cloud",
           "name": "Cloud Computing",
           "icon": "☁️",
           "color": "#00ACC1",
-          "count": 50
+          "count": 58
         },
         {
           "id": "cs_compiler",
           "name": "Compiler Design",
           "icon": "⚙️",
           "color": "#00897B",
-          "count": 50
+          "count": 58
         },
         {
           "id": "cs_datascience",
           "name": "Data Science",
           "icon": "📊",
           "color": "#D81B60",
-          "count": 50
+          "count": 58
         },
         {
           "id": "cs_dbms",
           "name": "Databases (DBMS)",
           "icon": "🗄️",
           "color": "#43A047",
-          "count": 50
+          "count": 58
         },
         {
           "id": "cs_dsa",
           "name": "Data Structures & Algorithms",
           "icon": "🧩",
           "color": "#F59E0B",
-          "count": 50
+          "count": 58
         },
         {
           "id": "cs_electronics",
           "name": "Electronics",
           "icon": "🔌",
           "color": "#E53935",
-          "count": 50
+          "count": 58
         },
         {
           "id": "cs_networks",
           "name": "Computer Networks",
           "icon": "🌐",
           "color": "#1E88E5",
-          "count": 50
+          "count": 58
         },
         {
           "id": "cs_statistics",
           "name": "Statistics",
           "icon": "📈",
           "color": "#5E35B1",
-          "count": 50
+          "count": 58
         }
       ]
     }

@@ -653,6 +653,136 @@
       "answer": 1,
       "explanation": "Bismil led HRA revolutionaries at Kakori.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_131",
+      "question": "Which Governor-General introduced the Permanent Settlement of land revenue in Bengal in 1793?",
+      "options": [
+        "Lord Cornwallis",
+        "Warren Hastings",
+        "Lord Wellesley",
+        "Lord Minto"
+      ],
+      "answer": 0,
+      "explanation": "Lord Cornwallis fixed land revenue permanently with zamindars through the Permanent Settlement of 1793.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_132",
+      "question": "The Subsidiary Alliance system was introduced by which Governor-General?",
+      "options": [
+        "Lord Cornwallis",
+        "Lord Wellesley",
+        "Lord Dalhousie",
+        "Lord Hastings"
+      ],
+      "answer": 1,
+      "explanation": "Lord Wellesley used the Subsidiary Alliance from 1798 to bring Indian states under British control.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_133",
+      "question": "Which Chola ruler led a famous naval expedition against the Srivijaya kingdom of Southeast Asia?",
+      "options": [
+        "Rajaraja Chola I",
+        "Kulothunga Chola I",
+        "Rajendra Chola I",
+        "Parantaka I"
+      ],
+      "answer": 2,
+      "explanation": "Rajendra Chola I sent a naval expedition against Srivijaya around 1025 CE.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_134",
+      "question": "The Lucknow Pact of 1916 was an agreement between the Indian National Congress and which body?",
+      "options": [
+        "Hindu Mahasabha",
+        "Khilafat Committee",
+        "Unionist Party",
+        "All-India Muslim League"
+      ],
+      "answer": 3,
+      "explanation": "In the Lucknow Pact the Congress and the Muslim League agreed on joint demands for reforms.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_135",
+      "question": "Who presided over the 1929 Lahore session of the Congress where the Purna Swaraj resolution was passed?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Motilal Nehru",
+        "Subhas Chandra Bose",
+        "Vallabhbhai Patel"
+      ],
+      "answer": 0,
+      "explanation": "Jawaharlal Nehru presided over the Lahore session that declared complete independence as the goal.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_136",
+      "question": "The Treaty of Salbai of 1782 brought an end to which war?",
+      "options": [
+        "Second Anglo-Maratha War",
+        "First Anglo-Maratha War",
+        "First Anglo-Mysore War",
+        "Second Anglo-Mysore War"
+      ],
+      "answer": 1,
+      "explanation": "The Treaty of Salbai between the Marathas and the East India Company ended the First Anglo-Maratha War.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_137",
+      "question": "Which Mughal emperor was on the throne when Nadir Shah sacked Delhi in 1739?",
+      "options": [
+        "Bahadur Shah I",
+        "Farrukhsiyar",
+        "Muhammad Shah",
+        "Shah Alam II"
+      ],
+      "answer": 2,
+      "explanation": "Nadir Shah defeated Muhammad Shah at Karnal and plundered Delhi, taking the Peacock Throne.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_138",
+      "question": "Who founded the Servants of India Society in 1905?",
+      "options": [
+        "Bal Gangadhar Tilak",
+        "Mahadev Govind Ranade",
+        "Pherozeshah Mehta",
+        "Gopal Krishna Gokhale"
+      ],
+      "answer": 3,
+      "explanation": "Gopal Krishna Gokhale founded the Servants of India Society in Pune in 1905.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_139",
+      "question": "The Ilbert Bill controversy of 1883 took place during the tenure of which Viceroy?",
+      "options": [
+        "Lord Ripon",
+        "Lord Lytton",
+        "Lord Curzon",
+        "Lord Dufferin"
+      ],
+      "answer": 0,
+      "explanation": "The Ilbert Bill under Lord Ripon sought to let Indian judges try European offenders.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_140",
+      "question": "Which Ahom general defeated the Mughal forces in the Battle of Saraighat in 1671?",
+      "options": [
+        "Sukaphaa",
+        "Lachit Borphukan",
+        "Rudra Singha",
+        "Momai Tamuli Borbarua"
+      ],
+      "answer": 1,
+      "explanation": "Lachit Borphukan led the Ahoms to victory over the Mughals at Saraighat on the Brahmaputra.",
+      "difficulty": "hard"
     }
   ]
 }

@@ -653,6 +653,110 @@
       "answer": 0,
       "explanation": "It only increases if a new variable improves the model more than chance would.",
       "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_051",
+      "question": "Two fair dice are rolled. What is the probability that their sum is 7?",
+      "options": [
+        "1/6",
+        "1/12",
+        "7/36",
+        "5/36"
+      ],
+      "answer": 0,
+      "explanation": "6 of the 36 equally likely outcomes add up to 7.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_052",
+      "question": "A test is 99% sensitive and 99% specific for a disease that 1% of people have. If someone tests positive, what is the chance they have it?",
+      "options": [
+        "99%",
+        "90%",
+        "1%",
+        "50%"
+      ],
+      "answer": 3,
+      "explanation": "True positives and false positives are both about 1% of people, so they are equally likely.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_053",
+      "question": "For a binomial distribution with n = 100 and p = 0.2, the variance is:",
+      "options": [
+        "20",
+        "4",
+        "16",
+        "80"
+      ],
+      "answer": 2,
+      "explanation": "Variance is np times 1 minus p, so 100 x 0.2 x 0.8 = 16.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_054",
+      "question": "If a random variable X has variance 4, what is the variance of 3X + 2?",
+      "options": [
+        "12",
+        "36",
+        "14",
+        "38"
+      ],
+      "answer": 1,
+      "explanation": "Adding a constant does not change variance, and scaling by 3 multiplies it by 9.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_055",
+      "question": "In simple linear regression, if the correlation r is 0.8, what is R-squared?",
+      "options": [
+        "0.80",
+        "0.64",
+        "0.89",
+        "0.40"
+      ],
+      "answer": 1,
+      "explanation": "In simple linear regression, R-squared equals r squared.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_056",
+      "question": "What is the probability of getting at least one head in 3 tosses of a fair coin?",
+      "options": [
+        "7/8",
+        "3/4",
+        "1/2",
+        "3/8"
+      ],
+      "answer": 0,
+      "explanation": "The only failure is three tails, with probability 1/8, so the answer is 1 - 1/8.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_057",
+      "question": "Spearman's rank correlation measures the strength of which kind of relationship?",
+      "options": [
+        "Strictly linear only",
+        "Causal",
+        "Between two categorical variables",
+        "Monotonic"
+      ],
+      "answer": 3,
+      "explanation": "It applies Pearson correlation to the ranks, so any consistently rising or falling trend counts.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_statistics_058",
+      "question": "When averages of separate groups show one trend that reverses once the groups are combined, this is called:",
+      "options": [
+        "Regression to the mean",
+        "The gambler's fallacy",
+        "Simpson's paradox",
+        "Survivorship bias"
+      ],
+      "answer": 2,
+      "explanation": "A lurking variable that differs between groups can flip the combined trend.",
+      "difficulty": "hard"
     }
   ]
 }

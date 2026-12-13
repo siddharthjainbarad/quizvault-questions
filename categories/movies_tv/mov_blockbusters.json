@@ -2291,6 +2291,97 @@
       "answer": 3,
       "explanation": "Kristen Stewart starred in all five Twilight films.",
       "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_277",
+      "question": "In the 1993 film 'Jurassic Park', which dinosaur kills the treacherous programmer Dennis Nedry?",
+      "options": [
+        "Velociraptor",
+        "Compsognathus",
+        "Dilophosaurus",
+        "Gallimimus"
+      ],
+      "answer": 2,
+      "explanation": "It blinds him with venom before attacking.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_278",
+      "question": "In which country is the golden idol opening sequence of 'Raiders of the Lost Ark' set?",
+      "options": [
+        "Mexico",
+        "Nepal",
+        "Egypt",
+        "Peru"
+      ],
+      "answer": 3,
+      "explanation": "The scene takes place in a South American jungle temple in 1936.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_279",
+      "question": "Which actor played the liquid-metal T-1000 in 'Terminator 2: Judgment Day'?",
+      "options": [
+        "Robert Patrick",
+        "Michael Biehn",
+        "Lance Henriksen",
+        "Arnold Vosloo"
+      ],
+      "answer": 0,
+      "explanation": "Robert Patrick later joined the cast of 'The X-Files'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_280",
+      "question": "What is the name of Morpheus's hovercraft in the 1999 film 'The Matrix'?",
+      "options": [
+        "Logos",
+        "Nebuchadnezzar",
+        "Osiris",
+        "Mjolnir"
+      ],
+      "answer": 1,
+      "explanation": "The ship is named after a biblical Babylonian king.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_281",
+      "question": "In the 1993 film 'The Fugitive', Tommy Lee Jones won an Oscar playing which US Marshal?",
+      "options": [
+        "Will Kane",
+        "Rooster Cogburn",
+        "Samuel Gerard",
+        "Raylan Givens"
+      ],
+      "answer": 2,
+      "explanation": "Jones reprised Gerard in the 1998 film 'U.S. Marshals'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_282",
+      "question": "In the 1996 film 'Independence Day', how do the heroes disable the alien ships' shields?",
+      "options": [
+        "With a nuclear missile",
+        "With a sound frequency",
+        "By cutting their power cables",
+        "By uploading a computer virus"
+      ],
+      "answer": 3,
+      "explanation": "Jeff Goldblum's character David Levinson writes the virus.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_283",
+      "question": "What is the name of Doc Brown's dog in 1985 in 'Back to the Future'?",
+      "options": [
+        "Einstein",
+        "Copernicus",
+        "Tesla",
+        "Newton"
+      ],
+      "answer": 0,
+      "explanation": "Doc's dog in 1955 is named Copernicus.",
+      "difficulty": "hard"
     }
   ]
 }

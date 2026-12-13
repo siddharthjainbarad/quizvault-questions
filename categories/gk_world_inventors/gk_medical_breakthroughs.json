@@ -328,6 +328,32 @@
       "answer": 3,
       "explanation": "Dolly was cloned at the Roslin Institute in 1996.",
       "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_118",
+      "question": "Who performed the first successful open-heart surgery using a heart-lung machine in 1953?",
+      "options": [
+        "Michael DeBakey",
+        "John Gibbon",
+        "Denton Cooley",
+        "Christiaan Barnard"
+      ],
+      "answer": 1,
+      "explanation": "John Gibbon used his heart-lung machine to repair a heart defect in 1953.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_breakthroughs_119",
+      "question": "Which doctor cut deaths from childbed fever in 1847 by making staff wash hands in chlorinated lime?",
+      "options": [
+        "Joseph Lister",
+        "Louis Pasteur",
+        "Ignaz Semmelweis",
+        "Robert Koch"
+      ],
+      "answer": 2,
+      "explanation": "Ignaz Semmelweis introduced handwashing at the Vienna General Hospital maternity clinic.",
+      "difficulty": "hard"
     }
   ]
 }

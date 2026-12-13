@@ -341,6 +341,32 @@
       "answer": 3,
       "explanation": "Daimler and Maybach built the Reitwagen.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_transportation_engineering_118",
+      "question": "Who designed the turbojet engine that powered the Heinkel He 178, the first jet aircraft to fly in 1939?",
+      "options": [
+        "Anselm Franz",
+        "Ernst Heinkel",
+        "Willy Messerschmitt",
+        "Hans von Ohain"
+      ],
+      "answer": 3,
+      "explanation": "Hans von Ohain's engine powered the He 178's first flight in August 1939.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_transportation_engineering_119",
+      "question": "Who launched the world's first liquid-fuelled rocket in 1926?",
+      "options": [
+        "Robert Goddard",
+        "Hermann Oberth",
+        "Konstantin Tsiolkovsky",
+        "Wernher von Braun"
+      ],
+      "answer": 0,
+      "explanation": "Robert Goddard launched it at Auburn, Massachusetts, on 16 March 1926.",
+      "difficulty": "hard"
     }
   ]
 }

@@ -2356,6 +2356,97 @@
       "answer": 0,
       "explanation": "Sisu is the last dragon, able to control water.",
       "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_282",
+      "question": "Who directed the 1999 Warner Bros. animated film 'The Iron Giant'?",
+      "options": [
+        "Brad Bird",
+        "Andrew Stanton",
+        "Henry Selick",
+        "Chris Sanders"
+      ],
+      "answer": 0,
+      "explanation": "Brad Bird later directed 'The Incredibles' for Pixar.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_283",
+      "question": "Who directed the 2003 French animated film 'The Triplets of Belleville'?",
+      "options": [
+        "Michel Ocelot",
+        "Sylvain Chomet",
+        "Jean-François Laguionie",
+        "René Laloux"
+      ],
+      "answer": 1,
+      "explanation": "Chomet later directed 'The Illusionist' in 2010.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_284",
+      "question": "Which Israeli director made the 2008 animated documentary 'Waltz with Bashir'?",
+      "options": [
+        "Amos Gitai",
+        "Samuel Maoz",
+        "Ari Folman",
+        "Eran Kolirin"
+      ],
+      "answer": 2,
+      "explanation": "The film recalls Folman's service in the 1982 Lebanon War.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_285",
+      "question": "Cartoon Saloon, the studio behind 'The Secret of Kells' and 'Wolfwalkers', is based in which Irish city?",
+      "options": [
+        "Galway",
+        "Cork",
+        "Limerick",
+        "Kilkenny"
+      ],
+      "answer": 3,
+      "explanation": "Wolfwalkers is itself set in 17th-century Kilkenny.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_286",
+      "question": "In which fictional city is the 1988 anime film 'Akira' set?",
+      "options": [
+        "Neo-Tokyo",
+        "New Osaka",
+        "Tokyo-3",
+        "Mega-City One"
+      ],
+      "answer": 0,
+      "explanation": "Neo-Tokyo is rebuilt after a blast destroys Tokyo.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_287",
+      "question": "Which was the first Pixar film to win the Oscar for Best Animated Feature?",
+      "options": [
+        "Monsters, Inc.",
+        "Finding Nemo",
+        "The Incredibles",
+        "Ratatouille"
+      ],
+      "answer": 1,
+      "explanation": "Monsters, Inc. had lost the first such award to Shrek.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_288",
+      "question": "In 'Finding Nemo', Dory remembers the address P. Sherman, what number Wallaby Way, Sydney?",
+      "options": [
+        "24",
+        "17",
+        "42",
+        "81"
+      ],
+      "answer": 2,
+      "explanation": "The address belongs to the dentist who keeps Nemo in his tank.",
+      "difficulty": "hard"
     }
   ]
 }

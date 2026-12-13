@@ -653,6 +653,110 @@
       "answer": 3,
       "explanation": "Aggregation summarises many rows into fewer, e.g. sales per month.",
       "difficulty": "easy"
+    },
+    {
+      "id": "cs_datascience_051",
+      "question": "In 5-fold cross-validation, what share of the data is held out for testing in each fold?",
+      "options": [
+        "10%",
+        "25%",
+        "20%",
+        "50%"
+      ],
+      "answer": 2,
+      "explanation": "The data is split into 5 equal parts and each part is the test set once.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_datascience_052",
+      "question": "When information from the test set slips into training and makes scores look better than they really are, it is called:",
+      "options": [
+        "Data drift",
+        "Data leakage",
+        "Underfitting",
+        "Class imbalance"
+      ],
+      "answer": 1,
+      "explanation": "Leakage gives over-optimistic results that do not hold on truly new data.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_datascience_053",
+      "question": "In Pandas, df.loc selects rows and columns by labels, while df.iloc selects them by:",
+      "options": [
+        "Integer positions",
+        "Column data types",
+        "Boolean masks only",
+        "Index names only"
+      ],
+      "answer": 0,
+      "explanation": "iloc is purely position based, counting from 0.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_datascience_054",
+      "question": "A classifier has 90 true positives, 10 false positives and 30 false negatives. What is its recall?",
+      "options": [
+        "0.90",
+        "0.82",
+        "0.69",
+        "0.75"
+      ],
+      "answer": 3,
+      "explanation": "Recall is TP divided by TP plus FN, so 90 / 120 = 0.75.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_datascience_055",
+      "question": "Which clustering algorithm can find clusters of any shape and labels sparse points as noise?",
+      "options": [
+        "K-means",
+        "Linear discriminant analysis",
+        "K-nearest neighbours",
+        "DBSCAN"
+      ],
+      "answer": 3,
+      "explanation": "DBSCAN groups points in dense regions and marks isolated points as outliers.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_datascience_056",
+      "question": "An ROC curve plots the true positive rate against the:",
+      "options": [
+        "Precision",
+        "False negative rate",
+        "False positive rate",
+        "Accuracy"
+      ],
+      "answer": 2,
+      "explanation": "The area under this curve, AUC, summarises performance across thresholds.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_datascience_057",
+      "question": "In NumPy, adding a 3x1 array to a 1x4 array by broadcasting gives an array of shape:",
+      "options": [
+        "1x4",
+        "3x4",
+        "3x1",
+        "It raises a shape error"
+      ],
+      "answer": 1,
+      "explanation": "Each size-1 dimension is stretched to match the other array.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_datascience_058",
+      "question": "In principal component analysis, the first principal component points in the direction of:",
+      "options": [
+        "Maximum variance in the data",
+        "Minimum variance in the data",
+        "The largest single feature",
+        "The class boundary"
+      ],
+      "answer": 0,
+      "explanation": "Each later component captures the most remaining variance at right angles to earlier ones.",
+      "difficulty": "hard"
     }
   ]
 }

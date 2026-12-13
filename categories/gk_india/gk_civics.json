@@ -601,6 +601,123 @@
       "answer": 2,
       "explanation": "Article 324 vests elections in the Election Commission.",
       "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_128",
+      "question": "Which Article of the Constitution provides for the Comptroller and Auditor General of India?",
+      "options": [
+        "Article 124",
+        "Article 315",
+        "Article 76",
+        "Article 148"
+      ],
+      "answer": 3,
+      "explanation": "Article 148 provides for the office of the Comptroller and Auditor General.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_129",
+      "question": "The anti-defection law in the Tenth Schedule was added by which Constitutional Amendment?",
+      "options": [
+        "52nd Amendment",
+        "42nd Amendment",
+        "44th Amendment",
+        "61st Amendment"
+      ],
+      "answer": 0,
+      "explanation": "The 52nd Amendment of 1985 added the Tenth Schedule on disqualification for defection.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_130",
+      "question": "The Right to Property was removed from the list of Fundamental Rights by which Amendment?",
+      "options": [
+        "42nd Amendment",
+        "44th Amendment",
+        "24th Amendment",
+        "25th Amendment"
+      ],
+      "answer": 1,
+      "explanation": "The 44th Amendment of 1978 made property a legal right under Article 300A.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_131",
+      "question": "Which Article deals with the power of Parliament to amend the Constitution?",
+      "options": [
+        "Article 352",
+        "Article 365",
+        "Article 368",
+        "Article 370"
+      ],
+      "answer": 2,
+      "explanation": "Article 368 sets out the power and procedure for amending the Constitution.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_132",
+      "question": "Who served as the Constitutional Adviser to the Constituent Assembly of India?",
+      "options": [
+        "K.M. Munshi",
+        "H.C. Mukherjee",
+        "S.N. Mukherjee",
+        "B.N. Rau"
+      ],
+      "answer": 3,
+      "explanation": "Sir B.N. Rau was the Constitutional Adviser and prepared the initial draft of the Constitution.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_133",
+      "question": "The Vice-President of India is elected by an electoral college made up of whom?",
+      "options": [
+        "Members of both Houses of Parliament",
+        "Elected MPs and MLAs of all states",
+        "Elected members of Lok Sabha only",
+        "Members of Rajya Sabha only"
+      ],
+      "answer": 0,
+      "explanation": "Under Article 66 the Vice-President is elected by members of both Houses of Parliament.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_134",
+      "question": "Which Schedule of the Constitution lists the officially recognised languages of India?",
+      "options": [
+        "Seventh Schedule",
+        "Eighth Schedule",
+        "Ninth Schedule",
+        "Tenth Schedule"
+      ],
+      "answer": 1,
+      "explanation": "The Eighth Schedule lists the languages recognised by the Constitution.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_135",
+      "question": "Under which Article can the President seek the advisory opinion of the Supreme Court?",
+      "options": [
+        "Article 136",
+        "Article 131",
+        "Article 143",
+        "Article 129"
+      ],
+      "answer": 2,
+      "explanation": "Article 143 lets the President refer questions of law or fact to the Supreme Court for its opinion.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_136",
+      "question": "The Ninth Schedule was added to the Constitution by which Amendment?",
+      "options": [
+        "Fourth Amendment",
+        "Seventh Amendment",
+        "Seventeenth Amendment",
+        "First Amendment"
+      ],
+      "answer": 3,
+      "explanation": "The First Amendment of 1951 created the Ninth Schedule to protect land reform laws.",
+      "difficulty": "hard"
     }
   ]
 }

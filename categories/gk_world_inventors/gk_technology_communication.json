@@ -367,6 +367,32 @@
       "answer": 1,
       "explanation": "The 'Mother of All Demos' was a groundbreaking presentation of the NLS (oN-Line System) that showcased the mouse, hypertext, video conferencing, and windowed interfaces. However, TCP/IP was developed later and was not part of this demonstration.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_technology_communication_001",
+      "question": "Who invented Ethernet at Xerox PARC in 1973?",
+      "options": [
+        "Vint Cerf",
+        "Robert Metcalfe",
+        "Paul Baran",
+        "Leonard Kleinrock"
+      ],
+      "answer": 1,
+      "explanation": "Robert Metcalfe devised Ethernet at Xerox PARC with David Boggs.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_technology_communication_002",
+      "question": "Who made the first public call from a handheld cellular phone in 1973?",
+      "options": [
+        "Ray Tomlinson",
+        "Philo Farnsworth",
+        "Martin Cooper",
+        "Charles Kao"
+      ],
+      "answer": 2,
+      "explanation": "Motorola's Martin Cooper made the call on a DynaTAC prototype in New York.",
+      "difficulty": "hard"
     }
   ]
 }

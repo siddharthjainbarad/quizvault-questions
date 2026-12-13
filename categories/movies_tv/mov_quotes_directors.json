@@ -2278,6 +2278,84 @@
       "answer": 1,
       "explanation": "Coppola relocated Joseph Conrad's 'Heart of Darkness' to Vietnam.",
       "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_276",
+      "question": "'Mother of mercy, is this the end of Rico?' is the final line of which gangster film?",
+      "options": [
+        "Little Caesar",
+        "The Public Enemy",
+        "Scarface",
+        "The Roaring Twenties"
+      ],
+      "answer": 0,
+      "explanation": "Edward G. Robinson played Rico in the 1931 film.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_277",
+      "question": "James Cagney shouts 'Made it, Ma! Top of the world!' at the climax of which film?",
+      "options": [
+        "The Public Enemy",
+        "White Heat",
+        "Angels with Dirty Faces",
+        "The Roaring Twenties"
+      ],
+      "answer": 1,
+      "explanation": "The 1949 film was directed by Raoul Walsh.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_278",
+      "question": "Who directed the 1966 war film 'The Battle of Algiers'?",
+      "options": [
+        "Costa-Gavras",
+        "Bernardo Bertolucci",
+        "Gillo Pontecorvo",
+        "Francesco Rosi"
+      ],
+      "answer": 2,
+      "explanation": "It won the Golden Lion at Venice in 1966.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_279",
+      "question": "Who directed the 1987 film 'Wings of Desire', about angels watching over Berlin?",
+      "options": [
+        "Werner Herzog",
+        "Rainer Werner Fassbinder",
+        "Volker Schlöndorff",
+        "Wim Wenders"
+      ],
+      "answer": 3,
+      "explanation": "Wenders won Best Director at Cannes for it.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_280",
+      "question": "Who directed the 1998 German thriller 'Run Lola Run'?",
+      "options": [
+        "Tom Tykwer",
+        "Wolfgang Becker",
+        "Fatih Akin",
+        "Florian Henckel von Donnersmarck"
+      ],
+      "answer": 0,
+      "explanation": "Franka Potente played the red-haired Lola.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_281",
+      "question": "Which Akira Kurosawa film was a key inspiration for George Lucas's 'Star Wars'?",
+      "options": [
+        "Yojimbo",
+        "The Hidden Fortress",
+        "Throne of Blood",
+        "Ran"
+      ],
+      "answer": 1,
+      "explanation": "Its two bickering peasants inspired R2-D2 and C-3PO.",
+      "difficulty": "hard"
     }
   ]
 }

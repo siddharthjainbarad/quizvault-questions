@@ -1368,6 +1368,45 @@
       "answer": 3,
       "explanation": "'Draupadi' is a searing story about a tribal woman named Dopdi Mejhen, who is a Naxalite. After being captured and brutally gang-raped by police, she defies her oppressors by refusing to cover her naked, brutalized body. The story is a powerful indictment of the state's use of sexual violence as a tool of oppression against marginalized communities.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_regional_literature_001",
+      "question": "Tarashankar Bandyopadhyay won the 1966 Jnanpith Award for which Bengali novel?",
+      "options": [
+        "Ganadevata",
+        "Hansuli Banker Upakatha",
+        "Arogya Niketan",
+        "Kavi"
+      ],
+      "answer": 0,
+      "explanation": "Tarashankar was the first Bengali writer to win the Jnanpith, for Ganadevata.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_regional_literature_002",
+      "question": "Akilan, the first Tamil writer to win the Jnanpith Award, won it for which novel?",
+      "options": [
+        "Ponniyin Selvan",
+        "Chitrappavai",
+        "Kurinjimalar",
+        "Sivagamiyin Sabatham"
+      ],
+      "answer": 1,
+      "explanation": "Akilan received the 1975 Jnanpith Award for Chitrappavai.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_regional_literature_003",
+      "question": "Kuvempu won the 1967 Jnanpith Award for which Kannada epic?",
+      "options": [
+        "Kanuru Heggadithi",
+        "Malegalalli Madumagalu",
+        "Sri Ramayana Darshanam",
+        "Pampa Bharatha"
+      ],
+      "answer": 2,
+      "explanation": "Kuvempu's epic Sri Ramayana Darshanam brought him the Jnanpith in 1967.",
+      "difficulty": "hard"
     }
   ]
 }

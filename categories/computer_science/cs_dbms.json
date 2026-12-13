@@ -653,6 +653,110 @@
       "answer": 1,
       "explanation": "After a crash, recovery only needs to look at the log from the last checkpoint.",
       "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_051",
+      "question": "A dirty read happens when a transaction:",
+      "options": [
+        "Reads data written by an uncommitted transaction",
+        "Reads the same row twice and sees different values",
+        "Sees new rows appear in a repeated query",
+        "Overwrites another transaction's committed data"
+      ],
+      "answer": 0,
+      "explanation": "The uncommitted change may later be rolled back, so the read data never truly existed.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_052",
+      "question": "Which SQL isolation level prevents dirty reads, non-repeatable reads and phantom reads?",
+      "options": [
+        "Read committed",
+        "Repeatable read",
+        "Read uncommitted",
+        "Serializable"
+      ],
+      "answer": 3,
+      "explanation": "Serializable makes concurrent transactions behave as if run one after another.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_053",
+      "question": "In SQL, how does COUNT on a named column differ from COUNT with an asterisk?",
+      "options": [
+        "It counts only distinct values",
+        "It counts NULLs twice",
+        "It skips rows where that column is NULL",
+        "It always returns the same result"
+      ],
+      "answer": 2,
+      "explanation": "COUNT with an asterisk counts every row, including rows with NULLs.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_054",
+      "question": "In standard SQL, what does the comparison NULL = NULL evaluate to?",
+      "options": [
+        "TRUE",
+        "UNKNOWN",
+        "FALSE",
+        "An error"
+      ],
+      "answer": 1,
+      "explanation": "Any comparison with NULL is unknown, which is why IS NULL must be used.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_055",
+      "question": "Table R has 3 rows and table S has 4 rows, and they share no column names. How many rows does their natural join return?",
+      "options": [
+        "0",
+        "12",
+        "7",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "With no common attributes, a natural join becomes a Cartesian product of 3 x 4 rows.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_056",
+      "question": "The wait-die and wound-wait deadlock prevention schemes decide which transaction waits or aborts using:",
+      "options": [
+        "Transaction timestamps",
+        "Lock table size",
+        "Number of rows locked",
+        "Transaction priority set by the user"
+      ],
+      "answer": 0,
+      "explanation": "Older transactions, with smaller timestamps, are favoured in both schemes.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_057",
+      "question": "Under write-ahead logging, a change's log record must be written to stable storage:",
+      "options": [
+        "After the transaction commits",
+        "Only at the next checkpoint",
+        "After the data page is written to disk",
+        "Before the changed data page is written to disk"
+      ],
+      "answer": 3,
+      "explanation": "Writing the log first lets the system undo or redo changes after a crash.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_058",
+      "question": "Relation R has attributes A, B and C with dependencies A → B and B → C. What is the closure of A?",
+      "options": [
+        "A only",
+        "A and B",
+        "A, B and C",
+        "B and C"
+      ],
+      "answer": 2,
+      "explanation": "A gives B directly, and B gives C, so A determines all three attributes.",
+      "difficulty": "hard"
     }
   ]
 }

@@ -302,6 +302,58 @@
       "answer": 3,
       "explanation": "Tulsidas composed it in Awadhi.",
       "difficulty": "easy"
+    },
+    {
+      "id": "gk_poets_poetry_119",
+      "question": "Mahadevi Varma won the Jnanpith Award for which poetry collection?",
+      "options": [
+        "Yama",
+        "Neeraja",
+        "Nihar",
+        "Rashmi"
+      ],
+      "answer": 0,
+      "explanation": "Mahadevi Varma received the Jnanpith Award in 1982 for Yama.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_poets_poetry_120",
+      "question": "Ramdhari Singh Dinkar won the Jnanpith Award for which work?",
+      "options": [
+        "Rashmirathi",
+        "Urvashi",
+        "Kurukshetra",
+        "Hunkar"
+      ],
+      "answer": 1,
+      "explanation": "Dinkar received the 1972 Jnanpith Award for his verse drama Urvashi.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_poets_poetry_121",
+      "question": "Which Hindi poet wrote the elegy 'Saroj Smriti' for his daughter?",
+      "options": [
+        "Sumitranandan Pant",
+        "Jaishankar Prasad",
+        "Suryakant Tripathi 'Nirala'",
+        "Ramdhari Singh Dinkar"
+      ],
+      "answer": 2,
+      "explanation": "Nirala wrote Saroj Smriti mourning the death of his daughter Saroj.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_poets_poetry_122",
+      "question": "Which poet's first English collection was 'Summer in Calcutta', published in 1965?",
+      "options": [
+        "Sarojini Naidu",
+        "Eunice de Souza",
+        "Toru Dutt",
+        "Kamala Das"
+      ],
+      "answer": 3,
+      "explanation": "Summer in Calcutta was Kamala Das's debut poetry collection.",
+      "difficulty": "hard"
     }
   ]
 }

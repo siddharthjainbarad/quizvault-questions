@@ -653,6 +653,110 @@
       "answer": 0,
       "explanation": "JVM and JavaScript engines compile frequently used code at run time for speed.",
       "difficulty": "medium"
+    },
+    {
+      "id": "cs_compiler_051",
+      "question": "To remove left recursion from A → Aα | β for an LL parser, it is rewritten as:",
+      "options": [
+        "A → βA', A' → αA' | ε",
+        "A → αA | β",
+        "A → Aβ | α",
+        "A → βα | ε"
+      ],
+      "answer": 0,
+      "explanation": "The new rules still generate β followed by any number of α but recurse on the right instead.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_052",
+      "question": "Which compiler phase reports a missing semicolon at the end of a C statement?",
+      "options": [
+        "Lexical analysis",
+        "Syntax analysis",
+        "Semantic analysis",
+        "Code generation"
+      ],
+      "answer": 1,
+      "explanation": "Each token is valid on its own, but their order breaks the grammar, so the parser catches it.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_053",
+      "question": "Which LR parsing method can handle the largest class of grammars?",
+      "options": [
+        "LALR",
+        "SLR",
+        "Canonical LR",
+        "Operator precedence"
+      ],
+      "answer": 2,
+      "explanation": "Canonical LR with one lookahead is stronger than LALR, which in turn is stronger than SLR.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_054",
+      "question": "A reduce-reduce conflict in an LR parser means:",
+      "options": [
+        "A shift and a reduce are both possible",
+        "The input has an invalid token",
+        "The stack has overflowed",
+        "Two productions could both be reduced"
+      ],
+      "answer": 3,
+      "explanation": "The parser cannot decide which of two rules to reduce by at that state and lookahead.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_055",
+      "question": "In static single assignment form, each variable is:",
+      "options": [
+        "Assigned exactly once",
+        "Read exactly once",
+        "Always stored in memory",
+        "Declared as a global"
+      ],
+      "answer": 0,
+      "explanation": "SSA gives each assignment a new version of the variable, which simplifies many optimisations.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_056",
+      "question": "After the statement x = y, which optimisation replaces later uses of x with y?",
+      "options": [
+        "Constant folding",
+        "Copy propagation",
+        "Loop unrolling",
+        "Strength reduction"
+      ],
+      "answer": 1,
+      "explanation": "Copy propagation often leaves the copy unused so dead code elimination can remove it.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_057",
+      "question": "Which structure is built for a basic block to detect common subexpressions?",
+      "options": [
+        "Binary heap",
+        "Trie",
+        "Directed acyclic graph",
+        "Circular queue"
+      ],
+      "answer": 2,
+      "explanation": "In a DAG, identical computations on the same operands share a single node.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_compiler_058",
+      "question": "Graph colouring is used in compilers mainly for:",
+      "options": [
+        "Lexical analysis",
+        "Parsing expressions",
+        "Building the symbol table",
+        "Register allocation"
+      ],
+      "answer": 3,
+      "explanation": "Variables live at the same time interfere, and colours stand for the registers they get.",
+      "difficulty": "hard"
     }
   ]
 }

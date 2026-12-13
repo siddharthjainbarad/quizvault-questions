@@ -367,6 +367,45 @@
       "answer": 2,
       "explanation": "Nayudu led India in its first Test in 1932.",
       "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_119",
+      "question": "India won its first Olympic gold medal in hockey at which Games?",
+      "options": [
+        "1932 Los Angeles",
+        "1936 Berlin",
+        "1928 Amsterdam",
+        "1924 Paris"
+      ],
+      "answer": 2,
+      "explanation": "India won its first Olympic hockey gold at Amsterdam in 1928.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_sports_120",
+      "question": "Who was the first Indian to win an Olympic medal in shooting?",
+      "options": [
+        "Abhinav Bindra",
+        "Gagan Narang",
+        "Vijay Kumar",
+        "Rajyavardhan Singh Rathore"
+      ],
+      "answer": 3,
+      "explanation": "Rajyavardhan Singh Rathore won silver in double trap at Athens 2004.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_sports_121",
+      "question": "Who won India's first Olympic medal in tennis?",
+      "options": [
+        "Leander Paes",
+        "Mahesh Bhupathi",
+        "Vijay Amritraj",
+        "Ramesh Krishnan"
+      ],
+      "answer": 0,
+      "explanation": "Leander Paes won bronze in men's singles at the 1996 Atlanta Olympics.",
+      "difficulty": "hard"
     }
   ]
 }

@@ -2317,6 +2317,97 @@
       "answer": 2,
       "explanation": "The Kansas sequences are in sepia, while Oz bursts into Technicolor.",
       "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_279",
+      "question": "Which instrument plays Anton Karas's famous score for the 1949 film 'The Third Man'?",
+      "options": [
+        "Mandolin",
+        "Zither",
+        "Accordion",
+        "Balalaika"
+      ],
+      "answer": 1,
+      "explanation": "The Harry Lime Theme became an international hit.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_280",
+      "question": "Which actor directed the 1955 thriller 'The Night of the Hunter'?",
+      "options": [
+        "Robert Mitchum",
+        "Claude Rains",
+        "Charles Laughton",
+        "Edward G. Robinson"
+      ],
+      "answer": 2,
+      "explanation": "It was the only film Laughton ever directed.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_281",
+      "question": "Who played the vampire Count Orlok in F. W. Murnau's 1922 film 'Nosferatu'?",
+      "options": [
+        "Conrad Veidt",
+        "Bela Lugosi",
+        "Emil Jannings",
+        "Max Schreck"
+      ],
+      "answer": 3,
+      "explanation": "Schreck is German for fright, adding to his legend.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_282",
+      "question": "Who directed the German Expressionist film 'The Cabinet of Dr. Caligari', released in 1920?",
+      "options": [
+        "Robert Wiene",
+        "F. W. Murnau",
+        "Fritz Lang",
+        "G. W. Pabst"
+      ],
+      "answer": 0,
+      "explanation": "Its painted, distorted sets became famous.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_283",
+      "question": "In Hitchcock's 1954 film 'Rear Window', what is the profession of L. B. Jefferies, confined by a broken leg?",
+      "options": [
+        "Detective",
+        "Photographer",
+        "Journalist",
+        "Architect"
+      ],
+      "answer": 1,
+      "explanation": "He broke his leg photographing a motor race crash.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_284",
+      "question": "Which actor rides a falling nuclear bomb like a rodeo bull in Kubrick's 1964 film 'Dr. Strangelove'?",
+      "options": [
+        "Sterling Hayden",
+        "Keenan Wynn",
+        "Slim Pickens",
+        "George C. Scott"
+      ],
+      "answer": 2,
+      "explanation": "He plays B-52 commander Major T. J. 'King' Kong.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_285",
+      "question": "In which Rome fountain does Anita Ekberg wade in Fellini's 1960 film 'La Dolce Vita'?",
+      "options": [
+        "Fountain of the Four Rivers",
+        "Triton Fountain",
+        "Barcaccia Fountain",
+        "Trevi Fountain"
+      ],
+      "answer": 3,
+      "explanation": "Marcello Mastroianni joins her in the water.",
+      "difficulty": "hard"
     }
   ]
 }

@@ -302,6 +302,58 @@
       "answer": 1,
       "explanation": "Jayasi wrote Padmavat in 1540.",
       "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_119",
+      "question": "Who wrote the Sanskrit epic poem 'Kiratarjuniya'?",
+      "options": [
+        "Bharavi",
+        "Magha",
+        "Sriharsha",
+        "Bhatti"
+      ],
+      "answer": 0,
+      "explanation": "Kiratarjuniya, about Arjuna's fight with Shiva as a hunter, was composed by Bharavi.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_classical_literature_120",
+      "question": "Who wrote the Sanskrit mahakavya 'Shishupala Vadha'?",
+      "options": [
+        "Bharavi",
+        "Magha",
+        "Kalidasa",
+        "Dandin"
+      ],
+      "answer": 1,
+      "explanation": "Magha's Shishupala Vadha tells of Krishna slaying Shishupala.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_classical_literature_121",
+      "question": "Who wrote the Sanskrit prose work 'Dashakumaracharita'?",
+      "options": [
+        "Subandhu",
+        "Banabhatta",
+        "Dandin",
+        "Bhavabhuti"
+      ],
+      "answer": 2,
+      "explanation": "Dashakumaracharita, the tales of ten princes, is the work of Dandin.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_classical_literature_122",
+      "question": "Who wrote the Sanskrit play 'Uttararamacharita'?",
+      "options": [
+        "Bhasa",
+        "Harsha",
+        "Shudraka",
+        "Bhavabhuti"
+      ],
+      "answer": 3,
+      "explanation": "Bhavabhuti's Uttararamacharita dramatises the later life of Rama.",
+      "difficulty": "hard"
     }
   ]
 }

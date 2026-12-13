@@ -601,6 +601,123 @@
       "answer": 0,
       "explanation": "Bihar has the highest population density among states.",
       "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_127",
+      "question": "Indira Point, the southernmost point of India, is located on which island?",
+      "options": [
+        "Car Nicobar",
+        "Little Andaman",
+        "Great Nicobar",
+        "Kamorta"
+      ],
+      "answer": 2,
+      "explanation": "Indira Point lies at the southern tip of Great Nicobar Island.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_geography_128",
+      "question": "Which river rises near Amarkantak, close to the source of the Narmada, and flows north to join the Ganga?",
+      "options": [
+        "Betwa",
+        "Chambal",
+        "Ken",
+        "Son"
+      ],
+      "answer": 3,
+      "explanation": "The Son rises near Amarkantak and joins the Ganga near Patna.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_geography_129",
+      "question": "The Sutlej river enters India from Tibet near which mountain pass?",
+      "options": [
+        "Shipki La",
+        "Nathu La",
+        "Bomdi La",
+        "Lipulekh"
+      ],
+      "answer": 0,
+      "explanation": "The Sutlej enters Himachal Pradesh from Tibet near Shipki La.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_geography_130",
+      "question": "Pulicat Lake, a large brackish water lagoon, lies across which two states?",
+      "options": [
+        "Tamil Nadu and Kerala",
+        "Andhra Pradesh and Tamil Nadu",
+        "Andhra Pradesh and Odisha",
+        "Karnataka and Kerala"
+      ],
+      "answer": 1,
+      "explanation": "Pulicat Lake straddles the border of Andhra Pradesh and Tamil Nadu on the Coromandel coast.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_geography_131",
+      "question": "Which is the highest peak of the Aravalli Range?",
+      "options": [
+        "Dhupgarh",
+        "Doddabetta",
+        "Guru Shikhar",
+        "Mahendragiri"
+      ],
+      "answer": 2,
+      "explanation": "Guru Shikhar on Mount Abu in Rajasthan is the highest point of the Aravallis.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_geography_132",
+      "question": "Which is the largest inland salt lake in India?",
+      "options": [
+        "Pangong Tso",
+        "Pulicat Lake",
+        "Lonar Lake",
+        "Sambhar Lake"
+      ],
+      "answer": 3,
+      "explanation": "Sambhar Lake in Rajasthan is India's largest inland salt lake.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_geography_133",
+      "question": "The Duncan Passage separates which two islands?",
+      "options": [
+        "South Andaman and Little Andaman",
+        "Little Andaman and Car Nicobar",
+        "North Andaman and Middle Andaman",
+        "Great Nicobar and Little Nicobar"
+      ],
+      "answer": 0,
+      "explanation": "Duncan Passage lies between South Andaman and Little Andaman.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_geography_134",
+      "question": "The Dhuandhar Falls at Bhedaghat near Jabalpur are formed by which river?",
+      "options": [
+        "Tapi",
+        "Narmada",
+        "Son",
+        "Chambal"
+      ],
+      "answer": 1,
+      "explanation": "The Narmada plunges through the marble rocks of Bhedaghat to form the Dhuandhar Falls.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_geography_135",
+      "question": "The Palghat Gap in the Western Ghats links Kerala with which state?",
+      "options": [
+        "Karnataka",
+        "Goa",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "answer": 2,
+      "explanation": "The Palghat Gap connects Palakkad in Kerala with Coimbatore in Tamil Nadu.",
+      "difficulty": "hard"
     }
   ]
 }

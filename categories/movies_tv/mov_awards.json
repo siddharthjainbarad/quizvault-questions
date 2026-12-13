@@ -2083,6 +2083,97 @@
       "answer": 3,
       "explanation": "Miyazaki, Takahata and producer Toshio Suzuki co-founded Studio Ghibli.",
       "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_261",
+      "question": "Which was the first film to win all five major Oscars: Picture, Director, Actor, Actress and Screenplay?",
+      "options": [
+        "Gone with the Wind",
+        "Mutiny on the Bounty",
+        "Grand Hotel",
+        "It Happened One Night"
+      ],
+      "answer": 3,
+      "explanation": "The 1934 Frank Capra comedy starred Clark Gable and Claudette Colbert.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_262",
+      "question": "Which 1955 film won both the Palme d'Or at Cannes and the Oscar for Best Picture?",
+      "options": [
+        "Marty",
+        "On the Waterfront",
+        "East of Eden",
+        "Mister Roberts"
+      ],
+      "answer": 0,
+      "explanation": "Ernest Borgnine also won Best Actor for the title role.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_263",
+      "question": "Peter Finch became the first performer to win an acting Oscar posthumously for which film?",
+      "options": [
+        "Marathon Man",
+        "Network",
+        "Sunday Bloody Sunday",
+        "Coming Home"
+      ],
+      "answer": 1,
+      "explanation": "Finch died in January 1977, about two months before the ceremony.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_264",
+      "question": "George C. Scott refused the Best Actor Oscar he won for which film?",
+      "options": [
+        "Dr. Strangelove",
+        "The Hustler",
+        "Patton",
+        "Anatomy of a Murder"
+      ],
+      "answer": 2,
+      "explanation": "Scott called the awards ceremony a meat parade.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_265",
+      "question": "Which special award did Shirley Temple receive at the 1935 Academy Awards?",
+      "options": [
+        "Irving G. Thalberg Award",
+        "Jean Hersholt Award",
+        "Special Youth Oscar",
+        "Academy Juvenile Award"
+      ],
+      "answer": 3,
+      "explanation": "She was the first recipient of the miniature Juvenile Award.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_266",
+      "question": "Which is the only Alfred Hitchcock film to win the Oscar for Best Picture?",
+      "options": [
+        "Rebecca",
+        "Vertigo",
+        "Suspicion",
+        "Psycho"
+      ],
+      "answer": 0,
+      "explanation": "The Best Picture award went to producer David O. Selznick.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_267",
+      "question": "For which film did Walter Huston win an Oscar while being directed by his son John Huston?",
+      "options": [
+        "The Maltese Falcon",
+        "The Treasure of the Sierra Madre",
+        "Key Largo",
+        "Dodsworth"
+      ],
+      "answer": 1,
+      "explanation": "John Huston won Best Director for the same 1948 film.",
+      "difficulty": "hard"
     }
   ]
 }

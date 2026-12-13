@@ -666,6 +666,45 @@
       "answer": 1,
       "explanation": "It provides cover of ₹5 lakh per family.",
       "difficulty": "easy"
+    },
+    {
+      "id": "gk_economy_122",
+      "question": "The Mahalanobis model, stressing heavy industry, was the basis of which Five Year Plan?",
+      "options": [
+        "Second Five Year Plan",
+        "First Five Year Plan",
+        "Third Five Year Plan",
+        "Fifth Five Year Plan"
+      ],
+      "answer": 0,
+      "explanation": "The Second Plan of 1956 to 1961 was based on P.C. Mahalanobis's model of rapid industrialisation.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_economy_123",
+      "question": "The Narasimham Committee of 1991 recommended reforms in which sector?",
+      "options": [
+        "Insurance sector",
+        "Banking and financial sector",
+        "Direct taxation",
+        "Agricultural pricing"
+      ],
+      "answer": 1,
+      "explanation": "The Narasimham Committee proposed reforms of India's banking and financial system.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_economy_124",
+      "question": "In which year was the Bombay Stock Exchange founded as the Native Share and Stock Brokers Association?",
+      "options": [
+        "1857",
+        "1894",
+        "1875",
+        "1921"
+      ],
+      "answer": 2,
+      "explanation": "The Bombay Stock Exchange, Asia's oldest, began in 1875.",
+      "difficulty": "hard"
     }
   ]
 }

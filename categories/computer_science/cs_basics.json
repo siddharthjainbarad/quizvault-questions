@@ -653,6 +653,110 @@
       "answer": 2,
       "explanation": "A modem modulates and demodulates signals so computers can communicate over phone lines.",
       "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_051",
+      "question": "What is -5 in 8-bit two's complement?",
+      "options": [
+        "11111011",
+        "10000101",
+        "11111010",
+        "00000101"
+      ],
+      "answer": 0,
+      "explanation": "Invert 00000101 to get 11111010, then add 1 to get 11111011.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_basics_052",
+      "question": "What range of values can an 8-bit signed two's complement integer hold?",
+      "options": [
+        "-127 to 127",
+        "-128 to 127",
+        "-128 to 128",
+        "0 to 255"
+      ],
+      "answer": 1,
+      "explanation": "With n bits two's complement covers -2 to the power n-1 up to 2 to the power n-1 minus 1.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_basics_053",
+      "question": "What is binary 110110 written in octal?",
+      "options": [
+        "54",
+        "36",
+        "66",
+        "63"
+      ],
+      "answer": 2,
+      "explanation": "Group the bits in threes from the right: 110 and 110, each equal to 6, giving octal 66.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_basics_054",
+      "question": "In IEEE 754 single-precision floating point, how many bits store the exponent?",
+      "options": [
+        "11",
+        "23",
+        "7",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "A 32-bit float has 1 sign bit, 8 exponent bits and 23 fraction bits.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_basics_055",
+      "question": "What is the von Neumann bottleneck?",
+      "options": [
+        "Limited data flow between CPU and memory",
+        "Too few input and output ports",
+        "Slow spinning of the hard disk",
+        "Overheating of the processor"
+      ],
+      "answer": 0,
+      "explanation": "Instructions and data share one path to memory, so the CPU often waits on memory transfers.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_basics_056",
+      "question": "How does the Harvard architecture differ from the von Neumann architecture?",
+      "options": [
+        "It has no registers",
+        "Separate memories for instructions and data",
+        "It stores programs only on disk",
+        "It uses analog signals"
+      ],
+      "answer": 1,
+      "explanation": "Separate instruction and data paths let the CPU fetch an instruction and data at the same time.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_basics_057",
+      "question": "How is decimal 59 written in packed BCD?",
+      "options": [
+        "0011 1011",
+        "0101 1000",
+        "0101 1001",
+        "1001 0101"
+      ],
+      "answer": 2,
+      "explanation": "BCD encodes each decimal digit separately in 4 bits: 5 is 0101 and 9 is 1001.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_basics_058",
+      "question": "Standard ASCII uses how many bits per character?",
+      "options": [
+        "8",
+        "16",
+        "6",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "Standard ASCII defines 128 characters, which fit in 7 bits.",
+      "difficulty": "hard"
     }
   ]
 }

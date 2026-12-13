@@ -367,6 +367,58 @@
       "answer": 2,
       "explanation": "Maila Anchal (1954) is a classic regional Hindi novel.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_authors_121",
+      "question": "Who wrote the satirical Hindi novel 'Raag Darbari'?",
+      "options": [
+        "Shrilal Shukla",
+        "Yashpal",
+        "Mohan Rakesh",
+        "Kamleshwar"
+      ],
+      "answer": 0,
+      "explanation": "Shrilal Shukla won the Sahitya Akademi Award for Raag Darbari in 1969.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_authors_122",
+      "question": "Who wrote the English novel 'Nectar in a Sieve' about a rural Indian woman?",
+      "options": [
+        "Anita Desai",
+        "Kamala Markandaya",
+        "Nayantara Sahgal",
+        "Shashi Deshpande"
+      ],
+      "answer": 1,
+      "explanation": "Kamala Markandaya's debut novel Nectar in a Sieve appeared in 1954.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_authors_123",
+      "question": "Which Raja Rao novel won the Sahitya Akademi Award in 1964?",
+      "options": [
+        "Kanthapura",
+        "The Cat and Shakespeare",
+        "The Serpent and the Rope",
+        "Comrade Kirillov"
+      ],
+      "answer": 2,
+      "explanation": "Raja Rao won the 1964 Sahitya Akademi Award for The Serpent and the Rope.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_authors_124",
+      "question": "Who wrote the Hindi novel 'Aadha Gaon', set in the village of Gangauli?",
+      "options": [
+        "Bhisham Sahni",
+        "Krishna Sobti",
+        "Yashpal",
+        "Rahi Masoom Raza"
+      ],
+      "answer": 3,
+      "explanation": "Rahi Masoom Raza, later the writer of TV's Mahabharat, wrote Aadha Gaon.",
+      "difficulty": "hard"
     }
   ]
 }

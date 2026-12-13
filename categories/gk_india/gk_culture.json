@@ -484,6 +484,110 @@
       "answer": 0,
       "explanation": "The trinity lived in the 18th-19th centuries.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_culture_123",
+      "question": "The Gol Gumbaz at Bijapur is the tomb of which ruler?",
+      "options": [
+        "Mohammed Adil Shah",
+        "Ibrahim Adil Shah II",
+        "Yusuf Adil Shah",
+        "Ali Adil Shah I"
+      ],
+      "answer": 0,
+      "explanation": "Gol Gumbaz was built as the mausoleum of Mohammed Adil Shah of the Adil Shahi dynasty.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_culture_124",
+      "question": "The rock-cut Kailasa temple at Ellora was built under which dynasty?",
+      "options": [
+        "Chalukya",
+        "Rashtrakuta",
+        "Pallava",
+        "Satavahana"
+      ],
+      "answer": 1,
+      "explanation": "The Kailasa temple, Cave 16 at Ellora, was built under the Rashtrakuta king Krishna I.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_culture_125",
+      "question": "The Shore Temple at Mahabalipuram was built by which dynasty?",
+      "options": [
+        "Chola",
+        "Pandya",
+        "Pallava",
+        "Chera"
+      ],
+      "answer": 2,
+      "explanation": "The Shore Temple was built by the Pallavas during the reign of Narasimhavarman II.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_culture_126",
+      "question": "Who composed the Sanskrit lyrical poem Gita Govinda?",
+      "options": [
+        "Kalidasa",
+        "Bhavabhuti",
+        "Bana Bhatta",
+        "Jayadeva"
+      ],
+      "answer": 3,
+      "explanation": "The 12th century poet Jayadeva wrote the Gita Govinda on Krishna and Radha.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_culture_127",
+      "question": "Yakshagana, a traditional theatre form combining dance and music, belongs mainly to which state?",
+      "options": [
+        "Karnataka",
+        "Kerala",
+        "Andhra Pradesh",
+        "Goa"
+      ],
+      "answer": 0,
+      "explanation": "Yakshagana is the traditional dance drama of coastal Karnataka.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_culture_128",
+      "question": "Who wrote the Sanskrit play Mricchakatika, known in English as The Little Clay Cart?",
+      "options": [
+        "Kalidasa",
+        "Shudraka",
+        "Bhasa",
+        "Vishakhadatta"
+      ],
+      "answer": 1,
+      "explanation": "Mricchakatika is a Sanskrit drama attributed to the playwright Shudraka.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_culture_129",
+      "question": "The Buland Darwaza at Fatehpur Sikri was built to commemorate Akbar's victory over which region?",
+      "options": [
+        "Bengal",
+        "Malwa",
+        "Gujarat",
+        "Deccan"
+      ],
+      "answer": 2,
+      "explanation": "Akbar built the Buland Darwaza to mark his conquest of Gujarat in 1573.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_culture_130",
+      "question": "The song Vande Mataram first appeared in which novel by Bankim Chandra Chattopadhyay?",
+      "options": [
+        "Durgeshnandini",
+        "Kapalkundala",
+        "Devi Chaudhurani",
+        "Anandamath"
+      ],
+      "answer": 3,
+      "explanation": "Vande Mataram was included in Bankim Chandra's novel Anandamath, published in 1882.",
+      "difficulty": "hard"
     }
   ]
 }

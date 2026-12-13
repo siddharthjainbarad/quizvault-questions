@@ -653,6 +653,110 @@
       "answer": 0,
       "explanation": "sys_brk (45) grows or shrinks the data segment at run time.",
       "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_051",
+      "question": "After CMP EAX, EBX with EAX = 5 and EBX = 7, which of these jumps is taken?",
+      "options": [
+        "JB",
+        "JA",
+        "JG",
+        "JE"
+      ],
+      "answer": 0,
+      "explanation": "5 is below 7, so the unsigned borrow sets the carry flag and JB, jump if below, is taken.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_052",
+      "question": "On 32-bit x86, what does PUSH EAX do to ESP before storing the value?",
+      "options": [
+        "Increases it by 4",
+        "Decreases it by 4",
+        "Decreases it by 2",
+        "Leaves it unchanged"
+      ],
+      "answer": 1,
+      "explanation": "The x86 stack grows downward, so PUSH first subtracts 4 from ESP and then writes EAX there.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_053",
+      "question": "On x86, the 32-bit value 0x12345678 is stored at address A. Which byte is at address A?",
+      "options": [
+        "0x12",
+        "0x34",
+        "0x78",
+        "0x56"
+      ],
+      "answer": 2,
+      "explanation": "x86 is little-endian, so the least significant byte is stored at the lowest address.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_054",
+      "question": "LEA computes an address from a memory operand. What does it place in the destination register?",
+      "options": [
+        "The value stored at that address",
+        "The address of the next instruction",
+        "The value of the stack pointer",
+        "The computed address itself"
+      ],
+      "answer": 3,
+      "explanation": "LEA does no memory read, which also makes it handy for fast arithmetic such as adding and scaling.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_055",
+      "question": "Which instruction sign-extends EAX into EDX before a signed 32-bit IDIV?",
+      "options": [
+        "CDQ",
+        "CBW",
+        "CWDE",
+        "MOVZX"
+      ],
+      "answer": 0,
+      "explanation": "CDQ copies the sign bit of EAX into every bit of EDX, forming the 64-bit dividend EDX:EAX.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_056",
+      "question": "Which instruction shifts right while keeping the sign bit, so it divides signed numbers by 2?",
+      "options": [
+        "SHR",
+        "SAR",
+        "SHL",
+        "ROL"
+      ],
+      "answer": 1,
+      "explanation": "SAR, shift arithmetic right, fills vacated bits with copies of the sign bit, unlike SHR which fills with zeros.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_057",
+      "question": "After MOV AL, 0FFh followed by ADD AL, 1, what value is in AL?",
+      "options": [
+        "100h",
+        "FFh",
+        "00h",
+        "01h"
+      ],
+      "answer": 2,
+      "explanation": "AL is 8 bits, so FFh plus 1 wraps to 00h and the carry and zero flags are set.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_058",
+      "question": "In the cdecl calling convention, who removes the pushed arguments from the stack after a call?",
+      "options": [
+        "The called function",
+        "The operating system",
+        "The assembler",
+        "The caller"
+      ],
+      "answer": 3,
+      "explanation": "In cdecl the caller cleans up, which is what lets C support functions like printf with variable arguments.",
+      "difficulty": "hard"
     }
   ]
 }

@@ -653,6 +653,110 @@
       "answer": 1,
       "explanation": "FTP (File Transfer Protocol) uploads and downloads files, by default on ports 20 and 21.",
       "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_051",
+      "question": "How many usable host addresses are in an IPv4 /27 subnet?",
+      "options": [
+        "32",
+        "14",
+        "30",
+        "62"
+      ],
+      "answer": 2,
+      "explanation": "A /27 leaves 5 host bits, so 2 to the 5th is 32, minus network and broadcast addresses.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_052",
+      "question": "What is the subnet mask for an IPv4 /20 network?",
+      "options": [
+        "255.255.224.0",
+        "255.255.240.0",
+        "255.255.248.0",
+        "255.255.255.240"
+      ],
+      "answer": 1,
+      "explanation": "20 bits means 255.255 plus 4 more one-bits, which is 240 in the third octet.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_053",
+      "question": "During TCP slow start, the congestion window grows:",
+      "options": [
+        "Exponentially, roughly doubling each round trip",
+        "By one segment each round trip",
+        "By half its size each round trip",
+        "Only after a timeout"
+      ],
+      "answer": 0,
+      "explanation": "Slow start grows quickly until it reaches the slow start threshold.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_054",
+      "question": "Classic CSMA/CD Ethernet sets a minimum frame size so that:",
+      "options": [
+        "Frames fit evenly into switch buffers",
+        "The CRC field has enough bits",
+        "Routers can read the IP header",
+        "A collision is detected before the frame is fully sent"
+      ],
+      "answer": 3,
+      "explanation": "The sender must still be transmitting when news of a collision gets back.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_055",
+      "question": "Which technique lets many private hosts share one public IPv4 address by using different port numbers?",
+      "options": [
+        "DHCP relay",
+        "Proxy ARP",
+        "VLAN tagging",
+        "Port address translation"
+      ],
+      "answer": 3,
+      "explanation": "PAT, also called NAT overload, tracks each connection by its port number.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_056",
+      "question": "BGP, the routing protocol that connects networks across the internet, is a:",
+      "options": [
+        "Link state protocol",
+        "Distance vector protocol using hop count",
+        "Path vector protocol",
+        "Static routing protocol"
+      ],
+      "answer": 2,
+      "explanation": "BGP carries the full list of autonomous systems on each path, which helps stop loops.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_057",
+      "question": "Which problem is typical of distance vector routing protocols?",
+      "options": [
+        "Flooding of link state packets",
+        "Count to infinity",
+        "Address exhaustion",
+        "Hidden terminal"
+      ],
+      "answer": 1,
+      "explanation": "Routers can keep raising a dead route's cost while passing it back and forth.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_058",
+      "question": "With 3-bit sequence numbers, what is the maximum sender window size for Go-Back-N ARQ?",
+      "options": [
+        "7",
+        "8",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Go-Back-N allows 2 to the n minus 1, which is 8 - 1 = 7.",
+      "difficulty": "hard"
     }
   ]
 }

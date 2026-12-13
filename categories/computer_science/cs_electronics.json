@@ -653,6 +653,110 @@
       "answer": 3,
       "explanation": "MOSFETs are the building blocks of modern processors and memory chips.",
       "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_051",
+      "question": "What power is dissipated by a 100 Ω resistor carrying 0.2 A?",
+      "options": [
+        "4 W",
+        "20 W",
+        "2 W",
+        "0.4 W"
+      ],
+      "answer": 0,
+      "explanation": "P equals I squared times R: 0.04 times 100 gives 4 W.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_electronics_052",
+      "question": "What is the time constant of an RC circuit with R = 10 kΩ and C = 100 µF?",
+      "options": [
+        "0.1 s",
+        "1 s",
+        "10 s",
+        "1 ms"
+      ],
+      "answer": 1,
+      "explanation": "The time constant is R times C: 10,000 Ω times 0.0001 F equals 1 second.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_electronics_053",
+      "question": "After one time constant, a charging capacitor reaches about what share of the supply voltage?",
+      "options": [
+        "37%",
+        "50%",
+        "63%",
+        "86%"
+      ],
+      "answer": 2,
+      "explanation": "It reaches 1 minus 1 over e of the supply, which is about 63 percent.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_electronics_054",
+      "question": "If both L and C in an LC circuit are made four times larger, the resonant frequency:",
+      "options": [
+        "Halves",
+        "Doubles",
+        "Stays the same",
+        "Falls to one quarter"
+      ],
+      "answer": 3,
+      "explanation": "Resonant frequency varies with 1 over the square root of LC; LC grows 16 times, so frequency drops 4 times.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_electronics_055",
+      "question": "A BJT in its active region has a current gain of 100 and a base current of 20 µA. What is its collector current?",
+      "options": [
+        "2 mA",
+        "20 mA",
+        "0.2 mA",
+        "5 mA"
+      ],
+      "answer": 0,
+      "explanation": "Collector current is gain times base current: 100 times 20 µA equals 2 mA.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_electronics_056",
+      "question": "A full-wave rectifier is fed from 50 Hz mains. What is the main ripple frequency of its output?",
+      "options": [
+        "50 Hz",
+        "100 Hz",
+        "25 Hz",
+        "200 Hz"
+      ],
+      "answer": 1,
+      "explanation": "A full-wave rectifier uses both half-cycles, so the output pulses twice per input cycle.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_electronics_057",
+      "question": "What is the total resistance of 6 Ω, 3 Ω and 2 Ω resistors connected in parallel?",
+      "options": [
+        "11 Ω",
+        "2 Ω",
+        "1 Ω",
+        "0.5 Ω"
+      ],
+      "answer": 2,
+      "explanation": "The reciprocals 1/6, 1/3 and 1/2 add up to 1, so the total is 1 Ω.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_electronics_058",
+      "question": "As the frequency of an AC signal increases, the reactance of a capacitor:",
+      "options": [
+        "Increases",
+        "Stays the same",
+        "Becomes infinite",
+        "Decreases"
+      ],
+      "answer": 3,
+      "explanation": "Capacitive reactance is inversely proportional to frequency, so capacitors pass high frequencies more easily.",
+      "difficulty": "hard"
     }
   ]
 }

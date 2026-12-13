@@ -380,6 +380,32 @@
       "answer": 3,
       "explanation": "Hawking radiation was predicted in 1974.",
       "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_118",
+      "question": "Who discovered the positron, the first known antiparticle, in 1932?",
+      "options": [
+        "Paul Dirac",
+        "James Chadwick",
+        "Robert Millikan",
+        "Carl Anderson"
+      ],
+      "answer": 3,
+      "explanation": "Carl Anderson found the positron in cosmic ray tracks; Dirac had predicted it.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_scientific_discoveries_119",
+      "question": "Who discovered the cosmic microwave background radiation in 1964?",
+      "options": [
+        "Arno Penzias and Robert Wilson",
+        "George Gamow and Ralph Alpher",
+        "Antony Hewish and Jocelyn Bell",
+        "Edwin Hubble and Milton Humason"
+      ],
+      "answer": 0,
+      "explanation": "Penzias and Wilson found it by accident at Bell Labs and won the 1978 Nobel Prize.",
+      "difficulty": "hard"
     }
   ]
 }

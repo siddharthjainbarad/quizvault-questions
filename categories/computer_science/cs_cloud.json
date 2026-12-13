@@ -653,6 +653,110 @@
       "answer": 1,
       "explanation": "Fault-tolerant designs use redundancy and automatic failover.",
       "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_051",
+      "question": "The NIST definition of cloud computing lists how many essential characteristics?",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "They are on-demand self-service, broad network access, resource pooling, rapid elasticity and measured service.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_cloud_052",
+      "question": "Moving a running virtual machine to another physical host with almost no downtime is called:",
+      "options": [
+        "Cold cloning",
+        "Snapshot restore",
+        "Cloud bursting",
+        "Live migration"
+      ],
+      "answer": 3,
+      "explanation": "Live migration copies memory state while the VM keeps running, then switches over.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_cloud_053",
+      "question": "Defining servers, networks and storage in version-controlled configuration files is known as:",
+      "options": [
+        "Platform as a service",
+        "Configuration drift",
+        "Infrastructure as code",
+        "Bare-metal provisioning"
+      ],
+      "answer": 2,
+      "explanation": "Infrastructure as code makes environments repeatable and reviewable like software.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_cloud_054",
+      "question": "In serverless computing, the extra delay when a function is invoked after sitting idle is called a:",
+      "options": [
+        "Warm handoff",
+        "Cold start",
+        "Spin lock",
+        "Hot swap"
+      ],
+      "answer": 1,
+      "explanation": "A new execution environment must be created and initialised before the code runs.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_cloud_055",
+      "question": "Running two identical environments and switching all traffic from the old one to the new one at once is a:",
+      "options": [
+        "Canary release",
+        "Blue-green deployment",
+        "Rolling update",
+        "Shadow deployment"
+      ],
+      "answer": 1,
+      "explanation": "Blue-green keeps the old environment ready so traffic can be switched back quickly.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_cloud_056",
+      "question": "In disaster recovery planning, the Recovery Point Objective measures:",
+      "options": [
+        "The maximum acceptable data loss, measured in time",
+        "The maximum acceptable downtime",
+        "The distance to the backup site",
+        "The number of backup copies kept"
+      ],
+      "answer": 0,
+      "explanation": "RPO is about data loss, while RTO is about how long recovery may take.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_cloud_057",
+      "question": "Containers start faster and use less memory than virtual machines mainly because containers:",
+      "options": [
+        "Run without any operating system",
+        "Use a Type 1 hypervisor",
+        "Store all data in RAM only",
+        "Share the host operating system kernel"
+      ],
+      "answer": 3,
+      "explanation": "Each VM boots its own guest OS, while containers share the host kernel.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_cloud_058",
+      "question": "A 99.9% uptime SLA allows roughly how much downtime in a 30-day month?",
+      "options": [
+        "About 4 minutes",
+        "About 7 hours",
+        "About 43 minutes",
+        "About 9 hours"
+      ],
+      "answer": 2,
+      "explanation": "30 days is 43,200 minutes, and 0.1% of that is 43.2 minutes.",
+      "difficulty": "hard"
     }
   ]
 }

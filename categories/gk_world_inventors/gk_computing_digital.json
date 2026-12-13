@@ -367,6 +367,32 @@
       "answer": 3,
       "explanation": "They shared the 1956 Nobel Prize in Physics.",
       "difficulty": "medium"
+    },
+    {
+      "id": "gk_computing_digital_119",
+      "question": "Who built the Z3 in 1941, the first working programmable, fully automatic digital computer?",
+      "options": [
+        "Howard Aiken",
+        "John Atanasoff",
+        "Tommy Flowers",
+        "Konrad Zuse"
+      ],
+      "answer": 3,
+      "explanation": "German engineer Konrad Zuse completed the Z3 in Berlin in 1941.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_computing_digital_120",
+      "question": "Who invented the punched-card tabulating machine used for the 1890 US census?",
+      "options": [
+        "Herman Hollerith",
+        "Joseph Marie Jacquard",
+        "Thomas J. Watson",
+        "Charles Babbage"
+      ],
+      "answer": 0,
+      "explanation": "Herman Hollerith's tabulator processed the 1890 census; his firm later became part of IBM.",
+      "difficulty": "hard"
     }
   ]
 }

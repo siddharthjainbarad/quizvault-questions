@@ -2304,6 +2304,84 @@
       "answer": 2,
       "explanation": "Claire Bennet was the cheerleader who needed saving.",
       "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_278",
+      "question": "What is the name of Tony Soprano's psychiatrist in 'The Sopranos'?",
+      "options": [
+        "Dr. Elliot Kupferberg",
+        "Dr. Paul Weston",
+        "Dr. Jennifer Melfi",
+        "Dr. Lilith Sternin"
+      ],
+      "answer": 2,
+      "explanation": "She was played by Lorraine Bracco.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_279",
+      "question": "In 'Cheers', bar owner Sam Malone is a former relief pitcher for which baseball team?",
+      "options": [
+        "New York Yankees",
+        "Chicago Cubs",
+        "Baltimore Orioles",
+        "Boston Red Sox"
+      ],
+      "answer": 3,
+      "explanation": "Sam is a recovering alcoholic who runs a bar in Boston.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_280",
+      "question": "In which English seaside town is the hotel in 'Fawlty Towers' located?",
+      "options": [
+        "Torquay",
+        "Brighton",
+        "Blackpool",
+        "Eastbourne"
+      ],
+      "answer": 0,
+      "explanation": "Only 12 episodes of the sitcom were made.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_281",
+      "question": "What was the title of the final episode of 'M*A*S*H', aired in 1983?",
+      "options": [
+        "Abyssinia, Henry",
+        "Goodbye, Farewell and Amen",
+        "The Last Patrol",
+        "Hawkeye Goes Home"
+      ],
+      "answer": 1,
+      "explanation": "It was watched by over 100 million US viewers.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_282",
+      "question": "In the 1967 series 'The Prisoner', Patrick McGoohan's character is known by which designation?",
+      "options": [
+        "Number Two",
+        "Number One",
+        "Number Six",
+        "Number Twelve"
+      ],
+      "answer": 2,
+      "explanation": "He famously insists he is not a number but a free man.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_283",
+      "question": "Which Soviet scientist does Jared Harris play in the 2019 miniseries 'Chernobyl'?",
+      "options": [
+        "Boris Shcherbina",
+        "Anatoly Dyatlov",
+        "Ulana Khomyuk",
+        "Valery Legasov"
+      ],
+      "answer": 3,
+      "explanation": "Legasov was a key member of the commission investigating the disaster.",
+      "difficulty": "hard"
     }
   ]
 }
