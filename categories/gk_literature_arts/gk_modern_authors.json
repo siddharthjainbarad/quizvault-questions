@@ -419,6 +419,175 @@
       "answer": 3,
       "explanation": "Rahi Masoom Raza, later the writer of TV's Mahabharat, wrote Aadha Gaon.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_authors_125",
+      "question": "Who wrote 'Swami and Friends'?",
+      "options": [
+        "Ruskin Bond",
+        "Mulk Raj Anand",
+        "R.K. Narayan",
+        "Raja Rao"
+      ],
+      "answer": 2,
+      "explanation": "'Swami and Friends' was R.K. Narayan's first novel, set in Malgudi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_126",
+      "question": "Who wrote 'The Blue Umbrella'?",
+      "options": [
+        "R.K. Narayan",
+        "Ruskin Bond",
+        "Anita Desai",
+        "Sudha Murty"
+      ],
+      "answer": 1,
+      "explanation": "'The Blue Umbrella' by Ruskin Bond is set in a Himalayan village.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_127",
+      "question": "Who wrote 'Sea of Poppies', the first book of the Ibis trilogy?",
+      "options": [
+        "Amitav Ghosh",
+        "Vikram Seth",
+        "Salman Rushdie",
+        "Aravind Adiga"
+      ],
+      "answer": 0,
+      "explanation": "Amitav Ghosh's Ibis trilogy begins with 'Sea of Poppies'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_128",
+      "question": "Who wrote the Hindi short story 'Idgah'?",
+      "options": [
+        "Premchand",
+        "Jaishankar Prasad",
+        "Yashpal",
+        "Bhisham Sahni"
+      ],
+      "answer": 0,
+      "explanation": "In Premchand's 'Idgah', young Hamid buys tongs for his grandmother at the fair.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_129",
+      "question": "Who wrote 'The Great Indian Novel', a satire retelling the Mahabharata?",
+      "options": [
+        "Khushwant Singh",
+        "Vikram Seth",
+        "Amitav Ghosh",
+        "Shashi Tharoor"
+      ],
+      "answer": 3,
+      "explanation": "Shashi Tharoor's 1989 novel maps the Mahabharata onto Indian politics.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_authors_130",
+      "question": "Who wrote the novel 'Clear Light of Day'?",
+      "options": [
+        "Kiran Desai",
+        "Shashi Deshpande",
+        "Anita Desai",
+        "Nayantara Sahgal"
+      ],
+      "answer": 2,
+      "explanation": "Anita Desai's 'Clear Light of Day' is set in Old Delhi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_131",
+      "question": "Who wrote the novel 'A Fine Balance'?",
+      "options": [
+        "Vikram Seth",
+        "Rohinton Mistry",
+        "Upamanyu Chatterjee",
+        "Amit Chaudhuri"
+      ],
+      "answer": 1,
+      "explanation": "'A Fine Balance' by Rohinton Mistry is set during the Emergency.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_132",
+      "question": "Who wrote 'The Palace of Illusions', the Mahabharata told by Draupadi?",
+      "options": [
+        "Devdutt Pattanaik",
+        "Chitra Banerjee Divakaruni",
+        "Kavita Kane",
+        "Amish Tripathi"
+      ],
+      "answer": 1,
+      "explanation": "Divakaruni's novel narrates the epic through Draupadi's eyes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_133",
+      "question": "Who wrote the Hindi novel 'Gunahon Ka Devta'?",
+      "options": [
+        "Dharamvir Bharati",
+        "Bhagwati Charan Verma",
+        "Nirmal Verma",
+        "Mohan Rakesh"
+      ],
+      "answer": 0,
+      "explanation": "Dharamvir Bharati also wrote the verse play 'Andha Yug'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_134",
+      "question": "Who wrote 'Chandrakanta', an early Hindi fantasy novel?",
+      "options": [
+        "Premchand",
+        "Bharatendu Harishchandra",
+        "Yashpal",
+        "Devaki Nandan Khatri"
+      ],
+      "answer": 3,
+      "explanation": "Devaki Nandan Khatri's 'Chandrakanta' was published in 1888.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_135",
+      "question": "Who won the 2022 International Booker Prize for 'Tomb of Sand'?",
+      "options": [
+        "Krishna Sobti",
+        "Mridula Garg",
+        "Geetanjali Shree",
+        "Anamika"
+      ],
+      "answer": 2,
+      "explanation": "'Tomb of Sand' was the first Hindi novel to win the International Booker.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_authors_136",
+      "question": "Who wrote the Hindi novel 'Chitralekha'?",
+      "options": [
+        "Yashpal",
+        "Amritlal Nagar",
+        "Bhagwati Charan Verma",
+        "Jainendra Kumar"
+      ],
+      "answer": 2,
+      "explanation": "'Chitralekha' by Bhagwati Charan Verma explores sin and virtue.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_authors_137",
+      "question": "Who wrote the Hindi novel 'Aapka Bunty'?",
+      "options": [
+        "Krishna Sobti",
+        "Mannu Bhandari",
+        "Usha Priyamvada",
+        "Mridula Garg"
+      ],
+      "answer": 1,
+      "explanation": "Mannu Bhandari's 'Aapka Bunty' sees a divorce through a child's eyes.",
+      "difficulty": "hard"
     }
   ]
 }

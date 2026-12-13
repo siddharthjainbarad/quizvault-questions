@@ -757,6 +757,84 @@
       "answer": 3,
       "explanation": "Standard ASCII defines 128 characters, which fit in 7 bits.",
       "difficulty": "hard"
+    },
+    {
+      "id": "cs_basics_059",
+      "question": "Which input device moves an on-screen pointer and lets you click on items?",
+      "options": [
+        "Scanner",
+        "Plotter",
+        "Speaker",
+        "Mouse"
+      ],
+      "answer": 3,
+      "explanation": "A mouse tracks hand movement to move the pointer and has buttons for clicking.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_060",
+      "question": "What does GUI stand for?",
+      "options": [
+        "General Utility Interface",
+        "Graphical User Interface",
+        "Graphical Unit Integration",
+        "Global User Input"
+      ],
+      "answer": 1,
+      "explanation": "A GUI lets people use windows, icons and menus instead of typed commands.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_basics_061",
+      "question": "What is hexadecimal 2A in decimal?",
+      "options": [
+        "42",
+        "32",
+        "20",
+        "52"
+      ],
+      "answer": 0,
+      "explanation": "2 x 16 + 10 = 42, since the hex digit A stands for 10.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_062",
+      "question": "Which non-volatile memory, erased electrically in blocks, is used in SSDs and pen drives?",
+      "options": [
+        "SRAM",
+        "Flash memory",
+        "DRAM",
+        "Cache memory"
+      ],
+      "answer": 1,
+      "explanation": "Flash memory keeps data without power and is erased and rewritten in blocks.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_basics_063",
+      "question": "What is binary 11010110 written in hexadecimal?",
+      "options": [
+        "B6",
+        "D3",
+        "D6",
+        "6D"
+      ],
+      "answer": 2,
+      "explanation": "Split into groups of four: 1101 is D and 0110 is 6.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_basics_064",
+      "question": "In Flynn's taxonomy, a processor that applies one instruction to many data items at once is classed as:",
+      "options": [
+        "MISD",
+        "SISD",
+        "MIMD",
+        "SIMD"
+      ],
+      "answer": 3,
+      "explanation": "SIMD means single instruction, multiple data, as used in GPUs and vector units.",
+      "difficulty": "hard"
     }
   ]
 }

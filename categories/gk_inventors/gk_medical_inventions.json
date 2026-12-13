@@ -432,6 +432,162 @@
       "answer": 3,
       "explanation": "It was created by an Act of Parliament in 1956.",
       "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_inventions_117",
+      "question": "Who developed urea stibamine, a treatment for kala-azar?",
+      "options": [
+        "Upendranath Brahmachari",
+        "Dilip Mahalanabis",
+        "Shambhunath De",
+        "Yellapragada Subbarow"
+      ],
+      "answer": 0,
+      "explanation": "Upendranath Brahmachari synthesised urea stibamine in 1922 in Kolkata.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_inventions_118",
+      "question": "Who developed a plague vaccine in Bombay in 1897?",
+      "options": [
+        "Waldemar Haffkine",
+        "Upendranath Brahmachari",
+        "Robert Koch",
+        "Ronald Ross"
+      ],
+      "answer": 0,
+      "explanation": "Haffkine tested his plague vaccine in Bombay; the Haffkine Institute is named after him.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_inventions_119",
+      "question": "Shambhunath De is known for discovering which bacterial toxin?",
+      "options": [
+        "Botulinum toxin",
+        "Diphtheria toxin",
+        "Cholera toxin",
+        "Tetanus toxin"
+      ],
+      "answer": 2,
+      "explanation": "In 1959 Shambhunath De showed that cholera is caused by a toxin produced by the bacterium.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_inventions_120",
+      "question": "Which anticancer drug was developed by a team led by Yellapragada Subbarow?",
+      "options": [
+        "Vincristine",
+        "Tamoxifen",
+        "Cisplatin",
+        "Methotrexate"
+      ],
+      "answer": 3,
+      "explanation": "Subbarow's team at Lederle Laboratories developed methotrexate in the 1940s.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_inventions_121",
+      "question": "Kamal Ranadive is best known for pioneering work in which field?",
+      "options": [
+        "Cancer research",
+        "Plant genetics",
+        "Seismology",
+        "Radio astronomy"
+      ],
+      "answer": 0,
+      "explanation": "Kamal Ranadive led cancer research at the Indian Cancer Research Centre in Mumbai.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_inventions_122",
+      "question": "Anandi Gopal Joshi earned her medical degree in which country?",
+      "options": [
+        "Germany",
+        "United States",
+        "United Kingdom",
+        "France"
+      ],
+      "answer": 1,
+      "explanation": "She graduated from the Woman's Medical College of Pennsylvania in 1886.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_inventions_123",
+      "question": "In 2019, Gagandeep Kang became the first Indian woman scientist elected a Fellow of which body?",
+      "options": [
+        "Royal Institution",
+        "Linnean Society",
+        "Royal Astronomical Society",
+        "Royal Society"
+      ],
+      "answer": 3,
+      "explanation": "Gagandeep Kang, known for rotavirus research, was elected FRS in 2019.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_inventions_124",
+      "question": "Which Indian company, led by Yusuf Hamied, offered low-cost AIDS drugs to Africa in 2001?",
+      "options": [
+        "Sun Pharma",
+        "Dr. Reddy's Laboratories",
+        "Lupin",
+        "Cipla"
+      ],
+      "answer": 3,
+      "explanation": "Cipla offered a triple-drug HIV therapy for under a dollar a day.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_inventions_125",
+      "question": "Who founded the biotechnology company Biocon?",
+      "options": [
+        "Krishna Ella",
+        "Adar Poonawalla",
+        "Kiran Mazumdar-Shaw",
+        "Yusuf Hamied"
+      ],
+      "answer": 2,
+      "explanation": "Kiran Mazumdar-Shaw founded Biocon in Bengaluru in 1978.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_inventions_126",
+      "question": "The Pasteur Institute of India, known for rabies vaccines, is located in?",
+      "options": [
+        "Pune",
+        "Coonoor",
+        "Lucknow",
+        "Hyderabad"
+      ],
+      "answer": 1,
+      "explanation": "The Pasteur Institute of India was set up at Coonoor in the Nilgiris in 1907.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_inventions_127",
+      "question": "Ronald Ross, who linked mosquitoes to malaria, was born in which Indian town?",
+      "options": [
+        "Darjeeling",
+        "Ooty",
+        "Shimla",
+        "Almora"
+      ],
+      "answer": 3,
+      "explanation": "Ronald Ross was born in Almora in 1857 and won the 1902 Nobel Prize in Medicine.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_inventions_128",
+      "question": "Who performed India's first successful heart transplant in 1994?",
+      "options": [
+        "Devi Shetty",
+        "Ashok Seth",
+        "Naresh Trehan",
+        "P. Venugopal"
+      ],
+      "answer": 3,
+      "explanation": "Dr. P. Venugopal performed it at AIIMS New Delhi on 3 August 1994.",
+      "difficulty": "medium"
     }
   ]
 }

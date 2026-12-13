@@ -601,6 +601,461 @@
       "answer": 0,
       "explanation": "Vaughan Williams based 'The Lark Ascending' on a poem by George Meredith.",
       "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_147",
+      "question": "Who composed the ballet 'The Nutcracker'?",
+      "options": [
+        "Pyotr Ilyich Tchaikovsky",
+        "Sergei Prokofiev",
+        "Igor Stravinsky",
+        "Johannes Brahms"
+      ],
+      "answer": 0,
+      "explanation": "Tchaikovsky's 'The Nutcracker' premiered in St Petersburg in 1892.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_148",
+      "question": "To which instrument family does the trumpet belong?",
+      "options": [
+        "Woodwind",
+        "Brass",
+        "Strings",
+        "Percussion"
+      ],
+      "answer": 1,
+      "explanation": "The trumpet is a brass instrument played by buzzing the lips into a mouthpiece.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_149",
+      "question": "How many strings does a standard violin have?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "A violin has four strings tuned G, D, A and E.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_150",
+      "question": "Who composed 'Eine kleine Nachtmusik'?",
+      "options": [
+        "Joseph Haydn",
+        "Franz Schubert",
+        "Antonio Salieri",
+        "Wolfgang Amadeus Mozart"
+      ],
+      "answer": 3,
+      "explanation": "Mozart wrote this serenade for strings in 1787.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_151",
+      "question": "What does the dynamic marking 'piano' mean in music?",
+      "options": [
+        "Soft",
+        "Loud",
+        "Fast",
+        "Slow"
+      ],
+      "answer": 0,
+      "explanation": "Piano is Italian for soft; the instrument's full name, pianoforte, means soft-loud.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_152",
+      "question": "What is the person who leads an orchestra with a baton called?",
+      "options": [
+        "Composer",
+        "Conductor",
+        "Concertmaster",
+        "Soloist"
+      ],
+      "answer": 1,
+      "explanation": "The conductor directs tempo and expression, often with a baton.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_153",
+      "question": "Who composed the piano piece 'Fur Elise'?",
+      "options": [
+        "Frederic Chopin",
+        "Robert Schumann",
+        "Ludwig van Beethoven",
+        "Franz Liszt"
+      ],
+      "answer": 2,
+      "explanation": "'Fur Elise' is a bagatelle by Beethoven, published after his death.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_154",
+      "question": "The tabla, a pair of hand drums, is a traditional instrument of which country?",
+      "options": [
+        "Japan",
+        "Brazil",
+        "Egypt",
+        "India"
+      ],
+      "answer": 3,
+      "explanation": "The tabla is central to Hindustani classical music of northern India.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_155",
+      "question": "Castanets are most associated with the music and dance of which country?",
+      "options": [
+        "Spain",
+        "Italy",
+        "Greece",
+        "Portugal"
+      ],
+      "answer": 0,
+      "explanation": "Castanets are clicked in the hand to accompany Spanish flamenco dance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_156",
+      "question": "A group of three musicians is called a?",
+      "options": [
+        "Duet",
+        "Trio",
+        "Quartet",
+        "Quintet"
+      ],
+      "answer": 1,
+      "explanation": "A trio is an ensemble of three performers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_157",
+      "question": "What is the highest standard female singing voice?",
+      "options": [
+        "Alto",
+        "Mezzo-soprano",
+        "Soprano",
+        "Contralto"
+      ],
+      "answer": 2,
+      "explanation": "The soprano is the highest of the main female voice types.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_158",
+      "question": "The ukulele was developed in which US state?",
+      "options": [
+        "California",
+        "Louisiana",
+        "Texas",
+        "Hawaii"
+      ],
+      "answer": 3,
+      "explanation": "The ukulele grew out of small Portuguese guitars brought to Hawaii in the 1870s.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_159",
+      "question": "The steelpan, or steel drum, originated in which country?",
+      "options": [
+        "Trinidad and Tobago",
+        "Jamaica",
+        "Cuba",
+        "Brazil"
+      ],
+      "answer": 0,
+      "explanation": "The steelpan was developed in Trinidad and Tobago in the 1930s and 1940s.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_classical_160",
+      "question": "Who composed the opera 'Aida'?",
+      "options": [
+        "Giacomo Puccini",
+        "Giuseppe Verdi",
+        "Gaetano Donizetti",
+        "Vincenzo Bellini"
+      ],
+      "answer": 1,
+      "explanation": "Verdi's 'Aida' premiered in Cairo in 1871.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_161",
+      "question": "Which keyboard instrument plucks its strings rather than striking them with hammers?",
+      "options": [
+        "Clavichord",
+        "Celesta",
+        "Harpsichord",
+        "Piano"
+      ],
+      "answer": 2,
+      "explanation": "A harpsichord's keys move quills or plectra that pluck the strings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_162",
+      "question": "What does the tempo marking 'adagio' mean?",
+      "options": [
+        "Very fast",
+        "Moderately fast",
+        "Getting louder",
+        "Slow"
+      ],
+      "answer": 3,
+      "explanation": "Adagio indicates a slow, leisurely tempo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_163",
+      "question": "What does 'crescendo' mean in music?",
+      "options": [
+        "Gradually getting louder",
+        "Gradually getting softer",
+        "Gradually slowing down",
+        "Played very short"
+      ],
+      "answer": 0,
+      "explanation": "A crescendo is a gradual increase in volume.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_164",
+      "question": "Which composer wrote the 19 'Hungarian Rhapsodies' for piano?",
+      "options": [
+        "Bela Bartok",
+        "Franz Liszt",
+        "Johannes Brahms",
+        "Zoltan Kodaly"
+      ],
+      "answer": 1,
+      "explanation": "Liszt, born in the Kingdom of Hungary, wrote 19 Hungarian Rhapsodies.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_165",
+      "question": "Who composed 'Rhapsody in Blue', which premiered in 1924?",
+      "options": [
+        "Aaron Copland",
+        "Leonard Bernstein",
+        "George Gershwin",
+        "Cole Porter"
+      ],
+      "answer": 2,
+      "explanation": "Gershwin's 'Rhapsody in Blue' blends classical music with jazz.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_166",
+      "question": "An orchestra traditionally tunes to a note played by which instrument?",
+      "options": [
+        "Flute",
+        "Clarinet",
+        "Violin",
+        "Oboe"
+      ],
+      "answer": 3,
+      "explanation": "The oboe gives the tuning A because its pitch is steady and easy to hear.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_167",
+      "question": "Which composer wrote 'Peter and the Wolf', where each character is an instrument?",
+      "options": [
+        "Sergei Prokofiev",
+        "Dmitri Shostakovich",
+        "Sergei Rachmaninoff",
+        "Aram Khachaturian"
+      ],
+      "answer": 0,
+      "explanation": "Prokofiev wrote 'Peter and the Wolf' in 1936 to introduce children to the orchestra.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_168",
+      "question": "The erhu, a two-stringed bowed instrument, comes from which country?",
+      "options": [
+        "Mongolia",
+        "China",
+        "Vietnam",
+        "Thailand"
+      ],
+      "answer": 1,
+      "explanation": "The erhu is a Chinese bowed fiddle with two strings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_169",
+      "question": "The bandoneon is the signature instrument of which style of music?",
+      "options": [
+        "Flamenco",
+        "Samba",
+        "Tango",
+        "Polka"
+      ],
+      "answer": 2,
+      "explanation": "The bandoneon, a type of concertina, is central to Argentine tango.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_170",
+      "question": "Gamelan orchestras, built around gongs and metallophones, come from which country?",
+      "options": [
+        "Philippines",
+        "Malaysia",
+        "Thailand",
+        "Indonesia"
+      ],
+      "answer": 3,
+      "explanation": "Gamelan is the traditional ensemble music of Java and Bali in Indonesia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_171",
+      "question": "Which composer wrote 'Flight of the Bumblebee'?",
+      "options": [
+        "Nikolai Rimsky-Korsakov",
+        "Alexander Borodin",
+        "Mikhail Glinka",
+        "Modest Mussorgsky"
+      ],
+      "answer": 0,
+      "explanation": "It is an interlude from Rimsky-Korsakov's opera 'The Tale of Tsar Saltan'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_172",
+      "question": "Who composed the famous 'Canon in D'?",
+      "options": [
+        "Georg Philipp Telemann",
+        "Johann Pachelbel",
+        "Arcangelo Corelli",
+        "Henry Purcell"
+      ],
+      "answer": 1,
+      "explanation": "Pachelbel's Canon in D is a Baroque piece now popular at weddings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_173",
+      "question": "Who composed the waltz 'The Blue Danube'?",
+      "options": [
+        "Richard Strauss",
+        "Franz Lehar",
+        "Johann Strauss II",
+        "Johannes Brahms"
+      ],
+      "answer": 2,
+      "explanation": "Johann Strauss II, the Waltz King, wrote 'The Blue Danube' in 1866.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_classical_174",
+      "question": "What is the title of Beethoven's only opera?",
+      "options": [
+        "Don Giovanni",
+        "Oberon",
+        "Der Freischutz",
+        "Fidelio"
+      ],
+      "answer": 3,
+      "explanation": "Beethoven wrote just one opera, 'Fidelio', revised several times.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_175",
+      "question": "Which French composer wrote 'The Sorcerer's Apprentice'?",
+      "options": [
+        "Paul Dukas",
+        "Camille Saint-Saens",
+        "Gabriel Faure",
+        "Jules Massenet"
+      ],
+      "answer": 0,
+      "explanation": "Dukas's 1897 piece was later used in Disney's 'Fantasia'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_176",
+      "question": "Which composer wrote the piano pieces known as the 'Gymnopedies'?",
+      "options": [
+        "Claude Debussy",
+        "Erik Satie",
+        "Francis Poulenc",
+        "Maurice Ravel"
+      ],
+      "answer": 1,
+      "explanation": "Erik Satie published his three Gymnopedies in 1888.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_177",
+      "question": "Who composed 'Rhapsody on a Theme of Paganini' for piano and orchestra?",
+      "options": [
+        "Niccolo Paganini",
+        "Johannes Brahms",
+        "Sergei Rachmaninoff",
+        "Franz Liszt"
+      ],
+      "answer": 2,
+      "explanation": "Rachmaninoff wrote it in 1934 based on Paganini's 24th Caprice.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_178",
+      "question": "Which English composer wrote the opera 'Dido and Aeneas'?",
+      "options": [
+        "Edward Elgar",
+        "Benjamin Britten",
+        "George Frideric Handel",
+        "Henry Purcell"
+      ],
+      "answer": 3,
+      "explanation": "Henry Purcell wrote 'Dido and Aeneas' in the late 17th century.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_179",
+      "question": "Which composer wrote the 'Symphonie fantastique'?",
+      "options": [
+        "Hector Berlioz",
+        "Camille Saint-Saens",
+        "Cesar Franck",
+        "Charles Gounod"
+      ],
+      "answer": 0,
+      "explanation": "Berlioz's 'Symphonie fantastique' premiered in Paris in 1830.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_180",
+      "question": "How many strings does a standard concert pedal harp have?",
+      "options": [
+        "36",
+        "47",
+        "52",
+        "61"
+      ],
+      "answer": 1,
+      "explanation": "A concert pedal harp has 47 strings and 7 pedals.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_classical_181",
+      "question": "Which composer wrote the tone poem 'Also sprach Zarathustra'?",
+      "options": [
+        "Gustav Mahler",
+        "Anton Bruckner",
+        "Richard Strauss",
+        "Richard Wagner"
+      ],
+      "answer": 2,
+      "explanation": "Richard Strauss wrote it in 1896; its opening was used in '2001: A Space Odyssey'.",
+      "difficulty": "hard"
     }
   ]
 }

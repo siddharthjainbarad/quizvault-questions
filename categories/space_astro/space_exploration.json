@@ -601,6 +601,461 @@
       "answer": 3,
       "explanation": "OSIRIS-REx dropped its Bennu sample capsule in Utah in September 2023.",
       "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_147",
+      "question": "Which two-person NASA spaceflight programme came between Mercury and Apollo?",
+      "options": [
+        "Gemini",
+        "Pioneer",
+        "Skylab",
+        "Voyager"
+      ],
+      "answer": 0,
+      "explanation": "Gemini tested docking and spacewalks needed for the Moon landings.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_148",
+      "question": "Who was the second person to walk on the Moon, after Neil Armstrong?",
+      "options": [
+        "Jim Lovell",
+        "Buzz Aldrin",
+        "Alan Bean",
+        "Pete Conrad"
+      ],
+      "answer": 1,
+      "explanation": "Buzz Aldrin followed Armstrong onto the lunar surface about 20 minutes later.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_149",
+      "question": "The Hubble Space Telescope is named after which astronomer?",
+      "options": [
+        "Edmond Halley",
+        "Johannes Kepler",
+        "Edwin Hubble",
+        "Carl Sagan"
+      ],
+      "answer": 2,
+      "explanation": "Edwin Hubble showed that other galaxies exist beyond the Milky Way.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_150",
+      "question": "What does the abbreviation NASA stand for?",
+      "options": [
+        "National Astronautics Science Agency",
+        "National Air and Space Agency",
+        "North American Space Authority",
+        "National Aeronautics and Space Administration"
+      ],
+      "answer": 3,
+      "explanation": "NASA was created by the United States in 1958.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_151",
+      "question": "Which giant rocket launched the Apollo astronauts to the Moon?",
+      "options": [
+        "Saturn V",
+        "Titan II",
+        "Atlas V",
+        "Delta IV"
+      ],
+      "answer": 0,
+      "explanation": "The Saturn V remains one of the most powerful rockets ever flown.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_152",
+      "question": "Which NASA rover landed in Gale Crater on Mars in 2012?",
+      "options": [
+        "Perseverance",
+        "Curiosity",
+        "Sojourner",
+        "Opportunity"
+      ],
+      "answer": 1,
+      "explanation": "Curiosity landed on 6 August 2012 using a rocket-powered sky crane.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_153",
+      "question": "In which US state is NASA's Kennedy Space Center located?",
+      "options": [
+        "Texas",
+        "Alabama",
+        "Florida",
+        "California"
+      ],
+      "answer": 2,
+      "explanation": "Kennedy Space Center is on Merritt Island on Florida's east coast.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_154",
+      "question": "What is the name of the SpaceX capsule that carries astronauts?",
+      "options": [
+        "Orion",
+        "Soyuz",
+        "Starliner",
+        "Crew Dragon"
+      ],
+      "answer": 3,
+      "explanation": "Crew Dragon first carried astronauts to the ISS in 2020.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_155",
+      "question": "Who became the first American woman in space in 1983?",
+      "options": [
+        "Sally Ride",
+        "Christa McAuliffe",
+        "Eileen Collins",
+        "Mae Jemison"
+      ],
+      "answer": 0,
+      "explanation": "Sally Ride flew aboard Space Shuttle Challenger on mission STS-7.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_156",
+      "question": "NASA's Parker Solar Probe was launched in 2018 to study what?",
+      "options": [
+        "Venus",
+        "The Sun",
+        "Jupiter",
+        "Mercury"
+      ],
+      "answer": 1,
+      "explanation": "Parker Solar Probe flies closer to the Sun than any spacecraft before it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_157",
+      "question": "What message for possible aliens was attached to both Voyager probes?",
+      "options": [
+        "A glass globe",
+        "A stone tablet",
+        "A Golden Record",
+        "A steel flag"
+      ],
+      "answer": 2,
+      "explanation": "The Golden Records carry sounds and images from Earth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_158",
+      "question": "The James Webb Space Telescope mainly observes in which type of light?",
+      "options": [
+        "X-ray",
+        "Ultraviolet",
+        "Gamma ray",
+        "Infrared"
+      ],
+      "answer": 3,
+      "explanation": "Infrared lets Webb see through dust and spot very distant galaxies.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_exploration_159",
+      "question": "Around which point in space does the James Webb Space Telescope orbit?",
+      "options": [
+        "Sun-Earth L2",
+        "Earth-Moon L4",
+        "Low Earth orbit",
+        "Sun-Earth L1"
+      ],
+      "answer": 0,
+      "explanation": "Webb orbits the second Lagrange point, about 1.5 million km from Earth.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_160",
+      "question": "What were the names of the twin NASA rovers that landed on Mars in 2004?",
+      "options": [
+        "Pathfinder and Phoenix",
+        "Spirit and Opportunity",
+        "Curiosity and InSight",
+        "Viking and Mariner"
+      ],
+      "answer": 1,
+      "explanation": "Opportunity kept working until 2018, far beyond its planned 90 days.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_161",
+      "question": "Which was the first rover to operate on Mars, landing in 1997?",
+      "options": [
+        "Spirit",
+        "Lunokhod 1",
+        "Sojourner",
+        "Curiosity"
+      ],
+      "answer": 2,
+      "explanation": "Sojourner was carried to Mars by the Mars Pathfinder mission.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_162",
+      "question": "Which NASA mission deliberately crashed into the asteroid moonlet Dimorphos in 2022?",
+      "options": [
+        "Psyche",
+        "Deep Impact",
+        "Lucy",
+        "DART"
+      ],
+      "answer": 3,
+      "explanation": "DART successfully changed the orbit of Dimorphos around Didymos.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_163",
+      "question": "Which NASA space telescope, launched in 2009, hunted for exoplanets by watching stars dim?",
+      "options": [
+        "Kepler",
+        "Spitzer",
+        "Chandra",
+        "Compton"
+      ],
+      "answer": 0,
+      "explanation": "Kepler found thousands of exoplanets using the transit method.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_164",
+      "question": "From which cosmodrome did Yuri Gagarin launch in 1961?",
+      "options": [
+        "Vostochny",
+        "Baikonur",
+        "Plesetsk",
+        "Kapustin Yar"
+      ],
+      "answer": 1,
+      "explanation": "Baikonur Cosmodrome is in Kazakhstan and is leased by Russia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_165",
+      "question": "Which spacecraft took the famous Pale Blue Dot photo of Earth in 1990?",
+      "options": [
+        "Galileo",
+        "Pioneer 11",
+        "Voyager 1",
+        "Voyager 2"
+      ],
+      "answer": 2,
+      "explanation": "Voyager 1 took the image from about 6 billion km away.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_166",
+      "question": "The famous Earthrise photograph was taken during which mission in 1968?",
+      "options": [
+        "Apollo 10",
+        "Apollo 11",
+        "Gemini 7",
+        "Apollo 8"
+      ],
+      "answer": 3,
+      "explanation": "Apollo 8 was the first crewed mission to orbit the Moon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_167",
+      "question": "What was the world's first space station, launched by the Soviet Union in 1971?",
+      "options": [
+        "Salyut 1",
+        "Skylab",
+        "Mir",
+        "Tiangong 1"
+      ],
+      "answer": 0,
+      "explanation": "Salyut 1 was launched in April 1971.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_168",
+      "question": "What was the first American space station, launched in 1973?",
+      "options": [
+        "Spacelab",
+        "Skylab",
+        "Freedom",
+        "Tiangong"
+      ],
+      "answer": 1,
+      "explanation": "Skylab hosted three crews between 1973 and 1974.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_169",
+      "question": "Which rocket launched NASA's uncrewed Artemis I mission around the Moon in 2022?",
+      "options": [
+        "Falcon Heavy",
+        "Saturn V",
+        "Space Launch System",
+        "Ariane 5"
+      ],
+      "answer": 2,
+      "explanation": "The Space Launch System made its first flight on Artemis I.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_170",
+      "question": "Apollo 11 landed in which region of the Moon?",
+      "options": [
+        "Ocean of Storms",
+        "Sea of Serenity",
+        "Sea of Crises",
+        "Sea of Tranquility"
+      ],
+      "answer": 3,
+      "explanation": "The site was named Tranquility Base by the crew.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_171",
+      "question": "What kind of animal was Ham, launched into space by the USA in 1961?",
+      "options": [
+        "A chimpanzee",
+        "A dog",
+        "A cat",
+        "A rhesus monkey"
+      ],
+      "answer": 0,
+      "explanation": "Ham flew on a suborbital Mercury flight and returned safely.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_172",
+      "question": "Indian-born astronaut Kalpana Chawla died aboard which Space Shuttle in 2003?",
+      "options": [
+        "Challenger",
+        "Columbia",
+        "Atlantis",
+        "Endeavour"
+      ],
+      "answer": 1,
+      "explanation": "Columbia broke apart during re-entry on 1 February 2003.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_exploration_173",
+      "question": "Which two dogs orbited Earth aboard Sputnik 5 in 1960 and returned alive?",
+      "options": [
+        "Laika and Mushka",
+        "Dezik and Tsygan",
+        "Belka and Strelka",
+        "Veterok and Ugolyok"
+      ],
+      "answer": 2,
+      "explanation": "Their flight in August 1960 helped pave the way for Gagarin.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_174",
+      "question": "Which Space Shuttle carried the Hubble Space Telescope into orbit in 1990?",
+      "options": [
+        "Columbia",
+        "Endeavour",
+        "Atlantis",
+        "Discovery"
+      ],
+      "answer": 3,
+      "explanation": "Hubble was deployed during mission STS-31.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_175",
+      "question": "Who became the first British person in space, in 1991?",
+      "options": [
+        "Helen Sharman",
+        "Michael Foale",
+        "Tim Peake",
+        "Piers Sellers"
+      ],
+      "answer": 0,
+      "explanation": "Helen Sharman flew to the Mir space station aboard a Soyuz.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_176",
+      "question": "Who became the first paying space tourist, visiting the ISS in 2001?",
+      "options": [
+        "Greg Olsen",
+        "Dennis Tito",
+        "Mark Shuttleworth",
+        "Richard Garriott"
+      ],
+      "answer": 1,
+      "explanation": "Dennis Tito spent about eight days in orbit.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_177",
+      "question": "Which Apollo mission was the first to use the Lunar Roving Vehicle?",
+      "options": [
+        "Apollo 14",
+        "Apollo 16",
+        "Apollo 15",
+        "Apollo 12"
+      ],
+      "answer": 2,
+      "explanation": "Apollo 15 astronauts drove the rover in July 1971.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_178",
+      "question": "Who became China's first astronaut, flying on Shenzhou 5 in 2003?",
+      "options": [
+        "Zhai Zhigang",
+        "Jing Haipeng",
+        "Liu Yang",
+        "Yang Liwei"
+      ],
+      "answer": 3,
+      "explanation": "Yang Liwei made China the third nation to launch a human into orbit.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_179",
+      "question": "What is the name of China's first Mars rover, which landed in 2021?",
+      "options": [
+        "Zhurong",
+        "Tianwen",
+        "Yutu",
+        "Chang'e"
+      ],
+      "answer": 0,
+      "explanation": "Zhurong was carried to Mars by the Tianwen-1 mission.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_180",
+      "question": "Who made the first untethered spacewalk, using the Manned Maneuvering Unit in 1984?",
+      "options": [
+        "Jerry Ross",
+        "Bruce McCandless",
+        "Story Musgrave",
+        "Ed White"
+      ],
+      "answer": 1,
+      "explanation": "The flight took place during Space Shuttle mission STS-41-B.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_exploration_181",
+      "question": "Who was the first woman to perform a spacewalk, in 1984?",
+      "options": [
+        "Sally Ride",
+        "Valentina Tereshkova",
+        "Svetlana Savitskaya",
+        "Kathryn Sullivan"
+      ],
+      "answer": 2,
+      "explanation": "Svetlana Savitskaya spacewalked outside the Salyut 7 station.",
+      "difficulty": "hard"
     }
   ]
 }

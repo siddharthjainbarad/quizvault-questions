@@ -562,6 +562,461 @@
       "answer": 3,
       "explanation": "Google bought YouTube for 1.65 billion dollars in stock.",
       "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_144",
+      "question": "Which company makes the Chrome web browser?",
+      "options": [
+        "Google",
+        "Microsoft",
+        "Mozilla",
+        "Apple"
+      ],
+      "answer": 0,
+      "explanation": "Google released Chrome in 2008.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_145",
+      "question": "What are Apple's wireless earbuds called?",
+      "options": [
+        "Galaxy Buds",
+        "AirPods",
+        "Beats Pods",
+        "EarPods Max"
+      ],
+      "answer": 1,
+      "explanation": "Apple launched AirPods in 2016.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_146",
+      "question": "Which company makes the Pixel smartphones?",
+      "options": [
+        "Samsung",
+        "OnePlus",
+        "Google",
+        "Motorola"
+      ],
+      "answer": 2,
+      "explanation": "Google introduced its Pixel phone line in 2016.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_147",
+      "question": "Which company makes the Surface line of tablets and laptops?",
+      "options": [
+        "Dell",
+        "Lenovo",
+        "Asus",
+        "Microsoft"
+      ],
+      "answer": 3,
+      "explanation": "Microsoft announced the first Surface tablet in 2012.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_148",
+      "question": "Mark Zuckerberg co-founded which social network?",
+      "options": [
+        "Facebook",
+        "Twitter",
+        "Snapchat",
+        "Reddit"
+      ],
+      "answer": 0,
+      "explanation": "Zuckerberg launched Facebook from his Harvard dorm in 2004.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_149",
+      "question": "What is the name of Microsoft's web search engine?",
+      "options": [
+        "Yahoo",
+        "Bing",
+        "DuckDuckGo",
+        "Ask"
+      ],
+      "answer": 1,
+      "explanation": "Microsoft launched Bing in 2009.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_150",
+      "question": "What is the name of Apple's tablet computer?",
+      "options": [
+        "iPod",
+        "iMac",
+        "iPad",
+        "iBook"
+      ],
+      "answer": 2,
+      "explanation": "The first iPad was released in 2010.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_151",
+      "question": "What is the operating system on Apple's Mac computers called?",
+      "options": [
+        "iOS",
+        "Windows",
+        "ChromeOS",
+        "macOS"
+      ],
+      "answer": 3,
+      "explanation": "It was earlier known as Mac OS X and then OS X.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_152",
+      "question": "Which company makes the Photoshop image editing software?",
+      "options": [
+        "Adobe",
+        "Corel",
+        "Microsoft",
+        "Autodesk"
+      ],
+      "answer": 0,
+      "explanation": "Photoshop was first released by Adobe in 1990.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_153",
+      "question": "The tech company Huawei is based in which country?",
+      "options": [
+        "South Korea",
+        "China",
+        "Japan",
+        "Taiwan"
+      ],
+      "answer": 1,
+      "explanation": "Huawei is headquartered in Shenzhen, China.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_154",
+      "question": "Sony is a company from which country?",
+      "options": [
+        "South Korea",
+        "China",
+        "Japan",
+        "United States"
+      ],
+      "answer": 2,
+      "explanation": "Sony was founded in Tokyo in 1946.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_155",
+      "question": "What is the name of Amazon's line of smart speakers?",
+      "options": [
+        "Nest",
+        "HomePod",
+        "Sonos",
+        "Echo"
+      ],
+      "answer": 3,
+      "explanation": "Amazon Echo speakers use the Alexa voice assistant.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_brands_156",
+      "question": "In which year was Apple founded?",
+      "options": [
+        "1976",
+        "1980",
+        "1972",
+        "1984"
+      ],
+      "answer": 0,
+      "explanation": "Apple was founded on April 1, 1976.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_157",
+      "question": "In which year was Google founded?",
+      "options": [
+        "1995",
+        "1998",
+        "2001",
+        "2004"
+      ],
+      "answer": 1,
+      "explanation": "Google was incorporated in September 1998.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_158",
+      "question": "Which company bought the code hosting site GitHub in 2018?",
+      "options": [
+        "Google",
+        "Amazon",
+        "Microsoft",
+        "Oracle"
+      ],
+      "answer": 2,
+      "explanation": "Microsoft agreed to buy GitHub for 7.5 billion dollars.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_159",
+      "question": "Xperia is a smartphone brand from which company?",
+      "options": [
+        "LG",
+        "HTC",
+        "Nokia",
+        "Sony"
+      ],
+      "answer": 3,
+      "explanation": "Sony launched the first Xperia phone in 2008.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_160",
+      "question": "BlackBerry phones were originally made by which Canadian company?",
+      "options": [
+        "Research In Motion",
+        "Nortel",
+        "Palm",
+        "Corel"
+      ],
+      "answer": 0,
+      "explanation": "Research In Motion renamed itself BlackBerry in 2013.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_161",
+      "question": "Which company makes the Snapdragon chips used in many Android phones?",
+      "options": [
+        "MediaTek",
+        "Qualcomm",
+        "Intel",
+        "Nvidia"
+      ],
+      "answer": 1,
+      "explanation": "Snapdragon is Qualcomm's line of mobile systems on a chip.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_162",
+      "question": "Most smartphone processors use chip designs licensed from which British company?",
+      "options": [
+        "Intel",
+        "Imagination",
+        "Arm",
+        "Raspberry Pi"
+      ],
+      "answer": 2,
+      "explanation": "Arm licenses its processor designs to many chipmakers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_163",
+      "question": "Which organization develops the Firefox web browser?",
+      "options": [
+        "Opera",
+        "Google",
+        "Apache",
+        "Mozilla"
+      ],
+      "answer": 3,
+      "explanation": "Firefox 1.0 was released in 2004.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_164",
+      "question": "What does IBM stand for?",
+      "options": [
+        "International Business Machines",
+        "Integrated Binary Machines",
+        "Internet Business Media",
+        "International Byte Makers"
+      ],
+      "answer": 0,
+      "explanation": "The company took the IBM name in 1924.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_165",
+      "question": "Apple launched which computer in 1984 with a famous Super Bowl TV ad?",
+      "options": [
+        "Apple II",
+        "Macintosh",
+        "Lisa",
+        "iMac"
+      ],
+      "answer": 1,
+      "explanation": "The ad was directed by Ridley Scott.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_166",
+      "question": "Which company makes the Ryzen line of processors?",
+      "options": [
+        "Intel",
+        "Qualcomm",
+        "AMD",
+        "Nvidia"
+      ],
+      "answer": 2,
+      "explanation": "AMD launched Ryzen in 2017.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_167",
+      "question": "Which Chinese company created the messaging app WeChat?",
+      "options": [
+        "Alibaba",
+        "Baidu",
+        "Xiaomi",
+        "Tencent"
+      ],
+      "answer": 3,
+      "explanation": "Tencent launched WeChat in 2011.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_168",
+      "question": "In which year did Facebook rename its parent company to Meta?",
+      "options": [
+        "2021",
+        "2019",
+        "2023",
+        "2017"
+      ],
+      "answer": 0,
+      "explanation": "The rename was announced in October 2021.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_169",
+      "question": "In which year did Apple launch the first iPod?",
+      "options": [
+        "1998",
+        "2001",
+        "2004",
+        "2007"
+      ],
+      "answer": 1,
+      "explanation": "The first iPod went on sale in late 2001.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_brands_170",
+      "question": "Google's PageRank algorithm is named after whom?",
+      "options": [
+        "Sergey Brin",
+        "Eric Schmidt",
+        "Larry Page",
+        "Jimmy Page"
+      ],
+      "answer": 2,
+      "explanation": "Larry Page co-founded Google and helped create PageRank.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_171",
+      "question": "Who was Apple's third co-founder, who sold his share within two weeks in 1976?",
+      "options": [
+        "Mike Markkula",
+        "John Sculley",
+        "Bill Fernandez",
+        "Ronald Wayne"
+      ],
+      "answer": 3,
+      "explanation": "Ronald Wayne sold his 10 percent stake for 800 dollars.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_172",
+      "question": "Which company introduced the floppy disk in the early 1970s?",
+      "options": [
+        "IBM",
+        "Sony",
+        "Apple",
+        "Xerox"
+      ],
+      "answer": 0,
+      "explanation": "IBM's first floppy disks were 8 inches across.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_173",
+      "question": "Which Google social network was shut down for consumers in 2019?",
+      "options": [
+        "Google Buzz",
+        "Google+",
+        "Orkut",
+        "Google Wave"
+      ],
+      "answer": 1,
+      "explanation": "Google+ had launched in 2011.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_174",
+      "question": "Which company built the first phone sold with Android, the T-Mobile G1, in 2008?",
+      "options": [
+        "Samsung",
+        "Motorola",
+        "HTC",
+        "LG"
+      ],
+      "answer": 2,
+      "explanation": "The phone was also sold as the HTC Dream.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_175",
+      "question": "Which company is behind the Ubuntu Linux distribution?",
+      "options": [
+        "Red Hat",
+        "SUSE",
+        "Oracle",
+        "Canonical"
+      ],
+      "answer": 3,
+      "explanation": "Canonical was founded by Mark Shuttleworth.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_176",
+      "question": "The Opera web browser was first developed in which country?",
+      "options": [
+        "Norway",
+        "Sweden",
+        "Finland",
+        "Denmark"
+      ],
+      "answer": 0,
+      "explanation": "Opera began in 1994 as a project at Norway's Telenor.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_177",
+      "question": "Skype's software was first written by developers from which country?",
+      "options": [
+        "Sweden",
+        "Estonia",
+        "Denmark",
+        "Latvia"
+      ],
+      "answer": 1,
+      "explanation": "Estonian programmers built Skype, launched in 2003.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_brands_178",
+      "question": "What was Snapchat's original name when it launched in 2011?",
+      "options": [
+        "Snapster",
+        "Peekaboo",
+        "Picaboo",
+        "FlashPic"
+      ],
+      "answer": 2,
+      "explanation": "The app was renamed Snapchat a few months after launch.",
+      "difficulty": "hard"
     }
   ]
 }

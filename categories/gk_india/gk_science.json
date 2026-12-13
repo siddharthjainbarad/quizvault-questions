@@ -692,6 +692,110 @@
       "answer": 1,
       "explanation": "SLV-3 launched Rohini RS-1 into orbit from Sriharikota on 18 July 1980.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_science_134",
+      "question": "Salim Ali, one of India's best-known naturalists, specialised in the study of what?",
+      "options": [
+        "Snakes",
+        "Insects",
+        "Fish",
+        "Birds"
+      ],
+      "answer": 3,
+      "explanation": "Salim Ali, the Birdman of India, was a pioneering ornithologist.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_science_135",
+      "question": "The Kudankulam nuclear power plant is located in which state?",
+      "options": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "answer": 2,
+      "explanation": "Kudankulam, built with Russian help, is in Tirunelveli district of Tamil Nadu.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_science_136",
+      "question": "Chandrayaan-3 landed near which region of the Moon?",
+      "options": [
+        "North pole",
+        "South pole",
+        "Lunar equator",
+        "Far side centre"
+      ],
+      "answer": 1,
+      "explanation": "Chandrayaan-3 made India the first country to land near the lunar south pole.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_science_137",
+      "question": "National Mathematics Day, marking Ramanujan's birth anniversary, falls on which date?",
+      "options": [
+        "22 December",
+        "28 February",
+        "11 May",
+        "5 September"
+      ],
+      "answer": 0,
+      "explanation": "Srinivasa Ramanujan was born on 22 December 1887.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_science_138",
+      "question": "India's first nuclear power station was set up at which place?",
+      "options": [
+        "Tarapur",
+        "Kalpakkam",
+        "Narora",
+        "Rawatbhata"
+      ],
+      "answer": 0,
+      "explanation": "The Tarapur Atomic Power Station in Maharashtra began operating in 1969.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_science_139",
+      "question": "Which rocket launched India's Mars Orbiter Mission in 2013?",
+      "options": [
+        "GSLV",
+        "SLV-3",
+        "ASLV",
+        "PSLV"
+      ],
+      "answer": 3,
+      "explanation": "The Mars Orbiter Mission was launched on PSLV-C25 from Sriharikota.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_science_140",
+      "question": "Indian-born Venkatraman Ramakrishnan won the 2009 Nobel Prize in which field?",
+      "options": [
+        "Physics",
+        "Physiology or Medicine",
+        "Chemistry",
+        "Economics"
+      ],
+      "answer": 2,
+      "explanation": "He shared the 2009 Chemistry Nobel for work on the structure of the ribosome.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_science_141",
+      "question": "The Indira Gandhi Centre for Atomic Research is located at which place?",
+      "options": [
+        "Trombay",
+        "Kalpakkam",
+        "Tarapur",
+        "Kudankulam"
+      ],
+      "answer": 1,
+      "explanation": "IGCAR, set up in 1971, is at Kalpakkam near Chennai.",
+      "difficulty": "hard"
     }
   ]
 }

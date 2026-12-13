@@ -757,6 +757,84 @@
       "answer": 3,
       "explanation": "Each key becomes the right child of the last, so the tree degrades into a chain of height n.",
       "difficulty": "hard"
+    },
+    {
+      "id": "cs_dsa_059",
+      "question": "In C, what index does the first element of an array have?",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "The array's length"
+      ],
+      "answer": 2,
+      "explanation": "C arrays are zero-indexed, so the first element is at index 0.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dsa_060",
+      "question": "Which data structure is most commonly used to implement a priority queue efficiently?",
+      "options": [
+        "Binary heap",
+        "Singly linked list",
+        "Stack",
+        "Circular queue"
+      ],
+      "answer": 0,
+      "explanation": "A binary heap gives logarithmic-time insert and remove of the top-priority item.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_061",
+      "question": "Ordering the vertices of a directed acyclic graph so every edge goes from an earlier vertex to a later one is:",
+      "options": [
+        "Binary search",
+        "Minimum spanning tree",
+        "Heap sort",
+        "Topological sort"
+      ],
+      "answer": 3,
+      "explanation": "A topological order exists only for directed graphs without cycles.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dsa_062",
+      "question": "Kruskal's algorithm checks whether adding an edge would form a cycle using which data structure?",
+      "options": [
+        "Binary search tree",
+        "Disjoint-set union-find",
+        "Stack",
+        "Trie"
+      ],
+      "answer": 1,
+      "explanation": "Union-find quickly tells whether two vertices are already in the same component.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dsa_063",
+      "question": "An algorithm splits its input into two halves, solves each recursively, then combines them in linear time. Its running time grows as:",
+      "options": [
+        "Order n log n",
+        "Order n",
+        "Order n squared",
+        "Order log n"
+      ],
+      "answer": 0,
+      "explanation": "This is merge sort's recurrence, which the master theorem solves to n log n.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dsa_064",
+      "question": "What is the amortized cost per append for a dynamic array that doubles its capacity whenever it is full?",
+      "options": [
+        "Linear time",
+        "Constant time",
+        "Logarithmic time",
+        "n log n time"
+      ],
+      "answer": 1,
+      "explanation": "Copies happen rarely enough that the total work for n appends is linear, so each costs constant time on average.",
+      "difficulty": "hard"
     }
   ]
 }

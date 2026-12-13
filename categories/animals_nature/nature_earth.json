@@ -588,6 +588,461 @@
       "answer": 0,
       "explanation": "The Beaufort scale runs from 0 for calm to 12 for hurricane force.",
       "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_146",
+      "question": "What is molten rock beneath Earth's surface called?",
+      "options": [
+        "Lava",
+        "Basalt",
+        "Ash",
+        "Magma"
+      ],
+      "answer": 3,
+      "explanation": "Magma is called lava once it reaches the surface.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_147",
+      "question": "A huge mass of ice that slowly moves over land is called a?",
+      "options": [
+        "Glacier",
+        "Iceberg",
+        "Ice floe",
+        "Snowdrift"
+      ],
+      "answer": 0,
+      "explanation": "Glaciers form where more snow falls than melts over many years.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_148",
+      "question": "Which is the coldest continent?",
+      "options": [
+        "Asia",
+        "Antarctica",
+        "Europe",
+        "North America"
+      ],
+      "answer": 1,
+      "explanation": "Antarctica holds the lowest natural temperatures recorded on Earth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_149",
+      "question": "Which is the smallest of the world's oceans?",
+      "options": [
+        "Indian Ocean",
+        "Southern Ocean",
+        "Arctic Ocean",
+        "Atlantic Ocean"
+      ],
+      "answer": 2,
+      "explanation": "The Arctic Ocean surrounds the North Pole.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_150",
+      "question": "What mainly causes the ocean tides?",
+      "options": [
+        "Wind",
+        "Earthquakes",
+        "Ocean currents",
+        "The Moon's gravity"
+      ],
+      "answer": 3,
+      "explanation": "The Moon's pull causes the oceans to bulge, creating tides.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_151",
+      "question": "Which gas do plants take in from the air for photosynthesis?",
+      "options": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Helium"
+      ],
+      "answer": 0,
+      "explanation": "Plants use carbon dioxide, water and sunlight to make sugars.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_152",
+      "question": "Which is the second-largest ocean?",
+      "options": [
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Arctic Ocean",
+        "Southern Ocean"
+      ],
+      "answer": 1,
+      "explanation": "Only the Pacific Ocean is larger than the Atlantic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_153",
+      "question": "Mount Everest is part of which mountain range?",
+      "options": [
+        "Alps",
+        "Andes",
+        "Himalayas",
+        "Rockies"
+      ],
+      "answer": 2,
+      "explanation": "The Himalayas formed as India collided with Asia.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_154",
+      "question": "Rock formed from compressed layers of sediment is called?",
+      "options": [
+        "Igneous",
+        "Metamorphic",
+        "Volcanic",
+        "Sedimentary"
+      ],
+      "answer": 3,
+      "explanation": "Sandstone and limestone are common sedimentary rocks.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_155",
+      "question": "Which mineral is the hardest on the Mohs scale?",
+      "options": [
+        "Diamond",
+        "Quartz",
+        "Topaz",
+        "Corundum"
+      ],
+      "answer": 0,
+      "explanation": "Diamond has a hardness of 10, the top of the scale.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_156",
+      "question": "What is the outermost solid layer of Earth called?",
+      "options": [
+        "Mantle",
+        "Crust",
+        "Outer core",
+        "Inner core"
+      ],
+      "answer": 1,
+      "explanation": "The crust is thinnest under the oceans.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_157",
+      "question": "Niagara Falls lies on the border of the United States and which country?",
+      "options": [
+        "Mexico",
+        "Greenland",
+        "Canada",
+        "Cuba"
+      ],
+      "answer": 2,
+      "explanation": "The falls sit on the Niagara River between Ontario and New York.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_158",
+      "question": "The Northern Lights are also known as the?",
+      "options": [
+        "Aurora australis",
+        "Zodiacal light",
+        "Will-o'-the-wisp",
+        "Aurora borealis"
+      ],
+      "answer": 3,
+      "explanation": "They form when charged solar particles hit the upper atmosphere.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nature_earth_159",
+      "question": "A scientist who studies volcanoes is called a?",
+      "options": [
+        "Volcanologist",
+        "Seismologist",
+        "Meteorologist",
+        "Oceanographer"
+      ],
+      "answer": 0,
+      "explanation": "Volcanologists study eruptions to help forecast volcanic hazards.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_160",
+      "question": "Where a river meets the sea and fresh water mixes with salt water is called an?",
+      "options": [
+        "Oasis",
+        "Estuary",
+        "Atoll",
+        "Isthmus"
+      ],
+      "answer": 1,
+      "explanation": "Estuaries are rich habitats for fish and birds.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_161",
+      "question": "Which instrument measures air pressure?",
+      "options": [
+        "Thermometer",
+        "Anemometer",
+        "Barometer",
+        "Hygrometer"
+      ],
+      "answer": 2,
+      "explanation": "Falling air pressure often signals stormy weather.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_162",
+      "question": "A tropical cyclone in the northwest Pacific Ocean is called a?",
+      "options": [
+        "Tornado",
+        "Monsoon",
+        "Blizzard",
+        "Typhoon"
+      ],
+      "answer": 3,
+      "explanation": "The same storm in the North Atlantic is called a hurricane.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_163",
+      "question": "Which is the largest freshwater lake by surface area?",
+      "options": [
+        "Lake Superior",
+        "Lake Victoria",
+        "Lake Baikal",
+        "Lake Michigan"
+      ],
+      "answer": 0,
+      "explanation": "Lake Superior is the largest of North America's Great Lakes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_164",
+      "question": "Which is the longest river in Asia?",
+      "options": [
+        "Ganges",
+        "Yangtze",
+        "Mekong",
+        "Indus"
+      ],
+      "answer": 1,
+      "explanation": "The Yangtze flows about 6,300 km across China.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_165",
+      "question": "Which is the highest mountain in South America?",
+      "options": [
+        "Chimborazo",
+        "Huascaran",
+        "Aconcagua",
+        "Ojos del Salado"
+      ],
+      "answer": 2,
+      "explanation": "Aconcagua in Argentina rises to about 6,960 metres.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_166",
+      "question": "Which is the highest mountain in North America?",
+      "options": [
+        "Mount Whitney",
+        "Mount Logan",
+        "Mount Rainier",
+        "Denali"
+      ],
+      "answer": 3,
+      "explanation": "Denali in Alaska rises to about 6,190 metres.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_167",
+      "question": "At which type of plate boundary do tectonic plates move apart?",
+      "options": [
+        "Divergent",
+        "Convergent",
+        "Transform",
+        "Subduction"
+      ],
+      "answer": 0,
+      "explanation": "The Mid-Atlantic Ridge is a divergent boundary.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_168",
+      "question": "Iguazu Falls lies on the border of Argentina and which country?",
+      "options": [
+        "Chile",
+        "Brazil",
+        "Peru",
+        "Uruguay"
+      ],
+      "answer": 1,
+      "explanation": "Iguazu Falls is made up of hundreds of separate cascades.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_169",
+      "question": "Which strait separates Asia from North America?",
+      "options": [
+        "Strait of Gibraltar",
+        "Strait of Malacca",
+        "Bering Strait",
+        "Bass Strait"
+      ],
+      "answer": 2,
+      "explanation": "The Bering Strait lies between Russia and Alaska.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_170",
+      "question": "Which metal makes up most of Earth's core?",
+      "options": [
+        "Copper",
+        "Gold",
+        "Aluminium",
+        "Iron"
+      ],
+      "answer": 3,
+      "explanation": "The core is mostly iron mixed with some nickel.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_171",
+      "question": "Ground that stays frozen for at least two years in a row is called?",
+      "options": [
+        "Permafrost",
+        "Tundra",
+        "Glacier",
+        "Bedrock"
+      ],
+      "answer": 0,
+      "explanation": "Permafrost covers large parts of Siberia, Alaska and Canada.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_172",
+      "question": "Which warm ocean current helps give northwest Europe its mild climate?",
+      "options": [
+        "Humboldt Current",
+        "Gulf Stream",
+        "Kuroshio Current",
+        "Benguela Current"
+      ],
+      "answer": 1,
+      "explanation": "The Gulf Stream carries warm water from the Gulf of Mexico across the Atlantic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nature_earth_173",
+      "question": "Which element is the most abundant in Earth's crust by mass?",
+      "options": [
+        "Silicon",
+        "Iron",
+        "Oxygen",
+        "Aluminium"
+      ],
+      "answer": 2,
+      "explanation": "Oxygen makes up nearly half of the crust's mass, mostly in minerals.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_174",
+      "question": "Which type of volcano is broad with gentle slopes, like Mauna Loa?",
+      "options": [
+        "Stratovolcano",
+        "Cinder cone",
+        "Caldera",
+        "Shield volcano"
+      ],
+      "answer": 3,
+      "explanation": "Shield volcanoes are built by runny lava that flows far.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_175",
+      "question": "Lake Titicaca lies on the border of Peru and which country?",
+      "options": [
+        "Bolivia",
+        "Chile",
+        "Ecuador",
+        "Colombia"
+      ],
+      "answer": 0,
+      "explanation": "Titicaca is one of the highest navigable lakes in the world.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_176",
+      "question": "Which geological era is often called the Age of Reptiles?",
+      "options": [
+        "Paleozoic",
+        "Mesozoic",
+        "Cenozoic",
+        "Precambrian"
+      ],
+      "answer": 1,
+      "explanation": "Dinosaurs dominated the land during the Mesozoic Era.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_177",
+      "question": "Glassy tubes called fulgurites form when what strikes sand?",
+      "options": [
+        "Meteorites",
+        "Lava",
+        "Lightning",
+        "Hail"
+      ],
+      "answer": 2,
+      "explanation": "The intense heat of lightning melts and fuses the sand.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_178",
+      "question": "Which layer of the atmosphere lies directly above the stratosphere?",
+      "options": [
+        "Troposphere",
+        "Thermosphere",
+        "Exosphere",
+        "Mesosphere"
+      ],
+      "answer": 3,
+      "explanation": "Most meteors burn up in the mesosphere.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_179",
+      "question": "Which is the largest island in the Mediterranean Sea?",
+      "options": [
+        "Sicily",
+        "Sardinia",
+        "Cyprus",
+        "Crete"
+      ],
+      "answer": 0,
+      "explanation": "Sicily lies just off the toe of Italy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nature_earth_180",
+      "question": "An oxbow lake forms from what?",
+      "options": [
+        "A volcanic crater",
+        "A cut-off river meander",
+        "A melting glacier",
+        "A sinking sea cave"
+      ],
+      "answer": 1,
+      "explanation": "When a river cuts across a loop, the old bend becomes a lake.",
+      "difficulty": "hard"
     }
   ]
 }

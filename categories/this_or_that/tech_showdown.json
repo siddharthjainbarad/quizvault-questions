@@ -663,6 +663,182 @@
       "answer": 1,
       "explanation": "ARM uses a RISC architecture with fixed-length instructions and typically produces more compact code with better power efficiency compared to x86's CISC architecture.",
       "difficulty": "hard"
+    },
+    {
+      "id": "tech_showdown_001",
+      "question": "Which was released first: the iPhone or the iPad?",
+      "options": [
+        "iPhone",
+        "iPad"
+      ],
+      "answer": 0,
+      "explanation": "The first iPhone came out in 2007, three years before the first iPad in 2010.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_showdown_002",
+      "question": "Which company was founded first: Microsoft or Google?",
+      "options": [
+        "Google",
+        "Microsoft"
+      ],
+      "answer": 1,
+      "explanation": "Microsoft was founded in 1975, Google in 1998.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_showdown_003",
+      "question": "Which holds more data: a gigabyte or a terabyte?",
+      "options": [
+        "Terabyte",
+        "Gigabyte"
+      ],
+      "answer": 0,
+      "explanation": "A terabyte is about 1,000 gigabytes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_showdown_004",
+      "question": "Which email service launched first: Hotmail or Gmail?",
+      "options": [
+        "Gmail",
+        "Hotmail"
+      ],
+      "answer": 1,
+      "explanation": "Hotmail launched in 1996, eight years before Gmail in 2004.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_showdown_005",
+      "question": "Which launched first: YouTube or Instagram?",
+      "options": [
+        "YouTube",
+        "Instagram"
+      ],
+      "answer": 0,
+      "explanation": "YouTube launched in 2005, Instagram in 2010.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_showdown_006",
+      "question": "Which company was founded first: Amazon or Netflix?",
+      "options": [
+        "Netflix",
+        "Amazon"
+      ],
+      "answer": 1,
+      "explanation": "Amazon was founded in 1994, Netflix in 1997.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_showdown_007",
+      "question": "Which programming language is older: C++ or Java?",
+      "options": [
+        "C++",
+        "Java"
+      ],
+      "answer": 0,
+      "explanation": "C++ was first released in 1985, a decade before Java appeared in 1995.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_showdown_008",
+      "question": "Which was released first: the Nintendo Wii or the first iPhone?",
+      "options": [
+        "First iPhone",
+        "Nintendo Wii"
+      ],
+      "answer": 1,
+      "explanation": "The Wii launched in November 2006, the first iPhone in June 2007.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_showdown_009",
+      "question": "Which was released first: the Nintendo Game Boy or the Sony PlayStation?",
+      "options": [
+        "Nintendo Game Boy",
+        "Sony PlayStation"
+      ],
+      "answer": 0,
+      "explanation": "The Game Boy came out in 1989, the first PlayStation in 1994.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_showdown_010",
+      "question": "Which has a longer address: IPv6 or IPv4?",
+      "options": [
+        "IPv4",
+        "IPv6"
+      ],
+      "answer": 1,
+      "explanation": "IPv6 addresses are 128 bits long, compared with 32 bits for IPv4.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_showdown_011",
+      "question": "Which has a faster maximum data rate: USB 3.0 or USB 2.0?",
+      "options": [
+        "USB 3.0",
+        "USB 2.0"
+      ],
+      "answer": 0,
+      "explanation": "USB 3.0 runs at up to 5 Gbit per second, versus 480 Mbit per second for USB 2.0.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_showdown_012",
+      "question": "Which programming language is older: Fortran or COBOL?",
+      "options": [
+        "COBOL",
+        "Fortran"
+      ],
+      "answer": 1,
+      "explanation": "Fortran was released by IBM in 1957, two years before COBOL in 1959.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_showdown_013",
+      "question": "Which was released first: the Python language or the Linux kernel?",
+      "options": [
+        "Python language",
+        "Linux kernel"
+      ],
+      "answer": 0,
+      "explanation": "Python 0.9.0 was released in February 1991, Linux 0.01 in September 1991.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_showdown_014",
+      "question": "Which came first: ARPANET or Ethernet?",
+      "options": [
+        "Ethernet",
+        "ARPANET"
+      ],
+      "answer": 1,
+      "explanation": "ARPANET sent its first message in 1969, while Ethernet was invented in 1973.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_showdown_015",
+      "question": "Which Intel processor came first: the 4004 or the 8086?",
+      "options": [
+        "Intel 4004",
+        "Intel 8086"
+      ],
+      "answer": 0,
+      "explanation": "The Intel 4004 launched in 1971, the 8086 in 1978.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_showdown_016",
+      "question": "Which programming language is older: Lisp or C?",
+      "options": [
+        "C",
+        "Lisp"
+      ],
+      "answer": 1,
+      "explanation": "Lisp was created in 1958, while C appeared in 1972.",
+      "difficulty": "hard"
     }
   ]
 }

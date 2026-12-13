@@ -2928,6 +2928,266 @@
       "answer": 0,
       "explanation": "Two metal junctions produce a voltage.",
       "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_213",
+      "question": "What is the SI unit of mass?",
+      "options": [
+        "Kilogram",
+        "Gram",
+        "Pound",
+        "Newton"
+      ],
+      "answer": 0,
+      "explanation": "The kilogram is one of the seven SI base units.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_214",
+      "question": "Which instrument is used to measure atmospheric pressure?",
+      "options": [
+        "Thermometer",
+        "Barometer",
+        "Hygrometer",
+        "Ammeter"
+      ],
+      "answer": 1,
+      "explanation": "A barometer measures air pressure and helps in weather forecasting.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_215",
+      "question": "What is the freezing point of water on the Fahrenheit scale?",
+      "options": [
+        "0 °F",
+        "100 °F",
+        "32 °F",
+        "212 °F"
+      ],
+      "answer": 2,
+      "explanation": "Water freezes at 32 °F, which equals 0 °C.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_216",
+      "question": "What happens when two like magnetic poles are brought close together?",
+      "options": [
+        "They attract",
+        "Nothing happens",
+        "They lose magnetism",
+        "They repel"
+      ],
+      "answer": 3,
+      "explanation": "Like poles repel each other, while unlike poles attract.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_217",
+      "question": "Which colour of visible light has the longest wavelength?",
+      "options": [
+        "Red",
+        "Violet",
+        "Green",
+        "Blue"
+      ],
+      "answer": 0,
+      "explanation": "Red light has a wavelength of roughly 700 nm, the longest in the visible range.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_218",
+      "question": "Which force pulls objects towards the centre of the Earth?",
+      "options": [
+        "Friction",
+        "Gravity",
+        "Magnetism",
+        "Tension"
+      ],
+      "answer": 1,
+      "explanation": "Gravity gives objects near Earth's surface an acceleration of about 9.8 m/s².",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_219",
+      "question": "At about what temperature does pure water boil at sea level?",
+      "options": [
+        "90 °C",
+        "110 °C",
+        "100 °C",
+        "120 °C"
+      ],
+      "answer": 2,
+      "explanation": "At standard atmospheric pressure water boils at about 100 °C.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_physics_220",
+      "question": "What is the acceleration of a body moving with constant velocity?",
+      "options": [
+        "9.8 m/s²",
+        "Equal to its velocity",
+        "Steadily increasing",
+        "Zero"
+      ],
+      "answer": 3,
+      "explanation": "Acceleration is the rate of change of velocity, so constant velocity means none.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_221",
+      "question": "What is the weight of a 10 kg mass on Earth, taking g as 9.8 m/s²?",
+      "options": [
+        "98 N",
+        "9.8 N",
+        "10 N",
+        "980 N"
+      ],
+      "answer": 0,
+      "explanation": "Weight equals mass times g, so 10 kg times 9.8 m/s² gives 98 N.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_222",
+      "question": "What current flows when 12 V is applied across a 4 ohm resistor?",
+      "options": [
+        "48 A",
+        "3 A",
+        "0.33 A",
+        "16 A"
+      ],
+      "answer": 1,
+      "explanation": "By Ohm's law, current equals voltage divided by resistance: 12 divided by 4 is 3 A.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_223",
+      "question": "What is the momentum of a 2 kg body moving at 3 m/s?",
+      "options": [
+        "1.5 kg m/s",
+        "5 kg m/s",
+        "6 kg m/s",
+        "9 kg m/s"
+      ],
+      "answer": 2,
+      "explanation": "Momentum is mass times velocity: 2 kg times 3 m/s equals 6 kg m/s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_224",
+      "question": "Ice floats on water because ice is?",
+      "options": [
+        "Denser than water",
+        "Colder than water",
+        "Made of different molecules",
+        "Less dense than water"
+      ],
+      "answer": 3,
+      "explanation": "Water expands when it freezes, so ice is about 9 percent less dense than liquid water.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_225",
+      "question": "The speed of a wave equals its frequency multiplied by its?",
+      "options": [
+        "Wavelength",
+        "Amplitude",
+        "Period",
+        "Intensity"
+      ],
+      "answer": 0,
+      "explanation": "The wave equation is speed equals frequency times wavelength.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_226",
+      "question": "Hooke's law says the extension of a spring is proportional to the?",
+      "options": [
+        "Mass of the spring",
+        "Applied force",
+        "Square of the force",
+        "Temperature"
+      ],
+      "answer": 1,
+      "explanation": "This holds as long as the spring is not stretched beyond its elastic limit.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_227",
+      "question": "How fast is a body moving after falling freely from rest for 2 s, with g = 9.8 m/s²?",
+      "options": [
+        "9.8 m/s",
+        "39.2 m/s",
+        "19.6 m/s",
+        "4.9 m/s"
+      ],
+      "answer": 2,
+      "explanation": "Speed equals g times time, so 9.8 m/s² times 2 s gives 19.6 m/s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_physics_228",
+      "question": "How much work does the centripetal force do on a body in uniform circular motion?",
+      "options": [
+        "Positive work",
+        "Negative work",
+        "Equal to its kinetic energy",
+        "Zero"
+      ],
+      "answer": 3,
+      "explanation": "The force is always perpendicular to the motion, so it does no work.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_229",
+      "question": "After three half-lives, what fraction of a radioactive sample remains?",
+      "options": [
+        "1/8",
+        "1/3",
+        "1/6",
+        "1/4"
+      ],
+      "answer": 0,
+      "explanation": "Each half-life halves the amount: one half, then one quarter, then one eighth.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_230",
+      "question": "Lenz's law is a consequence of the conservation of?",
+      "options": [
+        "Charge",
+        "Energy",
+        "Momentum",
+        "Mass"
+      ],
+      "answer": 1,
+      "explanation": "The induced current opposes the change causing it, otherwise energy would be created.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_231",
+      "question": "A falling body reaches terminal velocity when?",
+      "options": [
+        "Its acceleration is greatest",
+        "Its weight becomes zero",
+        "Drag equals its weight",
+        "Drag exceeds its weight"
+      ],
+      "answer": 2,
+      "explanation": "With no net force the body stops accelerating and falls at constant speed.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_physics_232",
+      "question": "What happens to the volume of water when it is cooled from 4 °C to 0 °C?",
+      "options": [
+        "It decreases",
+        "It stays the same",
+        "It halves",
+        "It increases"
+      ],
+      "answer": 3,
+      "explanation": "Water is densest at about 4 °C and expands as it cools further toward freezing.",
+      "difficulty": "hard"
     }
   ]
 }

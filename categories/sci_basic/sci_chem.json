@@ -3045,6 +3045,253 @@
       "answer": 3,
       "explanation": "It makes Zr and Hf similar in size.",
       "difficulty": "hard"
+    },
+    {
+      "id": "sci_chem_212",
+      "question": "What is the chemical symbol for helium?",
+      "options": [
+        "He",
+        "H",
+        "Hl",
+        "Hm"
+      ],
+      "answer": 0,
+      "explanation": "Helium is the second element and a noble gas.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_213",
+      "question": "Which gas is needed for things to burn?",
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon dioxide",
+        "Helium"
+      ],
+      "answer": 1,
+      "explanation": "Combustion is a reaction of a fuel with oxygen that releases heat.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_214",
+      "question": "What is the chemical symbol for calcium?",
+      "options": [
+        "Cl",
+        "C",
+        "Ca",
+        "Co"
+      ],
+      "answer": 2,
+      "explanation": "Calcium, atomic number 20, is an alkaline earth metal.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_215",
+      "question": "The chemical symbol Hg stands for which element?",
+      "options": [
+        "Hydrogen",
+        "Helium",
+        "Hafnium",
+        "Mercury"
+      ],
+      "answer": 3,
+      "explanation": "Hg comes from the Latin hydrargyrum, meaning liquid silver.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_216",
+      "question": "What is the chemical formula of carbon monoxide?",
+      "options": [
+        "CO",
+        "CO2",
+        "C2O",
+        "CO3"
+      ],
+      "answer": 0,
+      "explanation": "Carbon monoxide has one carbon and one oxygen atom and is highly toxic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_217",
+      "question": "Which subatomic particle carries no electric charge?",
+      "options": [
+        "Proton",
+        "Neutron",
+        "Electron",
+        "Positron"
+      ],
+      "answer": 1,
+      "explanation": "Neutrons are neutral and sit in the nucleus with protons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_218",
+      "question": "What is the atomic number of nitrogen?",
+      "options": [
+        "14",
+        "5",
+        "7",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "A nitrogen atom has 7 protons in its nucleus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_chem_219",
+      "question": "Steel is mainly an alloy of iron and which element?",
+      "options": [
+        "Copper",
+        "Tin",
+        "Zinc",
+        "Carbon"
+      ],
+      "answer": 3,
+      "explanation": "Small amounts of carbon make iron much harder and stronger.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_220",
+      "question": "Stainless steel resists rusting mainly because it contains?",
+      "options": [
+        "Chromium",
+        "Lead",
+        "Tungsten",
+        "Aluminium"
+      ],
+      "answer": 0,
+      "explanation": "Chromium forms a thin protective oxide layer on the steel surface.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_221",
+      "question": "What is the chemical formula of hydrochloric acid?",
+      "options": [
+        "HClO",
+        "HCl",
+        "H2Cl",
+        "HClO3"
+      ],
+      "answer": 1,
+      "explanation": "Hydrochloric acid is hydrogen chloride gas dissolved in water.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_222",
+      "question": "What is the maximum number of electrons the first shell of an atom can hold?",
+      "options": [
+        "8",
+        "18",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "The first shell has only one s orbital, which holds two electrons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_223",
+      "question": "What is the chemical formula of nitric acid?",
+      "options": [
+        "HNO3",
+        "HNO2",
+        "NH3",
+        "H2NO3"
+      ],
+      "answer": 0,
+      "explanation": "Nitric acid is a strong acid made industrially by the Ostwald process.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_224",
+      "question": "Gypsum is chemically which compound?",
+      "options": [
+        "Calcium carbonate",
+        "Calcium sulphate dihydrate",
+        "Calcium oxide",
+        "Sodium carbonate"
+      ],
+      "answer": 1,
+      "explanation": "Heating gypsum drives off some water to give Plaster of Paris.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_225",
+      "question": "Crude oil is separated into useful fractions by which process?",
+      "options": [
+        "Cracking",
+        "Filtration",
+        "Fractional distillation",
+        "Electrolysis"
+      ],
+      "answer": 2,
+      "explanation": "Fractions with different boiling points condense at different heights in a column.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_chem_226",
+      "question": "Which element has the highest first ionisation energy?",
+      "options": [
+        "Fluorine",
+        "Neon",
+        "Hydrogen",
+        "Helium"
+      ],
+      "answer": 3,
+      "explanation": "Helium holds its two electrons very tightly, needing about 24.6 eV to remove one.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_chem_227",
+      "question": "What is the oxidation state of manganese in KMnO4?",
+      "options": [
+        "+7",
+        "+6",
+        "+4",
+        "+2"
+      ],
+      "answer": 0,
+      "explanation": "With K at +1 and four O at -2, manganese must be +7 for a neutral compound.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_chem_228",
+      "question": "What is the hybridisation of the carbon atoms in ethene?",
+      "options": [
+        "sp",
+        "sp2",
+        "sp3",
+        "sp3d"
+      ],
+      "answer": 1,
+      "explanation": "Each carbon forms three sigma bonds and one pi bond in the C=C double bond.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_chem_229",
+      "question": "Which element has the electron configuration 1s² 2s² 2p⁶ 3s² 3p⁵?",
+      "options": [
+        "Argon",
+        "Sulphur",
+        "Chlorine",
+        "Fluorine"
+      ],
+      "answer": 2,
+      "explanation": "The configuration holds 17 electrons, matching chlorine's atomic number.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_chem_230",
+      "question": "Which process extracts aluminium from alumina by electrolysis?",
+      "options": [
+        "Haber process",
+        "Contact process",
+        "Solvay process",
+        "Hall-Héroult process"
+      ],
+      "answer": 3,
+      "explanation": "Alumina is dissolved in molten cryolite and electrolysed with carbon electrodes.",
+      "difficulty": "hard"
     }
   ]
 }

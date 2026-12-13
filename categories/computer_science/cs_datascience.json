@@ -757,6 +757,84 @@
       "answer": 0,
       "explanation": "Each later component captures the most remaining variance at right angles to earlier ones.",
       "difficulty": "hard"
+    },
+    {
+      "id": "cs_datascience_059",
+      "question": "Which Pandas DataFrame method shows count, mean, standard deviation and quartiles of numeric columns?",
+      "options": [
+        "describe",
+        "info",
+        "head",
+        "dtypes"
+      ],
+      "answer": 0,
+      "explanation": "df.describe gives summary statistics for each numeric column.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_datascience_060",
+      "question": "Scaling each feature so it has mean 0 and standard deviation 1 is called:",
+      "options": [
+        "Min-max scaling",
+        "Standardization",
+        "One-hot encoding",
+        "Tokenization"
+      ],
+      "answer": 1,
+      "explanation": "Standardization subtracts the mean and divides by the standard deviation, giving z-scores.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_datascience_061",
+      "question": "A model that scores very well on training data but poorly on new data is:",
+      "options": [
+        "Underfitting",
+        "Data cleansing",
+        "Overfitting",
+        "Regularization"
+      ],
+      "answer": 2,
+      "explanation": "An overfitted model learns noise in the training data and fails to generalise.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_datascience_062",
+      "question": "A classifier has precision 0.5 and recall 1.0. What is its F1 score?",
+      "options": [
+        "0.75",
+        "0.5",
+        "1.0",
+        "About 0.67"
+      ],
+      "answer": 3,
+      "explanation": "F1 is the harmonic mean: 2 x 0.5 x 1.0 divided by 1.5 is about 0.67.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_datascience_063",
+      "question": "Compared with Ridge regression, Lasso regression can:",
+      "options": [
+        "Only be used for classification",
+        "Never reduce overfitting",
+        "Set some coefficients exactly to zero",
+        "Add new features automatically"
+      ],
+      "answer": 2,
+      "explanation": "Lasso's L1 penalty can shrink coefficients to zero, acting as feature selection.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_datascience_064",
+      "question": "Which Pandas method turns long data into a wide table, making a column's unique values into new columns?",
+      "options": [
+        "pivot",
+        "melt",
+        "explode",
+        "dropna"
+      ],
+      "answer": 0,
+      "explanation": "pivot reshapes long data to wide, while melt does the reverse.",
+      "difficulty": "hard"
     }
   ]
 }

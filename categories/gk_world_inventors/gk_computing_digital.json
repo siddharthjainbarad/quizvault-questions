@@ -393,6 +393,136 @@
       "answer": 0,
       "explanation": "Herman Hollerith's tabulator processed the 1890 census; his firm later became part of IBM.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_computing_digital_121",
+      "question": "Who invented the Pascaline, a mechanical calculator, in 1642?",
+      "options": [
+        "Blaise Pascal",
+        "Isaac Newton",
+        "Rene Descartes",
+        "Galileo Galilei"
+      ],
+      "answer": 0,
+      "explanation": "The Pascaline could add and subtract using geared wheels.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_computing_digital_122",
+      "question": "Who created the Git version control system in 2005?",
+      "options": [
+        "Guido van Rossum",
+        "Bill Joy",
+        "Richard Stallman",
+        "Linus Torvalds"
+      ],
+      "answer": 3,
+      "explanation": "Torvalds wrote Git to manage development of the Linux kernel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_computing_digital_123",
+      "question": "Who designed the Apple I computer, sold in 1976?",
+      "options": [
+        "Steve Jobs",
+        "Ronald Wayne",
+        "Steve Wozniak",
+        "Gary Kildall"
+      ],
+      "answer": 2,
+      "explanation": "Wozniak designed both the Apple I and the Apple II.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_computing_digital_124",
+      "question": "Which company introduced the first hard disk drive, the RAMAC 350, in 1956?",
+      "options": [
+        "Hewlett-Packard",
+        "IBM",
+        "Texas Instruments",
+        "Xerox"
+      ],
+      "answer": 1,
+      "explanation": "The RAMAC 350 stored about 5 MB on fifty large spinning platters.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_computing_digital_125",
+      "question": "Who built the stepped reckoner, a calculator that could also multiply and divide?",
+      "options": [
+        "Charles Babbage",
+        "Gottfried Wilhelm Leibniz",
+        "Blaise Pascal",
+        "Johannes Kepler"
+      ],
+      "answer": 1,
+      "explanation": "Leibniz completed his stepped reckoner in the 1690s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_computing_digital_126",
+      "question": "Which two Dartmouth professors created the BASIC programming language in 1964?",
+      "options": [
+        "John Kemeny and Thomas Kurtz",
+        "Dennis Ritchie and Ken Thompson",
+        "John Backus and Grace Hopper",
+        "Bill Gates and Paul Allen"
+      ],
+      "answer": 0,
+      "explanation": "BASIC was designed so that students outside science could program.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_computing_digital_127",
+      "question": "Who created the Ruby programming language?",
+      "options": [
+        "Rasmus Lerdorf",
+        "Larry Wall",
+        "Anders Hejlsberg",
+        "Yukihiro Matsumoto"
+      ],
+      "answer": 3,
+      "explanation": "Matsumoto, known as Matz, released Ruby in Japan in 1995.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_computing_digital_128",
+      "question": "Who led the IBM team that developed FORTRAN, released in 1957?",
+      "options": [
+        "John von Neumann",
+        "Grace Hopper",
+        "John Backus",
+        "Edsger Dijkstra"
+      ],
+      "answer": 2,
+      "explanation": "FORTRAN was one of the first widely used high-level languages.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_computing_digital_129",
+      "question": "Which engineer at Denso Wave invented the QR code in 1994?",
+      "options": [
+        "Shigetaka Kurita",
+        "Akio Morita",
+        "Masahiro Hara",
+        "Hidetsugu Yagi"
+      ],
+      "answer": 2,
+      "explanation": "The QR code was first used to track car parts in factories.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_computing_digital_130",
+      "question": "Who designed the Pascal programming language, released in 1970?",
+      "options": [
+        "Edsger Dijkstra",
+        "Niklaus Wirth",
+        "Bjarne Stroustrup",
+        "Tony Hoare"
+      ],
+      "answer": 1,
+      "explanation": "Wirth named the language after the mathematician Blaise Pascal.",
+      "difficulty": "hard"
     }
   ]
 }

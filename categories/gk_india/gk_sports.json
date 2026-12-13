@@ -406,6 +406,110 @@
       "answer": 0,
       "explanation": "Leander Paes won bronze in men's singles at the 1996 Atlanta Olympics.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_sports_122",
+      "question": "The Dronacharya Award in India is given to whom?",
+      "options": [
+        "Young athletes",
+        "Sports coaches",
+        "Sports journalists",
+        "Team captains"
+      ],
+      "answer": 1,
+      "explanation": "The Dronacharya Award honours outstanding sports coaches.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_123",
+      "question": "The Eden Gardens cricket stadium is in which city?",
+      "options": [
+        "Kolkata",
+        "Chennai",
+        "Mumbai",
+        "Delhi"
+      ],
+      "answer": 0,
+      "explanation": "Eden Gardens, opened in 1864, is in Kolkata.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_124",
+      "question": "The Santosh Trophy is a national championship in which sport?",
+      "options": [
+        "Hockey",
+        "Cricket",
+        "Kabaddi",
+        "Football"
+      ],
+      "answer": 3,
+      "explanation": "The Santosh Trophy is contested by state football teams.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_sports_125",
+      "question": "Who became India's first chess Grandmaster in 1988?",
+      "options": [
+        "Dibyendu Barua",
+        "Pravin Thipsay",
+        "Viswanathan Anand",
+        "Koneru Humpy"
+      ],
+      "answer": 2,
+      "explanation": "Viswanathan Anand earned the Grandmaster title in 1988.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_126",
+      "question": "Who won India's first Olympic medal in boxing, a bronze at Beijing 2008?",
+      "options": [
+        "Mary Kom",
+        "Akhil Kumar",
+        "Vijender Singh",
+        "Lovlina Borgohain"
+      ],
+      "answer": 2,
+      "explanation": "Vijender Singh won bronze in the middleweight class at Beijing 2008.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_127",
+      "question": "Anil Kumble took all ten wickets in a Test innings in 1999 against which team?",
+      "options": [
+        "Australia",
+        "Pakistan",
+        "Sri Lanka",
+        "England"
+      ],
+      "answer": 1,
+      "explanation": "Kumble took 10 for 74 against Pakistan in Delhi in February 1999.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_sports_128",
+      "question": "India won its first men's Hockey World Cup title in which year?",
+      "options": [
+        "1975",
+        "1971",
+        "1978",
+        "1982"
+      ],
+      "answer": 0,
+      "explanation": "India beat Pakistan in the 1975 final at Kuala Lumpur.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_sports_129",
+      "question": "Who captained India's hockey team to Olympic gold at the 1928 Amsterdam Games?",
+      "options": [
+        "Dhyan Chand",
+        "Lal Shah Bokhari",
+        "Roop Singh",
+        "Jaipal Singh"
+      ],
+      "answer": 3,
+      "explanation": "Jaipal Singh Munda led India to its first Olympic hockey gold in 1928.",
+      "difficulty": "hard"
     }
   ]
 }

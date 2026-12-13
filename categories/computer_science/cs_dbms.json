@@ -757,6 +757,84 @@
       "answer": 2,
       "explanation": "A gives B directly, and B gives C, so A determines all three attributes.",
       "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_059",
+      "question": "Which SQL command adds new rows to a table?",
+      "options": [
+        "UPDATE",
+        "ALTER",
+        "SELECT",
+        "INSERT"
+      ],
+      "answer": 3,
+      "explanation": "INSERT INTO adds one or more new rows to a table.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_060",
+      "question": "Which SQL clause sorts the rows returned by a query?",
+      "options": [
+        "GROUP BY",
+        "ORDER BY",
+        "SORT ON",
+        "HAVING"
+      ],
+      "answer": 1,
+      "explanation": "ORDER BY sorts results in ascending order by default, or descending with DESC.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_dbms_061",
+      "question": "Which SQL command quickly removes all rows from a table but keeps the table itself?",
+      "options": [
+        "TRUNCATE",
+        "DROP",
+        "ALTER",
+        "REVOKE"
+      ],
+      "answer": 0,
+      "explanation": "TRUNCATE empties a table, while DROP removes the table and its structure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_062",
+      "question": "Which SQL operator combines the results of two SELECT queries and removes duplicate rows?",
+      "options": [
+        "UNION ALL",
+        "UNION",
+        "INTERSECT",
+        "CROSS JOIN"
+      ],
+      "answer": 1,
+      "explanation": "UNION removes duplicates, while UNION ALL keeps every row from both queries.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_dbms_063",
+      "question": "R has attributes A, B, C, D, key AB and dependencies AB → C, AB → D and C → D. What is its highest normal form?",
+      "options": [
+        "1NF",
+        "3NF",
+        "2NF",
+        "BCNF"
+      ],
+      "answer": 2,
+      "explanation": "There is no partial dependency, but D depends transitively on the key through C, which breaks 3NF.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_dbms_064",
+      "question": "A schedule in which every transaction reads only values written by already committed transactions is:",
+      "options": [
+        "Non-recoverable",
+        "Deadlocked",
+        "Non-serializable",
+        "Cascadeless"
+      ],
+      "answer": 3,
+      "explanation": "Cascadeless schedules avoid cascading rollbacks because no one reads uncommitted data.",
+      "difficulty": "hard"
     }
   ]
 }

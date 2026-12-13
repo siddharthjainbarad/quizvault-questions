@@ -757,6 +757,84 @@
       "answer": 3,
       "explanation": "Capacitive reactance is inversely proportional to frequency, so capacitors pass high frequencies more easily.",
       "difficulty": "hard"
+    },
+    {
+      "id": "cs_electronics_059",
+      "question": "What does LED stand for?",
+      "options": [
+        "Low Energy Device",
+        "Light Energy Detector",
+        "Light Emitting Diode",
+        "Linear Electric Diode"
+      ],
+      "answer": 2,
+      "explanation": "An LED is a diode that gives off light when current flows through it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_electronics_060",
+      "question": "Which logic gate outputs 1 only when its two inputs are different?",
+      "options": [
+        "XNOR",
+        "NAND",
+        "OR",
+        "XOR"
+      ],
+      "answer": 3,
+      "explanation": "Exclusive OR gives 1 for inputs 0,1 or 1,0 and gives 0 when both inputs match.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_061",
+      "question": "A single flip-flop can store how many bits of data?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "A flip-flop is a bistable circuit holding one bit, the basic unit of registers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_062",
+      "question": "When both inputs of a half adder are 1, what are its outputs?",
+      "options": [
+        "Sum 0, carry 1",
+        "Sum 1, carry 0",
+        "Sum 1, carry 1",
+        "Sum 0, carry 0"
+      ],
+      "answer": 0,
+      "explanation": "1 + 1 = 10 in binary, so the sum bit is 0 and the carry bit is 1.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_electronics_063",
+      "question": "An LED with a 2 V forward drop runs at 20 mA from a 5 V supply. What series resistor is needed?",
+      "options": [
+        "250 Ω",
+        "100 Ω",
+        "350 Ω",
+        "150 Ω"
+      ],
+      "answer": 3,
+      "explanation": "The resistor drops 5 - 2 = 3 V, and 3 V divided by 0.02 A is 150 Ω.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_electronics_064",
+      "question": "By De Morgan's theorem, the complement of A AND B equals:",
+      "options": [
+        "NOT A AND NOT B",
+        "NOT A OR NOT B",
+        "A OR B",
+        "NOT A AND B"
+      ],
+      "answer": 1,
+      "explanation": "De Morgan's theorem says NAND equals the OR of the inverted inputs.",
+      "difficulty": "hard"
     }
   ]
 }

@@ -783,6 +783,123 @@
       "answer": 1,
       "explanation": "Lachit Borphukan led the Ahoms to victory over the Mughals at Saraighat on the Brahmaputra.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_141",
+      "question": "Who founded the Mamluk or Slave dynasty of the Delhi Sultanate?",
+      "options": [
+        "Iltutmish",
+        "Qutb-ud-din Aibak",
+        "Balban",
+        "Alauddin Khalji"
+      ],
+      "answer": 1,
+      "explanation": "Qutb-ud-din Aibak founded the dynasty in 1206.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_142",
+      "question": "Who was the first woman ruler of the Delhi Sultanate?",
+      "options": [
+        "Nur Jahan",
+        "Razia Sultana",
+        "Chand Bibi",
+        "Rani Durgavati"
+      ],
+      "answer": 1,
+      "explanation": "Razia Sultana ruled Delhi from 1236 to 1240.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_143",
+      "question": "Which slogan did Gandhi give during the Quit India Movement?",
+      "options": [
+        "Do or Die",
+        "Delhi Chalo",
+        "Jai Jawan Jai Kisan",
+        "Inquilab Zindabad"
+      ],
+      "answer": 0,
+      "explanation": "Gandhi gave the call Do or Die in his August 1942 speech in Bombay.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_history_144",
+      "question": "The Second Battle of Panipat in 1556 was fought between Akbar's forces and whom?",
+      "options": [
+        "Ibrahim Lodi",
+        "Sher Shah Suri",
+        "Rana Sanga",
+        "Hemu"
+      ],
+      "answer": 3,
+      "explanation": "Akbar's forces under Bairam Khan defeated Hemu at Panipat in 1556.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_145",
+      "question": "Who was the first Governor-General of Bengal?",
+      "options": [
+        "Robert Clive",
+        "Lord Cornwallis",
+        "Warren Hastings",
+        "Lord Wellesley"
+      ],
+      "answer": 2,
+      "explanation": "Warren Hastings became Governor-General of Bengal under the Regulating Act of 1773.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_146",
+      "question": "Who wrote the Akbarnama, the official history of Akbar's reign?",
+      "options": [
+        "Faizi",
+        "Badauni",
+        "Abul Fazl",
+        "Birbal"
+      ],
+      "answer": 2,
+      "explanation": "Abul Fazl, one of Akbar's navratnas, wrote the Akbarnama.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_147",
+      "question": "Who founded the Satyashodhak Samaj in 1873?",
+      "options": [
+        "B.R. Ambedkar",
+        "Jyotirao Phule",
+        "Narayana Guru",
+        "Periyar"
+      ],
+      "answer": 1,
+      "explanation": "Jyotirao Phule founded the Satyashodhak Samaj in Pune to fight caste discrimination.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_history_148",
+      "question": "Who coined the slogan 'Inquilab Zindabad'?",
+      "options": [
+        "Hasrat Mohani",
+        "Bhagat Singh",
+        "Muhammad Iqbal",
+        "Chandrashekhar Azad"
+      ],
+      "answer": 0,
+      "explanation": "Maulana Hasrat Mohani coined it in 1921, and Bhagat Singh later popularised it.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_history_149",
+      "question": "Who founded the Asiatic Society in Calcutta in 1784?",
+      "options": [
+        "James Prinsep",
+        "Max Mueller",
+        "Charles Wilkins",
+        "William Jones"
+      ],
+      "answer": 3,
+      "explanation": "Sir William Jones founded the Asiatic Society to promote Oriental studies.",
+      "difficulty": "hard"
     }
   ]
 }

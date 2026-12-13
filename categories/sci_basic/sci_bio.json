@@ -3110,6 +3110,253 @@
       "answer": 1,
       "explanation": "One amino acid change: glutamate to valine.",
       "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_216",
+      "question": "Which organ pumps blood around the human body?",
+      "options": [
+        "Heart",
+        "Liver",
+        "Lungs",
+        "Kidney"
+      ],
+      "answer": 0,
+      "explanation": "The heart pumps blood through the arteries and veins of the circulatory system.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_217",
+      "question": "Which part of a plant mainly absorbs water from the soil?",
+      "options": [
+        "Leaves",
+        "Roots",
+        "Flowers",
+        "Stem"
+      ],
+      "answer": 1,
+      "explanation": "Root hairs greatly increase the surface area for absorbing water and minerals.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_218",
+      "question": "Frogs belong to which group of animals?",
+      "options": [
+        "Reptiles",
+        "Mammals",
+        "Amphibians",
+        "Fish"
+      ],
+      "answer": 2,
+      "explanation": "Amphibians typically live part of their life in water and part on land.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_219",
+      "question": "Which bony structure protects the brain?",
+      "options": [
+        "Skull",
+        "Rib cage",
+        "Spine",
+        "Pelvis"
+      ],
+      "answer": 0,
+      "explanation": "The cranium of the skull encloses and protects the brain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_220",
+      "question": "Which gas do humans breathe out as a waste product of respiration?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "answer": 1,
+      "explanation": "Cellular respiration produces carbon dioxide, which is removed by the lungs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_221",
+      "question": "Which tube carries food from the mouth to the stomach?",
+      "options": [
+        "Trachea",
+        "Small intestine",
+        "Oesophagus",
+        "Ureter"
+      ],
+      "answer": 2,
+      "explanation": "Waves of muscle contraction called peristalsis push food down the oesophagus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_bio_222",
+      "question": "Which blood vessels carry blood back to the heart?",
+      "options": [
+        "Arteries",
+        "Arterioles",
+        "Capillaries",
+        "Veins"
+      ],
+      "answer": 3,
+      "explanation": "Veins return blood to the heart and many contain valves to stop backflow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_223",
+      "question": "How many daughter cells does meiosis of one cell produce?",
+      "options": [
+        "4",
+        "2",
+        "8",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Meiosis has two divisions and gives four haploid daughter cells.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_224",
+      "question": "How many chromosomes are in a normal human sperm or egg cell?",
+      "options": [
+        "46",
+        "23",
+        "22",
+        "92"
+      ],
+      "answer": 1,
+      "explanation": "Gametes are haploid, carrying one set of 23 chromosomes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_225",
+      "question": "Which part of a flower produces pollen?",
+      "options": [
+        "Stigma",
+        "Ovary",
+        "Anther",
+        "Sepal"
+      ],
+      "answer": 2,
+      "explanation": "The anther sits on the filament and together they form the stamen.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_226",
+      "question": "Deficiency of vitamin D in children causes which disease?",
+      "options": [
+        "Scurvy",
+        "Beriberi",
+        "Pellagra",
+        "Rickets"
+      ],
+      "answer": 3,
+      "explanation": "Without vitamin D, bones cannot mineralise properly and become soft and bent.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_227",
+      "question": "Which tissue connects a muscle to a bone?",
+      "options": [
+        "Tendon",
+        "Ligament",
+        "Cartilage",
+        "Synovial membrane"
+      ],
+      "answer": 0,
+      "explanation": "Tendons attach muscle to bone, while ligaments join bone to bone.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_228",
+      "question": "Which protein is the main component of hair and nails?",
+      "options": [
+        "Collagen",
+        "Keratin",
+        "Elastin",
+        "Myosin"
+      ],
+      "answer": 1,
+      "explanation": "Keratin is a tough fibrous protein that also forms the outer layer of skin.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_229",
+      "question": "The knee is an example of which type of joint?",
+      "options": [
+        "Ball and socket joint",
+        "Pivot joint",
+        "Hinge joint",
+        "Gliding joint"
+      ],
+      "answer": 2,
+      "explanation": "Like a door hinge, the knee mainly allows bending and straightening.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_bio_230",
+      "question": "Which cells of the pancreas secrete glucagon?",
+      "options": [
+        "Beta cells",
+        "Delta cells",
+        "Acinar cells",
+        "Alpha cells"
+      ],
+      "answer": 3,
+      "explanation": "Alpha cells in the islets of Langerhans release glucagon to raise blood sugar.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_231",
+      "question": "In the kidney, ultrafiltration of blood takes place in the?",
+      "options": [
+        "Glomerulus",
+        "Loop of Henle",
+        "Collecting duct",
+        "Distal tubule"
+      ],
+      "answer": 0,
+      "explanation": "High pressure in the glomerular capillaries forces fluid into Bowman's capsule.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_232",
+      "question": "Which enzyme unwinds the DNA double helix during replication?",
+      "options": [
+        "Ligase",
+        "Helicase",
+        "Primase",
+        "DNA polymerase I"
+      ],
+      "answer": 1,
+      "explanation": "Helicase breaks the hydrogen bonds between base pairs to open the replication fork.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_233",
+      "question": "Which bone cells break down bone tissue?",
+      "options": [
+        "Osteoblasts",
+        "Osteocytes",
+        "Osteoclasts",
+        "Chondrocytes"
+      ],
+      "answer": 2,
+      "explanation": "Osteoclasts resorb bone, while osteoblasts build new bone.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_bio_234",
+      "question": "A surge of which hormone triggers ovulation?",
+      "options": [
+        "Progesterone",
+        "Prolactin",
+        "Oxytocin",
+        "Luteinising hormone"
+      ],
+      "answer": 3,
+      "explanation": "A mid-cycle LH surge from the pituitary causes the mature follicle to release an egg.",
+      "difficulty": "hard"
     }
   ]
 }

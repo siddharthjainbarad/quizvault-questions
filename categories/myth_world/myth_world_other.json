@@ -575,6 +575,461 @@
       "answer": 0,
       "explanation": "Huitzilopochtli led the Mexica to found their capital Tenochtitlan.",
       "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_145",
+      "question": "In Norse mythology, who is the god of thunder?",
+      "options": [
+        "Odin",
+        "Tyr",
+        "Baldur",
+        "Thor"
+      ],
+      "answer": 3,
+      "explanation": "Thursday is named after Thor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_146",
+      "question": "What is the name of King Arthur's legendary castle and court?",
+      "options": [
+        "Camelot",
+        "Avalon",
+        "Tintagel",
+        "Lyonesse"
+      ],
+      "answer": 0,
+      "explanation": "Camelot is first named in a poem by Chretien de Troyes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_147",
+      "question": "Which mythical horse-like creature has a single horn on its forehead?",
+      "options": [
+        "Pegasus",
+        "Unicorn",
+        "Kelpie",
+        "Hippogriff"
+      ],
+      "answer": 1,
+      "explanation": "The unicorn is the national animal of Scotland.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_148",
+      "question": "Which sacred cup did King Arthur's knights go on a quest to find?",
+      "options": [
+        "The Golden Fleece",
+        "The Ark",
+        "The Holy Grail",
+        "The Philosopher's Stone"
+      ],
+      "answer": 2,
+      "explanation": "Sir Galahad is the knight who finally achieves the Grail.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_149",
+      "question": "What were the Norse warrior maidens who chose which soldiers died in battle?",
+      "options": [
+        "Norns",
+        "Dryads",
+        "Sirens",
+        "Valkyries"
+      ],
+      "answer": 3,
+      "explanation": "Their name means choosers of the slain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_150",
+      "question": "In English legend, which forest was the home of Robin Hood?",
+      "options": [
+        "Sherwood Forest",
+        "Epping Forest",
+        "Black Forest",
+        "New Forest"
+      ],
+      "answer": 0,
+      "explanation": "Sherwood Forest is in Nottinghamshire.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_151",
+      "question": "Which hero of an Old English epic poem slays the monster Grendel?",
+      "options": [
+        "Siegfried",
+        "Beowulf",
+        "Roland",
+        "Gawain"
+      ],
+      "answer": 1,
+      "explanation": "Beowulf tears off Grendel's arm in a hand-to-hand fight.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_152",
+      "question": "In folklore, which metal is said to be deadly to werewolves?",
+      "options": [
+        "Iron",
+        "Gold",
+        "Silver",
+        "Copper"
+      ],
+      "answer": 2,
+      "explanation": "Silver bullets became the classic werewolf weapon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_153",
+      "question": "In Irish folklore, which female spirit wails to warn of an approaching death?",
+      "options": [
+        "Selkie",
+        "Leprechaun",
+        "Pooka",
+        "Banshee"
+      ],
+      "answer": 3,
+      "explanation": "Her name comes from the Irish bean si, woman of the fairy mound.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_154",
+      "question": "In legend, who proved he was the rightful king of Britain by pulling a sword from a stone?",
+      "options": [
+        "Arthur",
+        "Lancelot",
+        "Gawain",
+        "Percival"
+      ],
+      "answer": 0,
+      "explanation": "Arthur was the son of Uther Pendragon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_155",
+      "question": "In Hinduism, which god of the Trimurti is known as the destroyer?",
+      "options": [
+        "Brahma",
+        "Shiva",
+        "Vishnu",
+        "Indra"
+      ],
+      "answer": 1,
+      "explanation": "Brahma creates, Vishnu preserves and Shiva destroys.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_world_other_156",
+      "question": "Which Knight of the Round Table fell in love with Queen Guinevere?",
+      "options": [
+        "Gawain",
+        "Percival",
+        "Lancelot",
+        "Bedivere"
+      ],
+      "answer": 2,
+      "explanation": "Their affair helped bring about the fall of Camelot.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_157",
+      "question": "In the Ramayana, which demon king of Lanka abducts Sita?",
+      "options": [
+        "Kumbhakarna",
+        "Vibhishana",
+        "Indrajit",
+        "Ravana"
+      ],
+      "answer": 3,
+      "explanation": "Ravana is often shown with ten heads.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_158",
+      "question": "Which Norse god was killed by a dart made of mistletoe?",
+      "options": [
+        "Baldur",
+        "Freyr",
+        "Heimdall",
+        "Tyr"
+      ],
+      "answer": 0,
+      "explanation": "Loki tricked the blind god Hod into throwing it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_159",
+      "question": "Which lion-headed Egyptian goddess was associated with war and healing?",
+      "options": [
+        "Hathor",
+        "Sekhmet",
+        "Nephthys",
+        "Maat"
+      ],
+      "answer": 1,
+      "explanation": "Her name means the powerful one.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_160",
+      "question": "In the Chinese novel Journey to the West, what is the name of the Monkey King?",
+      "options": [
+        "Zhu Bajie",
+        "Sha Wujing",
+        "Sun Wukong",
+        "Nezha"
+      ],
+      "answer": 2,
+      "explanation": "Sun Wukong was born from a stone on the Mountain of Flowers and Fruit.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_161",
+      "question": "Who was the Aztec god of rain?",
+      "options": [
+        "Tezcatlipoca",
+        "Xipe Totec",
+        "Mictlantecuhtli",
+        "Tlaloc"
+      ],
+      "answer": 3,
+      "explanation": "Tlaloc shared the Templo Mayor's summit with Huitzilopochtli.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_162",
+      "question": "In Norse mythology, which goddess is the wife of Odin?",
+      "options": [
+        "Frigg",
+        "Sif",
+        "Idun",
+        "Hel"
+      ],
+      "answer": 0,
+      "explanation": "Frigg was the mother of the god Baldur.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_163",
+      "question": "In Jewish folklore, from what material is a golem made?",
+      "options": [
+        "Bronze",
+        "Clay",
+        "Stone",
+        "Wood"
+      ],
+      "answer": 1,
+      "explanation": "The best-known golem story is linked to Rabbi Loew of Prague.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_164",
+      "question": "In the Mahabharata, which archer prince hears the Bhagavad Gita from Krishna?",
+      "options": [
+        "Bhima",
+        "Yudhishthira",
+        "Arjuna",
+        "Karna"
+      ],
+      "answer": 2,
+      "explanation": "Krishna served as Arjuna's charioteer at Kurukshetra.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_165",
+      "question": "In Arthurian legend, which magical figure gave King Arthur the sword Excalibur?",
+      "options": [
+        "Morgan le Fay",
+        "Guinevere",
+        "Igraine",
+        "The Lady of the Lake"
+      ],
+      "answer": 3,
+      "explanation": "Excalibur was thrown back into the lake as Arthur lay dying.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_166",
+      "question": "In Japanese folklore, what kind of animal is a kitsune?",
+      "options": [
+        "A fox",
+        "A raccoon dog",
+        "A cat",
+        "A crane"
+      ],
+      "answer": 0,
+      "explanation": "Kitsune are said to grow extra tails as they age.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_167",
+      "question": "Which Egyptian god had the head of a crocodile?",
+      "options": [
+        "Khnum",
+        "Sobek",
+        "Ptah",
+        "Montu"
+      ],
+      "answer": 1,
+      "explanation": "Sobek's cult centre was at Crocodilopolis in the Faiyum.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_168",
+      "question": "In Arabian folklore, what are spirits made of smokeless fire called?",
+      "options": [
+        "Rakshasas",
+        "Nymphs",
+        "Jinn",
+        "Wraiths"
+      ],
+      "answer": 2,
+      "explanation": "The English word genie comes from jinn.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_169",
+      "question": "Which Chinese goddess lives on the Moon with a jade rabbit?",
+      "options": [
+        "Guanyin",
+        "Nuwa",
+        "Mazu",
+        "Chang'e"
+      ],
+      "answer": 3,
+      "explanation": "China's lunar exploration programme is named after Chang'e.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_170",
+      "question": "In Arthurian legend, who fought King Arthur at the Battle of Camlann?",
+      "options": [
+        "Mordred",
+        "Lancelot",
+        "Kay",
+        "Bors"
+      ],
+      "answer": 0,
+      "explanation": "Arthur and Mordred dealt each other fatal wounds at Camlann.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_world_other_171",
+      "question": "Which Sumerian goddess of love and war was later known as Ishtar?",
+      "options": [
+        "Ninhursag",
+        "Inanna",
+        "Tiamat",
+        "Ereshkigal"
+      ],
+      "answer": 1,
+      "explanation": "Inanna descended to the underworld ruled by her sister Ereshkigal.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_172",
+      "question": "Which Irish hero earned the name Hound of Culann after killing a smith's guard dog?",
+      "options": [
+        "Fionn mac Cumhaill",
+        "Oisin",
+        "Cu Chulainn",
+        "Lugh"
+      ],
+      "answer": 2,
+      "explanation": "He offered to guard Culann's house until a new dog was raised.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_173",
+      "question": "Who was the sun god of the Inca?",
+      "options": [
+        "Viracocha",
+        "Pachamama",
+        "Supay",
+        "Inti"
+      ],
+      "answer": 3,
+      "explanation": "The Inca emperor was believed to descend from Inti.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_174",
+      "question": "Which Norse god was linked to the sea, wind and fishing and was the father of Freyr and Freyja?",
+      "options": [
+        "Njord",
+        "Aegir",
+        "Bragi",
+        "Vidar"
+      ],
+      "answer": 0,
+      "explanation": "Njord lived in a hall by the sea called Noatun.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_175",
+      "question": "Which scarab-headed Egyptian god was said to roll the sun across the sky?",
+      "options": [
+        "Atum",
+        "Khepri",
+        "Shu",
+        "Geb"
+      ],
+      "answer": 1,
+      "explanation": "He was modelled on dung beetles rolling balls of dung.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_176",
+      "question": "What are the names of Odin's two ravens?",
+      "options": [
+        "Geri and Freki",
+        "Skoll and Hati",
+        "Huginn and Muninn",
+        "Arvak and Alsvid"
+      ],
+      "answer": 2,
+      "explanation": "Their names mean thought and memory.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_177",
+      "question": "Which sacred book of the K'iche' Maya tells their creation story and the tale of the Hero Twins?",
+      "options": [
+        "Kojiki",
+        "Rig Veda",
+        "Enuma Elish",
+        "Popol Vuh"
+      ],
+      "answer": 3,
+      "explanation": "The Hero Twins are named Hunahpu and Xbalanque.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_178",
+      "question": "What is the name of the bull that serves as the mount of the Hindu god Shiva?",
+      "options": [
+        "Nandi",
+        "Airavata",
+        "Uchchaihshravas",
+        "Kamadhenu"
+      ],
+      "answer": 0,
+      "explanation": "Statues of Nandi often face Shiva's shrine in temples.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_world_other_179",
+      "question": "Which Egyptian goddess of the sky arched her body over the earth?",
+      "options": [
+        "Tefnut",
+        "Nut",
+        "Hathor",
+        "Neith"
+      ],
+      "answer": 1,
+      "explanation": "Nut was said to swallow the sun each evening and birth it each morning.",
+      "difficulty": "hard"
     }
   ]
 }

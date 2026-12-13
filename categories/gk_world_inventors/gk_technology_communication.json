@@ -393,6 +393,136 @@
       "answer": 2,
       "explanation": "Motorola's Martin Cooper made the call on a DynaTAC prototype in New York.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_technology_communication_003",
+      "question": "Who invented the raised-dot reading and writing system for blind people?",
+      "options": [
+        "Valentin Hauy",
+        "Louis Braille",
+        "Helen Keller",
+        "Samuel Morse"
+      ],
+      "answer": 1,
+      "explanation": "Braille, blind from childhood, published his system in 1829.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_technology_communication_004",
+      "question": "Which inventor founded the Kodak company and popularised roll-film cameras?",
+      "options": [
+        "George Eastman",
+        "Thomas Edison",
+        "Edwin Land",
+        "Louis Daguerre"
+      ],
+      "answer": 0,
+      "explanation": "The first Kodak camera went on sale in 1888.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_technology_communication_005",
+      "question": "The daguerreotype, an early photographic process, is named after which inventor?",
+      "options": [
+        "Louis Daguerre",
+        "Nicephore Niepce",
+        "William Fox Talbot",
+        "George Eastman"
+      ],
+      "answer": 0,
+      "explanation": "The daguerreotype process was made public in 1839.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_technology_communication_006",
+      "question": "Which French inventor took the oldest surviving camera photograph around 1826?",
+      "options": [
+        "Louis Daguerre",
+        "Auguste Lumiere",
+        "Gaspard-Felix Nadar",
+        "Nicephore Niepce"
+      ],
+      "answer": 3,
+      "explanation": "His picture shows the view from a window at Le Gras.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_technology_communication_007",
+      "question": "Who designed the QWERTY keyboard layout for an early typewriter?",
+      "options": [
+        "August Dvorak",
+        "Thomas Edison",
+        "Christopher Latham Sholes",
+        "Herman Hollerith"
+      ],
+      "answer": 2,
+      "explanation": "The layout appeared on the Sholes and Glidden typewriter.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_technology_communication_008",
+      "question": "Which Hungarian-born inventor patented the modern ballpoint pen in 1938?",
+      "options": [
+        "Lewis Waterman",
+        "Laszlo Biro",
+        "Marcel Bich",
+        "Erno Rubik"
+      ],
+      "answer": 1,
+      "explanation": "In Britain, ballpoint pens are still often called biros.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_technology_communication_009",
+      "question": "Who invented the Polaroid instant camera?",
+      "options": [
+        "George Eastman",
+        "Edwin Land",
+        "Steven Sasson",
+        "Oskar Barnack"
+      ],
+      "answer": 1,
+      "explanation": "Land first showed instant photography in 1947.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_technology_communication_010",
+      "question": "Who invented the gramophone, which played sound from flat discs?",
+      "options": [
+        "Emile Berliner",
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Eldridge Johnson"
+      ],
+      "answer": 0,
+      "explanation": "Berliner patented the gramophone in 1887.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_technology_communication_011",
+      "question": "Which two inventors patented the barcode in 1952?",
+      "options": [
+        "Hewlett and Packard",
+        "Kahn and Cerf",
+        "Bardeen and Brattain",
+        "Woodland and Silver"
+      ],
+      "answer": 3,
+      "explanation": "Norman Joseph Woodland based the idea on Morse code.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_technology_communication_012",
+      "question": "Who coined the term hypertext in the 1960s?",
+      "options": [
+        "Vannevar Bush",
+        "Douglas Engelbart",
+        "Ted Nelson",
+        "Tim Berners-Lee"
+      ],
+      "answer": 2,
+      "explanation": "Nelson also started Project Xanadu, a hypertext system.",
+      "difficulty": "hard"
     }
   ]
 }

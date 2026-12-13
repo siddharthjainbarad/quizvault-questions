@@ -640,6 +640,461 @@
       "answer": 1,
       "explanation": "Hakarl is Icelandic and is made from Greenland shark.",
       "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_150",
+      "question": "Sauerkraut is made from which finely cut, fermented vegetable?",
+      "options": [
+        "Cabbage",
+        "Cucumber",
+        "Turnip",
+        "Carrot"
+      ],
+      "answer": 0,
+      "explanation": "Sauerkraut is cabbage fermented by lactic acid bacteria.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_151",
+      "question": "Risotto is a creamy Italian dish made mainly from which ingredient?",
+      "options": [
+        "Pasta",
+        "Rice",
+        "Polenta",
+        "Barley"
+      ],
+      "answer": 1,
+      "explanation": "Risotto uses starchy short-grain rice such as Arborio.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_152",
+      "question": "Churros, fried dough sticks often dipped in hot chocolate, are most associated with which country?",
+      "options": [
+        "Italy",
+        "Greece",
+        "Spain",
+        "Brazil"
+      ],
+      "answer": 2,
+      "explanation": "Churros are a classic Spanish breakfast treat.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_153",
+      "question": "What is the dried seaweed used to wrap sushi rolls called?",
+      "options": [
+        "Kombu",
+        "Wakame",
+        "Hijiki",
+        "Nori"
+      ],
+      "answer": 3,
+      "explanation": "Nori is made from pressed and dried red algae sheets.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_154",
+      "question": "Naan is a flatbread traditionally baked in which kind of clay oven?",
+      "options": [
+        "Tandoor",
+        "Kiln",
+        "Hearth",
+        "Pizza oven"
+      ],
+      "answer": 0,
+      "explanation": "Naan dough is slapped onto the hot inner wall of a tandoor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_155",
+      "question": "Tzatziki is a Greek dip made from yogurt, garlic and which vegetable?",
+      "options": [
+        "Aubergine",
+        "Cucumber",
+        "Spinach",
+        "Red pepper"
+      ],
+      "answer": 1,
+      "explanation": "Grated cucumber gives tzatziki its fresh flavour.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_156",
+      "question": "Bibimbap, a bowl of rice topped with vegetables and an egg, comes from which country?",
+      "options": [
+        "Japan",
+        "Vietnam",
+        "South Korea",
+        "Thailand"
+      ],
+      "answer": 2,
+      "explanation": "Bibimbap means mixed rice in Korean.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_157",
+      "question": "What are the small savoury snacks served in Spanish bars called?",
+      "options": [
+        "Mezze",
+        "Antipasti",
+        "Dim sum",
+        "Tapas"
+      ],
+      "answer": 3,
+      "explanation": "Tapas are small plates shared with drinks in Spain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_158",
+      "question": "Pastel de nata, a custard tart with flaky pastry, comes from which country?",
+      "options": [
+        "Portugal",
+        "France",
+        "Belgium",
+        "Mexico"
+      ],
+      "answer": 0,
+      "explanation": "The tarts were first made by monks in Belem, Lisbon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_159",
+      "question": "Black Forest gateau is layered with cream and which fruit?",
+      "options": [
+        "Strawberries",
+        "Cherries",
+        "Raspberries",
+        "Apricots"
+      ],
+      "answer": 1,
+      "explanation": "The German cake uses cherries and cherry brandy called kirsch.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_160",
+      "question": "Eggs Benedict is traditionally topped with which sauce?",
+      "options": [
+        "Bechamel",
+        "Pesto",
+        "Hollandaise",
+        "Marinara"
+      ],
+      "answer": 2,
+      "explanation": "Hollandaise is an emulsion of egg yolks, butter and lemon juice.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_161",
+      "question": "Spanish tortilla is a thick omelette made with eggs and which main ingredient?",
+      "options": [
+        "Rice",
+        "Spinach",
+        "Chorizo",
+        "Potato"
+      ],
+      "answer": 3,
+      "explanation": "Tortilla espanola is made with potatoes and often onion.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_162",
+      "question": "Panettone, a sweet Italian bread loaf, is traditionally eaten at which holiday?",
+      "options": [
+        "Christmas",
+        "Easter",
+        "Halloween",
+        "Diwali"
+      ],
+      "answer": 0,
+      "explanation": "Panettone from Milan is a Christmas and New Year favourite.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_cuisines_163",
+      "question": "Which Italian pasta's name means 'little tongues'?",
+      "options": [
+        "Fusilli",
+        "Linguine",
+        "Penne",
+        "Farfalle"
+      ],
+      "answer": 1,
+      "explanation": "Linguine are flat, narrow ribbons of pasta.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_164",
+      "question": "The meringue dessert pavlova is named after a famous what?",
+      "options": [
+        "Opera singer",
+        "Painter",
+        "Ballerina",
+        "Queen"
+      ],
+      "answer": 2,
+      "explanation": "It honours the Russian ballerina Anna Pavlova.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_165",
+      "question": "Kung Pao chicken is a classic of which Chinese regional cuisine?",
+      "options": [
+        "Cantonese",
+        "Shandong",
+        "Fujian",
+        "Sichuan"
+      ],
+      "answer": 3,
+      "explanation": "It is spiced with Sichuan peppercorns and dried chillies.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_166",
+      "question": "Mole poblano, a rich Mexican sauce, notably contains which ingredient?",
+      "options": [
+        "Chocolate",
+        "Coconut",
+        "Honey",
+        "Coffee"
+      ],
+      "answer": 0,
+      "explanation": "Mole poblano blends chillies, spices and chocolate.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_167",
+      "question": "Ratatouille, a stewed vegetable dish, comes from which French region?",
+      "options": [
+        "Normandy",
+        "Provence",
+        "Alsace",
+        "Brittany"
+      ],
+      "answer": 1,
+      "explanation": "Ratatouille originated around Nice in Provence.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_168",
+      "question": "Bouillabaisse is a traditional fish stew from which French port city?",
+      "options": [
+        "Bordeaux",
+        "Calais",
+        "Marseille",
+        "Le Havre"
+      ],
+      "answer": 2,
+      "explanation": "Bouillabaisse was first made by Marseille fishermen.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_169",
+      "question": "Arepas, griddled cornmeal cakes, are a staple of Venezuela and which other country?",
+      "options": [
+        "Chile",
+        "Cuba",
+        "Spain",
+        "Colombia"
+      ],
+      "answer": 3,
+      "explanation": "Arepas are eaten daily in both Venezuela and Colombia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_170",
+      "question": "Gumbo, a thick stew often made with okra, is a classic of which US state?",
+      "options": [
+        "Louisiana",
+        "Texas",
+        "Maine",
+        "Nevada"
+      ],
+      "answer": 0,
+      "explanation": "Gumbo is the official state cuisine of Louisiana.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_171",
+      "question": "A dosa is a thin crepe made from a fermented batter of rice and what?",
+      "options": [
+        "Wheat",
+        "Lentils",
+        "Coconut",
+        "Potato"
+      ],
+      "answer": 1,
+      "explanation": "Dosa batter is rice ground with urad dal, a black lentil.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_172",
+      "question": "Vada pav, a spiced potato fritter in a bun, is a famous street food of which Indian city?",
+      "options": [
+        "Kolkata",
+        "Chennai",
+        "Mumbai",
+        "Delhi"
+      ],
+      "answer": 2,
+      "explanation": "Vada pav is often called the Mumbai burger.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_173",
+      "question": "Sachertorte, a chocolate cake with apricot jam, comes from which city?",
+      "options": [
+        "Paris",
+        "Zurich",
+        "Prague",
+        "Vienna"
+      ],
+      "answer": 3,
+      "explanation": "It was created in Vienna by Franz Sacher in 1832.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_174",
+      "question": "Tonkatsu is a Japanese breaded and deep-fried cutlet of which meat?",
+      "options": [
+        "Pork",
+        "Chicken",
+        "Beef",
+        "Duck"
+      ],
+      "answer": 0,
+      "explanation": "Ton means pork and katsu means cutlet in Japanese.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_175",
+      "question": "Tagine, a slow-cooked stew named after its cone-lidded clay pot, is most associated with which country?",
+      "options": [
+        "Turkey",
+        "Morocco",
+        "Greece",
+        "Lebanon"
+      ],
+      "answer": 1,
+      "explanation": "The tagine is a centrepiece of Moroccan cooking.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_176",
+      "question": "The Vietnamese banh mi sandwich is served in which type of bread?",
+      "options": [
+        "Naan",
+        "Pita",
+        "Baguette",
+        "Bagel"
+      ],
+      "answer": 2,
+      "explanation": "The baguette arrived in Vietnam during French rule.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_177",
+      "question": "Smorrebrod, an open-faced sandwich on rye bread, is a classic of which country?",
+      "options": [
+        "Netherlands",
+        "Poland",
+        "Austria",
+        "Denmark"
+      ],
+      "answer": 3,
+      "explanation": "Smorrebrod is a traditional Danish lunch.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_cuisines_178",
+      "question": "Traditional Roman spaghetti carbonara uses which cured pork?",
+      "options": [
+        "Guanciale",
+        "Chorizo",
+        "Prosciutto",
+        "Salami"
+      ],
+      "answer": 0,
+      "explanation": "Guanciale is cured pork cheek.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_179",
+      "question": "Japanese dashi stock is classically made from kombu seaweed and what?",
+      "options": [
+        "Miso paste",
+        "Bonito flakes",
+        "Shiitake stems",
+        "Soy sauce"
+      ],
+      "answer": 1,
+      "explanation": "The flakes, called katsuobushi, are dried and smoked skipjack tuna.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_180",
+      "question": "The pupusa, a thick corn tortilla stuffed with fillings, is the national dish of which country?",
+      "options": [
+        "Bolivia",
+        "Cuba",
+        "El Salvador",
+        "Ecuador"
+      ],
+      "answer": 2,
+      "explanation": "El Salvador even has a National Pupusa Day.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_181",
+      "question": "Plov, a rice pilaf with lamb and carrots, is the national dish of which Central Asian country?",
+      "options": [
+        "Mongolia",
+        "Armenia",
+        "Afghanistan",
+        "Uzbekistan"
+      ],
+      "answer": 3,
+      "explanation": "Uzbek plov is cooked in a large cast-iron pot called a kazan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_182",
+      "question": "Xiaolongbao, steamed dumplings filled with soup, are most associated with which city?",
+      "options": [
+        "Shanghai",
+        "Beijing",
+        "Chengdu",
+        "Xian"
+      ],
+      "answer": 0,
+      "explanation": "They originated in Nanxiang, a town now part of Shanghai.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_183",
+      "question": "Som tam, a spicy Thai salad, is made mainly from which shredded unripe fruit?",
+      "options": [
+        "Mango",
+        "Papaya",
+        "Jackfruit",
+        "Pineapple"
+      ],
+      "answer": 1,
+      "explanation": "Green papaya is pounded in a mortar with chilli and lime.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_cuisines_184",
+      "question": "Nasi lemak, rice cooked in coconut milk, is considered the national dish of which country?",
+      "options": [
+        "Vietnam",
+        "Philippines",
+        "Malaysia",
+        "Thailand"
+      ],
+      "answer": 2,
+      "explanation": "It is served with sambal, anchovies, peanuts and egg.",
+      "difficulty": "hard"
     }
   ]
 }

@@ -718,6 +718,123 @@
       "answer": 2,
       "explanation": "The Palghat Gap connects Palakkad in Kerala with Coimbatore in Tamil Nadu.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_geography_136",
+      "question": "Which Indian state is known as the 'Land of the Rising Sun'?",
+      "options": [
+        "Arunachal Pradesh",
+        "Assam",
+        "Sikkim",
+        "Nagaland"
+      ],
+      "answer": 0,
+      "explanation": "Arunachal Pradesh, in the far northeast, is among the first places in India to see sunrise.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_137",
+      "question": "The Indian portion of Pangong Tso lake lies in which Union Territory?",
+      "options": [
+        "Jammu and Kashmir",
+        "Lakshadweep",
+        "Andaman and Nicobar Islands",
+        "Ladakh"
+      ],
+      "answer": 3,
+      "explanation": "Pangong Tso is a high-altitude lake in eastern Ladakh.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_138",
+      "question": "The Kaveri river flows into which body of water?",
+      "options": [
+        "Arabian Sea",
+        "Gulf of Khambhat",
+        "Gulf of Kutch",
+        "Bay of Bengal"
+      ],
+      "answer": 3,
+      "explanation": "The Kaveri rises in Karnataka and drains into the Bay of Bengal in Tamil Nadu.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_geography_139",
+      "question": "Majuli, a large river island, lies in which river?",
+      "options": [
+        "Ganga",
+        "Godavari",
+        "Brahmaputra",
+        "Mahanadi"
+      ],
+      "answer": 2,
+      "explanation": "Majuli in Assam lies in the Brahmaputra.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_140",
+      "question": "Which Indian state is bordered by Bangladesh on three sides?",
+      "options": [
+        "Meghalaya",
+        "Tripura",
+        "Mizoram",
+        "Assam"
+      ],
+      "answer": 1,
+      "explanation": "Bangladesh borders Tripura on the north, west and south.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_141",
+      "question": "Doddabetta is the highest peak of which hill range?",
+      "options": [
+        "Nilgiri Hills",
+        "Cardamom Hills",
+        "Anamalai Hills",
+        "Palani Hills"
+      ],
+      "answer": 0,
+      "explanation": "Doddabetta near Ooty is the highest point of the Nilgiris.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_142",
+      "question": "The Radcliffe Line forms India's border with which two countries?",
+      "options": [
+        "Pakistan and Bangladesh",
+        "China and Nepal",
+        "Nepal and Bhutan",
+        "Pakistan and China"
+      ],
+      "answer": 0,
+      "explanation": "The Radcliffe Line was drawn in 1947 to partition Punjab and Bengal.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_geography_143",
+      "question": "The Narmada flows west through a rift valley between which two ranges?",
+      "options": [
+        "Aravalli and Vindhya",
+        "Satpura and Ajanta",
+        "Aravalli and Satpura",
+        "Vindhya and Satpura"
+      ],
+      "answer": 3,
+      "explanation": "The Narmada flows between the Vindhyas to the north and the Satpuras to the south.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_geography_144",
+      "question": "Which channel separates Minicoy Island from the rest of Lakshadweep?",
+      "options": [
+        "Eight Degree Channel",
+        "Ten Degree Channel",
+        "Nine Degree Channel",
+        "Coco Channel"
+      ],
+      "answer": 2,
+      "explanation": "The Nine Degree Channel lies between Minicoy and the main Lakshadweep islands.",
+      "difficulty": "hard"
     }
   ]
 }

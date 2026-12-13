@@ -354,6 +354,175 @@
       "answer": 3,
       "explanation": "Bhavabhuti's Uttararamacharita dramatises the later life of Rama.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_classical_literature_123",
+      "question": "Who wrote the Sanskrit epic poem 'Raghuvamsha'?",
+      "options": [
+        "Kalidasa",
+        "Bhasa",
+        "Bharavi",
+        "Magha"
+      ],
+      "answer": 0,
+      "explanation": "Kalidasa's 'Raghuvamsha' traces the dynasty of Raghu, the line of Lord Rama.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_classical_literature_124",
+      "question": "Who wrote the 'Kamasutra'?",
+      "options": [
+        "Chanakya",
+        "Patanjali",
+        "Panini",
+        "Vatsyayana"
+      ],
+      "answer": 3,
+      "explanation": "The 'Kamasutra' is an ancient Sanskrit text attributed to the sage Vatsyayana.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_classical_literature_125",
+      "question": "The 'Bhagavad Gita' forms part of which epic?",
+      "options": [
+        "Ramayana",
+        "Raghuvamsha",
+        "Mahabharata",
+        "Silappatikaram"
+      ],
+      "answer": 2,
+      "explanation": "The Gita is found in the Bhishma Parva of the Mahabharata.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_classical_literature_126",
+      "question": "How many parvas, or books, make up the 'Mahabharata'?",
+      "options": [
+        "12",
+        "18",
+        "24",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "The Mahabharata is divided into 18 parvas.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_classical_literature_127",
+      "question": "Who wrote the Sanskrit play 'Swapnavasavadatta'?",
+      "options": [
+        "Kalidasa",
+        "Bhasa",
+        "Shudraka",
+        "Bhavabhuti"
+      ],
+      "answer": 1,
+      "explanation": "'Swapnavasavadatta' by Bhasa tells of King Udayana and Queen Vasavadatta.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_128",
+      "question": "Which king is credited with the Sanskrit plays 'Ratnavali' and 'Nagananda'?",
+      "options": [
+        "Harshavardhana",
+        "Samudragupta",
+        "Krishnadevaraya",
+        "Bhoja"
+      ],
+      "answer": 0,
+      "explanation": "Harshavardhana of Kannauj wrote Ratnavali, Priyadarshika and Nagananda.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_129",
+      "question": "Who compiled the Sanskrit thesaurus 'Amarakosha'?",
+      "options": [
+        "Panini",
+        "Hemachandra",
+        "Halayudha",
+        "Amarasimha"
+      ],
+      "answer": 3,
+      "explanation": "The 'Amarakosha' of Amarasimha is a classic Sanskrit lexicon in verse.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_130",
+      "question": "Kalidasa's 'Kumarasambhava' is about the birth of which deity?",
+      "options": [
+        "Ganesha",
+        "Hanuman",
+        "Kartikeya",
+        "Krishna"
+      ],
+      "answer": 2,
+      "explanation": "Kumarasambhava means the birth of Kumara, another name of Kartikeya.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_131",
+      "question": "Which Kalidasa poem describes the six seasons of the year?",
+      "options": [
+        "Meghaduta",
+        "Raghuvamsha",
+        "Ritusamhara",
+        "Kumarasambhava"
+      ],
+      "answer": 2,
+      "explanation": "'Ritusamhara' has six cantos, one for each season.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_132",
+      "question": "Who wrote the 'Hitopadesha', a collection of Sanskrit fables?",
+      "options": [
+        "Somadeva",
+        "Narayana Pandit",
+        "Kshemendra",
+        "Dandin"
+      ],
+      "answer": 1,
+      "explanation": "Narayana Pandit wrote the Hitopadesha, drawing heavily on the Panchatantra.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_classical_literature_133",
+      "question": "Who wrote the Tamil epic 'Manimekalai'?",
+      "options": [
+        "Seethalai Sattanar",
+        "Ilango Adigal",
+        "Thiruvalluvar",
+        "Kambar"
+      ],
+      "answer": 0,
+      "explanation": "Seethalai Sattanar's 'Manimekalai' is a sequel to Silappatikaram.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_classical_literature_134",
+      "question": "Who wrote the Sanskrit play 'Malatimadhava'?",
+      "options": [
+        "Kalidasa",
+        "Shudraka",
+        "Vishakhadatta",
+        "Bhavabhuti"
+      ],
+      "answer": 3,
+      "explanation": "Bhavabhuti wrote Malatimadhava, Mahaviracharita and Uttararamacharita.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_classical_literature_135",
+      "question": "Who wrote 'Vikramankadevacharita', a biography of a Chalukya king?",
+      "options": [
+        "Kalhana",
+        "Banabhatta",
+        "Jayadeva",
+        "Bilhana"
+      ],
+      "answer": 3,
+      "explanation": "Bilhana wrote it about Vikramaditya VI of the Western Chalukyas.",
+      "difficulty": "hard"
     }
   ]
 }

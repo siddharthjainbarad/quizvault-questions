@@ -1752,6 +1752,182 @@
       "answer": 1,
       "explanation": "Sea turtles use magnetic inclination and intensity to create a 'magnetic map' with pinpoint accuracy to specific beaches after decades at sea, more sophisticated than monarch navigation.",
       "difficulty": "hard"
+    },
+    {
+      "id": "animals_face_off_001",
+      "question": "Which is heavier: an African elephant or a hippopotamus?",
+      "options": [
+        "African elephant",
+        "Hippopotamus"
+      ],
+      "answer": 0,
+      "explanation": "An adult African elephant can weigh about 6 tonnes, roughly twice a large hippo.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_face_off_002",
+      "question": "Which has more legs: a lobster or a beetle?",
+      "options": [
+        "Beetle",
+        "Lobster"
+      ],
+      "answer": 1,
+      "explanation": "Lobsters are decapods with 10 legs, while beetles, like all insects, have 6.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_face_off_003",
+      "question": "Which is the larger bird: an ostrich or an emu?",
+      "options": [
+        "Ostrich",
+        "Emu"
+      ],
+      "answer": 0,
+      "explanation": "The ostrich is the largest living bird, standing up to about 2.7 metres tall.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_face_off_004",
+      "question": "Which great ape is larger: a gorilla or a chimpanzee?",
+      "options": [
+        "Chimpanzee",
+        "Gorilla"
+      ],
+      "answer": 1,
+      "explanation": "Gorillas are the largest living primates; males can weigh over 150 kg.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_face_off_005",
+      "question": "Which lizard is larger: a Komodo dragon or a green iguana?",
+      "options": [
+        "Komodo dragon",
+        "Green iguana"
+      ],
+      "answer": 0,
+      "explanation": "The Komodo dragon is the largest living lizard, reaching about 3 metres long.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_face_off_006",
+      "question": "Which has more teeth as an adult: a human or a dog?",
+      "options": [
+        "Human",
+        "Dog"
+      ],
+      "answer": 1,
+      "explanation": "Adult dogs have 42 teeth, while adult humans have 32.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_face_off_007",
+      "question": "Which bird has the larger wingspan: an Andean condor or a bald eagle?",
+      "options": [
+        "Andean condor",
+        "Bald eagle"
+      ],
+      "answer": 0,
+      "explanation": "The Andean condor's wingspan can reach about 3.3 metres, far more than a bald eagle's.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_face_off_008",
+      "question": "Which snake can grow longer: a reticulated python or a king cobra?",
+      "options": [
+        "King cobra",
+        "Reticulated python"
+      ],
+      "answer": 1,
+      "explanation": "The reticulated python is the world's longest snake, exceeding 6 metres.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_face_off_009",
+      "question": "Which penguin species is larger: the emperor penguin or the king penguin?",
+      "options": [
+        "Emperor penguin",
+        "King penguin"
+      ],
+      "answer": 0,
+      "explanation": "The emperor penguin is the tallest and heaviest of all penguins.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_face_off_010",
+      "question": "Which rodent is larger: a capybara or a beaver?",
+      "options": [
+        "Beaver",
+        "Capybara"
+      ],
+      "answer": 1,
+      "explanation": "The capybara of South America is the largest living rodent.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_face_off_011",
+      "question": "Which marsupial is larger: the red kangaroo or the eastern grey kangaroo?",
+      "options": [
+        "Eastern grey kangaroo",
+        "Red kangaroo"
+      ],
+      "answer": 1,
+      "explanation": "The red kangaroo is the largest living marsupial.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_face_off_012",
+      "question": "Which crocodile grows larger: the saltwater crocodile or the Nile crocodile?",
+      "options": [
+        "Saltwater crocodile",
+        "Nile crocodile"
+      ],
+      "answer": 0,
+      "explanation": "The saltwater crocodile is the largest living reptile, with males over 6 metres long.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_face_off_013",
+      "question": "Which whale can live longer: a bowhead whale or a blue whale?",
+      "options": [
+        "Blue whale",
+        "Bowhead whale"
+      ],
+      "answer": 1,
+      "explanation": "Bowhead whales can live over 200 years, the longest lifespan of any mammal.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_face_off_014",
+      "question": "Which bird is smaller: the bee hummingbird or the goldcrest?",
+      "options": [
+        "Bee hummingbird",
+        "Goldcrest"
+      ],
+      "answer": 0,
+      "explanation": "The bee hummingbird of Cuba weighs about 2 grams and is the smallest bird in the world.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_face_off_015",
+      "question": "Which flightless bird is heavier: the southern cassowary or the emu?",
+      "options": [
+        "Emu",
+        "Southern cassowary"
+      ],
+      "answer": 1,
+      "explanation": "The southern cassowary is the second-heaviest bird after the ostrich.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_face_off_016",
+      "question": "Which is the largest seal or sea lion: the southern elephant seal or the walrus?",
+      "options": [
+        "Southern elephant seal",
+        "Walrus"
+      ],
+      "answer": 0,
+      "explanation": "Male southern elephant seals can weigh about 4 tonnes, making them the largest pinnipeds.",
+      "difficulty": "hard"
     }
   ]
 }

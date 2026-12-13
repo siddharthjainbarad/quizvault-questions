@@ -601,6 +601,461 @@
       "answer": 2,
       "explanation": "'Zombie' was written by Dolores O'Riordan of The Cranberries.",
       "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_147",
+      "question": "Which artist released the 1982 album 'Thriller'?",
+      "options": [
+        "Prince",
+        "Stevie Wonder",
+        "Lionel Richie",
+        "Michael Jackson"
+      ],
+      "answer": 3,
+      "explanation": "Michael Jackson's 'Thriller' is one of the best-selling albums of all time.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_148",
+      "question": "How many members were in The Beatles?",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "The Beatles were John, Paul, George and Ringo.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_149",
+      "question": "Who sang the 2008 hit 'Single Ladies'?",
+      "options": [
+        "Rihanna",
+        "Beyonce",
+        "Alicia Keys",
+        "Christina Aguilera"
+      ],
+      "answer": 1,
+      "explanation": "'Single Ladies' was a hit from Beyonce's album 'I Am... Sasha Fierce'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_150",
+      "question": "Which singer released the 2014 album '1989'?",
+      "options": [
+        "Katy Perry",
+        "Lorde",
+        "Taylor Swift",
+        "Selena Gomez"
+      ],
+      "answer": 2,
+      "explanation": "Taylor Swift named '1989' after the year she was born.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_151",
+      "question": "'Hips Don't Lie' was a hit for which Colombian singer?",
+      "options": [
+        "Karol G",
+        "Jennifer Lopez",
+        "Gloria Estefan",
+        "Shakira"
+      ],
+      "answer": 3,
+      "explanation": "Shakira released 'Hips Don't Lie' with Wyclef Jean in 2006.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_152",
+      "question": "Harry Styles and Niall Horan were members of which boy band?",
+      "options": [
+        "One Direction",
+        "Take That",
+        "Westlife",
+        "The Wanted"
+      ],
+      "answer": 0,
+      "explanation": "One Direction formed on the UK version of 'The X Factor' in 2010.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_153",
+      "question": "Who sang the 1998 debut single '...Baby One More Time'?",
+      "options": [
+        "Christina Aguilera",
+        "Britney Spears",
+        "Jessica Simpson",
+        "Mandy Moore"
+      ],
+      "answer": 1,
+      "explanation": "It was Britney Spears' debut single and a worldwide number one.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_154",
+      "question": "Which singer is featured on Mark Ronson's hit 'Uptown Funk'?",
+      "options": [
+        "Pharrell Williams",
+        "Justin Timberlake",
+        "Bruno Mars",
+        "Charlie Puth"
+      ],
+      "answer": 2,
+      "explanation": "'Uptown Funk' by Mark Ronson featuring Bruno Mars was released in 2014.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_155",
+      "question": "Which group had a hit with 'Dancing Queen'?",
+      "options": [
+        "Bee Gees",
+        "Boney M",
+        "Roxette",
+        "ABBA"
+      ],
+      "answer": 3,
+      "explanation": "ABBA released 'Dancing Queen' in 1976.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_156",
+      "question": "Which instrument did Ringo Starr play in The Beatles?",
+      "options": [
+        "Drums",
+        "Bass guitar",
+        "Lead guitar",
+        "Keyboards"
+      ],
+      "answer": 0,
+      "explanation": "Ringo Starr was the Beatles' drummer from 1962.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_157",
+      "question": "Which singer released the 2019 hit 'Bad Guy'?",
+      "options": [
+        "Ariana Grande",
+        "Billie Eilish",
+        "Dua Lipa",
+        "Olivia Rodrigo"
+      ],
+      "answer": 1,
+      "explanation": "'Bad Guy' was written by Billie Eilish and her brother Finneas.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_158",
+      "question": "Who sang 'My Heart Will Go On' from the film 'Titanic'?",
+      "options": [
+        "Mariah Carey",
+        "Whitney Houston",
+        "Celine Dion",
+        "Shania Twain"
+      ],
+      "answer": 2,
+      "explanation": "Canadian singer Celine Dion recorded the Oscar-winning song in 1997.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "music_pop_rock_159",
+      "question": "Which band recorded the 1986 hit 'Livin' on a Prayer'?",
+      "options": [
+        "Def Leppard",
+        "Aerosmith",
+        "Europe",
+        "Bon Jovi"
+      ],
+      "answer": 3,
+      "explanation": "'Livin' on a Prayer' appeared on Bon Jovi's album 'Slippery When Wet'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_160",
+      "question": "Thom Yorke is the lead singer of which band?",
+      "options": [
+        "Radiohead",
+        "Muse",
+        "Blur",
+        "Coldplay"
+      ],
+      "answer": 0,
+      "explanation": "Thom Yorke has fronted Radiohead since the band formed in Oxfordshire.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_161",
+      "question": "Who was the lead singer of The Doors?",
+      "options": [
+        "Janis Joplin",
+        "Jim Morrison",
+        "Robert Plant",
+        "Roger Daltrey"
+      ],
+      "answer": 1,
+      "explanation": "Jim Morrison sang with The Doors until his death in 1971.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_162",
+      "question": "Which singer, known as the 'Queen of Soul', had a 1967 hit with 'Respect'?",
+      "options": [
+        "Diana Ross",
+        "Tina Turner",
+        "Aretha Franklin",
+        "Gladys Knight"
+      ],
+      "answer": 2,
+      "explanation": "Aretha Franklin's version of 'Respect' became a signature song.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_163",
+      "question": "Which 1967 Beatles album has a colourful cover crowded with famous faces?",
+      "options": [
+        "Revolver",
+        "Rubber Soul",
+        "Let It Be",
+        "Sgt. Pepper's Lonely Hearts Club Band"
+      ],
+      "answer": 3,
+      "explanation": "The 'Sgt. Pepper' cover shows the band among dozens of cutout celebrities.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_164",
+      "question": "Which band had a 1982 hit with 'Africa'?",
+      "options": [
+        "Toto",
+        "Journey",
+        "Foreigner",
+        "Chicago"
+      ],
+      "answer": 0,
+      "explanation": "'Africa' appeared on Toto's album 'Toto IV'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_165",
+      "question": "Which band recorded the 1981 song 'Don't Stop Believin''?",
+      "options": [
+        "REO Speedwagon",
+        "Journey",
+        "Boston",
+        "Styx"
+      ],
+      "answer": 1,
+      "explanation": "'Don't Stop Believin'' is from Journey's album 'Escape'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_166",
+      "question": "Which singer was known as the 'Godfather of Soul'?",
+      "options": [
+        "Ray Charles",
+        "Marvin Gaye",
+        "James Brown",
+        "Otis Redding"
+      ],
+      "answer": 2,
+      "explanation": "James Brown earned the nickname for his huge influence on soul and funk.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_167",
+      "question": "Who wrote and recorded the 1958 rock and roll classic 'Johnny B. Goode'?",
+      "options": [
+        "Little Richard",
+        "Buddy Holly",
+        "Jerry Lee Lewis",
+        "Chuck Berry"
+      ],
+      "answer": 3,
+      "explanation": "Chuck Berry's 'Johnny B. Goode' is one of rock and roll's defining songs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_168",
+      "question": "Which band released the 1991 song 'Enter Sandman'?",
+      "options": [
+        "Metallica",
+        "Megadeth",
+        "Iron Maiden",
+        "Slayer"
+      ],
+      "answer": 0,
+      "explanation": "'Enter Sandman' opened Metallica's self-titled 1991 album.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_169",
+      "question": "Who was the lead guitarist of Queen?",
+      "options": [
+        "Roger Taylor",
+        "Brian May",
+        "John Deacon",
+        "Jimmy Page"
+      ],
+      "answer": 1,
+      "explanation": "Brian May played lead guitar in Queen, often on his homemade Red Special.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_170",
+      "question": "Ozzy Osbourne first found fame as the singer of which band?",
+      "options": [
+        "Deep Purple",
+        "Judas Priest",
+        "Black Sabbath",
+        "Motorhead"
+      ],
+      "answer": 2,
+      "explanation": "Ozzy Osbourne was Black Sabbath's original singer, from 1968.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_171",
+      "question": "What was the name of Elvis Presley's mansion in Memphis?",
+      "options": [
+        "Neverland",
+        "Paisley Park",
+        "Sun House",
+        "Graceland"
+      ],
+      "answer": 3,
+      "explanation": "Graceland in Memphis, Tennessee, was Elvis Presley's home.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_172",
+      "question": "Which singer was born Robyn Fenty?",
+      "options": [
+        "Rihanna",
+        "Nicki Minaj",
+        "Ciara",
+        "Brandy"
+      ],
+      "answer": 0,
+      "explanation": "Rihanna was born Robyn Rihanna Fenty in Barbados.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "music_pop_rock_173",
+      "question": "What was Bob Dylan's birth name?",
+      "options": [
+        "Robert Dylan Thomas",
+        "Robert Zimmerman",
+        "Bobby Allen",
+        "Robert Johnson"
+      ],
+      "answer": 1,
+      "explanation": "Bob Dylan was born Robert Allen Zimmerman in Minnesota in 1941.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_174",
+      "question": "The 1969 Woodstock festival was held on a farm near which New York town?",
+      "options": [
+        "Woodstock",
+        "Albany",
+        "Bethel",
+        "Saugerties"
+      ],
+      "answer": 2,
+      "explanation": "Woodstock was held on Max Yasgur's dairy farm in Bethel, New York.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_175",
+      "question": "Which was the last studio album The Beatles released?",
+      "options": [
+        "Abbey Road",
+        "The White Album",
+        "Magical Mystery Tour",
+        "Let It Be"
+      ],
+      "answer": 3,
+      "explanation": "'Let It Be' came out in May 1970, after the band had split.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_176",
+      "question": "Who was The Beatles' drummer before Ringo Starr joined?",
+      "options": [
+        "Pete Best",
+        "Stuart Sutcliffe",
+        "Brian Epstein",
+        "Pete Townshend"
+      ],
+      "answer": 0,
+      "explanation": "Pete Best was replaced by Ringo Starr in August 1962.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_177",
+      "question": "What is the real name of the singer Sting?",
+      "options": [
+        "Stewart Copeland",
+        "Gordon Sumner",
+        "Andy Summers",
+        "Neil Tennant"
+      ],
+      "answer": 1,
+      "explanation": "Sting was born Gordon Matthew Thomas Sumner in 1951.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_178",
+      "question": "In which year were the Live Aid concerts held in London and Philadelphia?",
+      "options": [
+        "1982",
+        "1988",
+        "1985",
+        "1990"
+      ],
+      "answer": 2,
+      "explanation": "Live Aid took place on 13 July 1985 to raise money for famine relief in Ethiopia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_179",
+      "question": "Paul McCartney wrote 'Hey Jude' to comfort which person?",
+      "options": [
+        "Sean Lennon",
+        "Linda Eastman",
+        "Jane Asher",
+        "Julian Lennon"
+      ],
+      "answer": 3,
+      "explanation": "McCartney wrote it for John Lennon's son Julian during his parents' divorce.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_180",
+      "question": "Which lyricist has written the words to most of Elton John's songs since 1967?",
+      "options": [
+        "Bernie Taupin",
+        "Gus Dudgeon",
+        "Andrew Lloyd Webber",
+        "Chris Thomas"
+      ],
+      "answer": 0,
+      "explanation": "Bernie Taupin has been Elton John's lyricist since 1967.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "music_pop_rock_181",
+      "question": "Which band released the 1997 song 'Bitter Sweet Symphony'?",
+      "options": [
+        "Pulp",
+        "The Verve",
+        "Suede",
+        "Blur"
+      ],
+      "answer": 1,
+      "explanation": "'Bitter Sweet Symphony' was on The Verve's album 'Urban Hymns'.",
+      "difficulty": "hard"
     }
   ]
 }

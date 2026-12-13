@@ -757,6 +757,84 @@
       "answer": 3,
       "explanation": "In cdecl the caller cleans up, which is what lets C support functions like printf with variable arguments.",
       "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_059",
+      "question": "Which x86 instruction subtracts 1 from a register?",
+      "options": [
+        "DEC",
+        "NEG",
+        "NOT",
+        "SHR"
+      ],
+      "answer": 0,
+      "explanation": "DEC decreases its operand by one, the opposite of INC.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_assembly_060",
+      "question": "Which x86 instruction replaces a value with its two's complement, turning 5 into -5?",
+      "options": [
+        "NOT",
+        "NEG",
+        "SBB",
+        "DEC"
+      ],
+      "answer": 1,
+      "explanation": "NEG subtracts the operand from zero, giving its two's complement negation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_061",
+      "question": "Shifting an unsigned value left by 3 bits with SHL multiplies it by:",
+      "options": [
+        "3",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Each left shift doubles the value, so three shifts multiply it by 2 x 2 x 2 = 8.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_assembly_062",
+      "question": "On 64-bit Linux, which instruction is normally used to make a system call instead of INT 0x80?",
+      "options": [
+        "INT 0x21",
+        "INT 0x2E",
+        "IRET",
+        "SYSCALL"
+      ],
+      "answer": 3,
+      "explanation": "x86-64 Linux programs enter the kernel with the SYSCALL instruction.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_063",
+      "question": "In the x86-64 System V calling convention used on Linux, which register holds the first integer argument?",
+      "options": [
+        "RCX",
+        "RAX",
+        "RDI",
+        "RBX"
+      ],
+      "answer": 2,
+      "explanation": "System V passes the first six integer arguments in RDI, RSI, RDX, RCX, R8 and R9.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_assembly_064",
+      "question": "After MOV AL, 7Fh followed by ADD AL, 1, which of these flags is set?",
+      "options": [
+        "Overflow flag",
+        "Carry flag",
+        "Zero flag",
+        "Direction flag"
+      ],
+      "answer": 0,
+      "explanation": "127 plus 1 gives 80h, which reads as -128 when signed, so the signed result overflowed.",
+      "difficulty": "hard"
     }
   ]
 }

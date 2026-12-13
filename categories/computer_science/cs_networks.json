@@ -757,6 +757,84 @@
       "answer": 0,
       "explanation": "Go-Back-N allows 2 to the n minus 1, which is 8 - 1 = 7.",
       "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_059",
+      "question": "Which protocol does a web browser use to request web pages from a server?",
+      "options": [
+        "HTTP",
+        "SMTP",
+        "ARP",
+        "SNMP"
+      ],
+      "answer": 0,
+      "explanation": "HTTP, the HyperText Transfer Protocol, carries web pages between servers and browsers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_networks_060",
+      "question": "Which port does DNS use by default?",
+      "options": [
+        "25",
+        "53",
+        "67",
+        "110"
+      ],
+      "answer": 1,
+      "explanation": "DNS queries use port 53, mostly over UDP.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_061",
+      "question": "Which protocol lets an email client read mail while keeping messages and folders synced on the server?",
+      "options": [
+        "SMTP",
+        "SNMP",
+        "IMAP",
+        "NTP"
+      ],
+      "answer": 2,
+      "explanation": "IMAP keeps mail on the server so several devices see the same mailbox.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_networks_062",
+      "question": "What is the network address of the host 192.168.10.77/26?",
+      "options": [
+        "192.168.10.0",
+        "192.168.10.76",
+        "192.168.10.128",
+        "192.168.10.64"
+      ],
+      "answer": 3,
+      "explanation": "A /26 splits the last octet into blocks of 64, and 77 falls in the 64 to 127 block.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_063",
+      "question": "In the TCP three-way handshake, the server's reply to the client's first segment has which flags set?",
+      "options": [
+        "SYN only",
+        "ACK only",
+        "SYN and ACK",
+        "FIN and ACK"
+      ],
+      "answer": 2,
+      "explanation": "The handshake runs SYN, then SYN-ACK, then ACK.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_networks_064",
+      "question": "Which DNS record type maps a hostname to an IPv6 address?",
+      "options": [
+        "AAAA",
+        "A",
+        "MX",
+        "CNAME"
+      ],
+      "answer": 0,
+      "explanation": "An A record holds an IPv4 address, while an AAAA record holds an IPv6 address.",
+      "difficulty": "hard"
     }
   ]
 }

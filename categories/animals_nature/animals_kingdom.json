@@ -640,6 +640,461 @@
       "answer": 3,
       "explanation": "King cobras can grow to over 5 metres long.",
       "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_150",
+      "question": "A group of wolves is called a?",
+      "options": [
+        "Pack",
+        "Pride",
+        "Herd",
+        "Colony"
+      ],
+      "answer": 0,
+      "explanation": "Wolves live and hunt together in family groups called packs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_151",
+      "question": "What is a baby goat called?",
+      "options": [
+        "Calf",
+        "Kid",
+        "Foal",
+        "Lamb"
+      ],
+      "answer": 1,
+      "explanation": "Young goats are called kids.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_152",
+      "question": "Which animal is often called the ship of the desert?",
+      "options": [
+        "Horse",
+        "Donkey",
+        "Camel",
+        "Llama"
+      ],
+      "answer": 2,
+      "explanation": "Camels can travel long distances across deserts with little water.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_153",
+      "question": "How many legs does a spider have?",
+      "options": [
+        "6",
+        "10",
+        "12",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Spiders are arachnids, which have eight legs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_154",
+      "question": "What is a young frog called before it grows legs?",
+      "options": [
+        "Tadpole",
+        "Cub",
+        "Larva fish",
+        "Kit"
+      ],
+      "answer": 0,
+      "explanation": "Frogs hatch as tadpoles that live in water and breathe with gills.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_155",
+      "question": "What is a female deer called?",
+      "options": [
+        "Hen",
+        "Doe",
+        "Mare",
+        "Sow"
+      ],
+      "answer": 1,
+      "explanation": "A female deer is a doe and a male is a buck or stag.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_156",
+      "question": "Animals that eat only plants are called?",
+      "options": [
+        "Carnivores",
+        "Omnivores",
+        "Herbivores",
+        "Insectivores"
+      ],
+      "answer": 2,
+      "explanation": "Herbivores such as cows and deer feed only on plants.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_157",
+      "question": "What is a baby bear called?",
+      "options": [
+        "Pup",
+        "Calf",
+        "Foal",
+        "Cub"
+      ],
+      "answer": 3,
+      "explanation": "Bear cubs are usually born during winter denning.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_158",
+      "question": "Animals that are mainly active at night are described as?",
+      "options": [
+        "Nocturnal",
+        "Diurnal",
+        "Dormant",
+        "Migratory"
+      ],
+      "answer": 0,
+      "explanation": "Owls and bats are well-known nocturnal animals.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_159",
+      "question": "What is the largest animal known to have ever lived?",
+      "options": [
+        "Argentinosaurus",
+        "Blue whale",
+        "Whale shark",
+        "African elephant"
+      ],
+      "answer": 1,
+      "explanation": "Blue whales can grow to around 30 metres long.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_160",
+      "question": "What is the change from caterpillar to butterfly called?",
+      "options": [
+        "Photosynthesis",
+        "Hibernation",
+        "Metamorphosis",
+        "Migration"
+      ],
+      "answer": 2,
+      "explanation": "Metamorphosis is a dramatic change in body form during growth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_161",
+      "question": "Which lizard can change colour and move its eyes independently?",
+      "options": [
+        "Gecko",
+        "Iguana",
+        "Monitor lizard",
+        "Chameleon"
+      ],
+      "answer": 3,
+      "explanation": "Each of a chameleon's eyes can swivel separately.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "animals_kingdom_162",
+      "question": "What is the pupa stage of a butterfly called?",
+      "options": [
+        "Chrysalis",
+        "Cocoon",
+        "Nymph",
+        "Larva"
+      ],
+      "answer": 0,
+      "explanation": "A butterfly pupa forms a hard case called a chrysalis.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_163",
+      "question": "Which living bird lays the largest eggs?",
+      "options": [
+        "Emu",
+        "Ostrich",
+        "Albatross",
+        "Cassowary"
+      ],
+      "answer": 1,
+      "explanation": "An ostrich egg can weigh over 1.3 kg.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_164",
+      "question": "What is a male duck called?",
+      "options": [
+        "Gander",
+        "Cob",
+        "Drake",
+        "Rooster"
+      ],
+      "answer": 2,
+      "explanation": "Male ducks are drakes, and females are hens.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_165",
+      "question": "Which is the smallest bird in the world?",
+      "options": [
+        "Goldcrest",
+        "Wren",
+        "Sunbird",
+        "Bee hummingbird"
+      ],
+      "answer": 3,
+      "explanation": "The bee hummingbird of Cuba is only about 5 to 6 cm long.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_166",
+      "question": "Which marsupial is famous for producing cube-shaped droppings?",
+      "options": [
+        "Wombat",
+        "Kangaroo",
+        "Koala",
+        "Wallaby"
+      ],
+      "answer": 0,
+      "explanation": "Wombat intestines shape their droppings into cubes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_167",
+      "question": "What does a camel store in its hump?",
+      "options": [
+        "Water",
+        "Fat",
+        "Milk",
+        "Blood"
+      ],
+      "answer": 1,
+      "explanation": "The fat in the hump can be used for energy when food is scarce.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_168",
+      "question": "What does a giant anteater mainly eat?",
+      "options": [
+        "Leaves and fruit",
+        "Small fish",
+        "Ants and termites",
+        "Bird eggs"
+      ],
+      "answer": 2,
+      "explanation": "Its long sticky tongue can flick in and out many times a minute.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_169",
+      "question": "Which animal is the closest living relative of the okapi?",
+      "options": [
+        "Zebra",
+        "Horse",
+        "Antelope",
+        "Giraffe"
+      ],
+      "answer": 3,
+      "explanation": "The okapi and giraffe are the only living members of the giraffe family.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_170",
+      "question": "The axolotl belongs to which group of animals?",
+      "options": [
+        "Amphibians",
+        "Reptiles",
+        "Fish",
+        "Mammals"
+      ],
+      "answer": 0,
+      "explanation": "The axolotl is a salamander that keeps its larval features as an adult.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_171",
+      "question": "What often grows in a sloth's fur, giving it a greenish tint?",
+      "options": [
+        "Moss",
+        "Algae",
+        "Mould",
+        "Lichen"
+      ],
+      "answer": 1,
+      "explanation": "Algae in sloth fur can help camouflage it among the trees.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_172",
+      "question": "What is the scientific study of birds called?",
+      "options": [
+        "Entomology",
+        "Herpetology",
+        "Ornithology",
+        "Ichthyology"
+      ],
+      "answer": 2,
+      "explanation": "Ornithology comes from the Greek word for bird.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_173",
+      "question": "Which is the largest living species of lizard?",
+      "options": [
+        "Green iguana",
+        "Nile monitor",
+        "Gila monster",
+        "Komodo dragon"
+      ],
+      "answer": 3,
+      "explanation": "Komodo dragons can reach about 3 metres in length.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_174",
+      "question": "Which is the largest species of penguin?",
+      "options": [
+        "Emperor penguin",
+        "King penguin",
+        "Adelie penguin",
+        "Gentoo penguin"
+      ],
+      "answer": 0,
+      "explanation": "Emperor penguins can stand over 1 metre tall.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_175",
+      "question": "What is the scientific study of insects called?",
+      "options": [
+        "Etymology",
+        "Entomology",
+        "Ornithology",
+        "Zoology"
+      ],
+      "answer": 1,
+      "explanation": "Entomology comes from the Greek word for insect.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "animals_kingdom_176",
+      "question": "A group of flamingos is called a?",
+      "options": [
+        "Parliament",
+        "Murmuration",
+        "Flamboyance",
+        "Exaltation"
+      ],
+      "answer": 2,
+      "explanation": "A flamboyance suits these brightly coloured birds.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_177",
+      "question": "What is a young hare called?",
+      "options": [
+        "Kit",
+        "Kitten",
+        "Pup",
+        "Leveret"
+      ],
+      "answer": 3,
+      "explanation": "Leverets are born furred with their eyes open.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_178",
+      "question": "The study of reptiles and amphibians is called?",
+      "options": [
+        "Herpetology",
+        "Ichthyology",
+        "Mammalogy",
+        "Malacology"
+      ],
+      "answer": 0,
+      "explanation": "Herpetology comes from the Greek word for creeping animals.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_179",
+      "question": "The tuatara, a reptile from an ancient lineage, is native to which country?",
+      "options": [
+        "Australia",
+        "New Zealand",
+        "Madagascar",
+        "Papua New Guinea"
+      ],
+      "answer": 1,
+      "explanation": "Tuatara are the only living members of the order Rhynchocephalia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_180",
+      "question": "How many chambers does a crocodile's heart have?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Crocodilians are the only reptiles with a fully four-chambered heart.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_181",
+      "question": "What is a baby echidna called?",
+      "options": [
+        "Joey",
+        "Hoglet",
+        "Kit",
+        "Puggle"
+      ],
+      "answer": 3,
+      "explanation": "Puggles hatch from eggs and stay in their mother's pouch.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_182",
+      "question": "The scales of a pangolin are made of what?",
+      "options": [
+        "Keratin",
+        "Bone",
+        "Chitin",
+        "Enamel"
+      ],
+      "answer": 0,
+      "explanation": "Keratin is the same protein found in human hair and nails.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_183",
+      "question": "Horseshoe crabs are more closely related to which group than to true crabs?",
+      "options": [
+        "Insects",
+        "Arachnids",
+        "Shrimps",
+        "Snails"
+      ],
+      "answer": 1,
+      "explanation": "Horseshoe crabs are chelicerates, like spiders and scorpions.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "animals_kingdom_184",
+      "question": "Which animals are the closest living relatives of the dugong?",
+      "options": [
+        "Seals",
+        "Dolphins",
+        "Elephants",
+        "Walruses"
+      ],
+      "answer": 2,
+      "explanation": "Sea cows and elephants share a common ancestor.",
+      "difficulty": "hard"
     }
   ]
 }

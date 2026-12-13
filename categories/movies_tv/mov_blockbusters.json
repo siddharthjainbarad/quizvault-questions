@@ -2382,6 +2382,110 @@
       "answer": 0,
       "explanation": "Doc's dog in 1955 is named Copernicus.",
       "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_284",
+      "question": "What is the name of Captain Jack Sparrow's ship in 'Pirates of the Caribbean'?",
+      "options": [
+        "The Flying Dutchman",
+        "The Black Pearl",
+        "Queen Anne's Revenge",
+        "The Interceptor"
+      ],
+      "answer": 1,
+      "explanation": "The Flying Dutchman belongs to Davy Jones in the series.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_285",
+      "question": "In 'Home Alone', which city is Kevin's family flying to when they accidentally leave him behind?",
+      "options": [
+        "London",
+        "Rome",
+        "Paris",
+        "Miami"
+      ],
+      "answer": 2,
+      "explanation": "The family heads to Paris for Christmas, leaving Kevin alone in Chicago.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_286",
+      "question": "Aamir Khan's 2016 film 'Dangal' is about which sport?",
+      "options": [
+        "Boxing",
+        "Kabaddi",
+        "Cricket",
+        "Wrestling"
+      ],
+      "answer": 3,
+      "explanation": "It tells the story of Mahavir Singh Phogat and his daughters Geeta and Babita.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_blockbusters_287",
+      "question": "In 'Men in Black', what device do the agents use to wipe people's memories?",
+      "options": [
+        "The neuralyzer",
+        "The noisy cricket",
+        "The flux capacitor",
+        "The tesseract"
+      ],
+      "answer": 0,
+      "explanation": "The neuralyzer erases memories with a bright flash of light.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_288",
+      "question": "In Steven Spielberg's 'Ready Player One', what is the vast virtual reality world called?",
+      "options": [
+        "The Grid",
+        "The OASIS",
+        "The Matrix",
+        "The Nexus"
+      ],
+      "answer": 1,
+      "explanation": "The film is based on Ernest Cline's 2011 novel.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_289",
+      "question": "In James Cameron's 'Avatar', what valuable mineral are humans mining on Pandora?",
+      "options": [
+        "Vibranium",
+        "Adamantium",
+        "Unobtanium",
+        "Kryptonite"
+      ],
+      "answer": 2,
+      "explanation": "A huge deposit of unobtanium lies beneath the Na'vi's Hometree.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_blockbusters_290",
+      "question": "In the 1998 film 'Armageddon', what is the profession of the crew sent to blow up the asteroid?",
+      "options": [
+        "Coal miners",
+        "Fighter pilots",
+        "Bomb disposal experts",
+        "Oil drillers"
+      ],
+      "answer": 3,
+      "explanation": "Bruce Willis plays Harry Stamper, the head of an oil drilling company.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_blockbusters_291",
+      "question": "Which Japanese film studio created Godzilla, who first appeared in 1954?",
+      "options": [
+        "Toho",
+        "Toei",
+        "Shochiku",
+        "Studio Ghibli"
+      ],
+      "answer": 0,
+      "explanation": "Toho has produced Godzilla films since the original 1954 release.",
+      "difficulty": "hard"
     }
   ]
 }

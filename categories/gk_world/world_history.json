@@ -1186,6 +1186,916 @@
       "answer": 0,
       "explanation": "Tokugawa Ieyasu became shogun in 1603 after his victory at Sekigahara in 1600.",
       "difficulty": "hard"
+    },
+    {
+      "id": "world_history_171",
+      "question": "Who was the British Prime Minister for most of World War II?",
+      "options": [
+        "Winston Churchill",
+        "Neville Chamberlain",
+        "Clement Attlee",
+        "Stanley Baldwin"
+      ],
+      "answer": 0,
+      "explanation": "Winston Churchill led Britain as Prime Minister from 1940 to 1945.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_172",
+      "question": "Which country gave the Statue of Liberty to the United States as a gift?",
+      "options": [
+        "United Kingdom",
+        "France",
+        "Spain",
+        "Italy"
+      ],
+      "answer": 1,
+      "explanation": "The Statue of Liberty was a gift from France, dedicated in New York in 1886.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_173",
+      "question": "Germany's invasion of which country on 1 September 1939 started World War II in Europe?",
+      "options": [
+        "Czechoslovakia",
+        "France",
+        "Poland",
+        "Belgium"
+      ],
+      "answer": 2,
+      "explanation": "Britain and France declared war on Germany two days after it invaded Poland.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_174",
+      "question": "Which civilization built the city of Tenochtitlan on a lake in Mexico?",
+      "options": [
+        "Maya",
+        "Inca",
+        "Olmec",
+        "Aztec"
+      ],
+      "answer": 3,
+      "explanation": "Tenochtitlan was the Aztec capital, on the site of today's Mexico City.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_175",
+      "question": "The Battle of Britain in 1940 was fought mainly in the air against which country?",
+      "options": [
+        "Germany",
+        "Italy",
+        "Japan",
+        "Soviet Union"
+      ],
+      "answer": 0,
+      "explanation": "The Royal Air Force defended Britain against the German Luftwaffe in 1940.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_176",
+      "question": "Which Roman leader was assassinated on the Ides of March in 44 BC?",
+      "options": [
+        "Augustus",
+        "Julius Caesar",
+        "Nero",
+        "Mark Antony"
+      ],
+      "answer": 1,
+      "explanation": "Julius Caesar was stabbed by senators in Rome on 15 March 44 BC.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_177",
+      "question": "Which ship carried the Pilgrims from England to America in 1620?",
+      "options": [
+        "Santa Maria",
+        "Endeavour",
+        "Mayflower",
+        "Golden Hind"
+      ],
+      "answer": 2,
+      "explanation": "The Mayflower landed the Pilgrims at Plymouth in New England in 1620.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_178",
+      "question": "Who led the Soviet Union during World War II?",
+      "options": [
+        "Vladimir Lenin",
+        "Nikita Khrushchev",
+        "Leon Trotsky",
+        "Joseph Stalin"
+      ],
+      "answer": 3,
+      "explanation": "Joseph Stalin ruled the Soviet Union from the 1920s until his death in 1953.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_179",
+      "question": "The Black Death that swept Europe in the 14th century was an outbreak of which disease?",
+      "options": [
+        "Bubonic plague",
+        "Smallpox",
+        "Cholera",
+        "Typhoid"
+      ],
+      "answer": 0,
+      "explanation": "The Black Death was plague, caused by the bacterium Yersinia pestis.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_180",
+      "question": "Which Venetian merchant described his travels to the court of Kublai Khan in a famous book?",
+      "options": [
+        "Ibn Battuta",
+        "Marco Polo",
+        "Vasco da Gama",
+        "Christopher Columbus"
+      ],
+      "answer": 1,
+      "explanation": "Marco Polo's travels in Asia in the late 13th century made his book famous.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_181",
+      "question": "Which Japanese city was the first to be hit by an atomic bomb, in August 1945?",
+      "options": [
+        "Nagasaki",
+        "Tokyo",
+        "Hiroshima",
+        "Osaka"
+      ],
+      "answer": 2,
+      "explanation": "Hiroshima was bombed on 6 August 1945, Nagasaki three days later.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_182",
+      "question": "In which country did the Industrial Revolution begin in the 18th century?",
+      "options": [
+        "France",
+        "Germany",
+        "United States",
+        "Great Britain"
+      ],
+      "answer": 3,
+      "explanation": "The Industrial Revolution started in Britain with textile mills and steam power.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_183",
+      "question": "Which British queen gave her name to an era spanning most of the 19th century?",
+      "options": [
+        "Queen Victoria",
+        "Queen Anne",
+        "Queen Elizabeth I",
+        "Queen Mary II"
+      ],
+      "answer": 0,
+      "explanation": "Queen Victoria reigned from 1837 to 1901, the Victorian era.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_184",
+      "question": "Which civilization built the city of Chichen Itza in Mexico's Yucatan Peninsula?",
+      "options": [
+        "Aztec",
+        "Maya",
+        "Inca",
+        "Toltec"
+      ],
+      "answer": 1,
+      "explanation": "Chichen Itza was a major Maya city, famous for the pyramid El Castillo.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_185",
+      "question": "Which Macedonian king built an empire stretching from Greece to India by 323 BC?",
+      "options": [
+        "Philip II",
+        "Darius III",
+        "Alexander the Great",
+        "Xerxes I"
+      ],
+      "answer": 2,
+      "explanation": "Alexander the Great conquered the Persian Empire and reached India.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_186",
+      "question": "Which US President was assassinated in Dallas in November 1963?",
+      "options": [
+        "Abraham Lincoln",
+        "William McKinley",
+        "James Garfield",
+        "John F. Kennedy"
+      ],
+      "answer": 3,
+      "explanation": "John F. Kennedy was shot in Dallas, Texas, on 22 November 1963.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_187",
+      "question": "Apartheid was a system of racial segregation in which country?",
+      "options": [
+        "South Africa",
+        "Zimbabwe",
+        "Kenya",
+        "Nigeria"
+      ],
+      "answer": 0,
+      "explanation": "Apartheid was enforced in South Africa from 1948 until the early 1990s.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_188",
+      "question": "The Battle of Gettysburg in 1863 was part of which war?",
+      "options": [
+        "American Revolutionary War",
+        "American Civil War",
+        "War of 1812",
+        "Mexican-American War"
+      ],
+      "answer": 1,
+      "explanation": "Gettysburg was a major Union victory in the American Civil War.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_189",
+      "question": "Which European country colonized Brazil?",
+      "options": [
+        "Spain",
+        "France",
+        "Portugal",
+        "Netherlands"
+      ],
+      "answer": 2,
+      "explanation": "Brazil was a Portuguese colony until it declared independence in 1822.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_190",
+      "question": "Who was President of the United States during the American Civil War?",
+      "options": [
+        "Andrew Jackson",
+        "Ulysses S. Grant",
+        "Thomas Jefferson",
+        "Abraham Lincoln"
+      ],
+      "answer": 3,
+      "explanation": "Abraham Lincoln led the Union through the Civil War from 1861 to 1865.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_191",
+      "question": "In which year did World War I begin?",
+      "options": [
+        "1914",
+        "1912",
+        "1916",
+        "1918"
+      ],
+      "answer": 0,
+      "explanation": "World War I began in 1914 and ended in 1918.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_192",
+      "question": "Which Wonder of the Ancient World is said to have been in Babylon?",
+      "options": [
+        "Colossus",
+        "Hanging Gardens",
+        "Lighthouse of Alexandria",
+        "Temple of Artemis"
+      ],
+      "answer": 1,
+      "explanation": "The Hanging Gardens of Babylon are traditionally linked to Nebuchadnezzar II.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_193",
+      "question": "The Parthenon temple was built on the Acropolis of which ancient city?",
+      "options": [
+        "Sparta",
+        "Rome",
+        "Athens",
+        "Corinth"
+      ],
+      "answer": 2,
+      "explanation": "The Parthenon was built in Athens in the 5th century BC for the goddess Athena.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_194",
+      "question": "Which Italian dictator founded Fascism and allied with Hitler in World War II?",
+      "options": [
+        "Francisco Franco",
+        "Giuseppe Garibaldi",
+        "Antonio Salazar",
+        "Benito Mussolini"
+      ],
+      "answer": 3,
+      "explanation": "Benito Mussolini ruled Italy from 1922 until 1943.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_195",
+      "question": "Which empire built the Colosseum?",
+      "options": [
+        "Roman Empire",
+        "Greek Empire",
+        "Ottoman Empire",
+        "Persian Empire"
+      ],
+      "answer": 0,
+      "explanation": "The Colosseum in Rome was completed in AD 80 under Emperor Titus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "world_history_196",
+      "question": "What was the code name for the Allied invasion of Normandy in June 1944?",
+      "options": [
+        "Operation Barbarossa",
+        "Operation Overlord",
+        "Operation Market Garden",
+        "Operation Torch"
+      ],
+      "answer": 1,
+      "explanation": "Operation Overlord began with the D-Day landings on 6 June 1944.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_197",
+      "question": "Which battle of 1942 to 1943 is seen as the turning point of the war on the Eastern Front?",
+      "options": [
+        "Kursk",
+        "Moscow",
+        "Stalingrad",
+        "Leningrad"
+      ],
+      "answer": 2,
+      "explanation": "The German Sixth Army surrendered at Stalingrad in February 1943.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_198",
+      "question": "Which Roman emperor legalised Christianity with the Edict of Milan in 313?",
+      "options": [
+        "Nero",
+        "Diocletian",
+        "Marcus Aurelius",
+        "Constantine the Great"
+      ],
+      "answer": 3,
+      "explanation": "Constantine and Licinius agreed the Edict of Milan, granting religious tolerance.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_199",
+      "question": "Who founded the Republic of Turkey in 1923 and became its first President?",
+      "options": [
+        "Mustafa Kemal Ataturk",
+        "Ismet Inonu",
+        "Enver Pasha",
+        "Abdul Hamid II"
+      ],
+      "answer": 0,
+      "explanation": "Mustafa Kemal Ataturk led Turkey's war of independence and founded the republic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_200",
+      "question": "Who was the last Tsar of Russia?",
+      "options": [
+        "Alexander III",
+        "Nicholas II",
+        "Peter the Great",
+        "Alexander II"
+      ],
+      "answer": 1,
+      "explanation": "Nicholas II abdicated in 1917 and was killed with his family in 1918.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_201",
+      "question": "Which cleric became Iran's Supreme Leader after the 1979 Iranian Revolution?",
+      "options": [
+        "Ali Khamenei",
+        "Mohammad Mosaddegh",
+        "Ruhollah Khomeini",
+        "Akbar Rafsanjani"
+      ],
+      "answer": 2,
+      "explanation": "Ayatollah Ruhollah Khomeini led Iran from 1979 until his death in 1989.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_202",
+      "question": "Which South American leader, called El Libertador, led several countries to independence from Spain?",
+      "options": [
+        "Jose de San Martin",
+        "Bernardo O'Higgins",
+        "Antonio Jose de Sucre",
+        "Simon Bolivar"
+      ],
+      "answer": 3,
+      "explanation": "Simon Bolivar, born in Caracas, helped free Venezuela, Colombia and other lands.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_203",
+      "question": "Who proclaimed the founding of the People's Republic of China in 1949?",
+      "options": [
+        "Mao Zedong",
+        "Chiang Kai-shek",
+        "Sun Yat-sen",
+        "Deng Xiaoping"
+      ],
+      "answer": 0,
+      "explanation": "Mao Zedong proclaimed the People's Republic in Beijing on 1 October 1949.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_204",
+      "question": "The Marshall Plan was a US programme to rebuild which region after World War II?",
+      "options": [
+        "Southeast Asia",
+        "Europe",
+        "Latin America",
+        "Africa"
+      ],
+      "answer": 1,
+      "explanation": "The Marshall Plan gave billions of dollars in aid to European countries from 1948.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_205",
+      "question": "In which year was NATO founded?",
+      "options": [
+        "1945",
+        "1955",
+        "1949",
+        "1961"
+      ],
+      "answer": 2,
+      "explanation": "The North Atlantic Treaty was signed in Washington in April 1949.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_206",
+      "question": "The Punic Wars were fought between Rome and which power?",
+      "options": [
+        "Greece",
+        "Persia",
+        "Egypt",
+        "Carthage"
+      ],
+      "answer": 3,
+      "explanation": "Rome fought three Punic Wars against Carthage and destroyed it in 146 BC.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_207",
+      "question": "At which battle in 480 BC did King Leonidas and his Spartans make a famous stand against Persia?",
+      "options": [
+        "Thermopylae",
+        "Marathon",
+        "Salamis",
+        "Plataea"
+      ],
+      "answer": 0,
+      "explanation": "Leonidas and his small force held the pass at Thermopylae before being overwhelmed.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_208",
+      "question": "Which English monarch reigned when the Spanish Armada was defeated in 1588?",
+      "options": [
+        "Henry VIII",
+        "Elizabeth I",
+        "Mary I",
+        "James I"
+      ],
+      "answer": 1,
+      "explanation": "Elizabeth I reigned from 1558 to 1603.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_209",
+      "question": "The Long March of 1934 to 1935 was a retreat by which army?",
+      "options": [
+        "Japanese Imperial Army",
+        "Soviet Red Army",
+        "Chinese Communist Red Army",
+        "Kuomintang National Army"
+      ],
+      "answer": 2,
+      "explanation": "Mao Zedong rose to leadership of the Chinese Communists during the Long March.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_210",
+      "question": "Which explorer led the first expedition to reach the South Pole, in 1911?",
+      "options": [
+        "Robert Falcon Scott",
+        "Ernest Shackleton",
+        "Richard Byrd",
+        "Roald Amundsen"
+      ],
+      "answer": 3,
+      "explanation": "Roald Amundsen's Norwegian team reached the South Pole on 14 December 1911.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_211",
+      "question": "The Rosetta Stone was the key to deciphering which ancient script?",
+      "options": [
+        "Egyptian hieroglyphs",
+        "Cuneiform",
+        "Linear B",
+        "Maya glyphs"
+      ],
+      "answer": 0,
+      "explanation": "The Rosetta Stone carries the same decree in hieroglyphic, Demotic and Greek.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_212",
+      "question": "Which Soviet leader introduced the reform policies of glasnost and perestroika?",
+      "options": [
+        "Leonid Brezhnev",
+        "Mikhail Gorbachev",
+        "Boris Yeltsin",
+        "Yuri Andropov"
+      ],
+      "answer": 1,
+      "explanation": "Mikhail Gorbachev launched glasnost, openness, and perestroika, restructuring.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_213",
+      "question": "The failed Bay of Pigs invasion of 1961 targeted which country?",
+      "options": [
+        "Nicaragua",
+        "Panama",
+        "Cuba",
+        "Dominican Republic"
+      ],
+      "answer": 2,
+      "explanation": "US-backed Cuban exiles landed at the Bay of Pigs in April 1961 and were defeated.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_214",
+      "question": "Who led the Viet Minh and became the first President of North Vietnam?",
+      "options": [
+        "Ngo Dinh Diem",
+        "Vo Nguyen Giap",
+        "Pol Pot",
+        "Ho Chi Minh"
+      ],
+      "answer": 3,
+      "explanation": "Ho Chi Minh declared Vietnam's independence in 1945.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_215",
+      "question": "In which year did the Korean War begin?",
+      "options": [
+        "1950",
+        "1945",
+        "1948",
+        "1953"
+      ],
+      "answer": 0,
+      "explanation": "North Korea invaded South Korea in June 1950; fighting stopped with an armistice in 1953.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_216",
+      "question": "Which Mongol ruler founded the Yuan dynasty in China?",
+      "options": [
+        "Genghis Khan",
+        "Kublai Khan",
+        "Ogedei Khan",
+        "Batu Khan"
+      ],
+      "answer": 1,
+      "explanation": "Kublai Khan, grandson of Genghis Khan, founded the Yuan dynasty in 1271.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_217",
+      "question": "Which French heroine was burned at the stake in Rouen in 1431?",
+      "options": [
+        "Marie Antoinette",
+        "Catherine de' Medici",
+        "Joan of Arc",
+        "Eleanor of Aquitaine"
+      ],
+      "answer": 2,
+      "explanation": "Joan of Arc led French forces in the Hundred Years' War before her capture.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_218",
+      "question": "In 1893, which became the first self-governing country to give women the vote in national elections?",
+      "options": [
+        "Australia",
+        "Finland",
+        "Norway",
+        "New Zealand"
+      ],
+      "answer": 3,
+      "explanation": "New Zealand granted women the vote in national elections in 1893.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_219",
+      "question": "The Wars of the Roses were fought between which two English royal houses?",
+      "options": [
+        "Lancaster and York",
+        "Tudor and Stuart",
+        "Plantagenet and Tudor",
+        "Windsor and Hanover"
+      ],
+      "answer": 0,
+      "explanation": "The wars ended when Henry Tudor won the Battle of Bosworth in 1485.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_220",
+      "question": "Which US President launched the New Deal in response to the Great Depression?",
+      "options": [
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Theodore Roosevelt",
+        "Harry S. Truman"
+      ],
+      "answer": 1,
+      "explanation": "Franklin D. Roosevelt introduced the New Deal programmes from 1933.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_221",
+      "question": "In which year did the Wall Street Crash mark the start of the Great Depression?",
+      "options": [
+        "1919",
+        "1933",
+        "1929",
+        "1939"
+      ],
+      "answer": 2,
+      "explanation": "The New York stock market crashed in October 1929.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_222",
+      "question": "Which Norse explorer is believed to have reached North America around the year 1000?",
+      "options": [
+        "Erik the Red",
+        "Harald Hardrada",
+        "Ragnar Lothbrok",
+        "Leif Erikson"
+      ],
+      "answer": 3,
+      "explanation": "Leif Erikson reached a land the Norse called Vinland.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_223",
+      "question": "Which English king was executed in 1649 after the English Civil War?",
+      "options": [
+        "Charles I",
+        "Charles II",
+        "James II",
+        "Richard III"
+      ],
+      "answer": 0,
+      "explanation": "Charles I was beheaded in London on 30 January 1649.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "world_history_224",
+      "question": "Which German king was crowned emperor in 962, often seen as the start of the Holy Roman Empire?",
+      "options": [
+        "Henry the Fowler",
+        "Otto I",
+        "Frederick Barbarossa",
+        "Conrad II"
+      ],
+      "answer": 1,
+      "explanation": "Otto I, called Otto the Great, was crowned in Rome by Pope John XII in 962.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_225",
+      "question": "Which 1713 treaty largely ended the War of the Spanish Succession?",
+      "options": [
+        "Treaty of Paris",
+        "Treaty of Ryswick",
+        "Treaty of Utrecht",
+        "Treaty of Aix-la-Chapelle"
+      ],
+      "answer": 2,
+      "explanation": "The Peace of Utrecht recognised Philip V as King of Spain.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_226",
+      "question": "Which Frankish leader defeated an Umayyad army at the Battle of Tours in 732?",
+      "options": [
+        "Pepin the Short",
+        "Clovis I",
+        "Charlemagne",
+        "Charles Martel"
+      ],
+      "answer": 3,
+      "explanation": "Charles Martel, grandfather of Charlemagne, won the Battle of Tours.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_227",
+      "question": "Which Inca emperor was captured by Francisco Pizarro at Cajamarca in 1532?",
+      "options": [
+        "Atahualpa",
+        "Huascar",
+        "Pachacuti",
+        "Manco Inca"
+      ],
+      "answer": 0,
+      "explanation": "Atahualpa paid a huge ransom in gold and silver but was executed in 1533.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_228",
+      "question": "During which Chinese dynasty did court official Cai Lun improve papermaking around AD 105?",
+      "options": [
+        "Tang",
+        "Han",
+        "Song",
+        "Zhou"
+      ],
+      "answer": 1,
+      "explanation": "Cai Lun presented his improved method of making paper to the Han emperor.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_229",
+      "question": "At the Battle of Actium in 31 BC, Octavian defeated which pair?",
+      "options": [
+        "Brutus and Cassius",
+        "Pompey and Crassus",
+        "Mark Antony and Cleopatra",
+        "Lepidus and Cicero"
+      ],
+      "answer": 2,
+      "explanation": "Victory at Actium left Octavian, later Augustus, master of the Roman world.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_230",
+      "question": "Which king built the Zulu kingdom into a major power in southern Africa in the early 19th century?",
+      "options": [
+        "Cetshwayo",
+        "Dingane",
+        "Moshoeshoe",
+        "Shaka"
+      ],
+      "answer": 3,
+      "explanation": "Shaka reorganised the Zulu army and expanded the kingdom from about 1816.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_231",
+      "question": "Which Ethiopian emperor defeated the Italian army at the Battle of Adwa in 1896?",
+      "options": [
+        "Menelik II",
+        "Haile Selassie",
+        "Tewodros II",
+        "Yohannes IV"
+      ],
+      "answer": 0,
+      "explanation": "Victory at Adwa kept Ethiopia independent from Italian colonial rule.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_232",
+      "question": "The Hanseatic League was a trading network of merchant towns around which seas?",
+      "options": [
+        "Mediterranean and Adriatic",
+        "Baltic and North Sea",
+        "Black and Caspian Seas",
+        "Red Sea and Arabian Sea"
+      ],
+      "answer": 1,
+      "explanation": "Lubeck was the leading city of the Hanseatic League.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_233",
+      "question": "At the Battle of Manzikert in 1071, the Byzantine Empire was defeated by which people?",
+      "options": [
+        "Ottoman Turks",
+        "Mongols",
+        "Seljuk Turks",
+        "Arabs"
+      ],
+      "answer": 2,
+      "explanation": "The Seljuk sultan Alp Arslan captured Emperor Romanos IV at Manzikert.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_234",
+      "question": "Which Germanic leader deposed Romulus Augustulus, the last Western Roman emperor, in 476?",
+      "options": [
+        "Alaric",
+        "Attila",
+        "Theodoric the Great",
+        "Odoacer"
+      ],
+      "answer": 3,
+      "explanation": "Odoacer's removal of Romulus Augustulus is often used to date the fall of Rome.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_235",
+      "question": "At the Battle of Kadesh around 1274 BC, Ramesses II of Egypt fought which empire?",
+      "options": [
+        "Hittite Empire",
+        "Assyrian Empire",
+        "Persian Empire",
+        "Babylonian Empire"
+      ],
+      "answer": 0,
+      "explanation": "Kadesh led to one of the earliest known peace treaties, with the Hittites.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_236",
+      "question": "The 1918 Treaty of Brest-Litovsk took which country out of World War I?",
+      "options": [
+        "Romania",
+        "Russia",
+        "Bulgaria",
+        "Italy"
+      ],
+      "answer": 1,
+      "explanation": "Soviet Russia signed the treaty with the Central Powers in March 1918.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_237",
+      "question": "Which former slave became the leading figure of the Haitian Revolution?",
+      "options": [
+        "Simon Bolivar",
+        "Benito Juarez",
+        "Toussaint Louverture",
+        "Jose Marti"
+      ],
+      "answer": 2,
+      "explanation": "Toussaint Louverture led the revolt that began in Saint-Domingue in 1791.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_238",
+      "question": "Which Portuguese explorer was the first European to sail around the Cape of Good Hope, in 1488?",
+      "options": [
+        "Vasco da Gama",
+        "Pedro Alvares Cabral",
+        "Henry the Navigator",
+        "Bartolomeu Dias"
+      ],
+      "answer": 3,
+      "explanation": "Bartolomeu Dias rounded the southern tip of Africa in 1488.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_239",
+      "question": "Which French scholar announced the decipherment of Egyptian hieroglyphs in 1822?",
+      "options": [
+        "Jean-Francois Champollion",
+        "Thomas Young",
+        "Auguste Mariette",
+        "Gaston Maspero"
+      ],
+      "answer": 0,
+      "explanation": "Champollion used the Rosetta Stone to crack the hieroglyphic script.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "world_history_240",
+      "question": "Which ancient Arab people carved the rock city of Petra in Jordan?",
+      "options": [
+        "Phoenicians",
+        "Nabataeans",
+        "Assyrians",
+        "Sumerians"
+      ],
+      "answer": 1,
+      "explanation": "Petra was the capital of the Nabataean kingdom.",
+      "difficulty": "hard"
     }
   ]
 }

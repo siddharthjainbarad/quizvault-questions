@@ -2356,6 +2356,110 @@
       "answer": 1,
       "explanation": "Its two bickering peasants inspired R2-D2 and C-3PO.",
       "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_282",
+      "question": "'I feel the need, the need for speed!' comes from which film?",
+      "options": [
+        "Days of Thunder",
+        "Top Gun",
+        "The Fast and the Furious",
+        "Speed"
+      ],
+      "answer": 1,
+      "explanation": "Maverick and Goose say it together in the 1986 film.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_283",
+      "question": "Which character says 'Frankly, my dear, I don't give a damn' in 'Gone with the Wind'?",
+      "options": [
+        "Rick Blaine",
+        "Ashley Wilkes",
+        "Rhett Butler",
+        "Charles Foster Kane"
+      ],
+      "answer": 2,
+      "explanation": "Clark Gable delivered the line to Scarlett O'Hara.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_quotes_directors_284",
+      "question": "'Nobody puts Baby in a corner' is a famous line from which film?",
+      "options": [
+        "Grease",
+        "Footloose",
+        "Flashdance",
+        "Dirty Dancing"
+      ],
+      "answer": 3,
+      "explanation": "Patrick Swayze says it as dance instructor Johnny Castle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_285",
+      "question": "'Bade bade deshon mein aisi chhoti chhoti baatein hoti rehti hain' is a famous line from which film?",
+      "options": [
+        "Dilwale Dulhania Le Jayenge",
+        "Kuch Kuch Hota Hai",
+        "Kabhi Khushi Kabhie Gham",
+        "Dil To Pagal Hai"
+      ],
+      "answer": 0,
+      "explanation": "Shah Rukh Khan says it as Raj in the 1995 film.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_286",
+      "question": "'You had me at hello' comes from which film?",
+      "options": [
+        "Notting Hill",
+        "Jerry Maguire",
+        "Pretty Woman",
+        "Sleepless in Seattle"
+      ],
+      "answer": 1,
+      "explanation": "Renee Zellweger says it to Tom Cruise's character.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_287",
+      "question": "Who directed 'RRR' and the 'Baahubali' films?",
+      "options": [
+        "Mani Ratnam",
+        "Shankar",
+        "S. S. Rajamouli",
+        "Prashanth Neel"
+      ],
+      "answer": 2,
+      "explanation": "Rajamouli is known for large-scale Telugu epics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_quotes_directors_288",
+      "question": "'There's no crying in baseball!' is shouted by Tom Hanks in which film?",
+      "options": [
+        "Big",
+        "Field of Dreams",
+        "The Natural",
+        "A League of Their Own"
+      ],
+      "answer": 3,
+      "explanation": "Hanks plays team manager Jimmy Dugan in the 1992 film.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_quotes_directors_289",
+      "question": "Who directed the 2001 French film 'Amélie'?",
+      "options": [
+        "Jean-Pierre Jeunet",
+        "Luc Besson",
+        "François Ozon",
+        "Michel Gondry"
+      ],
+      "answer": 0,
+      "explanation": "Audrey Tautou starred as Amélie Poulain.",
+      "difficulty": "hard"
     }
   ]
 }

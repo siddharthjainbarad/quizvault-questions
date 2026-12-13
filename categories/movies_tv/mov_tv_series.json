@@ -2382,6 +2382,123 @@
       "answer": 3,
       "explanation": "Legasov was a key member of the commission investigating the disaster.",
       "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_284",
+      "question": "In 'Friends', which character's famous pick-up line is 'How you doin'?'",
+      "options": [
+        "Chandler Bing",
+        "Joey Tribbiani",
+        "Ross Geller",
+        "Gunther"
+      ],
+      "answer": 1,
+      "explanation": "Matt LeBlanc played Joey.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_285",
+      "question": "What toy does Mr. Bean treat as his constant companion?",
+      "options": [
+        "A rubber duck",
+        "A toy car",
+        "A teddy bear",
+        "A stuffed rabbit"
+      ],
+      "answer": 2,
+      "explanation": "Rowan Atkinson's character often talks to his brown teddy bear.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_286",
+      "question": "Which actor plays Joel in HBO's 'The Last of Us'?",
+      "options": [
+        "Oscar Isaac",
+        "Josh Brolin",
+        "Nikolaj Coster-Waldau",
+        "Pedro Pascal"
+      ],
+      "answer": 3,
+      "explanation": "Bella Ramsey co-stars as Ellie.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_tv_series_287",
+      "question": "In which US city is the medical drama 'Grey's Anatomy' set?",
+      "options": [
+        "Seattle",
+        "Chicago",
+        "Boston",
+        "San Francisco"
+      ],
+      "answer": 0,
+      "explanation": "The show follows surgeons at a hospital in Seattle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_288",
+      "question": "In the series 'Panchayat', in which village does Abhishek Tripathi work as panchayat secretary?",
+      "options": [
+        "Mirzapur",
+        "Phulera",
+        "Malgudi",
+        "Gokuldham"
+      ],
+      "answer": 1,
+      "explanation": "Jitendra Kumar plays Abhishek in the series.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_289",
+      "question": "The 2020 series 'Scam 1992' tells the story of which stockbroker?",
+      "options": [
+        "Ketan Parekh",
+        "Rakesh Jhunjhunwala",
+        "Harshad Mehta",
+        "Nirav Modi"
+      ],
+      "answer": 2,
+      "explanation": "Pratik Gandhi played Harshad Mehta.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_tv_series_290",
+      "question": "Which 2018 series was Netflix's first original series from India?",
+      "options": [
+        "Mirzapur",
+        "The Family Man",
+        "Delhi Crime",
+        "Sacred Games"
+      ],
+      "answer": 3,
+      "explanation": "It starred Saif Ali Khan and Nawazuddin Siddiqui.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_291",
+      "question": "In which fictional German town is the Netflix series 'Dark' set?",
+      "options": [
+        "Winden",
+        "Hawkins",
+        "Derry",
+        "Lindenau"
+      ],
+      "answer": 0,
+      "explanation": "Children vanish near the caves outside the town of Winden.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_tv_series_292",
+      "question": "In 'Twin Peaks', what is the name of the town diner famous for its cherry pie?",
+      "options": [
+        "Luke's Diner",
+        "Double R Diner",
+        "Monk's Cafe",
+        "Arnold's"
+      ],
+      "answer": 1,
+      "explanation": "Agent Dale Cooper loves the diner's coffee and cherry pie.",
+      "difficulty": "hard"
     }
   ]
 }

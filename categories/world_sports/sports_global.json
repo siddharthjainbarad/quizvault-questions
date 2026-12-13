@@ -510,6 +510,305 @@
       "answer": 0,
       "explanation": "New Zealand beat France 29-9 in the final in Auckland.",
       "difficulty": "hard"
+    },
+    {
+      "id": "sports_global_140",
+      "question": "In which sport is a score of zero called 'love'?",
+      "options": [
+        "Squash",
+        "Badminton",
+        "Tennis",
+        "Table tennis"
+      ],
+      "answer": 2,
+      "explanation": "In tennis scoring, love means zero points, games or sets.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_141",
+      "question": "How many holes are played in a standard round of golf?",
+      "options": [
+        "9",
+        "18",
+        "12",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "A standard golf round is 18 holes, set by St Andrews in 1764.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_142",
+      "question": "In which sport is a shuttlecock hit over a net?",
+      "options": [
+        "Badminton",
+        "Squash",
+        "Volleyball",
+        "Table tennis"
+      ],
+      "answer": 0,
+      "explanation": "Badminton is played with rackets and a feathered or plastic shuttlecock.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_143",
+      "question": "How many legal balls make up a standard over in cricket?",
+      "options": [
+        "5",
+        "8",
+        "4",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "A cricket over has six legal deliveries bowled by one bowler.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_144",
+      "question": "Which sport uses the terms 'strike' and 'spare' when knocking down pins?",
+      "options": [
+        "Snooker",
+        "Croquet",
+        "Curling",
+        "Ten-pin bowling"
+      ],
+      "answer": 3,
+      "explanation": "A strike knocks down all ten pins with the first ball; a spare uses two balls.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_145",
+      "question": "Tennis great Roger Federer comes from which country?",
+      "options": [
+        "Austria",
+        "Germany",
+        "Switzerland",
+        "Sweden"
+      ],
+      "answer": 2,
+      "explanation": "Roger Federer was born in Basel, Switzerland, in 1981.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_146",
+      "question": "How many players are in a cricket team on the field?",
+      "options": [
+        "9",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": 1,
+      "explanation": "Each cricket side has eleven players.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_147",
+      "question": "Which tennis Grand Slam tournament is held in Melbourne?",
+      "options": [
+        "Australian Open",
+        "US Open",
+        "French Open",
+        "Wimbledon"
+      ],
+      "answer": 0,
+      "explanation": "The Australian Open is played at Melbourne Park each January.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_global_148",
+      "question": "In golf, what is the term for a score of one under par on a hole?",
+      "options": [
+        "Birdie",
+        "Eagle",
+        "Bogey",
+        "Albatross"
+      ],
+      "answer": 0,
+      "explanation": "A birdie is one stroke under par; a bogey is one over.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_149",
+      "question": "Which tennis Grand Slam is played at Flushing Meadows in New York?",
+      "options": [
+        "Australian Open",
+        "French Open",
+        "Wimbledon",
+        "US Open"
+      ],
+      "answer": 3,
+      "explanation": "The US Open is held at the USTA Billie Jean King National Tennis Center.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_150",
+      "question": "Which famous 24-hour endurance motor race is held in France?",
+      "options": [
+        "24 Hours of Daytona",
+        "24 Hours of Spa",
+        "24 Hours of Le Mans",
+        "24 Hours of Nurburgring"
+      ],
+      "answer": 2,
+      "explanation": "The Le Mans 24 Hours was first run in 1923.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_151",
+      "question": "How many players per team are on the ice in ice hockey, including the goaltender?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "11"
+      ],
+      "answer": 1,
+      "explanation": "Each ice hockey team has five skaters and a goaltender on the ice.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_152",
+      "question": "What colour jacket is presented to the winner of golf's Masters Tournament?",
+      "options": [
+        "Red",
+        "Green",
+        "Blue",
+        "Gold"
+      ],
+      "answer": 1,
+      "explanation": "The Masters champion receives a green jacket at Augusta National.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_153",
+      "question": "What colour jersey is worn by the overall leader of the Tour de France?",
+      "options": [
+        "Yellow",
+        "Green",
+        "Pink",
+        "Red"
+      ],
+      "answer": 0,
+      "explanation": "The yellow jersey, or maillot jaune, marks the overall leader.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_154",
+      "question": "How many innings are in a standard professional baseball game?",
+      "options": [
+        "7",
+        "8",
+        "10",
+        "9"
+      ],
+      "answer": 3,
+      "explanation": "A regulation baseball game lasts nine innings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_155",
+      "question": "Which heavyweight boxer was nicknamed 'Iron Mike'?",
+      "options": [
+        "Mike Spinks",
+        "Joe Frazier",
+        "Mike Tyson",
+        "Larry Holmes"
+      ],
+      "answer": 2,
+      "explanation": "Mike Tyson became the youngest heavyweight champion in 1986, aged 20.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_156",
+      "question": "Teams at the Rugby World Cup compete for which trophy?",
+      "options": [
+        "Calcutta Cup",
+        "Bledisloe Cup",
+        "Webb Ellis Cup",
+        "Heineken Cup"
+      ],
+      "answer": 2,
+      "explanation": "The trophy is named after William Webb Ellis, the legendary founder of rugby.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_157",
+      "question": "Which Brazilian F1 driver won three world titles and died at Imola in 1994?",
+      "options": [
+        "Nelson Piquet",
+        "Ayrton Senna",
+        "Emerson Fittipaldi",
+        "Rubens Barrichello"
+      ],
+      "answer": 1,
+      "explanation": "Senna won the F1 world title in 1988, 1990 and 1991.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_global_158",
+      "question": "Which tennis player won all four Grand Slams and Olympic gold in 1988, a 'Golden Slam'?",
+      "options": [
+        "Steffi Graf",
+        "Martina Navratilova",
+        "Chris Evert",
+        "Monica Seles"
+      ],
+      "answer": 0,
+      "explanation": "Graf won all four majors and the Seoul Olympic title in 1988.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_global_159",
+      "question": "James Naismith invented basketball in 1891 in which US city?",
+      "options": [
+        "Boston",
+        "Chicago",
+        "Philadelphia",
+        "Springfield"
+      ],
+      "answer": 3,
+      "explanation": "Naismith created the game at a YMCA school in Springfield, Massachusetts.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_global_160",
+      "question": "Who was the first player to score a double century in men's one-day international cricket?",
+      "options": [
+        "Virender Sehwag",
+        "Rohit Sharma",
+        "Chris Gayle",
+        "Sachin Tendulkar"
+      ],
+      "answer": 3,
+      "explanation": "Tendulkar scored 200 not out against South Africa in 2010.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_global_161",
+      "question": "Which American won the 1972 World Chess Championship by defeating Boris Spassky?",
+      "options": [
+        "Paul Morphy",
+        "Hikaru Nakamura",
+        "Bobby Fischer",
+        "Samuel Reshevsky"
+      ],
+      "answer": 2,
+      "explanation": "Fischer beat Spassky in Reykjavik, Iceland, in 1972.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_global_162",
+      "question": "In golf, what is the term for a score of three under par on a single hole?",
+      "options": [
+        "Eagle",
+        "Albatross",
+        "Condor",
+        "Birdie"
+      ],
+      "answer": 1,
+      "explanation": "An albatross, also called a double eagle, is three strokes under par.",
+      "difficulty": "hard"
     }
   ]
 }

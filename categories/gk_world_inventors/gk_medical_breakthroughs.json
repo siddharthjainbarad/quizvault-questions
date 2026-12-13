@@ -354,6 +354,136 @@
       "answer": 2,
       "explanation": "Ignaz Semmelweis introduced handwashing at the Vienna General Hospital maternity clinic.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_breakthroughs_120",
+      "question": "The Pap smear test for cervical cancer is named after which doctor?",
+      "options": [
+        "Georgios Papanikolaou",
+        "Louis Pasteur",
+        "Paul Papin",
+        "James Paget"
+      ],
+      "answer": 0,
+      "explanation": "Papanikolaou was a Greek doctor who worked in New York.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_breakthroughs_121",
+      "question": "Who invented the Band-Aid adhesive bandage in 1920?",
+      "options": [
+        "Joseph Lister",
+        "Robert Wood Johnson",
+        "Earl Bakken",
+        "Earle Dickson"
+      ],
+      "answer": 3,
+      "explanation": "Dickson, a Johnson and Johnson employee, made it for his wife.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_breakthroughs_122",
+      "question": "Edward Jenner's pioneering vaccine protected people against which disease?",
+      "options": [
+        "Polio",
+        "Rabies",
+        "Cholera",
+        "Smallpox"
+      ],
+      "answer": 3,
+      "explanation": "Jenner used material from cowpox sores in 1796.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_medical_breakthroughs_123",
+      "question": "Which two scientists turned penicillin into a usable drug and shared the 1945 Nobel Prize with Fleming?",
+      "options": [
+        "Jonas Salk and Albert Sabin",
+        "Banting and Best",
+        "Howard Florey and Ernst Chain",
+        "Watson and Crick"
+      ],
+      "answer": 2,
+      "explanation": "Their Oxford team purified penicillin and tested it on patients.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_124",
+      "question": "Which Dutch doctor built the first practical artificial kidney for dialysis in 1943?",
+      "options": [
+        "Willem Einthoven",
+        "Willem Kolff",
+        "Christiaan Eijkman",
+        "Antonie van Leeuwenhoek"
+      ],
+      "answer": 1,
+      "explanation": "Kolff built his early dialysis machine during wartime.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_125",
+      "question": "Who invented the iron lung respirator at Harvard in 1928?",
+      "options": [
+        "Philip Drinker and Louis Shaw",
+        "John Gibbon and Clarence Dennis",
+        "Jonas Salk and Thomas Francis",
+        "Forssmann and Cournand"
+      ],
+      "answer": 0,
+      "explanation": "The iron lung helped many polio patients breathe.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_126",
+      "question": "Who developed Salvarsan, the first effective modern drug for syphilis?",
+      "options": [
+        "Paul Ehrlich",
+        "Robert Koch",
+        "Emil von Behring",
+        "Joseph Lister"
+      ],
+      "answer": 0,
+      "explanation": "Salvarsan was introduced in 1910 and was called a magic bullet.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_medical_breakthroughs_127",
+      "question": "Who showed that the bacterium Helicobacter pylori causes most stomach ulcers?",
+      "options": [
+        "Robert Edwards and Patrick Steptoe",
+        "Francis Crick and James Watson",
+        "Robert Koch and Friedrich Loeffler",
+        "Barry Marshall and Robin Warren"
+      ],
+      "answer": 3,
+      "explanation": "Marshall and Warren won the 2005 Nobel Prize for the discovery.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_breakthroughs_128",
+      "question": "Who discovered Prontosil, the first sulfonamide antibacterial drug?",
+      "options": [
+        "Paul Ehrlich",
+        "Selman Waksman",
+        "Gerhard Domagk",
+        "Ernst Chain"
+      ],
+      "answer": 2,
+      "explanation": "Domagk was awarded the 1939 Nobel Prize for this work.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_medical_breakthroughs_129",
+      "question": "Which Japanese scientist developed the first chickenpox vaccine in 1974?",
+      "options": [
+        "Kitasato Shibasaburo",
+        "Michiaki Takahashi",
+        "Hideyo Noguchi",
+        "Shinya Yamanaka"
+      ],
+      "answer": 1,
+      "explanation": "Takahashi's vaccine uses the weakened Oka strain of the virus.",
+      "difficulty": "hard"
     }
   ]
 }

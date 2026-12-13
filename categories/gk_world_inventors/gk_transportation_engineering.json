@@ -367,6 +367,136 @@
       "answer": 0,
       "explanation": "Robert Goddard launched it at Auburn, Massachusetts, on 16 March 1926.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_transportation_engineering_120",
+      "question": "Which country opened the world's first high-speed rail line, the Shinkansen, in 1964?",
+      "options": [
+        "France",
+        "Germany",
+        "Japan",
+        "China"
+      ],
+      "answer": 2,
+      "explanation": "The Tokaido Shinkansen linked Tokyo and Osaka before the 1964 Olympics.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_transportation_engineering_121",
+      "question": "Which German aviation pioneer was known as the Glider King?",
+      "options": [
+        "Ferdinand von Zeppelin",
+        "Otto Lilienthal",
+        "Hugo Junkers",
+        "Gottlieb Daimler"
+      ],
+      "answer": 1,
+      "explanation": "Lilienthal made around 2,000 glider flights in the 1890s.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_transportation_engineering_122",
+      "question": "Who invented the Segway self-balancing personal transporter?",
+      "options": [
+        "Dean Kamen",
+        "Elon Musk",
+        "James Dyson",
+        "Steve Wozniak"
+      ],
+      "answer": 0,
+      "explanation": "The Segway was unveiled in 2001.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_transportation_engineering_123",
+      "question": "Which Volvo engineer invented the modern three-point seat belt in 1959?",
+      "options": [
+        "Bela Barenyi",
+        "Carl Benz",
+        "Alec Issigonis",
+        "Nils Bohlin"
+      ],
+      "answer": 3,
+      "explanation": "Volvo left the patent open so other carmakers could use it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_124",
+      "question": "Who received a 1903 patent for a hand-operated windshield wiper?",
+      "options": [
+        "Margaret Knight",
+        "Hedy Lamarr",
+        "Bertha Benz",
+        "Mary Anderson"
+      ],
+      "answer": 3,
+      "explanation": "Anderson's wiper was worked by a lever inside the car.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_125",
+      "question": "Which Scottish engineer gave his name to a road-building method using layers of broken stone?",
+      "options": [
+        "Thomas Telford",
+        "James Watt",
+        "John Loudon McAdam",
+        "John Rennie"
+      ],
+      "answer": 2,
+      "explanation": "Tarmac comes from tar-bound macadam roads.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_126",
+      "question": "Which engineer built the Great Western Railway and the steamship SS Great Britain?",
+      "options": [
+        "George Stephenson",
+        "Isambard Kingdom Brunel",
+        "Thomas Telford",
+        "Robert Stephenson"
+      ],
+      "answer": 1,
+      "explanation": "The SS Great Britain was launched in 1843.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_transportation_engineering_127",
+      "question": "Who invented the cat's eye road reflector, patented in 1934?",
+      "options": [
+        "Percy Shaw",
+        "Garrett Morgan",
+        "John Peake Knight",
+        "Frank Whittle"
+      ],
+      "answer": 0,
+      "explanation": "Shaw was from Halifax in Yorkshire, England.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_transportation_engineering_128",
+      "question": "Who built the Rover safety bicycle of 1885, the model for modern bicycles?",
+      "options": [
+        "John Kemp Starley",
+        "Kirkpatrick Macmillan",
+        "Pierre Michaux",
+        "James Starley"
+      ],
+      "answer": 0,
+      "explanation": "The Rover had a chain drive and two wheels of similar size.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_transportation_engineering_129",
+      "question": "Which railway engineer designed the first traffic signal, set up in London in 1868?",
+      "options": [
+        "Garrett Morgan",
+        "Percy Shaw",
+        "George Stephenson",
+        "John Peake Knight"
+      ],
+      "answer": 3,
+      "explanation": "The gas-lit signal stood near the Houses of Parliament.",
+      "difficulty": "hard"
     }
   ]
 }

@@ -588,6 +588,123 @@
       "answer": 3,
       "explanation": "Vande Mataram was included in Bankim Chandra's novel Anandamath, published in 1882.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_culture_131",
+      "question": "The Charminar is a famous monument in which city?",
+      "options": [
+        "Lucknow",
+        "Hyderabad",
+        "Bhopal",
+        "Agra"
+      ],
+      "answer": 1,
+      "explanation": "The Charminar was built in Hyderabad in 1591 by Muhammad Quli Qutb Shah.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_132",
+      "question": "The Kalbelia folk dance is mainly associated with which state?",
+      "options": [
+        "Rajasthan",
+        "Gujarat",
+        "Punjab",
+        "Haryana"
+      ],
+      "answer": 0,
+      "explanation": "Kalbelia, performed by the Kalbelia community of Rajasthan, is on UNESCO's intangible heritage list.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_culture_133",
+      "question": "The Rath Yatra of Lord Jagannath is famously held in which city?",
+      "options": [
+        "Dwarka",
+        "Varanasi",
+        "Ujjain",
+        "Puri"
+      ],
+      "answer": 3,
+      "explanation": "The chariot festival of Lord Jagannath is held every year in Puri, Odisha.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_134",
+      "question": "Mohiniyattam is a classical dance form of which state?",
+      "options": [
+        "Karnataka",
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Kerala"
+      ],
+      "answer": 3,
+      "explanation": "Mohiniyattam is a graceful classical dance from Kerala.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_culture_135",
+      "question": "The Dilwara Jain temples are located at which hill station?",
+      "options": [
+        "Ooty",
+        "Shimla",
+        "Mount Abu",
+        "Darjeeling"
+      ],
+      "answer": 2,
+      "explanation": "The marble Dilwara temples stand at Mount Abu in Rajasthan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_culture_136",
+      "question": "Lavani is a popular folk dance form of which state?",
+      "options": [
+        "Goa",
+        "Maharashtra",
+        "Karnataka",
+        "Gujarat"
+      ],
+      "answer": 1,
+      "explanation": "Lavani, performed to the beat of the dholki, is a folk form of Maharashtra.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_culture_137",
+      "question": "Which Delhi monument is recognised by UNESCO as the first garden tomb on the Indian subcontinent?",
+      "options": [
+        "Humayun's Tomb",
+        "Safdarjung's Tomb",
+        "Tomb of Ghiyasuddin Tughlaq",
+        "Tomb of Sikandar Lodi"
+      ],
+      "answer": 0,
+      "explanation": "Humayun's Tomb, completed around 1570, was the first garden tomb in the subcontinent.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_culture_138",
+      "question": "The Sun Temple at Modhera, built by the Chalukyas, is in which state?",
+      "options": [
+        "Gujarat",
+        "Odisha",
+        "Rajasthan",
+        "Madhya Pradesh"
+      ],
+      "answer": 0,
+      "explanation": "The Modhera Sun Temple in Gujarat was built in the 11th century under the Chalukyas of Gujarat.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_culture_139",
+      "question": "The Bhimbetka rock shelters, known for prehistoric paintings, are in which state?",
+      "options": [
+        "Chhattisgarh",
+        "Maharashtra",
+        "Karnataka",
+        "Madhya Pradesh"
+      ],
+      "answer": 3,
+      "explanation": "Bhimbetka near Bhopal is a UNESCO World Heritage Site in Madhya Pradesh.",
+      "difficulty": "hard"
     }
   ]
 }

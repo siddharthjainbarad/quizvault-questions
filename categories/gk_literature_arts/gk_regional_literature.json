@@ -1407,6 +1407,162 @@
       "answer": 2,
       "explanation": "Kuvempu's epic Sri Ramayana Darshanam brought him the Jnanpith in 1967.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_regional_literature_004",
+      "question": "Which filmmaker created the Bengali detective Feluda?",
+      "options": [
+        "Sharadindu Bandyopadhyay",
+        "Mrinal Sen",
+        "Sunil Gangopadhyay",
+        "Satyajit Ray"
+      ],
+      "answer": 3,
+      "explanation": "Satyajit Ray introduced Feluda in 1965 in the magazine Sandesh.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_regional_literature_005",
+      "question": "Who wrote the Urdu short story 'Toba Tek Singh'?",
+      "options": [
+        "Ismat Chughtai",
+        "Krishan Chander",
+        "Saadat Hasan Manto",
+        "Rajinder Singh Bedi"
+      ],
+      "answer": 2,
+      "explanation": "Manto's 'Toba Tek Singh' satirises the Partition through asylum inmates.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_regional_literature_006",
+      "question": "Who wrote the Bengali novel 'Gora'?",
+      "options": [
+        "Bankim Chandra Chatterjee",
+        "Sarat Chandra Chattopadhyay",
+        "Rabindranath Tagore",
+        "Bibhutibhushan Bandyopadhyay"
+      ],
+      "answer": 2,
+      "explanation": "Tagore's 'Gora' explores identity, religion and nationalism.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_regional_literature_007",
+      "question": "Who created the Bengali detective Byomkesh Bakshi?",
+      "options": [
+        "Satyajit Ray",
+        "Sharadindu Bandyopadhyay",
+        "Premendra Mitra",
+        "Manik Bandopadhyay"
+      ],
+      "answer": 1,
+      "explanation": "Sharadindu Bandyopadhyay introduced Byomkesh Bakshi in 1932.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_regional_literature_008",
+      "question": "Who wrote the Urdu short story 'Lihaaf', or The Quilt?",
+      "options": [
+        "Ismat Chughtai",
+        "Saadat Hasan Manto",
+        "Qurratulain Hyder",
+        "Wajida Tabassum"
+      ],
+      "answer": 0,
+      "explanation": "Ismat Chughtai faced an obscenity trial over 'Lihaaf'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_regional_literature_009",
+      "question": "Who wrote the Marathi play 'Ghashiram Kotwal'?",
+      "options": [
+        "P.L. Deshpande",
+        "Mahesh Elkunchwar",
+        "Satish Alekar",
+        "Vijay Tendulkar"
+      ],
+      "answer": 3,
+      "explanation": "'Ghashiram Kotwal' is set in Peshwa-era Pune.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_regional_literature_010",
+      "question": "Who wrote the Malayalam novel 'Aadujeevitham', or Goat Days?",
+      "options": [
+        "M. Mukundan",
+        "Paul Zacharia",
+        "K.R. Meera",
+        "Benyamin"
+      ],
+      "answer": 3,
+      "explanation": "'Aadujeevitham' tells of a migrant worker enslaved in the Saudi desert.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_regional_literature_011",
+      "question": "Who wrote the Odia novel 'Chha Mana Atha Guntha'?",
+      "options": [
+        "Gopinath Mohanty",
+        "Kalindi Charan Panigrahi",
+        "Fakir Mohan Senapati",
+        "Pratibha Ray"
+      ],
+      "answer": 2,
+      "explanation": "'Chha Mana Atha Guntha' is a satire on a greedy landlord.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_regional_literature_012",
+      "question": "Who wrote the Gujarati novel 'Saraswatichandra'?",
+      "options": [
+        "Pannalal Patel",
+        "Govardhanram Tripathi",
+        "K.M. Munshi",
+        "Umashankar Joshi"
+      ],
+      "answer": 1,
+      "explanation": "'Saraswatichandra' was published in four parts between 1887 and 1901.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_regional_literature_013",
+      "question": "Who wrote the Telugu poetry collection 'Maha Prasthanam'?",
+      "options": [
+        "Sri Sri",
+        "Gurajada Apparao",
+        "Viswanatha Satyanarayana",
+        "C. Narayana Reddy"
+      ],
+      "answer": 0,
+      "explanation": "'Maha Prasthanam' by Sri Sri is a landmark of progressive Telugu poetry.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_regional_literature_014",
+      "question": "M.T. Vasudevan Nair's 'Randamoozham' retells the Mahabharata from whose view?",
+      "options": [
+        "Bhima",
+        "Arjuna",
+        "Karna",
+        "Yudhishthira"
+      ],
+      "answer": 0,
+      "explanation": "'Randamoozham' means the second turn, referring to Bhima.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_regional_literature_015",
+      "question": "Who wrote the Kannada novella 'Ghachar Ghochar'?",
+      "options": [
+        "U.R. Ananthamurthy",
+        "S.L. Bhyrappa",
+        "Poornachandra Tejaswi",
+        "Vivek Shanbhag"
+      ],
+      "answer": 3,
+      "explanation": "'Ghachar Ghochar' follows a Bengaluru family changed by sudden wealth.",
+      "difficulty": "hard"
     }
   ]
 }

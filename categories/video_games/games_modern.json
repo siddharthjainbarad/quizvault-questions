@@ -640,6 +640,461 @@
       "answer": 0,
       "explanation": "The base game has 120 shrines, each rewarding a Spirit Orb.",
       "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_150",
+      "question": "In 'Fortnite', what is the name of the vehicle players jump out of at the start of a match?",
+      "options": [
+        "Storm Plane",
+        "Drop Ship",
+        "Sky Train",
+        "Battle Bus"
+      ],
+      "answer": 3,
+      "explanation": "The Battle Bus is held in the air by a hot air balloon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_151",
+      "question": "In 'Minecraft', which green mob sneaks up and explodes near players?",
+      "options": [
+        "Creeper",
+        "Zombie",
+        "Enderman",
+        "Slime"
+      ],
+      "answer": 0,
+      "explanation": "The Creeper began as a coding mistake while making a pig model.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_152",
+      "question": "In 'Minecraft', which dimension is home to the Ender Dragon?",
+      "options": [
+        "The Nether",
+        "The End",
+        "The Overworld",
+        "The Void"
+      ],
+      "answer": 1,
+      "explanation": "Players reach the End through an End Portal in a stronghold.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_153",
+      "question": "In 'Among Us', what are the players who are not impostors called?",
+      "options": [
+        "Shipmates",
+        "Survivors",
+        "Crewmates",
+        "Cadets"
+      ],
+      "answer": 2,
+      "explanation": "Crewmates win by finishing tasks or voting out all the impostors.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_154",
+      "question": "In 'The Last of Us', what is the name of the girl Joel escorts across the country?",
+      "options": [
+        "Tess",
+        "Riley",
+        "Abby",
+        "Ellie"
+      ],
+      "answer": 3,
+      "explanation": "Ellie is immune to the infection that has ravaged the world.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_155",
+      "question": "Which 2023 game is the direct sequel to 'The Legend of Zelda: Breath of the Wild'?",
+      "options": [
+        "Tears of the Kingdom",
+        "Skyward Sword",
+        "Echoes of Wisdom",
+        "Twilight Princess"
+      ],
+      "answer": 0,
+      "explanation": "Tears of the Kingdom added sky islands and caverns to Hyrule.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_156",
+      "question": "Fortnite, PUBG and Apex Legends all belong to which game genre?",
+      "options": [
+        "MOBA",
+        "Battle royale",
+        "Roguelike",
+        "Metroidvania"
+      ],
+      "answer": 1,
+      "explanation": "In a battle royale, many players fight until one player or team is left.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_157",
+      "question": "In 'The Elder Scrolls V: Skyrim', what title is given to the player for absorbing dragon souls?",
+      "options": [
+        "Dragonslayer",
+        "Greybeard",
+        "Dragonborn",
+        "Thane"
+      ],
+      "answer": 2,
+      "explanation": "The Dragonborn can learn shouts from the souls of slain dragons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_158",
+      "question": "In the 'Fallout' series, what are the underground nuclear shelters called?",
+      "options": [
+        "Bunkers",
+        "Silos",
+        "Havens",
+        "Vaults"
+      ],
+      "answer": 3,
+      "explanation": "The Vaults were built by the company Vault-Tec.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_159",
+      "question": "Who is the treasure-hunting hero of the 'Uncharted' series?",
+      "options": [
+        "Nathan Drake",
+        "Joel Miller",
+        "Lara Croft",
+        "Sam Fisher"
+      ],
+      "answer": 0,
+      "explanation": "Nathan Drake claims to descend from Sir Francis Drake.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_160",
+      "question": "What is the name of the original default player character in 'Minecraft'?",
+      "options": [
+        "Alex",
+        "Steve",
+        "Herobrine",
+        "Notch"
+      ],
+      "answer": 1,
+      "explanation": "Alex was added in 2014 as a second default skin.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_161",
+      "question": "In 'Portal', what reward does GLaDOS keep promising the player?",
+      "options": [
+        "Pizza",
+        "A medal",
+        "Cake",
+        "Freedom"
+      ],
+      "answer": 2,
+      "explanation": "The phrase 'the cake is a lie' became a famous internet joke.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_162",
+      "question": "'Baldur's Gate 3' is based on the rules of which tabletop role-playing game?",
+      "options": [
+        "Pathfinder",
+        "Warhammer",
+        "Shadowrun",
+        "Dungeons & Dragons"
+      ],
+      "answer": 3,
+      "explanation": "Baldur's Gate 3 uses the fifth edition rules of Dungeons & Dragons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_modern_163",
+      "question": "In 'Breath of the Wild', what tablet-like device does Link carry?",
+      "options": [
+        "Sheikah Slate",
+        "Hylian Pad",
+        "Gossip Stone",
+        "Ocarina"
+      ],
+      "answer": 0,
+      "explanation": "The Sheikah Slate gives Link runes such as Magnesis and Stasis.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_164",
+      "question": "Which studio developed 'Apex Legends'?",
+      "options": [
+        "Epic Games",
+        "Respawn Entertainment",
+        "Bungie",
+        "Infinity Ward"
+      ],
+      "answer": 1,
+      "explanation": "Respawn also made the Titanfall games, and Apex Legends is set in the same universe.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_165",
+      "question": "In which fictional city is 'Cyberpunk 2077' set?",
+      "options": [
+        "Neo Tokyo",
+        "Rapture",
+        "Night City",
+        "Los Santos"
+      ],
+      "answer": 2,
+      "explanation": "Night City lies on the Californian coast in the game's world.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_166",
+      "question": "In 'The Last of Us', what kind of organism causes the infection?",
+      "options": [
+        "Rabies virus",
+        "Bacteria",
+        "Alien parasite",
+        "Cordyceps fungus"
+      ],
+      "answer": 3,
+      "explanation": "The game's infection is based on real Cordyceps fungi that infect insects.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_167",
+      "question": "What is the name of the hunter heroine of 'Horizon Zero Dawn'?",
+      "options": [
+        "Aloy",
+        "Ellie",
+        "Kassandra",
+        "Senua"
+      ],
+      "answer": 0,
+      "explanation": "Aloy hunts robotic creatures in a post-apocalyptic world.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_168",
+      "question": "Who is the samurai hero of 'Ghost of Tsushima'?",
+      "options": [
+        "Hanzo Hattori",
+        "Jin Sakai",
+        "Kazuma Kiryu",
+        "Musashi"
+      ],
+      "answer": 1,
+      "explanation": "Jin Sakai fights the Mongol invasion of Tsushima in 1274.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_169",
+      "question": "In the 'Mass Effect' trilogy, what is the commander's surname?",
+      "options": [
+        "Hawke",
+        "Garrus",
+        "Shepard",
+        "Anderson"
+      ],
+      "answer": 2,
+      "explanation": "Players choose Commander Shepard's first name, gender and appearance.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_170",
+      "question": "Which 'Overwatch' hero is a talking gorilla scientist?",
+      "options": [
+        "Reinhardt",
+        "Wrecking Ball",
+        "Roadhog",
+        "Winston"
+      ],
+      "answer": 3,
+      "explanation": "Winston was raised on a research base on the Moon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_171",
+      "question": "What is the name of the main map in 'League of Legends'?",
+      "options": [
+        "Summoner's Rift",
+        "Howling Abyss",
+        "Twisted Treeline",
+        "Ancient Valley"
+      ],
+      "answer": 0,
+      "explanation": "Summoner's Rift has three lanes and a jungle between them.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_172",
+      "question": "Which 2016 game by Hello Games has more than 18 quintillion planets?",
+      "options": [
+        "Starfield",
+        "No Man's Sky",
+        "Spore",
+        "Elite Dangerous"
+      ],
+      "answer": 1,
+      "explanation": "No Man's Sky creates its planets with procedural generation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_173",
+      "question": "In 'Elden Ring', what is the name of the world the player explores?",
+      "options": [
+        "Lordran",
+        "Drangleic",
+        "The Lands Between",
+        "Yharnam"
+      ],
+      "answer": 2,
+      "explanation": "The Lands Between is ruled by demigods after the Elden Ring was shattered.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_174",
+      "question": "Which fantasy author helped create the world of 'Elden Ring'?",
+      "options": [
+        "Neil Gaiman",
+        "Brandon Sanderson",
+        "Patrick Rothfuss",
+        "George R. R. Martin"
+      ],
+      "answer": 3,
+      "explanation": "Martin wrote the world's backstory, and FromSoftware built the game.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_175",
+      "question": "Who is the playable hero of the 2020 game 'Hades'?",
+      "options": [
+        "Zagreus",
+        "Hermes",
+        "Thanatos",
+        "Achilles"
+      ],
+      "answer": 0,
+      "explanation": "Zagreus is the son of Hades and tries to escape the Underworld.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_176",
+      "question": "In 'Stardew Valley', what is the name of the town near the player's farm?",
+      "options": [
+        "Zuzu City",
+        "Pelican Town",
+        "Oakhaven",
+        "Hearthfield"
+      ],
+      "answer": 1,
+      "explanation": "The player inherits a farm from their grandfather near Pelican Town.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_modern_177",
+      "question": "Which studio developed 'Rocket League'?",
+      "options": [
+        "Epic Games",
+        "Codemasters",
+        "Psyonix",
+        "Turn 10 Studios"
+      ],
+      "answer": 2,
+      "explanation": "Psyonix was bought by Epic Games in 2019.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_178",
+      "question": "Which Dutch studio developed 'Horizon Zero Dawn'?",
+      "options": [
+        "Sucker Punch Productions",
+        "Insomniac Games",
+        "Media Molecule",
+        "Guerrilla Games"
+      ],
+      "answer": 3,
+      "explanation": "Guerrilla Games is based in Amsterdam and also made the Killzone series.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_179",
+      "question": "Which studio developed 'Ghost of Tsushima'?",
+      "options": [
+        "Sucker Punch Productions",
+        "Naughty Dog",
+        "Guerrilla Games",
+        "FromSoftware"
+      ],
+      "answer": 0,
+      "explanation": "Sucker Punch also made the Sly Cooper and inFAMOUS series.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_180",
+      "question": "What is the official name of the 'gravity gun' in 'Half-Life 2'?",
+      "options": [
+        "Gravity Displacement Device",
+        "Zero Point Energy Field Manipulator",
+        "Kinetic Energy Projector",
+        "Graviton Beam Emitter"
+      ],
+      "answer": 1,
+      "explanation": "The gravity gun lets the player pick up and launch objects.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_181",
+      "question": "Which studio developed 'Terraria'?",
+      "options": [
+        "Mojang",
+        "ConcernedApe",
+        "Re-Logic",
+        "Klei Entertainment"
+      ],
+      "answer": 2,
+      "explanation": "Terraria was first released for PC in 2011.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_182",
+      "question": "What is the name of the silent test subject the player controls in 'Portal'?",
+      "options": [
+        "Wheatley",
+        "Alyx",
+        "Caroline",
+        "Chell"
+      ],
+      "answer": 3,
+      "explanation": "Chell's face is only seen in reflections and from portals.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_183",
+      "question": "Who is the playable heroine of 'Hollow Knight: Silksong'?",
+      "options": [
+        "Hornet",
+        "Quirrel",
+        "Myla",
+        "Grimm"
+      ],
+      "answer": 0,
+      "explanation": "Hornet first appeared as a boss in the original Hollow Knight.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_modern_184",
+      "question": "What is the full name of the hero of 'Death Stranding'?",
+      "options": [
+        "Cliff Unger",
+        "Sam Porter Bridges",
+        "Solid Snake",
+        "Die-Hardman"
+      ],
+      "answer": 1,
+      "explanation": "Sam is played by actor Norman Reedus.",
+      "difficulty": "hard"
     }
   ]
 }

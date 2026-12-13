@@ -536,6 +536,461 @@
       "answer": 3,
       "explanation": "Ridley is Samus Aran's recurring winged nemesis.",
       "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_142",
+      "question": "Which King of the Koopas is Mario's arch-enemy?",
+      "options": [
+        "Bowser",
+        "Wario",
+        "Kamek",
+        "Ganon"
+      ],
+      "answer": 0,
+      "explanation": "Bowser first appeared as the main villain in Super Mario Bros. in 1985.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_143",
+      "question": "Which princess does Mario usually rescue from Bowser?",
+      "options": [
+        "Zelda",
+        "Peach",
+        "Daisy",
+        "Rosalina"
+      ],
+      "answer": 1,
+      "explanation": "Princess Peach rules the Mushroom Kingdom and was called Princess Toadstool in early Western releases.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_144",
+      "question": "What is the name of Sonic the Hedgehog's two-tailed fox sidekick?",
+      "options": [
+        "Knuckles",
+        "Shadow",
+        "Tails",
+        "Amy"
+      ],
+      "answer": 2,
+      "explanation": "Tails's full name is Miles Prower, a pun on miles per hour.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_145",
+      "question": "In 'Super Mario Bros.', which item makes small Mario grow bigger?",
+      "options": [
+        "Fire Flower",
+        "Starman",
+        "Super Leaf",
+        "Super Mushroom"
+      ],
+      "answer": 3,
+      "explanation": "Eating a Super Mushroom turns small Mario into Super Mario.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_146",
+      "question": "What does Pac-Man eat so that he can chase and eat the ghosts?",
+      "options": [
+        "Power Pellet",
+        "Cherry",
+        "Super Star",
+        "Energy Tank"
+      ],
+      "answer": 0,
+      "explanation": "Eating a Power Pellet turns the ghosts blue for a short time.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_147",
+      "question": "Which villain is Link's main enemy in 'The Legend of Zelda' series?",
+      "options": [
+        "Bowser",
+        "Ganon",
+        "Ridley",
+        "Dr. Wily"
+      ],
+      "answer": 1,
+      "explanation": "Ganon, also called Ganondorf in human form, seeks the Triforce of Power.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_148",
+      "question": "Which mad scientist is Sonic the Hedgehog's main villain?",
+      "options": [
+        "Dr. Wily",
+        "Dr. Neo Cortex",
+        "Doctor Eggman",
+        "Professor Oak"
+      ],
+      "answer": 2,
+      "explanation": "Doctor Eggman was known as Dr. Robotnik in early Western releases.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_149",
+      "question": "Samus Aran is the hero of which Nintendo series?",
+      "options": [
+        "Star Fox",
+        "F-Zero",
+        "Kid Icarus",
+        "Metroid"
+      ],
+      "answer": 3,
+      "explanation": "Samus debuted in Metroid in 1986, and her identity as a woman was a surprise ending.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_150",
+      "question": "In which 1979 Atari arcade game does a small ship shoot drifting space rocks?",
+      "options": [
+        "Asteroids",
+        "Galaga",
+        "Defender",
+        "Centipede"
+      ],
+      "answer": 0,
+      "explanation": "Asteroids became Atari's best-selling arcade game.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_151",
+      "question": "Which red echidna is a friend and sometime rival of Sonic?",
+      "options": [
+        "Tails",
+        "Knuckles",
+        "Shadow",
+        "Silver"
+      ],
+      "answer": 1,
+      "explanation": "Knuckles first appeared in Sonic the Hedgehog 3 in 1994.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_152",
+      "question": "Which 'Mortal Kombat' ninja fights with ice powers?",
+      "options": [
+        "Scorpion",
+        "Raiden",
+        "Sub-Zero",
+        "Liu Kang"
+      ],
+      "answer": 2,
+      "explanation": "Sub-Zero is a member of the Lin Kuei clan of warriors.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_153",
+      "question": "What is the famous cheat 'Up, Up, Down, Down, Left, Right, Left, Right, B, A' called?",
+      "options": [
+        "Capcom Code",
+        "Sega Code",
+        "Nintendo Code",
+        "Konami Code"
+      ],
+      "answer": 3,
+      "explanation": "The code was created by Konami programmer Kazuhisa Hashimoto.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "games_classics_154",
+      "question": "In which year was the original Sony PlayStation released in Japan?",
+      "options": [
+        "1994",
+        "1992",
+        "1996",
+        "1998"
+      ],
+      "answer": 0,
+      "explanation": "The PlayStation launched in Japan on 3 December 1994.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_155",
+      "question": "Which was Nintendo's first home console to use optical discs instead of cartridges?",
+      "options": [
+        "Nintendo 64",
+        "GameCube",
+        "Wii",
+        "Super Nintendo"
+      ],
+      "answer": 1,
+      "explanation": "The GameCube used small 8 cm optical discs.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_156",
+      "question": "What are the four-block shapes in 'Tetris' called?",
+      "options": [
+        "Pentominoes",
+        "Polygons",
+        "Tetrominoes",
+        "Quadrangles"
+      ],
+      "answer": 2,
+      "explanation": "Tetris has seven different tetrominoes, each made of four squares.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_157",
+      "question": "In which 1980 Atari arcade game must the player defend six cities from falling missiles?",
+      "options": [
+        "Space Invaders",
+        "Defender",
+        "Scramble",
+        "Missile Command"
+      ],
+      "answer": 3,
+      "explanation": "Missile Command was played with a trackball.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_158",
+      "question": "What is the name of the woman Mario rescues in the original 'Donkey Kong'?",
+      "options": [
+        "Pauline",
+        "Peach",
+        "Daisy",
+        "Rosalina"
+      ],
+      "answer": 0,
+      "explanation": "Pauline later became the mayor of New Donk City in Super Mario Odyssey.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_159",
+      "question": "The Sega Genesis was sold under what name in Japan and Europe?",
+      "options": [
+        "Master System",
+        "Mega Drive",
+        "Saturn",
+        "Mark III"
+      ],
+      "answer": 1,
+      "explanation": "Sega used the Genesis name in North America because of a trademark issue.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_160",
+      "question": "Which 'Street Fighter II' character is a US Air Force soldier known for the Sonic Boom?",
+      "options": [
+        "Ken",
+        "Zangief",
+        "Guile",
+        "M. Bison"
+      ],
+      "answer": 2,
+      "explanation": "Guile's signature moves are the Sonic Boom and the Flash Kick.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_161",
+      "question": "Which 'Mortal Kombat' fighter is famous for the cry 'Get over here!'?",
+      "options": [
+        "Sub-Zero",
+        "Kano",
+        "Sonya Blade",
+        "Scorpion"
+      ],
+      "answer": 3,
+      "explanation": "Scorpion shouts the line while pulling opponents in with his spear.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_162",
+      "question": "Which studio developed the original 'Pokemon' games?",
+      "options": [
+        "Game Freak",
+        "HAL Laboratory",
+        "Intelligent Systems",
+        "Rare"
+      ],
+      "answer": 0,
+      "explanation": "Game Freak was founded by Pokemon creator Satoshi Tajiri.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_163",
+      "question": "Which Pokemon is number 150 in the original Pokedex?",
+      "options": [
+        "Mew",
+        "Mewtwo",
+        "Dragonite",
+        "Articuno"
+      ],
+      "answer": 1,
+      "explanation": "Mewtwo was created by genetic engineering from the DNA of Mew.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_164",
+      "question": "Who is the main villain of 'Final Fantasy VII'?",
+      "options": [
+        "Kefka",
+        "Ultimecia",
+        "Sephiroth",
+        "Exdeath"
+      ],
+      "answer": 2,
+      "explanation": "Sephiroth was once a celebrated SOLDIER of the Shinra company.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_165",
+      "question": "Near which fictional city is the mansion in the original 'Resident Evil' located?",
+      "options": [
+        "Silent Hill",
+        "Rapture",
+        "Midgar",
+        "Raccoon City"
+      ],
+      "answer": 3,
+      "explanation": "The Spencer Mansion stands in the Arklay Mountains outside Raccoon City.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_166",
+      "question": "Which Konami series follows the Belmont clan of vampire hunters?",
+      "options": [
+        "Castlevania",
+        "Contra",
+        "Gradius",
+        "Silent Hill"
+      ],
+      "answer": 0,
+      "explanation": "The Belmonts battle Dracula, usually with a whip called the Vampire Killer.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_167",
+      "question": "Who is the mad scientist villain of the original 'Mega Man' series?",
+      "options": [
+        "Dr. Light",
+        "Dr. Wily",
+        "Dr. Eggman",
+        "Dr. Neo Cortex"
+      ],
+      "answer": 1,
+      "explanation": "Dr. Wily reprograms robots built by his rival Dr. Light.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_168",
+      "question": "Which game first featured the line 'It's dangerous to go alone! Take this.'?",
+      "options": [
+        "Super Mario Bros.",
+        "Metroid",
+        "The Legend of Zelda",
+        "Dragon Quest"
+      ],
+      "answer": 2,
+      "explanation": "An old man in a cave says it while offering Link a sword.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_169",
+      "question": "Which handheld console did Sega release in 1990 to compete with the Game Boy?",
+      "options": [
+        "Nomad",
+        "Pico",
+        "Game Com",
+        "Game Gear"
+      ],
+      "answer": 3,
+      "explanation": "The Game Gear had a backlit colour screen, unlike the original Game Boy.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "games_classics_170",
+      "question": "Which 1998 game introduced the Z-targeting lock-on system?",
+      "options": [
+        "The Legend of Zelda: Ocarina of Time",
+        "Super Mario 64",
+        "Banjo-Kazooie",
+        "GoldenEye 007"
+      ],
+      "answer": 0,
+      "explanation": "Z-targeting was named after the Z trigger on the Nintendo 64 controller.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_171",
+      "question": "What was the first commercial home video game console, released in 1972?",
+      "options": [
+        "Atari 2600",
+        "Magnavox Odyssey",
+        "Fairchild Channel F",
+        "Intellivision"
+      ],
+      "answer": 1,
+      "explanation": "The Odyssey was designed by Ralph Baer.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_172",
+      "question": "In which game did the Konami Code first appear?",
+      "options": [
+        "Contra",
+        "Castlevania",
+        "Gradius",
+        "Metal Gear"
+      ],
+      "answer": 2,
+      "explanation": "The code first appeared in the NES version of Gradius to grant power-ups.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_173",
+      "question": "Which British studio created the original 'Tomb Raider' in 1996?",
+      "options": [
+        "Eidos Montreal",
+        "Crystal Dynamics",
+        "Rare",
+        "Core Design"
+      ],
+      "answer": 3,
+      "explanation": "Core Design was based in Derby, England.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_174",
+      "question": "In which game did Wario make his first appearance?",
+      "options": [
+        "Super Mario Land 2: 6 Golden Coins",
+        "Super Mario World",
+        "Wario Land",
+        "Mario Kart 64"
+      ],
+      "answer": 0,
+      "explanation": "Wario debuted as the villain of this 1992 Game Boy game.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_175",
+      "question": "Which studio developed the original 'Spyro the Dragon' in 1998?",
+      "options": [
+        "Naughty Dog",
+        "Insomniac Games",
+        "Rare",
+        "Sucker Punch Productions"
+      ],
+      "answer": 1,
+      "explanation": "Insomniac made the first three Spyro games for the PlayStation.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "games_classics_176",
+      "question": "Who created the 'Final Fantasy' series?",
+      "options": [
+        "Yuji Horii",
+        "Hideo Kojima",
+        "Hironobu Sakaguchi",
+        "Tetsuya Nomura"
+      ],
+      "answer": 2,
+      "explanation": "The first Final Fantasy was released in Japan in 1987.",
+      "difficulty": "hard"
     }
   ]
 }

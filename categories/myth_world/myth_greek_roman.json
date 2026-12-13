@@ -653,6 +653,461 @@
       "answer": 0,
       "explanation": "Eris threw the apple at the wedding of Peleus and Thetis, leading to the Trojan War.",
       "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_151",
+      "question": "Which Greek god of music, archery and prophecy had his famous oracle at Delphi?",
+      "options": [
+        "Apollo",
+        "Hermes",
+        "Dionysus",
+        "Ares"
+      ],
+      "answer": 0,
+      "explanation": "Apollo's priestess at Delphi was called the Pythia.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_152",
+      "question": "What is the Roman name of Aphrodite, the goddess of love?",
+      "options": [
+        "Minerva",
+        "Venus",
+        "Diana",
+        "Ceres"
+      ],
+      "answer": 1,
+      "explanation": "The planet Venus is named after the Roman goddess of love.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_153",
+      "question": "What is the Roman name of Athena, the goddess of wisdom?",
+      "options": [
+        "Juno",
+        "Vesta",
+        "Minerva",
+        "Diana"
+      ],
+      "answer": 2,
+      "explanation": "Minerva was one of Rome's Capitoline Triad with Jupiter and Juno.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_154",
+      "question": "Which Gorgon had snakes for hair and turned anyone who looked at her to stone?",
+      "options": [
+        "Scylla",
+        "Echidna",
+        "Circe",
+        "Medusa"
+      ],
+      "answer": 3,
+      "explanation": "Medusa was the only mortal one of the three Gorgons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_155",
+      "question": "In Greek myth, what kind of creature was Pegasus?",
+      "options": [
+        "A winged horse",
+        "A fire-breathing lion",
+        "A giant eagle",
+        "A sea serpent"
+      ],
+      "answer": 0,
+      "explanation": "Pegasus sprang from the neck of Medusa when she was beheaded.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_156",
+      "question": "Whose abduction by the Trojan prince Paris started the Trojan War?",
+      "options": [
+        "Penelope",
+        "Helen",
+        "Andromache",
+        "Clytemnestra"
+      ],
+      "answer": 1,
+      "explanation": "Helen was the wife of King Menelaus of Sparta.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_157",
+      "question": "What is the Roman name of Hera, queen of the gods?",
+      "options": [
+        "Venus",
+        "Ceres",
+        "Juno",
+        "Minerva"
+      ],
+      "answer": 2,
+      "explanation": "The month of June is thought to be named after Juno.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_158",
+      "question": "What is the Roman name of Hades, ruler of the underworld?",
+      "options": [
+        "Vulcan",
+        "Saturn",
+        "Neptune",
+        "Pluto"
+      ],
+      "answer": 3,
+      "explanation": "The name Pluto comes from the Greek word for wealth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_159",
+      "question": "Who was the faithful wife of Odysseus who waited 20 years for his return?",
+      "options": [
+        "Penelope",
+        "Helen",
+        "Andromache",
+        "Calypso"
+      ],
+      "answer": 0,
+      "explanation": "Penelope unravelled her weaving each night to delay her suitors.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_160",
+      "question": "Which creatures lured sailors to their doom with enchanting songs?",
+      "options": [
+        "Harpies",
+        "Sirens",
+        "Nereids",
+        "Gorgons"
+      ],
+      "answer": 1,
+      "explanation": "Odysseus had himself tied to his ship's mast to hear them safely.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_161",
+      "question": "Which king was granted the wish that everything he touched would turn to gold?",
+      "options": [
+        "Croesus",
+        "Minos",
+        "Midas",
+        "Priam"
+      ],
+      "answer": 2,
+      "explanation": "Midas was cured by washing in the river Pactolus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_162",
+      "question": "Which goat-legged Greek god of the wild played the panpipes?",
+      "options": [
+        "Hermes",
+        "Dionysus",
+        "Priapus",
+        "Pan"
+      ],
+      "answer": 3,
+      "explanation": "The word panic is said to come from Pan's name.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_163",
+      "question": "Which daughter of Demeter was carried off by Hades to be queen of the underworld?",
+      "options": [
+        "Persephone",
+        "Hebe",
+        "Athena",
+        "Artemis"
+      ],
+      "answer": 0,
+      "explanation": "Persephone ate pomegranate seeds and had to return below each year.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "myth_greek_roman_164",
+      "question": "What is the Roman name of Hephaestus, god of fire and the forge?",
+      "options": [
+        "Mars",
+        "Vulcan",
+        "Saturn",
+        "Mercury"
+      ],
+      "answer": 1,
+      "explanation": "The word volcano comes from Vulcan's name.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_165",
+      "question": "Which one-eyed giant, a son of Poseidon, was blinded by Odysseus?",
+      "options": [
+        "Antaeus",
+        "Typhon",
+        "Polyphemus",
+        "Talos"
+      ],
+      "answer": 2,
+      "explanation": "Odysseus told Polyphemus that his name was Nobody.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_166",
+      "question": "Which sorceress turned Odysseus's men into pigs?",
+      "options": [
+        "Medea",
+        "Calypso",
+        "Hecate",
+        "Circe"
+      ],
+      "answer": 3,
+      "explanation": "Hermes gave Odysseus the herb moly to resist her magic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_167",
+      "question": "Who was the Greek goddess of the hearth and home?",
+      "options": [
+        "Hestia",
+        "Hebe",
+        "Rhea",
+        "Themis"
+      ],
+      "answer": 0,
+      "explanation": "Hestia was the firstborn child of Cronus and Rhea.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_168",
+      "question": "Which Titan swallowed his children to stop them overthrowing him?",
+      "options": [
+        "Atlas",
+        "Cronus",
+        "Hyperion",
+        "Oceanus"
+      ],
+      "answer": 1,
+      "explanation": "Rhea saved Zeus by giving Cronus a stone wrapped in cloth.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_169",
+      "question": "Which musician went to the underworld to bring back his wife Eurydice?",
+      "options": [
+        "Linus",
+        "Amphion",
+        "Orpheus",
+        "Marsyas"
+      ],
+      "answer": 2,
+      "explanation": "Orpheus lost her when he looked back before reaching the surface.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_170",
+      "question": "Which Trojan hero is the main character of Virgil's epic the Aeneid?",
+      "options": [
+        "Hector",
+        "Priam",
+        "Troilus",
+        "Aeneas"
+      ],
+      "answer": 3,
+      "explanation": "Aeneas fled burning Troy and travelled to Italy.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_171",
+      "question": "Which Roman poet wrote the Metamorphoses, a collection of myths of transformation?",
+      "options": [
+        "Ovid",
+        "Virgil",
+        "Horace",
+        "Catullus"
+      ],
+      "answer": 0,
+      "explanation": "Ovid completed the Metamorphoses around 8 AD.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_172",
+      "question": "Who was condemned to push a boulder up a hill for eternity, only for it to roll back down?",
+      "options": [
+        "Tantalus",
+        "Sisyphus",
+        "Ixion",
+        "Tityos"
+      ],
+      "answer": 1,
+      "explanation": "Sisyphus was punished for cheating death.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_173",
+      "question": "Who shot the arrow that killed Achilles at Troy?",
+      "options": [
+        "Hector",
+        "Aeneas",
+        "Paris",
+        "Priam"
+      ],
+      "answer": 2,
+      "explanation": "The god Apollo guided Paris's arrow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_174",
+      "question": "Which three sisters spun, measured and cut the thread of every mortal's life?",
+      "options": [
+        "The Graces",
+        "The Furies",
+        "The Muses",
+        "The Fates"
+      ],
+      "answer": 3,
+      "explanation": "In Greek they were called the Moirai.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_175",
+      "question": "Which sorceress, daughter of the king of Colchis, helped Jason win the Golden Fleece?",
+      "options": [
+        "Medea",
+        "Circe",
+        "Ariadne",
+        "Phaedra"
+      ],
+      "answer": 0,
+      "explanation": "Medea put the dragon guarding the fleece to sleep.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_176",
+      "question": "Which Roman goddess of the hearth was served by priestesses sworn to chastity?",
+      "options": [
+        "Ceres",
+        "Vesta",
+        "Diana",
+        "Fortuna"
+      ],
+      "answer": 1,
+      "explanation": "The Vestal Virgins kept her sacred fire burning in Rome.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "myth_greek_roman_177",
+      "question": "Which Roman god of agriculture gave his name to a December festival of feasting?",
+      "options": [
+        "Janus",
+        "Mars",
+        "Saturn",
+        "Faunus"
+      ],
+      "answer": 2,
+      "explanation": "The festival of Saturnalia began on 17 December.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_178",
+      "question": "Who was the Greek god of the north wind?",
+      "options": [
+        "Zephyrus",
+        "Notus",
+        "Eurus",
+        "Boreas"
+      ],
+      "answer": 3,
+      "explanation": "Zephyrus was the west wind and Notus the south wind.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_179",
+      "question": "Which six-headed sea monster lived opposite the whirlpool Charybdis?",
+      "options": [
+        "Scylla",
+        "Ceto",
+        "Lamia",
+        "Echidna"
+      ],
+      "answer": 0,
+      "explanation": "Scylla snatched six of Odysseus's sailors from his ship.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_180",
+      "question": "In the footrace against Atalanta, what did her suitor drop to distract her?",
+      "options": [
+        "Silver coins",
+        "Golden apples",
+        "Pearls",
+        "Pomegranates"
+      ],
+      "answer": 1,
+      "explanation": "Aphrodite gave Hippomenes the three golden apples.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_181",
+      "question": "Which Titan goddess personified the Moon and drove it across the sky?",
+      "options": [
+        "Eos",
+        "Nyx",
+        "Selene",
+        "Hecate"
+      ],
+      "answer": 2,
+      "explanation": "Selene was the sister of Helios and Eos.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_182",
+      "question": "Whose poisoned blood, smeared on a robe, led to the death of Heracles?",
+      "options": [
+        "Chiron",
+        "Pholus",
+        "Eurytion",
+        "Nessus"
+      ],
+      "answer": 3,
+      "explanation": "Nessus was a centaur whom Heracles shot with an arrow.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_183",
+      "question": "Who was the Greek god of sleep?",
+      "options": [
+        "Hypnos",
+        "Thanatos",
+        "Morpheus",
+        "Erebus"
+      ],
+      "answer": 0,
+      "explanation": "Hypnos was the twin brother of Thanatos, god of death.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_184",
+      "question": "Which sea nymph was the mother of Achilles?",
+      "options": [
+        "Amphitrite",
+        "Thetis",
+        "Galatea",
+        "Calypso"
+      ],
+      "answer": 1,
+      "explanation": "Thetis dipped Achilles in the river Styx, holding him by the heel.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "myth_greek_roman_185",
+      "question": "Who was the Greek goddess of the dawn?",
+      "options": [
+        "Selene",
+        "Hemera",
+        "Eos",
+        "Iris"
+      ],
+      "answer": 2,
+      "explanation": "Her Roman counterpart was Aurora.",
+      "difficulty": "hard"
     }
   ]
 }

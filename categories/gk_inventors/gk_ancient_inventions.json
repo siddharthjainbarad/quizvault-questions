@@ -523,6 +523,175 @@
       "answer": 3,
       "explanation": "Dholavira in Gujarat had large reservoirs.",
       "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_116",
+      "question": "Aryabhata's famous treatise on mathematics and astronomy is called?",
+      "options": [
+        "Aryabhatiya",
+        "Surya Siddhanta",
+        "Lilavati",
+        "Brihat Samhita"
+      ],
+      "answer": 0,
+      "explanation": "Aryabhata wrote the Aryabhatiya in 499 CE at the age of 23.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_ancient_inventions_117",
+      "question": "Who wrote the astronomical work 'Siddhanta Shiromani'?",
+      "options": [
+        "Brahmagupta",
+        "Aryabhata",
+        "Varahamihira",
+        "Bhaskara II"
+      ],
+      "answer": 3,
+      "explanation": "Bhaskara II completed Siddhanta Shiromani around 1150 CE; Lilavati forms its first part.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_118",
+      "question": "The ancient Sulba Sutras mainly deal with which subject?",
+      "options": [
+        "Sanskrit grammar",
+        "Herbal medicine",
+        "Geometry for building fire altars",
+        "Musical scales"
+      ],
+      "answer": 2,
+      "explanation": "The Sulba Sutras give geometric rules for constructing Vedic fire altars.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_119",
+      "question": "Which 9th-century Jain mathematician wrote 'Ganita Sara Sangraha'?",
+      "options": [
+        "Sridhara",
+        "Bhaskara I",
+        "Pingala",
+        "Mahaviracharya"
+      ],
+      "answer": 3,
+      "explanation": "Mahaviracharya wrote Ganita Sara Sangraha around 850 CE in the Rashtrakuta court.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_ancient_inventions_120",
+      "question": "Who wrote 'Tantrasangraha', a key text of the Kerala school of astronomy?",
+      "options": [
+        "Madhava of Sangamagrama",
+        "Varahamihira",
+        "Nilakantha Somayaji",
+        "Jyeshtadeva"
+      ],
+      "answer": 2,
+      "explanation": "Nilakantha Somayaji completed Tantrasangraha around 1501 CE.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_ancient_inventions_121",
+      "question": "Which ancient Indian mathematician gave a formula for the area of a cyclic quadrilateral?",
+      "options": [
+        "Brahmagupta",
+        "Aryabhata",
+        "Baudhayana",
+        "Pingala"
+      ],
+      "answer": 0,
+      "explanation": "Brahmagupta's formula gives the area of a cyclic quadrilateral from its four sides.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_ancient_inventions_122",
+      "question": "Iron-cased rockets used against the British in the 18th century came from which kingdom?",
+      "options": [
+        "Travancore",
+        "Hyderabad",
+        "Bengal",
+        "Mysore"
+      ],
+      "answer": 3,
+      "explanation": "Hyder Ali and Tipu Sultan's Mysorean rockets inspired the British Congreve rockets.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_123",
+      "question": "Which ancient Indian astronomer stated that the Earth rotates on its axis?",
+      "options": [
+        "Aryabhata",
+        "Varahamihira",
+        "Lagadha",
+        "Brahmagupta"
+      ],
+      "answer": 0,
+      "explanation": "Aryabhata explained the daily motion of the stars as a result of the Earth's rotation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_ancient_inventions_124",
+      "question": "Ornamental buttons made of shell, dating to around 2000 BCE, were found at which ancient site?",
+      "options": [
+        "Mohenjo-daro",
+        "Hampi",
+        "Nalanda",
+        "Pataliputra"
+      ],
+      "answer": 0,
+      "explanation": "Shell buttons found at Mohenjo-daro were used as ornaments rather than fasteners.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_ancient_inventions_125",
+      "question": "The Sanskrit word 'shunya' refers to which number?",
+      "options": [
+        "Ten",
+        "Zero",
+        "One",
+        "Infinity"
+      ],
+      "answer": 1,
+      "explanation": "Shunya means empty or void, the Indian name for zero.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_ancient_inventions_126",
+      "question": "Which of these is NOT one of the three doshas in Ayurveda?",
+      "options": [
+        "Kapha",
+        "Pitta",
+        "Rasa",
+        "Vata"
+      ],
+      "answer": 2,
+      "explanation": "Ayurveda describes three doshas: Vata, Pitta and Kapha.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_ancient_inventions_127",
+      "question": "The 'Vedanga Jyotisha', attributed to Lagadha, is one of the oldest Indian texts on?",
+      "options": [
+        "Surgery",
+        "Grammar",
+        "Astronomy and calendar",
+        "Architecture"
+      ],
+      "answer": 2,
+      "explanation": "Vedanga Jyotisha sets out rules for timekeeping and calendar based on the Sun and Moon.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_ancient_inventions_128",
+      "question": "Which astronomer wrote 'Pancha Siddhantika', summarising five astronomical systems?",
+      "options": [
+        "Aryabhata",
+        "Brahmagupta",
+        "Varahamihira",
+        "Bhaskara I"
+      ],
+      "answer": 2,
+      "explanation": "Varahamihira's Pancha Siddhantika summarises five earlier astronomical treatises.",
+      "difficulty": "medium"
     }
   ]
 }

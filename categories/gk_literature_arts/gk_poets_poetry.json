@@ -354,6 +354,162 @@
       "answer": 3,
       "explanation": "Summer in Calcutta was Kamala Das's debut poetry collection.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_poets_poetry_123",
+      "question": "Harivansh Rai Bachchan, author of 'Madhushala', was the father of which actor?",
+      "options": [
+        "Amitabh Bachchan",
+        "Dilip Kumar",
+        "Raj Kapoor",
+        "Dharmendra"
+      ],
+      "answer": 0,
+      "explanation": "Amitabh Bachchan is the son of poet Harivansh Rai Bachchan.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poets_poetry_124",
+      "question": "The 'Bijak' is a collection of verses by which saint-poet?",
+      "options": [
+        "Surdas",
+        "Raidas",
+        "Tulsidas",
+        "Kabir"
+      ],
+      "answer": 3,
+      "explanation": "The Bijak is the main scripture of the Kabir Panth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poets_poetry_125",
+      "question": "Who wrote 'Amar Shonar Bangla', the national anthem of Bangladesh?",
+      "options": [
+        "Kazi Nazrul Islam",
+        "Bankim Chandra Chatterjee",
+        "Jibanananda Das",
+        "Rabindranath Tagore"
+      ],
+      "answer": 3,
+      "explanation": "Tagore wrote the national anthems of both India and Bangladesh.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poets_poetry_126",
+      "question": "Dinkar's poem 'Rashmirathi' tells the story of which Mahabharata hero?",
+      "options": [
+        "Arjuna",
+        "Bhima",
+        "Karna",
+        "Abhimanyu"
+      ],
+      "answer": 2,
+      "explanation": "'Rashmirathi' means charioteer of the sun, a name for Karna.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_poets_poetry_127",
+      "question": "Which poet is known as 'Tuti-e-Hind', the Parrot of India?",
+      "options": [
+        "Mirza Ghalib",
+        "Amir Khusrau",
+        "Mir Taqi Mir",
+        "Bahadur Shah Zafar"
+      ],
+      "answer": 1,
+      "explanation": "Amir Khusrau, a disciple of Nizamuddin Auliya, earned the title for his verse.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_128",
+      "question": "Who wrote the Urdu poems 'Shikwa' and 'Jawab-e-Shikwa'?",
+      "options": [
+        "Muhammad Iqbal",
+        "Mirza Ghalib",
+        "Faiz Ahmad Faiz",
+        "Josh Malihabadi"
+      ],
+      "answer": 0,
+      "explanation": "In 'Shikwa' Iqbal complains to God; in 'Jawab-e-Shikwa' God replies.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_129",
+      "question": "Who wrote 'Yashodhara', a Hindi poem on the wife of the Buddha?",
+      "options": [
+        "Maithili Sharan Gupt",
+        "Jaishankar Prasad",
+        "Sumitranandan Pant",
+        "Ramdhari Singh Dinkar"
+      ],
+      "answer": 0,
+      "explanation": "Gupt's 'Yashodhara' gives voice to the wife Siddhartha left behind.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_130",
+      "question": "Which poet wrote 'The Gift of India', a tribute to Indian soldiers of World War I?",
+      "options": [
+        "Toru Dutt",
+        "Kamala Das",
+        "Rabindranath Tagore",
+        "Sarojini Naidu"
+      ],
+      "answer": 3,
+      "explanation": "Sarojini Naidu's poem honours Indian soldiers who died in the war.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_131",
+      "question": "Which lyricist-poet shared the Jnanpith Award for 2023 with Rambhadracharya?",
+      "options": [
+        "Javed Akhtar",
+        "Nida Fazli",
+        "Gulzar",
+        "Kaifi Azmi"
+      ],
+      "answer": 2,
+      "explanation": "Gulzar and Sanskrit scholar Rambhadracharya shared the 58th Jnanpith Award.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_poets_poetry_132",
+      "question": "Who wrote the 'Satsai', a famous Braj Bhasha work of about 700 couplets?",
+      "options": [
+        "Keshavdas",
+        "Bihari Lal",
+        "Raskhan",
+        "Bhushan"
+      ],
+      "answer": 1,
+      "explanation": "Bihari Lal's 'Satsai' is a landmark of Hindi Riti poetry.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_poets_poetry_133",
+      "question": "Who wrote 'Juhi Ki Kali', often called the first Hindi free verse poem?",
+      "options": [
+        "Sumitranandan Pant",
+        "Suryakant Tripathi 'Nirala'",
+        "Jaishankar Prasad",
+        "Mahadevi Varma"
+      ],
+      "answer": 1,
+      "explanation": "Nirala's 'Juhi Ki Kali' broke from the rules of rhyme and metre.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_poets_poetry_134",
+      "question": "Which Tulsidas work is a set of hymns framed as a humble petition to Rama?",
+      "options": [
+        "Vinaya Patrika",
+        "Kavitavali",
+        "Dohavali",
+        "Gitavali"
+      ],
+      "answer": 0,
+      "explanation": "'Vinaya Patrika' means letter of humble petition.",
+      "difficulty": "hard"
     }
   ]
 }

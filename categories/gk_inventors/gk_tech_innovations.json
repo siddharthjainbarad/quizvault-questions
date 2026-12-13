@@ -536,6 +536,162 @@
       "answer": 0,
       "explanation": "Visvesvaraya was a noted civil engineer.",
       "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_121",
+      "question": "Indian-American engineer Amar Bose founded which company?",
+      "options": [
+        "Bose Corporation",
+        "Sennheiser",
+        "Harman",
+        "JBL"
+      ],
+      "answer": 0,
+      "explanation": "Amar Bose, an MIT professor, founded Bose Corporation in 1964.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_122",
+      "question": "Which company made the Nano, marketed as the world's cheapest car?",
+      "options": [
+        "Maruti Suzuki",
+        "Tata Motors",
+        "Bajaj Auto",
+        "Mahindra and Mahindra"
+      ],
+      "answer": 1,
+      "explanation": "Tata Motors unveiled the Nano in 2008 with a target price of one lakh rupees.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_123",
+      "question": "INS Arihant is India's first indigenous what?",
+      "options": [
+        "Satellite launch vehicle",
+        "Nuclear-powered submarine",
+        "Stealth destroyer",
+        "Aircraft carrier"
+      ],
+      "answer": 1,
+      "explanation": "INS Arihant, a nuclear-powered ballistic missile submarine, was commissioned in 2016.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_innovations_124",
+      "question": "Arjun, developed by DRDO, is what kind of military vehicle?",
+      "options": [
+        "Fighter jet",
+        "Attack helicopter",
+        "Missile boat",
+        "Main battle tank"
+      ],
+      "answer": 3,
+      "explanation": "Arjun is India's indigenous main battle tank built at Avadi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_125",
+      "question": "DRDO's Nag missile is designed to destroy what?",
+      "options": [
+        "Aircraft",
+        "Warships",
+        "Tanks",
+        "Satellites"
+      ],
+      "answer": 2,
+      "explanation": "Nag is a fire-and-forget anti-tank guided missile.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_126",
+      "question": "Which company built the HF-24 Marut, India's first indigenous jet fighter?",
+      "options": [
+        "BEL",
+        "ECIL",
+        "HAL",
+        "BEML"
+      ],
+      "answer": 2,
+      "explanation": "Hindustan Aeronautics Limited built the Marut, which first flew in 1961.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_tech_innovations_127",
+      "question": "TIFRAC, one of India's first indigenous computers, was built at which institute?",
+      "options": [
+        "TIFR",
+        "BARC",
+        "IISc",
+        "IIT Bombay"
+      ],
+      "answer": 0,
+      "explanation": "The TIFR Automatic Calculator was commissioned in Mumbai in 1960.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_tech_innovations_128",
+      "question": "Who co-founded the software company Zoho?",
+      "options": [
+        "Ritesh Agarwal",
+        "Vijay Shekhar Sharma",
+        "Kunal Shah",
+        "Sridhar Vembu"
+      ],
+      "answer": 3,
+      "explanation": "Sridhar Vembu co-founded the company in 1996 as AdventNet, renamed Zoho in 2009.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_tech_innovations_129",
+      "question": "The Foldscope, a low-cost microscope invented by Manu Prakash, is made mainly from?",
+      "options": [
+        "Wood",
+        "Paper",
+        "Steel",
+        "Glass"
+      ],
+      "answer": 1,
+      "explanation": "The Foldscope is folded from a paper sheet like origami and fitted with a tiny lens.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_innovations_130",
+      "question": "The Thumba Equatorial Rocket Launching Station is in which state?",
+      "options": [
+        "Andhra Pradesh",
+        "Kerala",
+        "Tamil Nadu",
+        "Odisha"
+      ],
+      "answer": 1,
+      "explanation": "India's first rocket was launched from Thumba near Thiruvananthapuram in 1963.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_innovations_131",
+      "question": "Which date is celebrated as India's National Space Day, marking Chandrayaan-3's landing?",
+      "options": [
+        "22 July",
+        "23 August",
+        "14 July",
+        "15 August"
+      ],
+      "answer": 1,
+      "explanation": "Chandrayaan-3's Vikram lander touched down near the lunar south pole on 23 August 2023.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_tech_innovations_132",
+      "question": "Who co-founded the food delivery company Zomato?",
+      "options": [
+        "Deepinder Goyal",
+        "Ritesh Agarwal",
+        "Bhavish Aggarwal",
+        "Kunal Shah"
+      ],
+      "answer": 0,
+      "explanation": "Deepinder Goyal and Pankaj Chaddah started it in 2008 as Foodiebay.",
+      "difficulty": "easy"
     }
   ]
 }

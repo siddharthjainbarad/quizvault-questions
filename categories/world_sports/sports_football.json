@@ -419,6 +419,318 @@
       "answer": 0,
       "explanation": "England winger Stanley Matthews won the first award, aged 41.",
       "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_133",
+      "question": "Which country won the 2014 FIFA World Cup?",
+      "options": [
+        "Germany",
+        "Argentina",
+        "Netherlands",
+        "Brazil"
+      ],
+      "answer": 0,
+      "explanation": "Germany beat Argentina 1-0 after extra time in the 2014 final in Rio.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_134",
+      "question": "Which country won the 2010 FIFA World Cup?",
+      "options": [
+        "Netherlands",
+        "Germany",
+        "Italy",
+        "Spain"
+      ],
+      "answer": 3,
+      "explanation": "Spain beat the Netherlands 1-0 in the 2010 final for their first World Cup.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_135",
+      "question": "Which club plays its home games at the Camp Nou?",
+      "options": [
+        "Real Madrid",
+        "Valencia",
+        "Barcelona",
+        "Atletico Madrid"
+      ],
+      "answer": 2,
+      "explanation": "The Camp Nou in Barcelona opened in 1957 and is FC Barcelona's home ground.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_136",
+      "question": "Juventus football club is based in which Italian city?",
+      "options": [
+        "Milan",
+        "Turin",
+        "Rome",
+        "Naples"
+      ],
+      "answer": 1,
+      "explanation": "Juventus was founded in Turin in 1897.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_137",
+      "question": "What is awarded when a defender commits a foul inside their own penalty area?",
+      "options": [
+        "A corner kick",
+        "A penalty kick",
+        "A goal kick",
+        "A throw-in"
+      ],
+      "answer": 1,
+      "explanation": "A direct free kick offence inside the defender's own penalty area gives a penalty kick.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_138",
+      "question": "Which German club plays its home games at the Allianz Arena?",
+      "options": [
+        "Bayern Munich",
+        "Borussia Dortmund",
+        "Schalke 04",
+        "Hamburger SV"
+      ],
+      "answer": 0,
+      "explanation": "Bayern Munich have played at the Allianz Arena since 2005.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_139",
+      "question": "Lionel Messi was born in which country?",
+      "options": [
+        "Spain",
+        "Uruguay",
+        "Brazil",
+        "Argentina"
+      ],
+      "answer": 3,
+      "explanation": "Messi was born in Rosario, Argentina, in 1987.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_140",
+      "question": "How many points does a team get for a win in most football league tables?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Three points for a win became standard worldwide in the 1990s.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_football_141",
+      "question": "Which country hosted the 2014 FIFA World Cup?",
+      "options": [
+        "Argentina",
+        "South Africa",
+        "Brazil",
+        "Mexico"
+      ],
+      "answer": 2,
+      "explanation": "Brazil hosted the World Cup for the second time in 2014.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_142",
+      "question": "Which country hosted the 2010 FIFA World Cup, the first held in Africa?",
+      "options": [
+        "Egypt",
+        "South Africa",
+        "Morocco",
+        "Nigeria"
+      ],
+      "answer": 1,
+      "explanation": "South Africa staged the 2010 tournament, the first World Cup on African soil.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_143",
+      "question": "Which country won the 1998 FIFA World Cup on home soil?",
+      "options": [
+        "France",
+        "Brazil",
+        "Italy",
+        "Germany"
+      ],
+      "answer": 0,
+      "explanation": "France beat Brazil 3-0 in the 1998 final at the Stade de France.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_144",
+      "question": "Which Dutch footballer has a famous dribbling move, the 'turn', named after him?",
+      "options": [
+        "Marco van Basten",
+        "Ruud Gullit",
+        "Dennis Bergkamp",
+        "Johan Cruyff"
+      ],
+      "answer": 3,
+      "explanation": "Cruyff showed his famous turn at the 1974 World Cup against Sweden.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_145",
+      "question": "Which Italian club is nicknamed 'I Rossoneri', the red and blacks?",
+      "options": [
+        "Inter Milan",
+        "AS Roma",
+        "Juventus",
+        "AC Milan"
+      ],
+      "answer": 3,
+      "explanation": "AC Milan play in red and black stripes, hence the nickname Rossoneri.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_146",
+      "question": "In which year did England win the men's FIFA World Cup?",
+      "options": [
+        "1970",
+        "1958",
+        "1966",
+        "1962"
+      ],
+      "answer": 2,
+      "explanation": "England beat West Germany 4-2 at Wembley in the 1966 final.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_147",
+      "question": "Which club won the 2015-16 Premier League after starting the season as 5000-1 outsiders?",
+      "options": [
+        "Tottenham Hotspur",
+        "Leicester City",
+        "West Ham United",
+        "Everton"
+      ],
+      "answer": 1,
+      "explanation": "Leicester City won their first ever top-flight title in 2015-16.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_148",
+      "question": "Which country won the 2002 FIFA World Cup, co-hosted by Japan and South Korea?",
+      "options": [
+        "Brazil",
+        "Germany",
+        "Turkey",
+        "South Korea"
+      ],
+      "answer": 0,
+      "explanation": "Brazil beat Germany 2-0 in the 2002 final, with two goals from Ronaldo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_149",
+      "question": "Which club plays its home games at Signal Iduna Park, formerly the Westfalenstadion?",
+      "options": [
+        "Borussia Dortmund",
+        "Bayern Munich",
+        "Bayer Leverkusen",
+        "Schalke 04"
+      ],
+      "answer": 0,
+      "explanation": "Signal Iduna Park in Dortmund is Germany's largest football stadium.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_150",
+      "question": "Which Brazilian midfielder won the Ballon d'Or in 2007?",
+      "options": [
+        "Ronaldinho",
+        "Rivaldo",
+        "Neymar",
+        "Kaka"
+      ],
+      "answer": 3,
+      "explanation": "Kaka won the 2007 Ballon d'Or while playing for AC Milan.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_football_151",
+      "question": "Which country won the 1978 FIFA World Cup on home soil?",
+      "options": [
+        "Netherlands",
+        "Brazil",
+        "Argentina",
+        "Italy"
+      ],
+      "answer": 2,
+      "explanation": "Argentina beat the Netherlands 3-1 after extra time in the 1978 final.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_152",
+      "question": "Who scored the winning goal in the 2010 FIFA World Cup final?",
+      "options": [
+        "David Villa",
+        "Andres Iniesta",
+        "Xavi Hernandez",
+        "Fernando Torres"
+      ],
+      "answer": 1,
+      "explanation": "Iniesta scored in the 116th minute to beat the Netherlands 1-0.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_153",
+      "question": "Who scored Germany's extra-time winner in the 2014 FIFA World Cup final?",
+      "options": [
+        "Thomas Muller",
+        "Mario Gotze",
+        "Miroslav Klose",
+        "Andre Schurrle"
+      ],
+      "answer": 1,
+      "explanation": "Gotze volleyed the winner in the 113th minute against Argentina.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_154",
+      "question": "With which club did Cristiano Ronaldo begin his senior career?",
+      "options": [
+        "Sporting CP",
+        "Benfica",
+        "Porto",
+        "Manchester United"
+      ],
+      "answer": 0,
+      "explanation": "Ronaldo came through Sporting's academy in Lisbon before joining Manchester United in 2003.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_155",
+      "question": "Which Hungarian forward, nicknamed 'the Galloping Major', later starred for Real Madrid?",
+      "options": [
+        "Sandor Kocsis",
+        "Nandor Hidegkuti",
+        "Zoltan Czibor",
+        "Ferenc Puskas"
+      ],
+      "answer": 3,
+      "explanation": "FIFA's award for the best goal of the year is named after Ferenc Puskas.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_football_156",
+      "question": "Who is the only goalkeeper to have won the Ballon d'Or?",
+      "options": [
+        "Gianluigi Buffon",
+        "Manuel Neuer",
+        "Lev Yashin",
+        "Dino Zoff"
+      ],
+      "answer": 2,
+      "explanation": "Soviet goalkeeper Lev Yashin won the Ballon d'Or in 1963.",
+      "difficulty": "hard"
     }
   ]
 }

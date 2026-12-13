@@ -406,6 +406,305 @@
       "answer": 0,
       "explanation": "Spitz set a world record in each of his seven events in Munich.",
       "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_132",
+      "question": "Which city hosted the 2008 Summer Olympics?",
+      "options": [
+        "Beijing",
+        "Shanghai",
+        "Tokyo",
+        "Seoul"
+      ],
+      "answer": 0,
+      "explanation": "Beijing hosted the Games of the XXIX Olympiad in 2008.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_133",
+      "question": "Which city hosted the 2016 Summer Olympics?",
+      "options": [
+        "Rio de Janeiro",
+        "Sao Paulo",
+        "Buenos Aires",
+        "Madrid"
+      ],
+      "answer": 0,
+      "explanation": "Rio 2016 was the first Olympics held in South America.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_134",
+      "question": "Which city hosted the 2000 Summer Olympics?",
+      "options": [
+        "Melbourne",
+        "Atlanta",
+        "Athens",
+        "Sydney"
+      ],
+      "answer": 3,
+      "explanation": "The Sydney 2000 Games were the second Summer Olympics in Australia.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_135",
+      "question": "How often are the Summer Olympic Games normally held?",
+      "options": [
+        "Every two years",
+        "Every three years",
+        "Every four years",
+        "Every five years"
+      ],
+      "answer": 2,
+      "explanation": "The four-year gap between Games is called an Olympiad.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_136",
+      "question": "Sprinter Usain Bolt represented which country?",
+      "options": [
+        "Trinidad and Tobago",
+        "Jamaica",
+        "Bahamas",
+        "Barbados"
+      ],
+      "answer": 1,
+      "explanation": "Usain Bolt was born in Sherwood Content, Jamaica, in 1986.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_137",
+      "question": "The pommel horse is an apparatus used in which Olympic sport?",
+      "options": [
+        "Equestrian",
+        "Gymnastics",
+        "Modern pentathlon",
+        "Weightlifting"
+      ],
+      "answer": 1,
+      "explanation": "The pommel horse is one of six apparatus in men's artistic gymnastics.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_138",
+      "question": "Which Canadian city hosted the 2010 Winter Olympics?",
+      "options": [
+        "Vancouver",
+        "Calgary",
+        "Toronto",
+        "Montreal"
+      ],
+      "answer": 0,
+      "explanation": "Vancouver hosted the 2010 Winter Games, with some events in Whistler.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_139",
+      "question": "Which Olympic event combines swimming, cycling and running?",
+      "options": [
+        "Pentathlon",
+        "Biathlon",
+        "Heptathlon",
+        "Triathlon"
+      ],
+      "answer": 3,
+      "explanation": "Triathlon made its Olympic debut at Sydney 2000.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sports_olympics_140",
+      "question": "How many events make up the women's heptathlon?",
+      "options": [
+        "5",
+        "8",
+        "7",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "Hepta means seven; the heptathlon has seven track and field events.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_141",
+      "question": "Which Spanish city hosted the 1992 Summer Olympics?",
+      "options": [
+        "Madrid",
+        "Seville",
+        "Barcelona",
+        "Valencia"
+      ],
+      "answer": 2,
+      "explanation": "The 1992 Games were held in Barcelona, Catalonia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_142",
+      "question": "Which country hosted the 2018 Winter Olympics in PyeongChang?",
+      "options": [
+        "Japan",
+        "South Korea",
+        "China",
+        "North Korea"
+      ],
+      "answer": 1,
+      "explanation": "PyeongChang 2018 was South Korea's first Winter Olympics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_143",
+      "question": "Which city hosted the 1988 Summer Olympics?",
+      "options": [
+        "Seoul",
+        "Los Angeles",
+        "Barcelona",
+        "Moscow"
+      ],
+      "answer": 0,
+      "explanation": "Seoul 1988 was the second Summer Olympics held in Asia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_144",
+      "question": "Which Olympic sport uses three weapons called the foil, epee and sabre?",
+      "options": [
+        "Archery",
+        "Shooting",
+        "Judo",
+        "Fencing"
+      ],
+      "answer": 3,
+      "explanation": "Fencing has been part of every modern Summer Olympics since 1896.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_145",
+      "question": "Which of these colours does NOT appear in the Olympic rings?",
+      "options": [
+        "Blue",
+        "Green",
+        "Black",
+        "Orange"
+      ],
+      "answer": 3,
+      "explanation": "The rings are blue, yellow, black, green and red on a white background.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_146",
+      "question": "Which Russian city hosted the 2014 Winter Olympics?",
+      "options": [
+        "Moscow",
+        "Saint Petersburg",
+        "Sochi",
+        "Kazan"
+      ],
+      "answer": 2,
+      "explanation": "Sochi, a Black Sea resort, hosted the 2014 Winter Games.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_147",
+      "question": "Which city hosted the 1984 Summer Olympics, boycotted by the Soviet Union?",
+      "options": [
+        "Montreal",
+        "Los Angeles",
+        "Seoul",
+        "Munich"
+      ],
+      "answer": 1,
+      "explanation": "The Soviet-led boycott of Los Angeles 1984 followed the US boycott of Moscow 1980.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_148",
+      "question": "Who was the first athlete to win both the 100 m and 200 m at three straight Olympics?",
+      "options": [
+        "Usain Bolt",
+        "Carl Lewis",
+        "Michael Johnson",
+        "Justin Gatlin"
+      ],
+      "answer": 0,
+      "explanation": "Bolt won the sprint double in 2008, 2012 and 2016.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sports_olympics_149",
+      "question": "Which British runner, a double 1500 m Olympic champion, later led the London 2012 organisers?",
+      "options": [
+        "Sebastian Coe",
+        "Steve Ovett",
+        "Steve Cram",
+        "Mo Farah"
+      ],
+      "answer": 0,
+      "explanation": "Coe won 1500 m gold in 1980 and 1984 and chaired the London 2012 organising committee.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_150",
+      "question": "Which Belgian city hosted the 1920 Summer Olympics?",
+      "options": [
+        "Brussels",
+        "Ghent",
+        "Bruges",
+        "Antwerp"
+      ],
+      "answer": 3,
+      "explanation": "The Olympic flag with five rings first flew at the Antwerp 1920 Games.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_151",
+      "question": "Which British rower won gold medals at five consecutive Olympics from 1984 to 2000?",
+      "options": [
+        "Matthew Pinsent",
+        "James Cracknell",
+        "Steve Redgrave",
+        "Ben Ainslie"
+      ],
+      "answer": 2,
+      "explanation": "Redgrave won his fifth straight Olympic gold at Sydney 2000.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_152",
+      "question": "At which city's 1968 Olympics did Bob Beamon set his famous long jump world record?",
+      "options": [
+        "Tokyo",
+        "Mexico City",
+        "Munich",
+        "Rome"
+      ],
+      "answer": 1,
+      "explanation": "Beamon jumped 8.90 m, helped by Mexico City's high altitude.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_153",
+      "question": "Which Japanese city hosted the 1972 Winter Olympics?",
+      "options": [
+        "Nagano",
+        "Sapporo",
+        "Osaka",
+        "Kyoto"
+      ],
+      "answer": 1,
+      "explanation": "Sapporo 1972 was the first Winter Olympics held in Asia.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sports_olympics_154",
+      "question": "Which Norwegian figure skater won Olympic gold in 1928, 1932 and 1936?",
+      "options": [
+        "Sonja Henie",
+        "Katarina Witt",
+        "Peggy Fleming",
+        "Oksana Baiul"
+      ],
+      "answer": 0,
+      "explanation": "Sonja Henie later became a Hollywood film star.",
+      "difficulty": "hard"
     }
   ]
 }

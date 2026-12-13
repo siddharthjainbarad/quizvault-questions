@@ -679,6 +679,435 @@
       "answer": 0,
       "explanation": "Dysnomia was found in 2005, the same year Eris was discovered.",
       "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_153",
+      "question": "Which planet is often called the Morning Star or Evening Star?",
+      "options": [
+        "Mercury",
+        "Jupiter",
+        "Mars",
+        "Venus"
+      ],
+      "answer": 3,
+      "explanation": "Venus is the brightest planet and shines near sunrise or sunset.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_154",
+      "question": "How many planets are there in our solar system?",
+      "options": [
+        "Eight",
+        "Ten",
+        "Seven",
+        "Nine"
+      ],
+      "answer": 0,
+      "explanation": "Since 2006 the solar system has had eight official planets.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_155",
+      "question": "Which is the smallest planet in our solar system?",
+      "options": [
+        "Venus",
+        "Mercury",
+        "Mars",
+        "Pluto"
+      ],
+      "answer": 1,
+      "explanation": "Mercury is only slightly larger than Earth's Moon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_156",
+      "question": "Which is the second-largest planet in our solar system?",
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Saturn",
+        "Earth"
+      ],
+      "answer": 2,
+      "explanation": "Saturn is second in size only to Jupiter.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_157",
+      "question": "Which two planets in our solar system have no moons?",
+      "options": [
+        "Mars and Venus",
+        "Venus and Earth",
+        "Mercury and Mars",
+        "Mercury and Venus"
+      ],
+      "answer": 3,
+      "explanation": "Mercury and Venus are the only planets without natural satellites.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_158",
+      "question": "What is a shooting star actually?",
+      "options": [
+        "A meteor",
+        "A falling star",
+        "A comet",
+        "A satellite"
+      ],
+      "answer": 0,
+      "explanation": "A meteor is a space rock burning up in Earth's atmosphere.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_159",
+      "question": "What do we call a group of stars that forms a recognised pattern in the sky?",
+      "options": [
+        "A galaxy",
+        "A constellation",
+        "A nebula",
+        "A cluster"
+      ],
+      "answer": 1,
+      "explanation": "The sky is officially divided into 88 constellations.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_160",
+      "question": "What force keeps the planets in orbit around the Sun?",
+      "options": [
+        "Friction",
+        "Solar wind",
+        "Gravity",
+        "Magnetism"
+      ],
+      "answer": 2,
+      "explanation": "The Sun's gravity holds every planet in its orbit.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_161",
+      "question": "During a lunar eclipse, what casts its shadow on the Moon?",
+      "options": [
+        "The Sun",
+        "A comet",
+        "Venus",
+        "Earth"
+      ],
+      "answer": 3,
+      "explanation": "A lunar eclipse happens when Earth lies between the Sun and the Moon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_162",
+      "question": "The Big Dipper is part of which constellation?",
+      "options": [
+        "Ursa Major",
+        "Orion",
+        "Ursa Minor",
+        "Cassiopeia"
+      ],
+      "answer": 0,
+      "explanation": "Ursa Major means the Great Bear in Latin.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_163",
+      "question": "What is the boundary around a black hole from which nothing can escape called?",
+      "options": [
+        "Singularity",
+        "Event horizon",
+        "Accretion disc",
+        "Ergosphere"
+      ],
+      "answer": 1,
+      "explanation": "Not even light can escape once it crosses the event horizon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_164",
+      "question": "Which planet is named after the king of the Roman gods?",
+      "options": [
+        "Saturn",
+        "Mars",
+        "Jupiter",
+        "Neptune"
+      ],
+      "answer": 2,
+      "explanation": "Jupiter was the Roman equivalent of the Greek god Zeus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "space_planets_165",
+      "question": "What is the name of the belt of icy bodies beyond Neptune that includes Pluto?",
+      "options": [
+        "Oort Cloud",
+        "Van Allen belt",
+        "Asteroid belt",
+        "Kuiper Belt"
+      ],
+      "answer": 3,
+      "explanation": "The Kuiper Belt stretches from about 30 to 50 times Earth's distance from the Sun.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_166",
+      "question": "What distant shell of icy bodies is thought to be the source of long-period comets?",
+      "options": [
+        "Oort Cloud",
+        "Kuiper Belt",
+        "Scattered disc",
+        "Hills sphere"
+      ],
+      "answer": 0,
+      "explanation": "The Oort Cloud is named after Dutch astronomer Jan Oort.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_167",
+      "question": "What is the Sun's outer atmosphere, seen as a glowing halo during a total eclipse?",
+      "options": [
+        "Core",
+        "Corona",
+        "Chromosphere",
+        "Photosphere"
+      ],
+      "answer": 1,
+      "explanation": "The corona is over a million degrees Celsius.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_168",
+      "question": "Darker, cooler patches on the Sun's surface are called what?",
+      "options": [
+        "Granules",
+        "Solar flares",
+        "Sunspots",
+        "Prominences"
+      ],
+      "answer": 2,
+      "explanation": "Sunspots are caused by intense magnetic activity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_169",
+      "question": "Which planet has a day of about 24.6 hours, very close to Earth's?",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Uranus",
+        "Mars"
+      ],
+      "answer": 3,
+      "explanation": "A Martian day is called a sol.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_170",
+      "question": "Which moon of Jupiter, the smallest of the four Galilean moons, likely has an ocean under its ice?",
+      "options": [
+        "Europa",
+        "Io",
+        "Callisto",
+        "Ganymede"
+      ],
+      "answer": 0,
+      "explanation": "Europa's hidden ocean makes it a target in the search for life.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_171",
+      "question": "Which planet was discovered in 1846 after its position was predicted mathematically?",
+      "options": [
+        "Saturn",
+        "Pluto",
+        "Neptune",
+        "Uranus"
+      ],
+      "answer": 2,
+      "explanation": "Johann Galle found Neptune close to Le Verrier's predicted spot.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_172",
+      "question": "What is a planet that orbits a star other than the Sun called?",
+      "options": [
+        "An exoplanet",
+        "A protostar",
+        "A dwarf planet",
+        "A rogue moon"
+      ],
+      "answer": 0,
+      "explanation": "The first exoplanets were confirmed in the 1990s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_173",
+      "question": "The Pleiades star cluster lies in which constellation?",
+      "options": [
+        "Perseus",
+        "Taurus",
+        "Gemini",
+        "Orion"
+      ],
+      "answer": 1,
+      "explanation": "The Pleiades are also known as the Seven Sisters.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_174",
+      "question": "What type of galaxy is the Milky Way?",
+      "options": [
+        "Elliptical",
+        "Lenticular",
+        "Barred spiral",
+        "Irregular"
+      ],
+      "answer": 2,
+      "explanation": "The Milky Way has a central bar of stars with spiral arms around it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_175",
+      "question": "Which planet has a huge hexagon-shaped jet stream at its north pole?",
+      "options": [
+        "Neptune",
+        "Uranus",
+        "Jupiter",
+        "Saturn"
+      ],
+      "answer": 3,
+      "explanation": "Saturn's polar hexagon was first spotted by the Voyager probes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_176",
+      "question": "What process produces the Sun's energy?",
+      "options": [
+        "Nuclear fusion",
+        "Nuclear fission",
+        "Combustion",
+        "Radioactive decay"
+      ],
+      "answer": 0,
+      "explanation": "In its core the Sun fuses hydrogen into helium.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "space_planets_177",
+      "question": "What is the boundary where the solar wind meets interstellar space called?",
+      "options": [
+        "Magnetopause",
+        "Heliopause",
+        "Termination zone",
+        "Photosphere"
+      ],
+      "answer": 1,
+      "explanation": "Voyager 1 crossed the heliopause in 2012.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_178",
+      "question": "What is the brightest star in the constellation Cygnus?",
+      "options": [
+        "Altair",
+        "Albireo",
+        "Deneb",
+        "Vega"
+      ],
+      "answer": 2,
+      "explanation": "Deneb marks the tail of the swan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_179",
+      "question": "Kepler's third law links a planet's orbital period to what?",
+      "options": [
+        "Its rotation speed",
+        "Its density",
+        "Its mass",
+        "Its average distance from the Sun"
+      ],
+      "answer": 3,
+      "explanation": "The square of the period is proportional to the cube of the orbit size.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_180",
+      "question": "Which is the larger of Mars's two moons?",
+      "options": [
+        "Phobos",
+        "Charon",
+        "Nix",
+        "Deimos"
+      ],
+      "answer": 0,
+      "explanation": "Phobos is about 22 km across, Deimos about 12 km.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_181",
+      "question": "What is the name of Uranus's largest moon?",
+      "options": [
+        "Ariel",
+        "Titania",
+        "Umbriel",
+        "Oberon"
+      ],
+      "answer": 1,
+      "explanation": "Titania was discovered by William Herschel in 1787.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_182",
+      "question": "Which dwarf planet spins so fast that it has an elongated egg-like shape?",
+      "options": [
+        "Eris",
+        "Makemake",
+        "Haumea",
+        "Ceres"
+      ],
+      "answer": 2,
+      "explanation": "Haumea rotates about once every four hours.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_183",
+      "question": "What is the brightest star in the constellation Scorpius?",
+      "options": [
+        "Arcturus",
+        "Spica",
+        "Shaula",
+        "Antares"
+      ],
+      "answer": 3,
+      "explanation": "Antares is a red supergiant at the heart of the scorpion.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_184",
+      "question": "Which of the eight planets has the most eccentric orbit?",
+      "options": [
+        "Mercury",
+        "Pluto",
+        "Mars",
+        "Neptune"
+      ],
+      "answer": 0,
+      "explanation": "Mercury's distance from the Sun varies from about 46 to 70 million km.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "space_planets_185",
+      "question": "Which of Jupiter's Galilean moons is the most heavily cratered?",
+      "options": [
+        "Io",
+        "Callisto",
+        "Ganymede",
+        "Europa"
+      ],
+      "answer": 1,
+      "explanation": "Callisto's ancient surface is one of the most cratered in the solar system.",
+      "difficulty": "hard"
     }
   ]
 }

@@ -883,6 +883,182 @@
       "answer": 1,
       "explanation": "The DRC, particularly the village of Kifuka, experiences about 158 thunderstorm days per year, more than anywhere else. Venezuela's Lake Maracaibo area has about 140 days.",
       "difficulty": "hard"
+    },
+    {
+      "id": "geography_battle_001",
+      "question": "Which country is larger: Brazil or Argentina?",
+      "options": [
+        "Argentina",
+        "Brazil"
+      ],
+      "answer": 1,
+      "explanation": "Brazil covers about 8.5 million square km, about three times Argentina's area.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "geography_battle_002",
+      "question": "Which ocean is smaller: the Arctic Ocean or the Indian Ocean?",
+      "options": [
+        "Arctic Ocean",
+        "Indian Ocean"
+      ],
+      "answer": 0,
+      "explanation": "The Arctic Ocean is the smallest and shallowest of the world's five oceans.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "geography_battle_003",
+      "question": "Which continent is larger: Africa or Europe?",
+      "options": [
+        "Europe",
+        "Africa"
+      ],
+      "answer": 1,
+      "explanation": "Africa covers about 30 million square km, roughly three times the size of Europe.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "geography_battle_004",
+      "question": "Which mountain is taller: K2 or Mont Blanc?",
+      "options": [
+        "K2",
+        "Mont Blanc"
+      ],
+      "answer": 0,
+      "explanation": "K2 rises to 8,611 metres, while Mont Blanc reaches about 4,800 metres.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "geography_battle_005",
+      "question": "Which capital city is further north: Oslo or Madrid?",
+      "options": [
+        "Madrid",
+        "Oslo"
+      ],
+      "answer": 1,
+      "explanation": "Oslo lies at about 60 degrees north, while Madrid is at about 40 degrees north.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "geography_battle_006",
+      "question": "Which lake is larger: Lake Superior or Lake Erie?",
+      "options": [
+        "Lake Superior",
+        "Lake Erie"
+      ],
+      "answer": 0,
+      "explanation": "Lake Superior is the largest of the Great Lakes, more than three times the area of Lake Erie.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "geography_battle_007",
+      "question": "Which country is larger: Australia or Brazil?",
+      "options": [
+        "Australia",
+        "Brazil"
+      ],
+      "answer": 1,
+      "explanation": "Brazil covers about 8.5 million square km, Australia about 7.7 million.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "geography_battle_008",
+      "question": "Which river is longer: the Yangtze or the Mississippi?",
+      "options": [
+        "Yangtze",
+        "Mississippi"
+      ],
+      "answer": 0,
+      "explanation": "The Yangtze is about 6,300 km long, the longest river in Asia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "geography_battle_009",
+      "question": "Which mountain is taller: Kilimanjaro or the Matterhorn?",
+      "options": [
+        "Matterhorn",
+        "Kilimanjaro"
+      ],
+      "answer": 1,
+      "explanation": "Kilimanjaro reaches about 5,895 metres, while the Matterhorn is about 4,478 metres.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "geography_battle_010",
+      "question": "Which island is larger: Madagascar or Great Britain?",
+      "options": [
+        "Madagascar",
+        "Great Britain"
+      ],
+      "answer": 0,
+      "explanation": "Madagascar covers about 587,000 square km, nearly three times Great Britain's area.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "geography_battle_011",
+      "question": "Which is further south: Cape Horn or the Cape of Good Hope?",
+      "options": [
+        "Cape of Good Hope",
+        "Cape Horn"
+      ],
+      "answer": 1,
+      "explanation": "Cape Horn lies at about 56 degrees south, the Cape of Good Hope at about 34 degrees south.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "geography_battle_012",
+      "question": "Which lake is deeper: Lake Tanganyika or Lake Victoria?",
+      "options": [
+        "Lake Tanganyika",
+        "Lake Victoria"
+      ],
+      "answer": 0,
+      "explanation": "Lake Tanganyika is about 1,470 metres deep, while Lake Victoria is under 100 metres deep.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "geography_battle_013",
+      "question": "Which river is longer: the Danube or the Rhine?",
+      "options": [
+        "Rhine",
+        "Danube"
+      ],
+      "answer": 1,
+      "explanation": "The Danube flows about 2,850 km, more than twice the length of the Rhine.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "geography_battle_014",
+      "question": "Which capital city sits at a higher elevation: Quito or Bogotá?",
+      "options": [
+        "Quito",
+        "Bogotá"
+      ],
+      "answer": 0,
+      "explanation": "Quito lies at about 2,850 metres, above Bogotá at about 2,640 metres.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "geography_battle_015",
+      "question": "Which island is larger: New Guinea or Borneo?",
+      "options": [
+        "Borneo",
+        "New Guinea"
+      ],
+      "answer": 1,
+      "explanation": "New Guinea is the world's second-largest island, slightly larger than Borneo.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "geography_battle_016",
+      "question": "Which US city is further west: Reno or Los Angeles?",
+      "options": [
+        "Los Angeles",
+        "Reno"
+      ],
+      "answer": 1,
+      "explanation": "Reno lies at about 119.8 degrees west, west of Los Angeles at about 118.2 degrees.",
+      "difficulty": "hard"
     }
   ]
 }

@@ -627,6 +627,448 @@
       "answer": 0,
       "explanation": "Dennis Ritchie developed C at Bell Labs in the early 1970s.",
       "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_149",
+      "question": "What does ROM stand for?",
+      "options": [
+        "Random Output Memory",
+        "Rapid Online Memory",
+        "Reserved Operating Mode",
+        "Read-Only Memory"
+      ],
+      "answer": 3,
+      "explanation": "ROM holds data that is not normally changed.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_150",
+      "question": "In a web address starting with https, what does the s stand for?",
+      "options": [
+        "Secure",
+        "Server",
+        "Standard",
+        "Simple"
+      ],
+      "answer": 0,
+      "explanation": "HTTPS encrypts data sent between the browser and the site.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_151",
+      "question": "What is the smallest unit of data in a computer?",
+      "options": [
+        "Byte",
+        "Bit",
+        "Pixel",
+        "Kilobyte"
+      ],
+      "answer": 1,
+      "explanation": "A bit holds a single 0 or 1.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_152",
+      "question": "In email, what is spam?",
+      "options": [
+        "A deleted message",
+        "An encrypted message",
+        "Unwanted bulk messages",
+        "A message with a file"
+      ],
+      "answer": 2,
+      "explanation": "Spam is unsolicited mail sent in bulk, often ads.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_153",
+      "question": "On Windows, which key shortcut usually copies selected text?",
+      "options": [
+        "Ctrl+V",
+        "Ctrl+X",
+        "Ctrl+Z",
+        "Ctrl+C"
+      ],
+      "answer": 3,
+      "explanation": "Ctrl+V pastes and Ctrl+X cuts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_154",
+      "question": "What is a firewall mainly used for?",
+      "options": [
+        "Blocking unwanted network traffic",
+        "Cooling the processor",
+        "Speeding up downloads",
+        "Backing up files"
+      ],
+      "answer": 0,
+      "explanation": "A firewall filters traffic by a set of security rules.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_155",
+      "question": "What does IP stand for in IP address?",
+      "options": [
+        "Internal Port",
+        "Internet Protocol",
+        "Internet Provider",
+        "Information Packet"
+      ],
+      "answer": 1,
+      "explanation": "An IP address identifies a device on a network.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_156",
+      "question": "In email, what does Bcc stand for?",
+      "options": [
+        "Basic carbon copy",
+        "Backup copy",
+        "Blind carbon copy",
+        "Bulk contact copy"
+      ],
+      "answer": 2,
+      "explanation": "Bcc recipients are hidden from the other recipients.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_157",
+      "question": "What does FAQ stand for?",
+      "options": [
+        "Fast Answer Query",
+        "Files And Queries",
+        "Full Access Queue",
+        "Frequently Asked Questions"
+      ],
+      "answer": 3,
+      "explanation": "FAQ pages list common questions and their answers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_158",
+      "question": "In software, what is a bug?",
+      "options": [
+        "An error in a program",
+        "A type of virus",
+        "A hardware part",
+        "A free app"
+      ],
+      "answer": 0,
+      "explanation": "Fixing bugs is called debugging.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_159",
+      "question": "What does ISP stand for?",
+      "options": [
+        "Internal Server Protocol",
+        "Internet Service Provider",
+        "Instant Signal Processor",
+        "Internet Security Program"
+      ],
+      "answer": 1,
+      "explanation": "An ISP is the company that connects you to the internet.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_160",
+      "question": "In computing, what is malware?",
+      "options": [
+        "Faulty hardware",
+        "A slow internet connection",
+        "Software designed to cause harm",
+        "An old operating system"
+      ],
+      "answer": 2,
+      "explanation": "The word is short for malicious software.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "tech_concepts_161",
+      "question": "What does GIF stand for?",
+      "options": [
+        "General Image File",
+        "Graphic Internet Frame",
+        "Global Image Format",
+        "Graphics Interchange Format"
+      ],
+      "answer": 3,
+      "explanation": "CompuServe introduced the GIF format in 1987.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_162",
+      "question": "What does HDMI stand for?",
+      "options": [
+        "High-Definition Multimedia Interface",
+        "High-Density Media Input",
+        "Hybrid Digital Media Interface",
+        "High-Definition Monitor Input"
+      ],
+      "answer": 0,
+      "explanation": "HDMI carries digital video and audio over one cable.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_163",
+      "question": "What does JPEG stand for?",
+      "options": [
+        "Joint Picture Encoding Graphics",
+        "Joint Photographic Experts Group",
+        "Java Photo Exchange Group",
+        "Joint Pixel Encoding Group"
+      ],
+      "answer": 1,
+      "explanation": "The format is named after the committee that created it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_164",
+      "question": "What does SSL stand for in web security?",
+      "options": [
+        "Safe Server Link",
+        "Secure System Login",
+        "Secure Sockets Layer",
+        "Standard Security Layer"
+      ],
+      "answer": 2,
+      "explanation": "SSL was replaced by the newer TLS protocol.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_165",
+      "question": "What does RSS stand for in web feeds?",
+      "options": [
+        "Rapid Site Sharing",
+        "Remote Server Subscription",
+        "Rich Site Streaming",
+        "Really Simple Syndication"
+      ],
+      "answer": 3,
+      "explanation": "RSS feeds let readers follow updates from many sites.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_166",
+      "question": "Which port does plain HTTP use by default?",
+      "options": [
+        "80",
+        "443",
+        "21",
+        "8443"
+      ],
+      "answer": 0,
+      "explanation": "HTTPS uses port 443 instead.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_167",
+      "question": "What does an HTTP 404 error mean?",
+      "options": [
+        "Server overloaded",
+        "Page not found",
+        "Access forbidden",
+        "Connection timed out"
+      ],
+      "answer": 1,
+      "explanation": "404 means the server could not find the requested resource.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_168",
+      "question": "What does NFC stand for in phones and contactless payments?",
+      "options": [
+        "Network File Control",
+        "New Frequency Channel",
+        "Near Field Communication",
+        "Near Frequency Connection"
+      ],
+      "answer": 2,
+      "explanation": "NFC works only over a few centimeters.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_169",
+      "question": "What does API stand for?",
+      "options": [
+        "Advanced Program Integration",
+        "Automated Process Interface",
+        "Application Protocol Index",
+        "Application Programming Interface"
+      ],
+      "answer": 3,
+      "explanation": "An API lets one program use the features of another.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_170",
+      "question": "In computing, what is a Trojan horse?",
+      "options": [
+        "Malware disguised as useful software",
+        "A tool that speeds up a PC",
+        "A type of firewall",
+        "A backup program"
+      ],
+      "answer": 0,
+      "explanation": "Unlike a worm, a Trojan does not copy itself to spread.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_171",
+      "question": "What does DDoS stand for in cyberattacks?",
+      "options": [
+        "Direct Data Overload System",
+        "Distributed Denial of Service",
+        "Dual Domain Override Service",
+        "Distributed Data on Server"
+      ],
+      "answer": 1,
+      "explanation": "A DDoS floods a target with traffic from many machines.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_172",
+      "question": "What does CSV stand for in file formats?",
+      "options": [
+        "Common Spreadsheet Values",
+        "Computer Stored Variables",
+        "Comma-Separated Values",
+        "Column Sorted View"
+      ],
+      "answer": 2,
+      "explanation": "CSV files store table data as plain text.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_173",
+      "question": "How many different values can one byte represent?",
+      "options": [
+        "255",
+        "128",
+        "512",
+        "256"
+      ],
+      "answer": 3,
+      "explanation": "8 bits give 2 to the power of 8, or 256, values.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_174",
+      "question": "Moore's Law predicts that the number of transistors on a chip doubles about every how many years?",
+      "options": [
+        "Two",
+        "Five",
+        "Ten",
+        "One half"
+      ],
+      "answer": 0,
+      "explanation": "Gordon Moore revised his forecast to every two years in 1975.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tech_concepts_175",
+      "question": "What was the name of the first web browser, written by Tim Berners-Lee?",
+      "options": [
+        "Netscape Navigator",
+        "WorldWideWeb",
+        "Lynx",
+        "Internet Explorer"
+      ],
+      "answer": 1,
+      "explanation": "It was later renamed Nexus to avoid confusion with the web itself.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_176",
+      "question": "The Morris worm of 1988 is famous as an early example of what?",
+      "options": [
+        "Email spam",
+        "A video game",
+        "Malware spreading over the internet",
+        "A search engine"
+      ],
+      "answer": 2,
+      "explanation": "Robert Tappan Morris released the worm while a student at Cornell.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_177",
+      "question": "What does the recursive acronym GNU stand for?",
+      "options": [
+        "General Network Utility",
+        "Global Native Unix",
+        "GNU's New Unix",
+        "GNU's Not Unix"
+      ],
+      "answer": 3,
+      "explanation": "Richard Stallman announced the GNU Project in 1983.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_178",
+      "question": "The Y2K bug came from computers storing what with only two digits?",
+      "options": [
+        "The year",
+        "The month",
+        "The hour",
+        "The price"
+      ],
+      "answer": 0,
+      "explanation": "Systems risked reading 2000 as 1900.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_179",
+      "question": "Which IBM computer beat world chess champion Garry Kasparov in a 1997 match?",
+      "options": [
+        "Watson",
+        "Deep Blue",
+        "Deep Thought",
+        "AlphaZero"
+      ],
+      "answer": 1,
+      "explanation": "Deep Blue won the six-game rematch by 3.5 to 2.5.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_180",
+      "question": "Brain, one of the first viruses for IBM PCs, was created in 1986 in which country?",
+      "options": [
+        "India",
+        "Russia",
+        "Bulgaria",
+        "Pakistan"
+      ],
+      "answer": 3,
+      "explanation": "Two brothers in Lahore wrote it.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_181",
+      "question": "Which search tool from 1990 indexed FTP file archives and is often called the first search engine?",
+      "options": [
+        "Archie",
+        "Veronica",
+        "Gopher",
+        "AltaVista"
+      ],
+      "answer": 0,
+      "explanation": "Archie was created by Alan Emtage at McGill University.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tech_concepts_182",
+      "question": "What does BIOS stand for?",
+      "options": [
+        "Binary Integrated Operating System",
+        "Basic Input Output System",
+        "Boot Input Output Setup",
+        "Basic Internal Operating Software"
+      ],
+      "answer": 1,
+      "explanation": "The BIOS starts up hardware before the operating system loads.",
+      "difficulty": "hard"
     }
   ]
 }

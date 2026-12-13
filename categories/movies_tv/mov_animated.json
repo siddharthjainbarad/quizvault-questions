@@ -2447,6 +2447,123 @@
       "answer": 2,
       "explanation": "The address belongs to the dentist who keeps Nemo in his tank.",
       "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_289",
+      "question": "In Disney's 1998 film 'Mulan', what is the name of the small dragon sent to protect Mulan?",
+      "options": [
+        "Mushu",
+        "Cri-Kee",
+        "Khan",
+        "Shan Yu"
+      ],
+      "answer": 0,
+      "explanation": "Mushu was voiced by Eddie Murphy in the original animated film.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_290",
+      "question": "In Pixar's 'Turning Red', what animal does Mei turn into when her emotions run high?",
+      "options": [
+        "A raccoon",
+        "A red panda",
+        "A fox",
+        "A grizzly bear"
+      ],
+      "answer": 1,
+      "explanation": "The 2022 film is set in Toronto and follows 13-year-old Meilin Lee.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_291",
+      "question": "What is the name of the young rabbit who befriends Bambi?",
+      "options": [
+        "Flower",
+        "Faline",
+        "Thumper",
+        "Oswald"
+      ],
+      "answer": 2,
+      "explanation": "Thumper gets his name from the way he thumps his foot.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_animated_292",
+      "question": "In 'Toy Story 2', what is the name of Woody's horse?",
+      "options": [
+        "Trigger",
+        "Silver",
+        "Champion",
+        "Bullseye"
+      ],
+      "answer": 3,
+      "explanation": "Bullseye is part of Woody's Roundup, alongside Jessie and Stinky Pete.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_293",
+      "question": "What is the name of Jafar's talking parrot in Disney's 1992 film 'Aladdin'?",
+      "options": [
+        "Iago",
+        "Abu",
+        "Rajah",
+        "Zazu"
+      ],
+      "answer": 0,
+      "explanation": "Iago was voiced by comedian Gilbert Gottfried.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_294",
+      "question": "What is the name of Rapunzel's chameleon companion in 'Tangled'?",
+      "options": [
+        "Maximus",
+        "Pascal",
+        "Meeko",
+        "Flit"
+      ],
+      "answer": 1,
+      "explanation": "Maximus is the palace horse in 'Tangled', while Pascal is her chameleon friend.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_295",
+      "question": "In which fictional city is Disney's 'Big Hero 6' set?",
+      "options": [
+        "Neo-Tokyo",
+        "Metroville",
+        "San Fransokyo",
+        "New Tokyo Bay"
+      ],
+      "answer": 2,
+      "explanation": "San Fransokyo blends San Francisco and Tokyo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_animated_296",
+      "question": "What is the name of the mouse who befriends the baby elephant in Disney's 1941 film 'Dumbo'?",
+      "options": [
+        "Jaq",
+        "Gus",
+        "Roquefort",
+        "Timothy Q. Mouse"
+      ],
+      "answer": 3,
+      "explanation": "Jaq and Gus are mice from 'Cinderella', and Roquefort is from 'The Aristocats'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_animated_297",
+      "question": "In which remote snowy town is the 2019 Netflix animated film 'Klaus' set?",
+      "options": [
+        "Smeerensburg",
+        "Whoville",
+        "Christmas Town",
+        "Arendelle"
+      ],
+      "answer": 0,
+      "explanation": "Postman Jesper is sent to the feuding island town of Smeerensburg.",
+      "difficulty": "hard"
     }
   ]
 }

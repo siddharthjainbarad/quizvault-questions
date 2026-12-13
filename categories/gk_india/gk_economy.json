@@ -705,6 +705,110 @@
       "answer": 2,
       "explanation": "The Bombay Stock Exchange, Asia's oldest, began in 1875.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_economy_125",
+      "question": "India's First Five Year Plan was launched in which year?",
+      "options": [
+        "1947",
+        "1956",
+        "1951",
+        "1961"
+      ],
+      "answer": 2,
+      "explanation": "The First Five Year Plan ran from 1951 to 1956.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_economy_126",
+      "question": "In Indian banking, what does CRR stand for?",
+      "options": [
+        "Credit Reserve Rate",
+        "Cash Reserve Ratio",
+        "Capital Risk Ratio",
+        "Current Reserve Rate"
+      ],
+      "answer": 1,
+      "explanation": "CRR is the share of deposits banks must keep with the RBI as cash reserves.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_economy_127",
+      "question": "Who was the first Chairman of the Planning Commission of India?",
+      "options": [
+        "Gulzarilal Nanda",
+        "Jawaharlal Nehru",
+        "Vallabhbhai Patel",
+        "C.D. Deshmukh"
+      ],
+      "answer": 1,
+      "explanation": "The Prime Minister chaired the Planning Commission, starting with Nehru in 1950.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_economy_128",
+      "question": "Which body recommends the Minimum Support Prices for crops in India?",
+      "options": [
+        "Commission for Agricultural Costs and Prices",
+        "Food Corporation of India",
+        "NABARD",
+        "NITI Aayog"
+      ],
+      "answer": 0,
+      "explanation": "The CACP recommends MSPs, which the Union government then approves.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_economy_129",
+      "question": "Who is responsible for issuing coins in India?",
+      "options": [
+        "Reserve Bank of India",
+        "State Bank of India",
+        "SEBI",
+        "Government of India"
+      ],
+      "answer": 3,
+      "explanation": "Coins are issued by the Government of India and put into circulation through the RBI.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_economy_130",
+      "question": "Operation Flood, India's dairy development programme, was launched in which year?",
+      "options": [
+        "1965",
+        "1977",
+        "1970",
+        "1985"
+      ],
+      "answer": 2,
+      "explanation": "Operation Flood began in 1970 and made India a leading milk producer.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_economy_131",
+      "question": "Who was the first Governor of the Reserve Bank of India?",
+      "options": [
+        "James Taylor",
+        "C.D. Deshmukh",
+        "Osborne Smith",
+        "Benegal Rama Rau"
+      ],
+      "answer": 2,
+      "explanation": "Sir Osborne Smith was the RBI's first Governor, from 1935 to 1937.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_economy_132",
+      "question": "NABARD was established in which year?",
+      "options": [
+        "1969",
+        "1982",
+        "1975",
+        "1991"
+      ],
+      "answer": 1,
+      "explanation": "NABARD was set up on 12 July 1982.",
+      "difficulty": "hard"
     }
   ]
 }

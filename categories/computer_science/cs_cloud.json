@@ -757,6 +757,84 @@
       "answer": 2,
       "explanation": "30 days is 43,200 minutes, and 0.1% of that is 43.2 minutes.",
       "difficulty": "hard"
+    },
+    {
+      "id": "cs_cloud_059",
+      "question": "A virtual machine in the cloud is best described as:",
+      "options": [
+        "A physical server rented by the hour",
+        "A backup copy of a hard disk",
+        "A software-based computer on a physical host",
+        "A cable linking two data centres"
+      ],
+      "answer": 2,
+      "explanation": "A virtual machine is an emulated computer that shares a physical server with other VMs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cs_cloud_060",
+      "question": "Kubernetes is mainly used to:",
+      "options": [
+        "Manage and orchestrate containers",
+        "Design web page layouts",
+        "Compress files for storage",
+        "Encrypt email messages"
+      ],
+      "answer": 0,
+      "explanation": "Kubernetes automates deploying, scaling and managing containerised applications.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_061",
+      "question": "Processing data close to where it is produced, instead of in a distant data centre, is called:",
+      "options": [
+        "Grid computing",
+        "Mainframe computing",
+        "Batch processing",
+        "Edge computing"
+      ],
+      "answer": 3,
+      "explanation": "Edge computing cuts latency and bandwidth by processing data near its source.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_062",
+      "question": "In disaster recovery planning, the Recovery Time Objective is the:",
+      "options": [
+        "Maximum acceptable data loss measured in time",
+        "Maximum acceptable time to restore service",
+        "Time between two full backups",
+        "Average time a server runs before failing"
+      ],
+      "answer": 1,
+      "explanation": "RTO sets how long a service may stay down after a disaster before it must be restored.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cs_cloud_063",
+      "question": "Releasing a new version to a small share of users first, then widening the rollout if all goes well, is a:",
+      "options": [
+        "Canary deployment",
+        "Blue-green deployment",
+        "Big bang deployment",
+        "Cold start"
+      ],
+      "answer": 0,
+      "explanation": "A canary release exposes a change to a few users first to catch problems early.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cs_cloud_064",
+      "question": "A 99.99% uptime SLA allows roughly how much downtime per year?",
+      "options": [
+        "About 8.8 hours",
+        "About 53 minutes",
+        "About 5 minutes",
+        "About 3.7 days"
+      ],
+      "answer": 1,
+      "explanation": "0.01% of the 525,600 minutes in a year is about 52.6 minutes.",
+      "difficulty": "hard"
     }
   ]
 }

@@ -2174,6 +2174,110 @@
       "answer": 1,
       "explanation": "John Huston won Best Director for the same 1948 film.",
       "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_268",
+      "question": "'Naatu Naatu', winner of Best Original Song at the 2023 Oscars, comes from which Indian film?",
+      "options": [
+        "Baahubali 2: The Conclusion",
+        "RRR",
+        "Pushpa: The Rise",
+        "KGF: Chapter 2"
+      ],
+      "answer": 1,
+      "explanation": "It was composed by M. M. Keeravani for S. S. Rajamouli's 'RRR'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_269",
+      "question": "Who became the first Indian to win an Oscar, for costume design on the 1982 film 'Gandhi'?",
+      "options": [
+        "Resul Pookutty",
+        "Gulzar",
+        "Bhanu Athaiya",
+        "Satyajit Ray"
+      ],
+      "answer": 2,
+      "explanation": "Bhanu Athaiya shared the Best Costume Design Oscar at the 1983 ceremony.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_270",
+      "question": "Which actor won Best Actor for playing the title role in the 1982 film 'Gandhi'?",
+      "options": [
+        "Anthony Hopkins",
+        "Peter O'Toole",
+        "Roshan Seth",
+        "Ben Kingsley"
+      ],
+      "answer": 3,
+      "explanation": "'Gandhi' also won Best Picture at the 1983 Oscars.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_271",
+      "question": "A. R. Rahman won two Oscars in 2009 for his music in which film?",
+      "options": [
+        "Slumdog Millionaire",
+        "Lagaan",
+        "Life of Pi",
+        "127 Hours"
+      ],
+      "answer": 0,
+      "explanation": "He won Best Original Score and Best Original Song for 'Jai Ho'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_awards_272",
+      "question": "Which actress won Best Supporting Actress at the age of 10 for 'Paper Moon'?",
+      "options": [
+        "Anna Paquin",
+        "Tatum O'Neal",
+        "Jodie Foster",
+        "Shirley Temple"
+      ],
+      "answer": 1,
+      "explanation": "She starred alongside her father, Ryan O'Neal, in the 1973 film.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_273",
+      "question": "Which 1975 film, set in a psychiatric hospital, won all five major Oscars including Best Picture?",
+      "options": [
+        "Dog Day Afternoon",
+        "Jaws",
+        "One Flew Over the Cuckoo's Nest",
+        "Barry Lyndon"
+      ],
+      "answer": 2,
+      "explanation": "Jack Nicholson and Louise Fletcher won the lead acting awards.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_awards_274",
+      "question": "Which actor won Best Actor Oscars for 'My Left Foot', 'There Will Be Blood' and 'Lincoln'?",
+      "options": [
+        "Jack Nicholson",
+        "Anthony Hopkins",
+        "Sean Penn",
+        "Daniel Day-Lewis"
+      ],
+      "answer": 3,
+      "explanation": "Daniel Day-Lewis won the three Best Actor Oscars between 1990 and 2013.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_awards_275",
+      "question": "Which Steven Spielberg film lost the Best Picture Oscar to 'Shakespeare in Love' in 1999?",
+      "options": [
+        "Saving Private Ryan",
+        "Schindler's List",
+        "Amistad",
+        "Munich"
+      ],
+      "answer": 0,
+      "explanation": "Spielberg still won Best Director for 'Saving Private Ryan' that night.",
+      "difficulty": "hard"
     }
   ]
 }

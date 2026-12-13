@@ -562,6 +562,175 @@
       "answer": 3,
       "explanation": "S. Somanath was ISRO Chairman in 2023.",
       "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_115",
+      "question": "In which year did C.V. Raman win the Nobel Prize in Physics?",
+      "options": [
+        "1913",
+        "1928",
+        "1930",
+        "1954"
+      ],
+      "answer": 2,
+      "explanation": "Raman became the first Asian to win a Nobel Prize in science.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_scientists_116",
+      "question": "National Mathematics Day on 22 December marks the birth anniversary of?",
+      "options": [
+        "C.R. Rao",
+        "Srinivasa Ramanujan",
+        "P.C. Mahalanobis",
+        "Aryabhata"
+      ],
+      "answer": 1,
+      "explanation": "Ramanujan was born on 22 December 1887; the day was declared in 2012.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_scientists_117",
+      "question": "ISRO's launch centre at Sriharikota is named after which scientist?",
+      "options": [
+        "Vikram Sarabhai",
+        "Satish Dhawan",
+        "Homi Bhabha",
+        "A.P.J. Abdul Kalam"
+      ],
+      "answer": 1,
+      "explanation": "It was renamed Satish Dhawan Space Centre in 2002 after the former ISRO chairman.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_scientists_118",
+      "question": "Which class of particles is named after Satyendra Nath Bose?",
+      "options": [
+        "Bosons",
+        "Fermions",
+        "Quarks",
+        "Leptons"
+      ],
+      "answer": 0,
+      "explanation": "Paul Dirac coined the term boson in honour of S.N. Bose.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_modern_scientists_119",
+      "question": "Bhabha scattering, named after Homi Bhabha, describes scattering between which particles?",
+      "options": [
+        "Protons and neutrons",
+        "Electrons and positrons",
+        "Photons and gluons",
+        "Neutrinos and muons"
+      ],
+      "answer": 1,
+      "explanation": "Homi Bhabha calculated electron-positron scattering in 1935.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_scientists_120",
+      "question": "Vikram Sarabhai founded which research laboratory in Ahmedabad in 1947?",
+      "options": [
+        "Physical Research Laboratory",
+        "National Chemical Laboratory",
+        "Bose Institute",
+        "Raman Research Institute"
+      ],
+      "answer": 0,
+      "explanation": "The Physical Research Laboratory is often called the cradle of Indian space science.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_121",
+      "question": "Venkatraman Ramakrishnan won the 2009 Nobel Prize in which subject?",
+      "options": [
+        "Economics",
+        "Physics",
+        "Physiology or Medicine",
+        "Chemistry"
+      ],
+      "answer": 3,
+      "explanation": "He shared the 2009 Nobel Prize in Chemistry for studies of the ribosome.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_122",
+      "question": "National Statistics Day on 29 June honours which scientist?",
+      "options": [
+        "P.C. Mahalanobis",
+        "Raj Chandra Bose",
+        "C.R. Rao",
+        "Srinivasa Ramanujan"
+      ],
+      "answer": 0,
+      "explanation": "It marks the birth anniversary of Prasanta Chandra Mahalanobis.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_123",
+      "question": "Who led the scientific team behind India's first nuclear test in 1974?",
+      "options": [
+        "M.G.K. Menon",
+        "Homi Bhabha",
+        "Raja Ramanna",
+        "Vikram Sarabhai"
+      ],
+      "answer": 2,
+      "explanation": "Raja Ramanna headed the team for the Smiling Buddha test at Pokhran.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_124",
+      "question": "Which scientist was awarded the Bharat Ratna in 2014?",
+      "options": [
+        "M.G.K. Menon",
+        "Jayant Narlikar",
+        "Raja Ramanna",
+        "C.N.R. Rao"
+      ],
+      "answer": 3,
+      "explanation": "Chemist C.N.R. Rao received the Bharat Ratna in 2014 for solid state chemistry.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_modern_scientists_125",
+      "question": "Jayant Narlikar co-developed a theory of gravity with which astronomer?",
+      "options": [
+        "Edwin Hubble",
+        "Fred Hoyle",
+        "Carl Sagan",
+        "Stephen Hawking"
+      ],
+      "answer": 1,
+      "explanation": "The Hoyle-Narlikar theory of gravity was proposed in the 1960s.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_scientists_126",
+      "question": "D.N. Wadia was a pioneering Indian scientist in which field?",
+      "options": [
+        "Ornithology",
+        "Statistics",
+        "Geology",
+        "Astrophysics"
+      ],
+      "answer": 2,
+      "explanation": "The Wadia Institute of Himalayan Geology in Dehradun is named after him.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_modern_scientists_127",
+      "question": "Who was nicknamed the 'Human Computer' for her mental arithmetic?",
+      "options": [
+        "Janaki Ammal",
+        "Shakuntala Devi",
+        "Anna Mani",
+        "Asima Chatterjee"
+      ],
+      "answer": 1,
+      "explanation": "Shakuntala Devi multiplied two 13-digit numbers mentally in 28 seconds in 1980.",
+      "difficulty": "easy"
     }
   ]
 }

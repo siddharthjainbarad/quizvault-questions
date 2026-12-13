@@ -718,6 +718,123 @@
       "answer": 3,
       "explanation": "The First Amendment of 1951 created the Ninth Schedule to protect land reform laws.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_137",
+      "question": "Who administers the oath of office to the President of India?",
+      "options": [
+        "Chief Justice of India",
+        "Vice President of India",
+        "Speaker of Lok Sabha",
+        "Prime Minister of India"
+      ],
+      "answer": 0,
+      "explanation": "Under Article 60, the oath is administered by the Chief Justice of India.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_138",
+      "question": "Who was the first Vice President of India?",
+      "options": [
+        "Zakir Husain",
+        "V.V. Giri",
+        "Rajendra Prasad",
+        "S. Radhakrishnan"
+      ],
+      "answer": 3,
+      "explanation": "S. Radhakrishnan served as Vice President from 1952 to 1962.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_139",
+      "question": "India's parliamentary form of government was largely borrowed from which country?",
+      "options": [
+        "United States",
+        "Canada",
+        "United Kingdom",
+        "Ireland"
+      ],
+      "answer": 2,
+      "explanation": "India adopted the Westminster model of parliamentary government from Britain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_civics_140",
+      "question": "Under which Article of the Constitution can a National Emergency be proclaimed?",
+      "options": [
+        "Article 356",
+        "Article 352",
+        "Article 360",
+        "Article 365"
+      ],
+      "answer": 1,
+      "explanation": "Article 352 allows a National Emergency on grounds of war, external aggression or armed rebellion.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_141",
+      "question": "Which Constitutional Amendment is often called the 'Mini Constitution'?",
+      "options": [
+        "44th Amendment",
+        "42nd Amendment",
+        "73rd Amendment",
+        "First Amendment"
+      ],
+      "answer": 1,
+      "explanation": "The 42nd Amendment of 1976 made sweeping changes, earning the name Mini Constitution.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_142",
+      "question": "Who was the first Speaker of the Lok Sabha?",
+      "options": [
+        "G.V. Mavalankar",
+        "M.A. Ayyangar",
+        "Hukam Singh",
+        "N. Sanjiva Reddy"
+      ],
+      "answer": 0,
+      "explanation": "Ganesh Vasudev Mavalankar became the first Speaker of the Lok Sabha in 1952.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_143",
+      "question": "For how many days at most can the Rajya Sabha hold back a Money Bill?",
+      "options": [
+        "7 days",
+        "30 days",
+        "90 days",
+        "14 days"
+      ],
+      "answer": 3,
+      "explanation": "The Rajya Sabha must return a Money Bill within 14 days, with or without recommendations.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_civics_144",
+      "question": "The 74th Constitutional Amendment Act of 1992 deals with which institutions?",
+      "options": [
+        "Panchayats",
+        "Cooperative societies",
+        "Municipalities",
+        "Tribal councils"
+      ],
+      "answer": 2,
+      "explanation": "The 74th Amendment gave constitutional status to urban local bodies.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_civics_145",
+      "question": "Which Article of the Constitution provides for setting up an Inter-State Council?",
+      "options": [
+        "Article 262",
+        "Article 280",
+        "Article 263",
+        "Article 249"
+      ],
+      "answer": 2,
+      "explanation": "Article 263 lets the President establish an Inter-State Council.",
+      "difficulty": "hard"
     }
   ]
 }

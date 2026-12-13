@@ -2408,6 +2408,110 @@
       "answer": 3,
       "explanation": "Marcello Mastroianni joins her in the water.",
       "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_286",
+      "question": "Which spectacular race is the most famous sequence in the 1959 epic 'Ben-Hur'?",
+      "options": [
+        "A horse race",
+        "A chariot race",
+        "A boat race",
+        "A camel race"
+      ],
+      "answer": 1,
+      "explanation": "Charlton Heston drove in the chariot race as Judah Ben-Hur.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_287",
+      "question": "What is the name of the dreaded dacoit villain in the 1975 film 'Sholay'?",
+      "options": [
+        "Mogambo",
+        "Shakaal",
+        "Gabbar Singh",
+        "Kancha Cheena"
+      ],
+      "answer": 2,
+      "explanation": "Amjad Khan played Gabbar Singh.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mov_classics_288",
+      "question": "Who played reporter Joe Bradley opposite Audrey Hepburn in 'Roman Holiday'?",
+      "options": [
+        "Cary Grant",
+        "William Holden",
+        "Humphrey Bogart",
+        "Gregory Peck"
+      ],
+      "answer": 3,
+      "explanation": "Audrey Hepburn won Best Actress for the 1953 film.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_289",
+      "question": "In Ingmar Bergman's 'The Seventh Seal', which game does the knight play against Death?",
+      "options": [
+        "Chess",
+        "Cards",
+        "Dice",
+        "Backgammon"
+      ],
+      "answer": 0,
+      "explanation": "Max von Sydow played the knight Antonius Block.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_290",
+      "question": "Which actress played Bonnie Parker in the 1967 film 'Bonnie and Clyde'?",
+      "options": [
+        "Jane Fonda",
+        "Faye Dunaway",
+        "Julie Christie",
+        "Natalie Wood"
+      ],
+      "answer": 1,
+      "explanation": "Warren Beatty played Clyde Barrow and also produced the film.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_291",
+      "question": "Satyajit Ray's 'Pather Panchali' is the first film of which trilogy?",
+      "options": [
+        "The Calcutta Trilogy",
+        "The Durga Trilogy",
+        "The Apu Trilogy",
+        "The Bengal Trilogy"
+      ],
+      "answer": 2,
+      "explanation": "It was followed by 'Aparajito' and 'Apur Sansar'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mov_classics_292",
+      "question": "Which 1957 Mehboob Khan film was India's first nominee for the Oscar for Best Foreign Language Film?",
+      "options": [
+        "Pather Panchali",
+        "Mughal-e-Azam",
+        "Do Bigha Zamin",
+        "Mother India"
+      ],
+      "answer": 3,
+      "explanation": "Nargis starred as Radha in 'Mother India'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mov_classics_293",
+      "question": "In which city is the 1949 film noir 'The Third Man' set?",
+      "options": [
+        "Vienna",
+        "Berlin",
+        "Prague",
+        "Budapest"
+      ],
+      "answer": 0,
+      "explanation": "The story unfolds in post-war Vienna, divided among the Allied powers.",
+      "difficulty": "hard"
     }
   ]
 }

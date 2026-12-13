@@ -575,6 +575,461 @@
       "answer": 0,
       "explanation": "It is made from cooked grape must aged in wooden barrels.",
       "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_145",
+      "question": "Raisins are dried versions of which fruit?",
+      "options": [
+        "Plums",
+        "Figs",
+        "Cherries",
+        "Grapes"
+      ],
+      "answer": 3,
+      "explanation": "Raisins are grapes dried in the sun or in dryers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_146",
+      "question": "Prunes are dried versions of which fruit?",
+      "options": [
+        "Plums",
+        "Grapes",
+        "Apricots",
+        "Dates"
+      ],
+      "answer": 0,
+      "explanation": "Prunes are dried plums.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_147",
+      "question": "Which bright yellow spice gives many curries their colour?",
+      "options": [
+        "Cumin",
+        "Turmeric",
+        "Cardamom",
+        "Clove"
+      ],
+      "answer": 1,
+      "explanation": "Turmeric's colour comes from a compound called curcumin.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_148",
+      "question": "The spice cinnamon comes from which part of a tree?",
+      "options": [
+        "Seeds",
+        "Roots",
+        "Bark",
+        "Leaves"
+      ],
+      "answer": 2,
+      "explanation": "Cinnamon is the dried inner bark of Cinnamomum trees.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_149",
+      "question": "Tahini is a paste made by grinding which seeds?",
+      "options": [
+        "Sunflower",
+        "Pumpkin",
+        "Flax",
+        "Sesame"
+      ],
+      "answer": 3,
+      "explanation": "Tahini is toasted ground sesame seeds.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_150",
+      "question": "Which cheese is traditionally crumbled over a Greek salad?",
+      "options": [
+        "Feta",
+        "Cheddar",
+        "Gouda",
+        "Brie"
+      ],
+      "answer": 0,
+      "explanation": "Feta is a brined cheese made from sheep's or goat's milk.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_151",
+      "question": "Which vegetable often makes people cry when they cut it?",
+      "options": [
+        "Carrot",
+        "Onion",
+        "Celery",
+        "Leek"
+      ],
+      "answer": 1,
+      "explanation": "Cutting an onion releases a sulphur gas that irritates the eyes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_152",
+      "question": "Gouda cheese is named after a town in which country?",
+      "options": [
+        "Belgium",
+        "Denmark",
+        "Netherlands",
+        "Switzerland"
+      ],
+      "answer": 2,
+      "explanation": "Gouda was traditionally traded in the Dutch town of Gouda.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_153",
+      "question": "What does 'al dente' mean when describing cooked pasta?",
+      "options": [
+        "Very soft",
+        "Lightly salted",
+        "Served cold",
+        "Firm to the bite"
+      ],
+      "answer": 3,
+      "explanation": "Al dente means to the tooth in Italian.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_154",
+      "question": "In the US, the leaves of the coriander plant are usually called what?",
+      "options": [
+        "Cilantro",
+        "Parsley",
+        "Basil",
+        "Chervil"
+      ],
+      "answer": 0,
+      "explanation": "Cilantro is the Spanish word for coriander.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_155",
+      "question": "Which fruit is known for having its seeds on the outside?",
+      "options": [
+        "Raspberry",
+        "Strawberry",
+        "Blueberry",
+        "Cherry"
+      ],
+      "answer": 1,
+      "explanation": "A strawberry carries around 200 seeds on its surface.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_156",
+      "question": "Besides basil, which nuts are used in traditional Genoese pesto?",
+      "options": [
+        "Walnuts",
+        "Peanuts",
+        "Pine nuts",
+        "Cashews"
+      ],
+      "answer": 2,
+      "explanation": "Pesto alla genovese uses basil, pine nuts, garlic, cheese and oil.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "food_facts_157",
+      "question": "Which Dutch cheese is famous for its red wax coating?",
+      "options": [
+        "Camembert",
+        "Emmental",
+        "Gruyere",
+        "Edam"
+      ],
+      "answer": 3,
+      "explanation": "Edam is sealed in red paraffin wax for export.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_158",
+      "question": "Stilton, a famous blue cheese, comes from which country?",
+      "options": [
+        "England",
+        "France",
+        "Italy",
+        "Denmark"
+      ],
+      "answer": 0,
+      "explanation": "Stilton can only be made in three English counties.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_159",
+      "question": "Which substance from calves' stomachs is traditionally used to curdle milk for cheese?",
+      "options": [
+        "Pectin",
+        "Rennet",
+        "Gelatin",
+        "Yeast"
+      ],
+      "answer": 1,
+      "explanation": "Rennet contains enzymes that make milk separate into curds and whey.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_160",
+      "question": "Which compound makes chilli peppers taste hot?",
+      "options": [
+        "Caffeine",
+        "Menthol",
+        "Capsaicin",
+        "Tannin"
+      ],
+      "answer": 2,
+      "explanation": "Capsaicin triggers the same nerve receptors that sense heat.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_161",
+      "question": "What gives tonic water its bitter taste?",
+      "options": [
+        "Caffeine",
+        "Citric acid",
+        "Ginger",
+        "Quinine"
+      ],
+      "answer": 3,
+      "explanation": "Quinine comes from the bark of the cinchona tree.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_162",
+      "question": "The spice paprika is made from dried, ground what?",
+      "options": [
+        "Red peppers",
+        "Tomatoes",
+        "Carrots",
+        "Mustard seeds"
+      ],
+      "answer": 0,
+      "explanation": "Paprika is ground from dried Capsicum annuum peppers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_163",
+      "question": "Which spice, from dried berries, is named for tasting like a mix of several spices?",
+      "options": [
+        "Mace",
+        "Allspice",
+        "Fenugreek",
+        "Sumac"
+      ],
+      "answer": 1,
+      "explanation": "Allspice tastes like cinnamon, nutmeg and clove combined.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_164",
+      "question": "Which sugar is naturally found in milk?",
+      "options": [
+        "Fructose",
+        "Sucrose",
+        "Lactose",
+        "Maltose"
+      ],
+      "answer": 2,
+      "explanation": "Lactose is made of glucose and galactose.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_165",
+      "question": "What is the French cooking term for preparing and arranging all ingredients before you start cooking?",
+      "options": [
+        "Sous vide",
+        "Bain marie",
+        "Flambe",
+        "Mise en place"
+      ],
+      "answer": 3,
+      "explanation": "Mise en place means everything in its place.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_166",
+      "question": "A chipotle is which chilli pepper after it has been smoked and dried?",
+      "options": [
+        "Jalapeno",
+        "Habanero",
+        "Poblano",
+        "Cayenne"
+      ],
+      "answer": 0,
+      "explanation": "Chipotles are ripe jalapenos that are smoke-dried.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_167",
+      "question": "Which berries give gin its main flavour?",
+      "options": [
+        "Elderberry",
+        "Juniper",
+        "Blackcurrant",
+        "Rowan"
+      ],
+      "answer": 1,
+      "explanation": "By law, gin must taste mainly of juniper.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_168",
+      "question": "Perry is an alcoholic drink made from which fruit?",
+      "options": [
+        "Apples",
+        "Plums",
+        "Pears",
+        "Peaches"
+      ],
+      "answer": 2,
+      "explanation": "Perry is made the same way as cider, but from pears.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_169",
+      "question": "The potato was first domesticated in which mountain range?",
+      "options": [
+        "Himalayas",
+        "Alps",
+        "Rockies",
+        "Andes"
+      ],
+      "answer": 3,
+      "explanation": "People in the Andes grew potatoes about 7,000 years ago.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "food_facts_170",
+      "question": "Which enzyme in fresh pineapple breaks down protein and can tingle your tongue?",
+      "options": [
+        "Bromelain",
+        "Papain",
+        "Lactase",
+        "Amylase"
+      ],
+      "answer": 0,
+      "explanation": "Bromelain is also why fresh pineapple stops jelly from setting.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_171",
+      "question": "Which seaweed-based substance is used as a vegetarian substitute for gelatin?",
+      "options": [
+        "Pectin",
+        "Agar",
+        "Lecithin",
+        "Casein"
+      ],
+      "answer": 1,
+      "explanation": "Agar is extracted from red algae.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_172",
+      "question": "Which nut grows hanging beneath a fleshy, pear-shaped fruit?",
+      "options": [
+        "Pistachio",
+        "Macadamia",
+        "Cashew",
+        "Brazil nut"
+      ],
+      "answer": 2,
+      "explanation": "Each cashew apple carries a single cashew nut.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_173",
+      "question": "The savoury umami taste is triggered mainly by which compound?",
+      "options": [
+        "Fructose",
+        "Capsaicin",
+        "Caffeine",
+        "Glutamate"
+      ],
+      "answer": 3,
+      "explanation": "Glutamate is the compound found in MSG.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_174",
+      "question": "Edible bird's nest soup is made from nests built from the saliva of which bird?",
+      "options": [
+        "Swiftlet",
+        "Sparrow",
+        "Kingfisher",
+        "Starling"
+      ],
+      "answer": 0,
+      "explanation": "Swiftlets build their nests from hardened saliva.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_175",
+      "question": "The grapefruit arose as a natural cross between the sweet orange and which citrus fruit?",
+      "options": [
+        "Lime",
+        "Pomelo",
+        "Kumquat",
+        "Citron"
+      ],
+      "answer": 1,
+      "explanation": "It was first recorded in Barbados in the 1700s.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_176",
+      "question": "Which spice from the ginger family is called the 'queen of spices'?",
+      "options": [
+        "Nutmeg",
+        "Saffron",
+        "Cardamom",
+        "Clove"
+      ],
+      "answer": 2,
+      "explanation": "Cardamom pods are native to southern India.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_177",
+      "question": "Shikimic acid from star anise was used to make which antiviral flu drug?",
+      "options": [
+        "Aspirin",
+        "Ibuprofen",
+        "Penicillin",
+        "Tamiflu"
+      ],
+      "answer": 3,
+      "explanation": "Shikimic acid is the starting material for oseltamivir, sold as Tamiflu.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_178",
+      "question": "Japanese umeboshi are pickled and salted versions of which fruit?",
+      "options": [
+        "Ume plum",
+        "Yuzu",
+        "Persimmon",
+        "Lychee"
+      ],
+      "answer": 0,
+      "explanation": "Umeboshi are very sour and are often eaten with rice.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "food_facts_179",
+      "question": "The kiwifruit is native to which country?",
+      "options": [
+        "New Zealand",
+        "China",
+        "Australia",
+        "Chile"
+      ],
+      "answer": 1,
+      "explanation": "New Zealand grew it commercially and gave it the name kiwifruit.",
+      "difficulty": "hard"
     }
   ]
 }

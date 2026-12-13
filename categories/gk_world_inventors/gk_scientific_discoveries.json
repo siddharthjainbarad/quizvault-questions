@@ -406,6 +406,136 @@
       "answer": 0,
       "explanation": "Penzias and Wilson found it by accident at Bell Labs and won the 1978 Nobel Prize.",
       "difficulty": "hard"
+    },
+    {
+      "id": "gk_scientific_discoveries_120",
+      "question": "Which astronomer predicted that a comet seen in 1682 would return in 1758?",
+      "options": [
+        "Isaac Newton",
+        "Edmond Halley",
+        "Tycho Brahe",
+        "Charles Messier"
+      ],
+      "answer": 1,
+      "explanation": "The comet did return in 1758 and was named after him.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_scientific_discoveries_121",
+      "question": "Who discovered the four largest moons of Jupiter in 1610?",
+      "options": [
+        "Galileo Galilei",
+        "Johannes Kepler",
+        "Tycho Brahe",
+        "Christiaan Huygens"
+      ],
+      "answer": 0,
+      "explanation": "Io, Europa, Ganymede and Callisto are called the Galilean moons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_scientific_discoveries_122",
+      "question": "Who published the law linking voltage, current and resistance in 1827?",
+      "options": [
+        "Andre-Marie Ampere",
+        "Alessandro Volta",
+        "James Watt",
+        "Georg Ohm"
+      ],
+      "answer": 3,
+      "explanation": "The unit of electrical resistance is named after Ohm.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_scientific_discoveries_123",
+      "question": "Who discovered Pluto in 1930?",
+      "options": [
+        "Percival Lowell",
+        "Edwin Hubble",
+        "Clyde Tombaugh",
+        "William Herschel"
+      ],
+      "answer": 2,
+      "explanation": "Tombaugh found Pluto at the Lowell Observatory in Arizona.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gk_scientific_discoveries_124",
+      "question": "Who discovered Saturn's largest moon, Titan, in 1655?",
+      "options": [
+        "Galileo Galilei",
+        "Giovanni Cassini",
+        "Christiaan Huygens",
+        "William Herschel"
+      ],
+      "answer": 2,
+      "explanation": "Huygens also correctly described the rings of Saturn.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_125",
+      "question": "Who discovered Ceres, the first known asteroid, in 1801?",
+      "options": [
+        "William Herschel",
+        "Giuseppe Piazzi",
+        "Heinrich Olbers",
+        "Carl Friedrich Gauss"
+      ],
+      "answer": 1,
+      "explanation": "Piazzi spotted Ceres from his observatory in Palermo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_126",
+      "question": "Who discovered the first pulsar in 1967 as a graduate student?",
+      "options": [
+        "Jocelyn Bell Burnell",
+        "Vera Rubin",
+        "Henrietta Leavitt",
+        "Cecilia Payne"
+      ],
+      "answer": 0,
+      "explanation": "She noticed the regular radio pulses in telescope chart data.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_127",
+      "question": "Who measured the charge of the electron with the oil-drop experiment?",
+      "options": [
+        "J.J. Thomson",
+        "Ernest Rutherford",
+        "Niels Bohr",
+        "Robert Millikan"
+      ],
+      "answer": 3,
+      "explanation": "Millikan won the 1923 Nobel Prize in Physics.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "gk_scientific_discoveries_128",
+      "question": "Who discovered superconductivity in mercury in 1911?",
+      "options": [
+        "Pieter Zeeman",
+        "Hendrik Lorentz",
+        "Walther Meissner",
+        "Heike Kamerlingh Onnes"
+      ],
+      "answer": 3,
+      "explanation": "He first liquefied helium, which made the discovery possible.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "gk_scientific_discoveries_129",
+      "question": "Who discovered the two moons of Mars, Phobos and Deimos, in 1877?",
+      "options": [
+        "Percival Lowell",
+        "Giovanni Schiaparelli",
+        "Asaph Hall",
+        "Edward Pickering"
+      ],
+      "answer": 2,
+      "explanation": "Hall found them using the US Naval Observatory telescope.",
+      "difficulty": "hard"
     }
   ]
 }
